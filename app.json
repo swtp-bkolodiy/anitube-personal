@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "AniTube Personal",
+    "slug": "anitube-personal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "anitube-personal",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ua.personal.anitube"
+    },
+    "android": {
+      "package": "ua.personal.anitube",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f1419",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "WAKE_LOCK",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-image",
+      [
+        "expo-notifications",
+        {
+          "color": "#3db8a0"
+        }
+      ],
+      "expo-background-fetch",
+      "expo-asset"
+    ]
+  }
+}
