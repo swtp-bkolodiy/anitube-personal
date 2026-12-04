@@ -1,0 +1,121 @@
+export type TitleStatus =
+  | 'watching'
+  | 'planned'
+  | 'completed'
+  | 'on_hold'
+  | 'dropped'
+  // legacy values kept for older rows
+  | 'ongoing'
+  | 'finished';
+
+export type HistoryEvent = 'opened' | 'watched';
+
+export interface TitleRow {
+  id: number;
+  anitube_url: string;
+  news_id: string | null;
+  name: string;
+  poster_url: string | null;
+  genres_json: string;
+  episodes_current: number;
+  episodes_total: number | null;
+  last_checked_at: string | null;
+  last_notified_episodes: number;
+  last_seen_episodes: number;
+  status: TitleStatus;
+  is_favorite: number;
+  has_unread: number;
+  created_at: string;
+}
+
+export interface HistoryRow {
+  id: number;
+  title_id: number;
+  event: HistoryEvent;
+  at: string;
+  note: string | null;
+}
+
+export interface SimilarRow {
+  id: number;
+  from_title_id: number;
+  related_url: string;
+  related_name: string;
+  related_poster: string | null;
+}
+
+export interface ParsedAnime {
+  url: string;
+  newsId: string | null;
+  name: string;
+  posterUrl: string | null;
+  genres: string[];
+  episodesCurrent: number;
+  episodesTotal: number | null;
+  similar: Array<{ url: string; name: string; posterUrl: string | null }>;
+}
+
+export interface SearchResult {
+  url: string;
+  name: string;
+  posterUrl: string | null;
+  episodesCurrent: number | null;
+  episodesTotal: number | null;
+  genres: string[];
+}
+
+export type CatalogCompletion = 'complete' | 'ongoing' | 'unknown';
+
+/** Full AniTube catalog entry (list-page fields). Separate from user `titles`. */
+export interface CatalogEntry {
+  newsId: string | null;
+  url: string;
+  name: string;
+  posterUrl: string | null;
+  year: number | null;
+  episodesCurrent: number;
+  episodesTotal: number | null;
+  completion: CatalogCompletion;
+  categories: string[];
+  translations: string[];
+  voiceActors: string[];
+  rating: number | null;
+  ratingCount: number | null;
+  description: string | null;
+  ageRating: string | null;
+  animeType: string | null;
+  dubSubLabel: string | null;
+  lastListNote: string | null;
+  scrapedAt: string;
+}
+
+export interface CatalogRow {
+  id: number;
+  news_id: string | null;
+  anitube_url: string;
+  name: string;
+  poster_url: string | null;
+  year: number | null;
+  episodes_current: number;
+  episodes_total: number | null;
+  completion: CatalogCompletion;
+  categories_json: string;
+  translations_json: string;
+  voice_actors_json: string;
+  rating: number | null;
+  rating_count: number | null;
+  description: string | null;
+  age_rating: string | null;
+  anime_type: string | null;
+  dub_sub_label: string | null;
+  last_list_note: string | null;
+  scraped_at: string;
+}
+
+export interface CatalogMeta {
+  max_page: number;
+  last_incremental_at: string | null;
+  last_full_import_at: string | null;
+  entry_count: number;
+  catalog_version: string | null;
+}
