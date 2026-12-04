@@ -1,0 +1,221 @@
+# Translation: Maslinka
+
+Titles: 217
+
+- [7 насінин](https://anitube.in.ua/3414-7-nasnin.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Жахи, Пригоди, Психологія, Романтика, Фантастика, Шьоджьо · переклад: Gwean, Maslinka
+- [9 історій про кохання](https://anitube.in.ua/1936-9-story-pro-kohannya.html) · ? · 2/2 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [Агенство небезпечних послуг "Мецо"](https://anitube.in.ua/4307-agenstvo-nebezpechnih-poslug-meco.html) · ? · 13/13 · complete · Бойовик, Детектив, Комедія, Пригоди, Фантастика · переклад: Maslinka
+- [Армітаж: Подвійна Матриця](https://anitube.in.ua/2970-armtazh-tretya-dvomatricya.html) · ? · 1/1 · complete · Бойовик, Кіберпанк, Меха, Романтика, Триллер, Фантастика · переклад: Maslinka
+- [Аромати юності](https://anitube.in.ua/3564-aromati-yunost.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Maslinka
+- [Бездарна Нана](https://anitube.in.ua/3693-bezdarna-na.html) · ? · 13/13 · complete · Надприродне, Психологія, Триллер, Шьонен · переклад: Maslinka
+- [Безіменна пам'ять / Безіменний спогад (1 сезон)](https://anitube.in.ua/4718-bezmenna-pamyat-bezmenniy-spogad.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Maslinka, AI, Lex, Hoffer
+- [Блам!](https://anitube.in.ua/2104-blam.html) · ? · 6/6 · complete · Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Богиня з косичками](https://anitube.in.ua/3160-boginya-z-kosichkami.html) · ? · 1/1 · complete · Антиутопія, Буденність, Драма · переклад: Maslinka
+- [Божі краплі](https://anitube.in.ua/5856-bozh-krapl.html) · ? · 22/24 · ongoing · Драма, Містика, Сейнен · переклад: Maslinka, Дядько Ґрей
+- [Бруд до бруду (1 сезон)](https://anitube.in.ua/3531-brud-do-brudu-1-sezon.html) · ? · 12/12 · complete · Бойовик, Жахи, Комедія, Сейнен, Фентезі · переклад: Maslinka, Plyuh, Geronimo
+- [Бруд до бруду / Дорохедоро (2 сезон)](https://anitube.in.ua/5810-brud-do-brudu-dorohedoro-2-sezon.html) · ? · 11/11 · complete · Бойовик, Жахи, Комедія, Фентезі · переклад: Пательня, Maslinka, Surgeon, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, BeOk
+- [Буґіпоп не сміється](https://anitube.in.ua/3321-bugpop-ne-smyetsya.html) · ? · 18/18 · complete · Детектив, Жахи, Психологія · переклад: Gwean, Maslinka
+- [Бунтарка в снікерах](https://anitube.in.ua/5787-buntarka-v-snkerah.html) · ? · 1/1 · complete · Фантастика · переклад: Maslinka
+- [Вавилон](https://anitube.in.ua/3489-vavilon.html) · ? · 12/12 · complete · Детектив, Триллер · переклад: Maslinka
+- [Вевара в твоєму сні](https://anitube.in.ua/3546-vevara-v-tvoyemu-sn.html) · ? · 1/1 · complete · Фентезі · переклад: Gwean, Maslinka
+- [Великий О](https://anitube.in.ua/3446-velikiy-o.html) · ? · 26/26 · complete · Бойовик, Детектив, Меха, Психологія, Фантастика · переклад: Maslinka
+- [Великий шахрай: Разблюто](https://anitube.in.ua/4692-velikiy-shahray-razblyuto.html) · ? · 1/1 · complete · Бойовик, Детектив, Пригоди · переклад: Maslinka
+- [Вигнані з раю](https://anitube.in.ua/2108-vignan-z-rayu.html) · ? · 1/1 · complete · Бойовик, Меха, Фентезі · переклад: Gwean, Maslinka
+- [Видозмінений вуглець: Відновлений](https://anitube.in.ua/3589-vidozmneniy-vuglec-vdnovleniy.html) · ? · 1/1 · complete · Бойовик, Драма, Фантастика · переклад: Maslinka
+- [Випханий маг-бафер кайфує у вільному плаванні. Я можу вліпити поінти підсилення на що завгодно й зняти їх за клацанням пальцями — ви там без мене ще не загнулися?](https://anitube.in.ua/6123-dovga-nazva.html) · ? · 9/12 · ongoing · Бойовик, Комедія, Фентезі · переклад: Aliceinhunterlnd, Maslinka
+- [Віві: Пісня флюоритового ока](https://anitube.in.ua/3765-vv-psnya-flyuoritovogo-oka.html) · ? · 13/13 · complete · Музичний, Фантастика · переклад: Gwean, Maslinka
+- [Відображення зорепаду](https://anitube.in.ua/1758-vdobrazhennya-zorepadu.html) · ? · 1/1 · complete · Романтика, Шьоджьо · переклад: Iriya, Maslinka
+- [Віолета Еверґарден / Вайолет Еверґарден](https://anitube.in.ua/3084-voleta-everarden.html) · ? · 13/13 · complete · Драма, Фентезі · переклад: Maslinka, Mira, aflai_so, Омар, kachurivska, AngelBagel
+- [Віолета Еверґарден. Вічність і автозапам’ятовуюча лялька](https://anitube.in.ua/3588-voleta-evergarden-vchnst-avtozapamyatovuyucha-lyalka.html) · ? · 1/1 · complete · Буденність, Драма, Фентезі · переклад: Maslinka, Mira
+- [Вісімдесят шість (1 сезон)](https://anitube.in.ua/3784-vsmdesyat-shst-1-sezon.html) · ? · 11/11 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka, Shermahn, KatMaster, Lira_100barvna, MadMax, Surgeon
+- [Вісімдесят шість (сезон 2)](https://anitube.in.ua/3862-vsmdesyat-shst-sezon-2.html) · ? · 12/12 · complete · Драма, Пригоди, Фантастика · переклад: Maslinka, Lira_100barvna
+- [Вовчиця та прянощі: Купець зустрічає мудру вовчицю](https://anitube.in.ua/4709-vovchicya-ta-pryanosch-kupec-zustrchaye-mudru-vovchicyu.html) · ? · 25/25 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Ейдж, Лісовий Вітер, Maslinka, Irinniada, AngelBagel, Bicolino34, анкетка
+- [Вона - довершена зброя](https://anitube.in.ua/1801-vona-dovershena-zbroya.html) · ? · 13/13 · complete · Драма, Містика, Пригоди · переклад: Gwean, Maslinka
+- [Вона – довершена зброя. Інша пісня кохання](https://anitube.in.ua/2273-vona-dovershena-zbroya.html) · ? · 2/2 · complete · Драма, Романтика, Фантастика, Школа · переклад: Gwean, Maslinka
+- [Вона та її кіт. Усе змінюється](https://anitube.in.ua/2392-vona-ta-yiyi-kt-use-zmnyuyetsya.html) · ? · 4/4 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [Втрата людяності](https://anitube.in.ua/3626-vtrata-lyudyanost.html) · ? · 1/1 · complete · Драма, Історія, Психологія, Сейнен · переклад: Maslinka
+- [Галактичний загін Величного принца](https://anitube.in.ua/3928-galaktichniy-zagn-velichnogo-princa.html) · ? · 25/25 · complete · Бойовик, Меха, Фантастика, Школа · переклад: Maslinka
+- [Галактичний загін Величного принца. Пробуджені гени](https://anitube.in.ua/4153-galaktichniy-zagn-velichnogo-princa-probudzhen-geni.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика, Школа · переклад: Maslinka
+- [Гармонія](https://anitube.in.ua/1971-garmonya.html) · ? · 1/1 · complete · Драма, Школа · переклад: Gwean, Maslinka
+- [Гени штучного інтелекту](https://anitube.in.ua/4389-geni-shtuchnogo-ntelektu.html) · ? · 12/12 · complete · Драма, Психологія, Триллер, Фантастика, Шьонен · переклад: Maslinka, Ейдж
+- [Геніальна вечірка](https://anitube.in.ua/2593-genalna-vechrka.html) · ? · 7/7 · complete · Меха, Музичний, Надприродне, Психологія, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Гріхи Кяшана](https://anitube.in.ua/3689-grhi-kyashana.html) · ? · 24/24 · complete · Бойовик, Драма, Пригоди, Психологія, Фантастика · переклад: Maslinka
+- [Дев'ятнадцять](https://anitube.in.ua/2952-19.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Gwean, Maslinka
+- [Декаданс](https://anitube.in.ua/3609-dekadans.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Maslinka, Gedet
+- [Деріда, що стрибає крізь час](https://anitube.in.ua/3264-derda-scho-stribaye-krz-chas.html) · ? · 12/12 · complete · Бойовик, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Диво зоряного неба](https://anitube.in.ua/1751-divo-zoryanogo-neba.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Maslinka
+- [Діти моря](https://anitube.in.ua/3560-dti-morya.html) · ? · 1/1 · complete · Детектив, Драма, Містика, Надприродне, Сейнен · переклад: Maslinka
+- [Доля: дивна Фальшивка. Світанковий шепіт](https://anitube.in.ua/4379-dolya-divna-falshivka-svtankoviy-shept.html) · ? · 1/1 · complete · Бойовик, Надприродне, Фентезі · переклад: Maslinka, Sinko, Ейдж
+- [Доля/дивна Фальшивка](https://anitube.in.ua/5087-dolya-divna-falshivka.html) · ? · 13/13 · complete · Бойовик, Надприродне, Фантастика · переклад: Ейдж, Sinko, Maslinka
+- [Допоки я, ставши найсильнішим з нікудишніми навичками дебафів, не знищу все](https://anitube.in.ua/4828-dopoki-ya-stavshi-naysilnshim-z-nkudishnmi-navichkami-debafv-ne-znischu-vse.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: JohnnyFranke, Folld, Maslinka
+- [Дочки Мнемосіни](https://anitube.in.ua/2208-dochki-mnemosni.html) · ? · 6/6 · complete · Бойовик, Еротика, Жахи, Містика · переклад: Gwean, Maslinka
+- [Драґон Бол Дайма](https://anitube.in.ua/5019-draon-bol-dayma.html) · ? · 20/20 · complete · Бойове мистецтво, Бойовик, Пригоди, Фентезі, Шьонен · переклад: Maslinka, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Дух в оболонці](https://anitube.in.ua/2384-duh-v-obolonc.html) · ? · 1/1 · complete · Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Дух в оболонці: Синдром самітника 2045](https://anitube.in.ua/3591-duh-v-obolonc-sindrom-samtnika-2045.html) · ? · 12/12 · complete · Бойовик, Війна, Меха, Сейнен, Фантастика · переклад: Maslinka
+- [Дух в оболонці. Початок](https://anitube.in.ua/2000-duh-v-obolonc-pochatok.html) · ? · 4/4 · complete · Бойовик, Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Експерименти Лейн](https://anitube.in.ua/1981-eksperimenti-leyn.html) · ? · 13/13 · complete · Деменція, Драма, Фантастика · переклад: Gwean, Maslinka, Kimimyra
+- [Еф: історія мелодій](https://anitube.in.ua/1979-ef-storya-melody.html) · ? · 12/12 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Ефемерність](https://anitube.in.ua/5727-efemernst.html) · ? · 1/1 · complete · Фантастика · переклад: Maslinka
+- [Жар-птиця Едем 17](https://anitube.in.ua/4452-zhar-pticya-edem-17.html) · ? · 4/4 · complete · Драма, Історія, Надприродне, Психологія, Романтика, Триллер, Фантастика, Фентезі, Шьонен · переклад: Ейдж, Maslinka
+- [Жозе, тигр і риба](https://anitube.in.ua/3846-zhoze-tigr-riba.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [Заборонена дедукція детектива Рона (2 сезон)](https://anitube.in.ua/5002-zaboronena-dedukcya-detektiva-rona-2-sezon.html) · ? · 13/13 · complete · Детектив, Комедія · переклад: Luthien, Gedet, Maslinka
+- [Загибель Японії 2020](https://anitube.in.ua/3611-zagibel-yaponyi-2020.html) · ? · 10/10 · complete · Драма, Фантастика · переклад: Maslinka
+- [Заспівай мені «Yesterday»](https://anitube.in.ua/3569-zaspvay-men-yesterday.html) · ? · 12/12 · complete · Буденність, Драма, Романтика, Сейнен · переклад: Maslinka, Romix, Furunze, Току
+- [Засуджений бути героєм](https://anitube.in.ua/5605-zasudzheniy-buti-geroyem.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, AngelBagel, Сяна, Maslinka, Nik_Fear
+- [Зірка Пухнастії](https://anitube.in.ua/3981-zrka-puhnastyi.html) · ? · 1/1 · complete · Драма, Психологія, Романтика, Фентезі · переклад: Maslinka
+- [Зниклі феї](https://anitube.in.ua/3370-znikl-feyi.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фентезі · переклад: Maslinka
+- [Зоряний герб](https://anitube.in.ua/3708-zoryaniy-gerb.html) · ? · 13/13 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний стяг (1 сезон)](https://anitube.in.ua/3777-zoryaniy-styag-1-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний стяг (2 сезон)](https://anitube.in.ua/3821-zoryaniy-styag-2-sezon.html) · ? · 10/10 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний стяг (3 сезон)](https://anitube.in.ua/3852-zoryaniy-styag-3-sezon.html) · ? · 2/2 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Ізетта – остання відьма](https://anitube.in.ua/2598-zetta-ostannya-vdma.html) · ? · 12/12 · complete · Історія, Пригоди, Фентезі · переклад: Gwean, Maslinka
+- [Ілюзія раю](https://anitube.in.ua/4257-lyuzya-rayu.html) · ? · 13/13 · complete · Пригоди · переклад: Maslinka, Furunze, Sherond
+- [Інґрес](https://anitube.in.ua/3445-ngres.html) · ? · 11/11 · complete · Бойовик, Детектив, Фантастика · переклад: Gwean, Maslinka
+- [Кадо: правильна відповідь](https://anitube.in.ua/3726-kado-pravilna-vdpovd.html) · ? · 12/12 · complete · Драма, Фантастика · переклад: Maslinka
+- [Казка про принцесу Каґую](https://anitube.in.ua/2118-kazka-pro-princesu-kauyu.html) · ? · 1/1 · complete · Історія, Фантастика · переклад: Gwean, Maslinka
+- [Казкова красуня: Забери мене на Місяць. Форма (ОВА)](https://anitube.in.ua/4142-kazkova-krasunya-zaberi-mene-na-msyac-forma-ova.html) · ? · 1/1 · complete · Комедія, Романтика, Шьонен · переклад: Maslinka
+- [Кайба](https://anitube.in.ua/1957-kayba.html) · ? · 12/12 · complete · Драма, Пригоди, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Кайджю №8 (1 сезон)](https://anitube.in.ua/4751-kaydzhyu-8.html) · ? · 12/12 · complete · Бойовик, Війна, Фантастика, Шьонен · переклад: Ейдж, Furunze, Maslinka, Momo, Aishin, KingGalant, Yeskind
+- [Кайджю №8 (2 сезон)](https://anitube.in.ua/5392-8-2-sezon.html) · ? · 11/11 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Maslinka, Furunze, Fanat22012, Brxken, Ebi no kami, BRUH 377
+- [Кайт-визволителька](https://anitube.in.ua/4461-kayt-vizvolitelka.html) · ? · 1/1 · complete · Бойовик, Драма, Фантастика · переклад: Maslinka
+- [Капсула часу під сакурою](https://anitube.in.ua/3562-kapsula-chasu-pd-sakuroyu.html) · ? · 1/1 · complete · Буденність, Для дітей · переклад: Maslinka
+- [Карнавал роботів](https://anitube.in.ua/3028-karnaval-robotv.html) · ? · 9/9 · complete · Драма, Меха, Фантастика · переклад: Maslinka, Gwean
+- [Кірара](https://anitube.in.ua/2987-krara.html) · ? · 1/1 · complete · Буденність, Еччі, Комедія, Надприродне, Романтика · переклад: Maslinka
+- [Клин кохання](https://anitube.in.ua/3282-klin-kohannya.html) · ? · 2/2 · complete · Драма, Романтика, Фантастика, Шьонен-аї · переклад: yamaha373, Maslinka
+- [Книга друзів Нацуме - Каменепробудник та Дивний гість](https://anitube.in.ua/5592-kniga-druzv-nacume-kameneprobudnik-ta-divniy-gst.html) · ? · 1/1 · complete · Буденність, Драма, Надприродне · переклад: Maslinka
+- [Книга друзів Нацуме (3 сезон)](https://anitube.in.ua/2602-kniga-druzv-nacume-natsume-yuujinchou.html) · ? · 13/13 · complete · Містика, Фентезі, Шьоджьо · переклад: Gwean, Maslinka
+- [Книга друзів Нацуме (4 сезон)](https://anitube.in.ua/2749-kniga-druzv-nacume-natsume-yuujinchou.html) · ? · 13/13 · complete · Буденність, Містика, Фентезі, Шьоджьо · переклад: Maslinka
+- [Книга друзів Нацуме (5 сезон)](https://anitube.in.ua/3360-kniga-druzv-nacume-5.html) · ? · 11/11 · complete · Буденність, Драма, Надприродне, Фентезі, Шьоджьо · переклад: KseniaLand, Bellow Heaty, Nxxygen, Одєялов, Dotrox, india, Maslinka
+- [Книга друзів Нацуме (6 сезон)](https://anitube.in.ua/3839-kniga-druzv-nacume-6-cezon.html) · ? · 13/13 · complete · Буденність, Драма, Надприродне · переклад: Maslinka
+- [Книга друзів Нацуме (ОВА)](https://anitube.in.ua/2914-kniga-druzv-nacume-natsume-yuujinchou-natsumes-book-of-friends-ova-.html) · ? · 2/2 · complete · Буденність, Драма, Надприродне, Фентезі, Шьоджьо · переклад: Gwean, Maslinka
+- [Колорфул Стейдж! Фільм: Міку, Яка Втратила Голос](https://anitube.in.ua/5695-flm-mku-yaka-vtratila-golos.html) · ? · 1/1 · complete · Музичний · переклад: Пекарня Сааї♡ Бандорі Українською, Maslinka
+- [Команда зоряного корабля](https://anitube.in.ua/3987-komanda-zoryanogo-korablya.html) · ? · 13/13 · complete · Війна, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Комічна психосоматика](https://anitube.in.ua/3296-komchna-psihosomatika.html) · ? · 20/20 · complete · Комедія, Сейнен · переклад: banka_tushonky, Maslinka
+- [Легенда про героїв галактики](https://anitube.in.ua/2272-zlodyka-kamkadze-zhanna-kamikaze-kaitou-jeanne.html) · ? · 77/110 · ongoing · Драма, Сейнен, Фантастика · переклад: Віталій Данмер, Maslinka, Radon, DeT, taero
+- [Легенда про героїв галактики (Сезон 1+2)](https://anitube.in.ua/3155-legenda-pro-geroyiv-galaktiki.html) · ? · 24/24 · complete · Драма, Пригоди, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики (Сезон 3)](https://anitube.in.ua/3955-legenda-pro-geroyiv-galaktiki-sezon-3.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики (сезон 4)](https://anitube.in.ua/4085-legenda-pro-geroyiv-galaktiki-sezon-4.html) · ? · 12/12 · complete · Війна, Драма, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики. Я завоюю море зірок](https://anitube.in.ua/3011-legenda-pro-geroyiv-galaktiki-ya-zavoyuyu-more-zrok.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Maslinka
+- [Легенда про Місячну принцесу](https://anitube.in.ua/2119-legenda-pro-msyachnu-princesu.html) · ? · 12/12 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Лицарі Сідонії: Кохання, сплетене в зірках](https://anitube.in.ua/4524-licar-sdonyi-kohannya-spletene-v-zrkah.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Maslinka
+- [Літня пора / Відгомін літньої пори](https://anitube.in.ua/3957-ltnya-pora-.html) · ? · 25/25 · complete · Детектив, Надприродне, Шьонен · переклад: Maslinka, mari_mark, Хоттабич
+- [Лука](https://anitube.in.ua/5717-luka.html) · ? · 1/1 · complete · Надприродне · переклад: Maslinka
+- [Людина-бензопила](https://anitube.in.ua/4110-lyudina-benzopila.html) · ? · 12/12 · complete · Бойовик, Пригоди, Шьонен · переклад: Maslinka, dlggsub, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Furunze, Awesomo, Анастасія Філіппова, Togarashi, ChikiDUB
+- [Магічні нотатки: Чарівниця Мадока Магіка](https://anitube.in.ua/3533-magchn-notatki-charvnicya-madoka-magka.html) · ? · 13/13 · complete · Драма, Психологія, Триллер · переклад: Maslinka
+- [Межа пустоти: Сад грішників. Епілог](https://anitube.in.ua/1940-mezha-pustoti-sad-grshnikv-eplog.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka
+- [Межа пустоти: Сад грішників. Фільм другий. Вбивствознавство. Частина перша](https://anitube.in.ua/2153-mezha-pustoti-sad-grshnikv-flm-drugiy-vbivstvoznavstvo-chastina-persha.html) · ? · 1/1 · complete · Бойовик, Містика, Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, Patlati, akiyama23
+- [Межа пустоти: Сад грішників. Фільм п'ятий - Спіраль Парадоксу](https://anitube.in.ua/1902-mezha-pustoti-sad-grshnikv-flm-pyatiy.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм сьомий - Вбивствознавство](https://anitube.in.ua/1927-mezha-pustoti-sad-grshnikv-flm-somiy-vbivstvoznavstvo.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм третій - Біль, що залишився](https://anitube.in.ua/1931-mezha-pustoti-sad-grshnikv-flm-trety-bl-scho-zalishivsya.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, Patlati Продакшнз, akiyama23
+- [Межа пустоти: Сад грішників. Фільм четвертий - Храм пустоти](https://anitube.in.ua/2124-mezha-pustoti-sad-grshnikv-flm-chetvertiy-hram-pustoti.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм шостий - Нотатки Забуття](https://anitube.in.ua/1912-mezha-pustoti-sad-grshnikv-flm-shostiy-notatki-zabuttya.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Фільм перший - З висоти польоту птахи](https://anitube.in.ua/52-mezha-pustoti-sad-grshnikv-z-visoti-polotu-ptahi.html) · ? · 1/1 · complete · Жахи, Містика, Триллер · переклад: Patlati, Gwean, Maslinka, akiyama23, AniKoe
+- [Межа пустоти. Благословення майбутнього](https://anitube.in.ua/2151-mezha-pustoti-blagoslovennya-maybutnogo.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka
+- [Межа пустоти. Благословення майбутнього (додаткова глава)](https://anitube.in.ua/2152-mezha-pustoti-blagoslovennya-maybutnogo-dodatkova-glava.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka
+- [Мемуари Ванітаса (1 cезон)](https://anitube.in.ua/3815-memuari-vantasa.html) · ? · 12/12 · complete · Історія, Надприродне, Фентезі, Шьонен · переклад: Maslinka, Valeri J.A.
+- [Мердок Скрембл](https://anitube.in.ua/4227-merdok.html) · ? · 3/3 · complete · Бойовик, Психологія, Фантастика · переклад: Maslinka
+- [Місто протоколів](https://anitube.in.ua/5324-msto-protokolv.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Luthien, Maslinka
+- [Мобільна броня Ґандам: Доля покоління](https://anitube.in.ua/3875-moblna-bronya-gandam-dolya-pokolnnya.html) · ? · 50/50 · complete · Бойовик, Війна, Драма, Меха, Романтика, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам: Зета](https://anitube.in.ua/4059-moblna-bronya-andam-zeta.html) · ? · 50/50 · complete · Війна, Драма, Меха, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Мобільна броня Ґандам: Покоління](https://anitube.in.ua/4562-moblna-bronya-gandam-pokolnnya.html) · ? · 48/48 · complete · Бойовик, Війна, Драма, Меха, Романтика, Фантастика · переклад: Maslinka, MadGuy
+- [Мобільна броня Ґандам: Свобода покоління](https://anitube.in.ua/4891-moblna-bronya-andam-svoboda-pokolnnya.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам. Покоління К.Е.73: Зоряний мрійник](https://anitube.in.ua/4121-moblna-bronya-gandam-pokolnnya-k-e-73-zoryaniy-mrynik.html) · ? · 1/1 · complete · Війна, Меха, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам. Початок](https://anitube.in.ua/2443-moblna-bronya-gandam-pochatok.html) · ? · 6/6 · complete · Драма, Меха, Фантастика · переклад: Maslinka
+- [Монолог Маомао](https://anitube.in.ua/4555-mon.html) · ? · 24/24 · complete · Детектив, Історія · переклад: Luthien, Maslinka
+- [Монолог Маомао 2](https://anitube.in.ua/5186-monolog-maomao-2.html) · ? · 24/24 · complete · Історія, Комедія, Містика · переклад: Luthien, Maslinka
+- [Монолог травниці (1 сезон)](https://anitube.in.ua/4523-monolog-travnic-1-sezon.html) · ? · 24/24 · complete · Детектив, Драма, Історія · переклад: Maslinka, Luthien, Furunze, Slobozhanec, MariEpic, Мері, Чара, Наві, AngelBagel, Idzanami
+- [Монолог травниці (2 сезон)](https://anitube.in.ua/5172-monolog-travnic-2-sezon.html) · ? · 24/24 · complete · Драма, Історія, Містика · переклад: Maslinka, Surgeon, Luthien, AngelBagel
+- [Монолог травниці (3 сезон)](https://anitube.in.ua/6085-monolog-travnic-3-sezon.html) · ? · 9/12 · ongoing · Драма, Історія, Містика · переклад: Ейдж, Maslinka, Surgeon
+- [Мононоке](https://anitube.in.ua/4168-mon.html) · ? · 12/12 · complete · Детектив, Жахи, Історія, Надприродне, Психологія, Фентезі · переклад: Mirra, Maslinka
+- [Наречена чаклуна (1 сезон)](https://anitube.in.ua/3016-narechena-chakluna-1.html) · ? · 24/24 · complete · Буденність, Романтика, Фентезі, Шьонен · переклад: Gwean, Maslinka
+- [Наречена чаклуна (ОВА)](https://anitube.in.ua/2580-narechena-chakluna-mahou-tsukai-no-yome.html) · ? · 3/3 · complete · Буденність, Романтика, Фентезі, Шьонен · переклад: Gwean, Maslinka, Akirka
+- [Наречена чаклуна: Хлопець із Заходу і лицар блакитного шторму](https://anitube.in.ua/3860-narechena-chakluna-hlopec-z-zahodu-licar-blakitnogo-shtormu.html) · ? · 3/3 · complete · Буденність, Фентезі · переклад: Maslinka
+- [Небо](https://anitube.in.ua/2388-nebo.html) · ? · 13/13 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Небо і земля: Бій без правил](https://anitube.in.ua/3639-nebo-zemlya-by-bez-pravil.html) · ? · 2/2 · complete · Бойове мистецтво, Драма, Надприродне, Пригоди, Романтика, Шьонен · переклад: Maslinka
+- [Небо на берегах Червоної річки](https://anitube.in.ua/5978-nebo-na-beregah-chervonoyi-rchki.html) · ? · 16/24 · ongoing · Бойовик, Драма, Історія, Надприродне, Пригоди, Романтика, Фантастика, Шьоджьо · переклад: Maslinka
+- [Невловимий самурай](https://anitube.in.ua/4862-nevlovimiy-samuray.html) · ? · 12/12 · complete · Історія, Комедія, Пригоди, Шьонен · переклад: Maslinka, Erl
+- [Негідники не мріють про дівчинку з рюкзаком](https://anitube.in.ua/4870-negdniki-ne-mryut-pro-dvchinku-z-ryukzakom.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: Maslinka
+- [Негідники не мріють про Санта Клауса](https://anitube.in.ua/5399-negdniki-ne-mryut-pro-santa-klausa.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика, Школа · переклад: Va'al, Maslinka
+- [Негідники не мріють про сестру на прогулянці](https://anitube.in.ua/4628-negdniki-ne-mryut-pro-sestru-na-progulyanc.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: Maslinka, Shiman
+- [Нелюд (1 сезон)](https://anitube.in.ua/2356-nelyud.html) · ? · 13/13 · complete · Жахи, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Немертвий і Невдача](https://anitube.in.ua/4484-nemertviy-nevdacha.html) · ? · 24/24 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Maslinka, BeardBear, Sherond
+- [Нестерпні прибульці (Сезон 2)](https://anitube.in.ua/4612-nesterpn-pribulc-sezon-2.html) · ? · 23/23 · complete · Комедія, Романтика, Фантастика, Шьонен · переклад: Maslinka
+- [Нечисть](https://anitube.in.ua/2002-nechist.html) · ? · 22/22 · complete · Готика, Драма, Жахи, Містика · переклад: Gwean, Maslinka
+- [Один танець](https://anitube.in.ua/5527-odin-tanec.html) · ? · 12/12 · complete · Сейнен, Спорт · переклад: Maslinka, Пательня, Marí
+- [Онук Нураріхьона (1 сезон)](https://anitube.in.ua/2008-onuk-nurarhona-1-sezon.html) · ? · 24/24 · complete · Містика, Пригоди · переклад: Gwean, Maslinka
+- [Онук Нураріхьона. Тисячорічна столиця духів (2 сезон)](https://anitube.in.ua/2170-onuk-nurarhona-tisyachorchna-stolicya-duhv.html) · ? · 24/24 · complete · Містика, Пригоди · переклад: Gwean, Maslinka
+- [Отруйний шлюб / Шлюбний токсин](https://anitube.in.ua/5845-otruyniy-shlyub-shlyubniy-toksin.html) · ? · 13/13 · complete · Бойовик, Шьонен · переклад: Morys, Sinko, AngelBagel, Veila, Maslinka
+- [Паладин з далекого краю](https://anitube.in.ua/3868-paladun.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Maslinka, KatMaster
+- [Палкі бажання негідників](https://anitube.in.ua/2711-palk-bazhannya-negdnikv.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Gwean, Maslinka
+- [Парк західної брами Ікебукуро](https://anitube.in.ua/3668-park-zahdnoyi-brami-kebukuro.html) · ? · 12/12 · complete · Детектив, Драма, Романтика · переклад: Maslinka, Simona
+- [Перезапуск Сакуради](https://anitube.in.ua/3289-perezapusk-sakuradi.html) · ? · 24/24 · complete · Детектив, Школа · переклад: Maslinka
+- [Планетарій. Зоряна людина](https://anitube.in.ua/2854-planetary.html) · ? · 1/1 · complete · Пригоди, Постапокаліптика, Романтика, Фантастика · переклад: Twidunbr, Maslinka
+- [Планетарій. Снігова куля](https://anitube.in.ua/3833-planetary.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Maslinka
+- [Повелитель темряви 2099](https://anitube.in.ua/5024-povelitel-temryavi-2099.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Ейдж, Andr, Surgeon, Maslinka
+- [Подорож Елейни / Мандрівна Відьма: Подорож Елайни](https://anitube.in.ua/3660-podorozh-eleyni.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Maslinka, K0wbassa
+- [Подорож Кіно. Чарівний світ (1 сезон)](https://anitube.in.ua/1823-podorozh-kno-charvniy-svt.html) · ? · 13/13 · complete · Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ (2 сезон)](https://anitube.in.ua/3010-kino-no-tabi-tv-2.html) · ? · 12/12 · complete · Антиутопія, Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ. Фільм другий - Країна хвороби. Для тебе](https://anitube.in.ua/1948-podorozh-kno-charvniy-svt-flm-drugiy-krayina-hvorobi-dlya-tebe.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ. Фільм перший - Життя триває](https://anitube.in.ua/1941-podorozh-kno-charvniy-svt-flm-pershiy-zhittya-trivaye.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: Maslinka
+- [Поклик ночі (1 сезон)](https://anitube.in.ua/4017-poklik-noch.html) · ? · 13/13 · complete · Надприродне, Романтика, Шьонен · переклад: Maslinka, Tako, Юльця, Aspid, Mefune
+- [Поклик ночі (2 сезон)](https://anitube.in.ua/5387-poklik-noch-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен · переклад: Irinniada, Maslinka, Aspid, Luthien, SupGen
+- [Посланці пір року](https://anitube.in.ua/5806-poslanc-pr-roku.html) · ? · 14/14 · complete · Драма, Романтика, Фентезі · переклад: Crupt, Maslinka, AngelBagel, Gedet, Gubr
+- [Початок занепаду: Нульовий епізод](https://anitube.in.ua/4392-pochatok-zanepadu-nuloviy-epzod.html) · ? · 1/1 · complete · Драма, Меха, Фантастика · переклад: Maslinka
+- [Привіт, світе](https://anitube.in.ua/1874-privt-svte.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Maslinka
+- [Принцеса піратів Фена](https://anitube.in.ua/3845-princesa-pratv-fena.html) · ? · 12/12 · complete · Бойовик, Пригоди · переклад: Maslinka
+- [Принцеса Тютю](https://anitube.in.ua/2910-princesa-tyutyu.html) · ? · 26/26 · complete · Казка, Комедія, Романтика, Фентезі · переклад: Gwean, Maslinka
+- [Прихисток](https://anitube.in.ua/2616-prihistok.html) · ? · 1/1 · complete · Музичний, Постапокаліптика · переклад: Maslinka, ihabi
+- [Прихисток заблукалих](https://anitube.in.ua/2404-prihistok-zablukalih.html) · ? · 12/12 · complete · Детектив, Драма, Пригоди · переклад: Gwean, Maslinka
+- [Приховані речі](https://anitube.in.ua/3568-prihovan-rech.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka
+- [Пріоритет диво-яйця](https://anitube.in.ua/3730-proritet-divo-yaycya.html) · ? · 13/13 · complete · Драма, Психологія, Фентезі · переклад: Maslinka, Saturn Union, Бджілка
+- [Промари](https://anitube.in.ua/4054-promari.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Maslinka, Luiza585, Luthien
+- [Пташина пісня](https://anitube.in.ua/1757-ptashina-psnya.html) · ? · 1/1 · complete · Драма, Містика, Романтика · переклад: Maslinka
+- [Реквієм по Фантому](https://anitube.in.ua/1828-fantom-rekvyem.html) · ? · 26/26 · complete · Драма, Пригоди · переклад: Maslinka, MadGuy
+- [Різнобарв'я](https://anitube.in.ua/1970-rznobarvya.html) · ? · 1/1 · complete · Буденність, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Робота Клітин: Код «Чорний»](https://anitube.in.ua/3720-robota-kltin-kod-chorniy.html) · ? · 13/13 · complete · Бойовик, Пригоди, Сейнен · переклад: Maslinka, K0wbassa
+- [Робота клітин!! (Сезон 2)](https://anitube.in.ua/3718-robota-kltin-sezon-2.html) · ? · 8/8 · complete · Комедія, Шьонен · переклад: Maslinka
+- [Сага про Вінланд (сезон 2)](https://anitube.in.ua/4183-saga-pro-vnland-sezon-2.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Maslinka, Хоттабич, Surgeon
+- [Світ танцює](https://anitube.in.ua/5929-svt-tancyuye.html) · ? · 13/13 · complete · Драма, Історія, Музичний, Сейнен · переклад: Maslinka, Ейдж, Trash
+- [Сім'я шпигуна (2 сезон)](https://anitube.in.ua/4491-smya-shpiguna-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Suit0n, Сноу, Серафікус, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Surgeon
+- [Сім'я шпигуна (сезон 3)](https://anitube.in.ua/5505-smya-shpiguna-sezon-3.html) · ? · 13/13 · complete · Комедія · переклад: Maslinka, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Серафікус, Surgeon
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 1)](https://anitube.in.ua/3948-smya-shpiguna-shpigun-ta-smya-sezon-1-chastina-1.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Simona, Aspid, dlggsub, Серафікус
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 2)](https://anitube.in.ua/4087-smya-shpiguna-2.html) · ? · 13/13 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, dlggsub, Simona, Aspid, Серафікус
+- [Смута: криваво-сніжна принцеса](https://anitube.in.ua/3763-smuta-krivavo-snzhna-princesa.html) · ? · 12/12 · complete · Бойовик, Історія, Надприродне · переклад: Stayler, Maslinka
+- [Старшокласниці](https://anitube.in.ua/3074-joshikousei.html) · ? · 12/12 · complete · Буденність, Драма, Еччі, Комедія, Школа · переклад: Maslinka
+- [Сто краєвидів Аваджіми](https://anitube.in.ua/5851-sto-krayevidv-avadzhmi.html) · ? · 12/12 · complete · Драма, Школа · переклад: Maslinka
+- [Судзуме зачиняє двері](https://anitube.in.ua/4304-sudzume-zachinyaye-dver.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Tenebris, Maslinka, Хоттабич, UaMax, Shiman
+- [Сяйво вечірнього місяця](https://anitube.in.ua/5654-syayvo-vechrnogo-msyacya.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Пательня, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Veila, Maslinka
+- [Тацукі Фуджімото 17-26](https://anitube.in.ua/5571-tacuk-fudzhmoto-17-26.html) · ? · 8/8 · complete · Бойовик, Драма, Комедія, Надприродне, Романтика · переклад: Iceblood, Legat, Maslinka, Серафікус, Andr, Furunze, AngelBagel, Trash
+- [Тваринка](https://anitube.in.ua/3520-tvarinka.html) · ? · 13/13 · complete · Детектив, Надприродне, Психологія, Сейнен · переклад: Maslinka
+- [Твоя форма](https://anitube.in.ua/5263-tvoya-forma.html) · ? · 13/13 · complete · Детектив, Фантастика · переклад: Maslinka
+- [Типовий роман в Коулуні](https://anitube.in.ua/5272-tipoviy-roman-v-koulun.html) · ? · 13/13 · complete · Романтика, Сейнен, Фантастика · переклад: AngelBagel, Maslinka, Helldiaboli, Dorriko, RED-selig, taero, nonheas, Рей Рей, Gedet, Твоя Проффесорка
+- [Тобі, Безсмертний (1 сезон)](https://anitube.in.ua/3787-tob-bezsmertniy-1-sezon.html) · ? · 20/20 · complete · Драма, Надприродне, Пригоди, Шьонен · переклад: Maslinka, Булочка
+- [Тобі, Безсмертний (3 сезон)](https://anitube.in.ua/5507-tob-bezsmertniy-3-sezon.html) · ? · 22/22 · complete · Драма, Надприродне, Пригоди, Шьонен · переклад: Maslinka, Hajime, Gor, Булочка, Lifay
+- [Трусяшка та Панчошка разом з Паском](https://anitube.in.ua/3976-trusyashka-ta-panchoshka-razom-z-paskom.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Maslinka
+- [У Комі проблеми зі спілкуванням (1 сезон)](https://anitube.in.ua/3856-u-kom-problemi-z-splkuvannyam.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka, Gedet, AniSky, Surgeon
+- [У Комі проблеми зі спілкуванням (2 сезон)](https://anitube.in.ua/3945-u-kom-problemi-z-splkuvannyam-2-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Школа, Шьонен · переклад: Maslinka, AniSky, Plyuh
+- [Удавана сестриця](https://anitube.in.ua/5697-udavana-sestricya.html) · ? · 2/3 · ongoing · Надприродне, Психологія, Триллер · переклад: Okashi, Maslinka
+- [Хаос.Розум](https://anitube.in.ua/1878-haos-rozum.html) · ? · 12/12 · complete · Містика, Романтика, Триллер, Фантастика · переклад: Gwean, Maslinka
+- [Хорімія](https://anitube.in.ua/3723-hormya.html) · ? · 13/13 · complete · Буденність, Комедія, Романтика · переклад: Maslinka, Aspid, Irinniada
+- [Хорімія. Фрагменти](https://anitube.in.ua/4365-hormya-fragmenti.html) · ? · 13/13 · complete · Романтика, Школа, Шьонен · переклад: Maslinka, Aspid, Ібонітова Палка
+- [Хрест Анджі. Рондо янгола та дракона](https://anitube.in.ua/2213-hrest-andzh-rondo-yangola-ta-drakona.html) · ? · 25/25 · complete · Еччі, Меха, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Хтивий метелик: Воїн у спідньому](https://anitube.in.ua/3679-htiviy-metelik-voyin-u-spdnomu.html) · ? · 1/1 · complete · Еччі, Пародія, Фантастика · переклад: Maslinka
+- [Цикл Обезголовлювання: Блакитний Савант і Слуга Маячні](https://anitube.in.ua/2626-cikl-obezgolovlyuvannya-blakitniy-savant-sluga-mayachn.html) · ? · 8/8 · complete · Драма, Містика, Надприродне, Пригоди · переклад: Maslinka
+- [Цуґаї потойбіччя / Демони царства тіней](https://anitube.in.ua/5828-cuayi-potoybchchya-demoni-carstva-tney.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Lea, Furunze, Veila, Maslinka
+- [Ця фарфорова лялечка закохалася (1 сезон)](https://anitube.in.ua/3910-cya-farforova-lyalechka-zakohalasya.html) · ? · 12/12 · complete · Буденність, Романтика, Школа · переклад: Surgeon, AniSky, Elise, Pavidlosi, Maslinka, taero, Malcis Studio
+- [Ця фарфорова лялечка закохалася (2 сезон)](https://anitube.in.ua/5393-cya-farforova-lyalechka-zakohalasya-2-sezon.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Surgeon, Tequila_Sunset, Maslinka, taero, Sinko, xilliane, Phönix
+- [Чаклунка з шатра](https://anitube.in.ua/5956-chaklunka-z-shatra.html) · ? · 12/12 · complete · Драма, Історія · переклад: Maslinka, MrCrashFox
+- [Чарівна, як Місяць](https://anitube.in.ua/3776-charvna-yak-msyac.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Maslinka
+- [Чарівниця Мадока Маґіка Фільм 3: Історія повстання](https://anitube.in.ua/3279-charvnicya-madoka-magka-flm-3-storya-povstannya.html) · ? · 1/1 · complete · Детектив, Драма, Триллер · переклад: Gedet, Maslinka
+- [Чіхая (1 сезон)](https://anitube.in.ua/4443-chhaya-1-sezon.html) · ? · 25/25 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Чіхая (2 сезон)](https://anitube.in.ua/4878-chhaya-2-sezon.html) · ? · 25/25 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Чіхая (3 сезон)](https://anitube.in.ua/5450-chhaya-3-sezon.html) · ? · 24/24 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Чорна Лагуна: Кривава стежка Роберти](https://anitube.in.ua/3579-chorna-laguna-krivava-stezhka-roberti.html) · ? · 5/5 · complete · Бойовик, Сейнен · переклад: Maslinka
+- [Чуйний погляд / Чийсь погляд](https://anitube.in.ua/1933-chuyniy-poglyad.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Maslinka, Gedet, Аліне
+- [Шлях домогосподаря (1 сезон)](https://anitube.in.ua/3801-shlyah-domogospodarya.html) · ? · 10/10 · complete · Буденність, Комедія, Романтика · переклад: Maslinka, Nik_Fear
+- [Шлях домогосподаря (2 сезон)](https://anitube.in.ua/5023-shlyah-domogospodarya-2.html) · ? · 5/5 · complete · Комедія · переклад: Maslinka
+- [Юні принцеси. Райська любов](https://anitube.in.ua/3508-yun-princesi-rayska-lyubov.html) · ? · 1/1 · complete · Еччі, Сейнен · переклад: Maslinka
+- [Я павучиха, то й що?](https://anitube.in.ua/3721-ya-pavuchiha-to-y-scho.html) · ? · 24/24 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Gwean, Maslinka
+- [Я стою на мільйоні трупів (1 сезон)](https://anitube.in.ua/3658-ya-stoyu-na-mlyon-trupv-1-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Фентезі, Шьонен · переклад: Maslinka
+- [Я стою на мільйоні трупів (Сезон 2)](https://anitube.in.ua/3824-ya-stoyu-na-mlyon-trupv-sezon-2.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Фентезі, Шьонен · переклад: Maslinka
+- [B: початок. Спадщина](https://anitube.in.ua/3759-b-pochatok-spadschina.html) · ? · 6/6 · complete · Бойовик, Детектив, Надприродне, Психологія, Триллер · переклад: Maslinka

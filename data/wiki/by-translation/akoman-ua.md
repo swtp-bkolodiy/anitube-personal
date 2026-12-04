@@ -1,0 +1,45 @@
+# Translation: Akoman UA
+
+Titles: 41
+
+- [Асасінс Прайд](https://anitube.in.ua/3477-asasns-prayd.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Akoman UA
+- [Божественний коваль](https://anitube.in.ua/3040-seiken-no-blacksmith.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: llayony, Akoman UA
+- [Виродок!!](https://anitube.in.ua/2977-virodok-bastard-bastard.html) · ? · 6/6 · complete · Бойовик, Еччі, Комедія, Пригоди, Фантастика, Шьонен · переклад: Akoman UA
+- [Доля/Ніч битви](https://anitube.in.ua/2321-dolya.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Surgeon, Akoman UA, Helga Victim
+- [Доля/Ніч битви: Дотик Небес](https://anitube.in.ua/3451-dolya.html) · ? · 3/3 · complete · Бойовик, Надприродне, Фентезі · переклад: Akoman UA, Sodori
+- [Звичайна професія - найсильніший у світі](https://anitube.in.ua/3427-zvichayna-profesya-naysilnshiy-u-svt.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Akoman UA
+- [Карнавальний Фантазм](https://anitube.in.ua/3154-karnavalniy-fantazm.html) · ? · 15/15 · complete · Комедія, Надприродне, Пародія · переклад: Akoman UA, Gor
+- [Кінець світу: Маєш плани на кінець світу? Ти не зайнятий? Врятуєш нас?](https://anitube.in.ua/3130-knec-svtu-mayesh-plani-na-knec-svtu-ti-ne-zaynyatiy-vryatuyesh-nas.html) · ? · 12/12 · complete · Драма, Надприродне, Романтика, Фентезі · переклад: Akoman UA
+- [Код Усвідомлення - Принцеса Буття](https://anitube.in.ua/3217-kod-usvdomlennya-princesa-buttya.html) · ? · 12/12 · complete · Війна, Романтика, Фентезі · переклад: Akoman UA
+- [Лабіринтові рейди найсильнішого танка. З групи героя вигнали танк з рідкісною навичкою опору 9999](https://anitube.in.ua/4646-labrintov-reydi-naysilnshogo-tanka-z-grupi-geroya-vignali-tank-z-rdksnoyu-navichkoyu-oporu-9999.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Morys, Akoman UA
+- [Легенда про Ґранкрест](https://anitube.in.ua/3081-legenda-pro-grankrest.html) · ? · 24/24 · complete · Пригоди, Фентезі · переклад: Akoman UA, Akumo33
+- [Напівдракон](https://anitube.in.ua/3117-napvdrakon.html) · ? · 2/2 · complete · Комедія, Пригоди, Фентезі · переклад: Akoman UA
+- [Непутящий учень школи магії (3 сезон)](https://anitube.in.ua/4729-neputyaschiy-uchen-shkoli-magyi-sezon-3.html) · ? · 13/13 · complete · Бойовик, Романтика, Фантастика, Фентезі, Школа · переклад: Akoman UA
+- [Непутящий учень школи магії: Дівчина, що Викликає Зорі](https://anitube.in.ua/3261-neputyaschiy-uchen-shkoli-magyi-dvchina-scho-viklikaye-zor.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Akoman UA
+- [Непутящий учень школи магії: Спогади.](https://anitube.in.ua/3920-neputyaschiy-uchen-shkoli-magyi-spogadi.html) · ? · 1/1 · complete · Надприродне, Фантастика · переклад: Akoman UA, Nik_Fear
+- [Повелитель стріл та Діва Війни](https://anitube.in.ua/3050-povelitel-strl-ta-dva-vyni.html) · ? · 13/13 · complete · Еччі, Пригоди, Романтика, Фентезі · переклад: Akoman UA
+- [Повзучий Хаос! Ньяруко](https://anitube.in.ua/3346-povzuchiy-haos-nyaruko.html) · ? · 27/27 · complete · Комедія, Пародія, Фантастика · переклад: Akoman UA
+- [Поліфоніка](https://anitube.in.ua/3391-polfonka.html) · ? · 12/12 · complete · Буденність, Музичний, Романтика, Фентезі · переклад: Akoman UA
+- [Поліфоніка Crimson S](https://anitube.in.ua/3493-polfonka.html) · ? · 12/12 · complete · Драма, Музичний, Романтика, Фентезі, Школа · переклад: Akoman UA
+- [Почесна учениця школи магії](https://anitube.in.ua/3837-pochesna-uchenicya-shkoli-magyi.html) · ? · 13/13 · complete · Бойовик, Фантастика, Фентезі · переклад: Kiriago, Akoman UA
+- [Принцеса Монстрів](https://anitube.in.ua/4489-princesa-monstrv.html) · ? · 25/25 · complete · Бойовик, Жахи, Комедія, Надприродне, Шьонен · переклад: Akoman UA
+- [Принцеса Труп: Червона (1 сезон)](https://anitube.in.ua/3305-princesa-trup-chervona.html) · ? · 13/13 · complete · Бойове мистецтво, Бойовик, Жахи, Містика, Фентезі · переклад: Akoman UA
+- [Принцеса Труп: Чорна (2 сезон)](https://anitube.in.ua/3345-princesa-trup-chorna.html) · ? · 12/12 · complete · Бойовик, Жахи · переклад: Akoman UA
+- [Раеліана: Наречена герцога за контрактом](https://anitube.in.ua/4298-raelana-narechena-gercoga-za-kontraktom.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: AngelBagel, Akoman UA, MariEpic, І день і ночі
+- [Сага про Вінланд (1 сезон)](https://anitube.in.ua/3421-saga-pro-vnland.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Akoman UA, Pix, Surgeon, LiltingLingo
+- [Світанок Відьми](https://anitube.in.ua/3965-svtanok-vdmi.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Akoman UA
+- [Сльози Тіари](https://anitube.in.ua/3972-slozi-tari.html) · ? · 26/26 · complete · Бойовик, Пригоди, Фентезі · переклад: Akoman UA
+- [Сьогодні Аска показує](https://anitube.in.ua/3072-sogodn-aska-pokazuye.html) · ? · 20/20 · complete · Еччі, Комедія, Шьонен · переклад: Akoman UA
+- [Сьогоднішнє меню для родини Емія](https://anitube.in.ua/3108-sogodnshnye-menyu-dlya-rodini-emya.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Akoman UA
+- [Танець на Узбережжі Вампірів](https://anitube.in.ua/3645-tanec-na-uzberezhzh-vamprv.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Akoman UA
+- [Ті, що полюють на ельфів.](https://anitube.in.ua/3201-t-scho-polyuyut-na-elfv.html) · ? · 24/24 · complete · Еччі, Комедія, Надприродне, Пригоди, Фентезі · переклад: Akoman UA
+- [Убивця гоблінів (1 сезон)](https://anitube.in.ua/3268-ubivcya-goblnv.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Akoman UA, Yeskind
+- [Убивця Гоблінів: Корона Гоблінів](https://anitube.in.ua/3632-ubivcya-goblnv-korona-goblnv.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Akoman UA, Serhii
+- [Це що, зомбі?](https://anitube.in.ua/3555-ce-scho-zomb.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Akoman UA
+- [Це що, зомбі? Серед мерців](https://anitube.in.ua/3935-ce-scho-zomb-sered-mercv.html) · ? · 10/10 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Akoman UA
+- [Ця нещодавно найнята покоївка підозріла](https://anitube.in.ua/4039-cya-neschodavno-naynyata-pokoyivka-pdozrla.html) · ? · 11/11 · complete · Буденність, Комедія, Шьонен · переклад: Akoman UA, Surgeon
+- [Шпигунський клас (1 сезон)](https://anitube.in.ua/4170-shpigunskiy-klas.html) · ? · 12/12 · complete · Бойовик, Детектив, Комедія · переклад: Akoman UA
+- [Шпигунський клас (2 сезон)](https://anitube.in.ua/4425-shpigunskiy-klas-2.html) · ? · 12/12 · complete · Бойовик, Детектив, Фентезі · переклад: Akoman UA
+- [Я переродилася в отоме гейм у ролі лиходійки. Усі рути ведуть до погибелі...](https://anitube.in.ua/3570-ya-pererodilasya-v-otome-geym-u-rol-lihodyki-us-ruti-vedut-do-pogibel.html) · ? · 12/12 · complete · Драма, Ісекай, Комедія, Романтика, Фентезі, Школа · переклад: Akoman UA, Fanat22012
+- [Як не треба викликати Лорда Демонів (1 сезон)](https://anitube.in.ua/3233-yak-ne-treba-viklikati-lorda-demonv-1-sezon.html) · ? · 12/12 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Akoman UA, KatMaster
+- [Як не треба викликати Лорда Демонів Омега (2 сезон)](https://anitube.in.ua/3778-yak-ne-treba-viklikati-lorda-demonv-omega-2-sezon.html) · ? · 10/10 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Akoman UA

@@ -1,0 +1,128 @@
+# Translation: bills_spirit
+
+Titles: 124
+
+- [Аура: остання битва Ікла Світла, демона-обранця драконів](https://anitube.in.ua/2276-aura-ostannya-bitva-kla-svtla-demona-obrancya-drakonv.html) · ? · 1/1 · complete · Драма, Романтика, Школа · переклад: bills_spirit
+- [Баскетбол Куроко (1 сезон)](https://anitube.in.ua/1890-basketbol-kuro.html) · ? · 25/25 · complete · Комедія, Спорт, Школа · переклад: bills_spirit, Surgeon, Helldiaboli, taero, Рей Рей
+- [Безхатній Бог - Нораґамі: Араґото](https://anitube.in.ua/2316-bezhatny-bog.html) · ? · 13/13 · complete · Містика, Пригоди, Шьонен · переклад: bills_spirit, spectator, DasiaMyr, Файний леґінь
+- [Бейонетта: Кривава доля](https://anitube.in.ua/2498-beyonetta-krivava-dolya.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: bills_spirit
+- [Боруто: День, коли Наруто став Хокаґе](https://anitube.in.ua/2792-borto-den-koli.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Surgeon, bills_spirit
+- [Боруто: Нове покоління Наруто](https://anitube.in.ua/2827-borto-nove-pokolnnya-nauto.html) · ? · 293/293 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: bills_spirit, Surgeon, Avaken, FireRover, Endiff
+- [Ван Піс. Історія про золотого пірата Унана / Великий куш. Фільм 1](https://anitube.in.ua/2689-van-ps.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: bills_spirit, KingGalant
+- [Витівки богів](https://anitube.in.ua/1964-vitvki-bogv.html) · ? · 12/12 · complete · Джьосей, Ісекай, Романтика · переклад: bills_spirit
+- [Від епохи Ґенроку до Шьова: подвійне самогубство з ракуґо](https://anitube.in.ua/3739-vd-epohi-genroku-do-shova-podvyne-samogubstvo-z-rakugo.html) · ? · 13/26 · ongoing · Джьосей, Драма, Історія · переклад: bills_spirit, KaMi, li_st
+- [Відзавтра буде штиль](https://anitube.in.ua/2122-vdzavtra-bude-shtil.html) · ? · 26/26 · complete · Драма, Романтика, Фентезі · переклад: bills_spirit
+- [Відпочинок у іншому світі з надчитерськими здібностями з другого рівня](https://anitube.in.ua/4747-vdp.html) · ? · 12/12 · complete · Бойовик, Ісекай, Романтика, Фентезі · переклад: bills_spirit
+- [Відчуй Вітер](https://anitube.in.ua/3681-vdchuy-vter.html) · ? · 23/23 · complete · Драма, Комедія, Сейнен, Спорт · переклад: Suit0n, Yuri, bills_spirit
+- [Гібридна дитина](https://anitube.in.ua/2111-gbridna-ditina.html) · ? · 4/4 · complete · Драма, Історія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Гіпервентиляція](https://anitube.in.ua/5665-gperventilyacya.html) · ? · 6/6 · complete · Драма, Еротика, Шьонен-аї · переклад: bills_spirit
+- [Годинник романтики](https://anitube.in.ua/1945-godinnik-romantiki.html) · ? · 3/3 · complete · Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Ґівен](https://anitube.in.ua/3432-hiwen.html) · ? · 11/11 · complete · Драма, Музичний, Романтика, Шьонен-аї · переклад: bills_spirit, Kitsune studio
+- [Ґівен: З іншого боку](https://anitube.in.ua/4265-gven-z-nshogo-boku.html) · ? · 1/1 · complete · Драма, Музичний, Романтика, Шьонен-аї, Школа · переклад: bills_spirit
+- [Ґівен. Фільм](https://anitube.in.ua/3753-gven-flm.html) · ? · 1/1 · complete · Буденність, Драма, Музичний, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Ґівен. Фільм 2. Збірка Хіїраґі](https://anitube.in.ua/5042-ven-flm-2-zbrka-hyira.html) · ? · 1/1 · complete · Драма, Музичний, Шьонен-аї · переклад: taero, bills_spirit, Wadlock, Мірія Драгос, Homuyakiren
+- [Детектив Конан](https://anitube.in.ua/2760-detektiv-konan.html) · ? · 1 · unknown · Детектив, Комедія, Містика, Пригоди, Шьонен · переклад: Мамай, bills_spirit, Ryanha Son, pl1_pasha
+- [Дзиґа](https://anitube.in.ua/1996-dziga.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: bills_spirit
+- [Дивовижна юність сиблінгів](https://anitube.in.ua/1955-divovizhna-yunst-siblngv.html) · ? · 14/14 · complete · Буденність, Джьосей, Комедія, Шьоджьо · переклад: bills_spirit
+- [Дивовижне космічне кохання](https://anitube.in.ua/3816-divovizhne-kosmchne-kohannya.html) · ? · 1/1 · complete · Драма, Романтика, Фантастика, Шьонен-аї · переклад: bills_spirit
+- [Доля/Ніч битви: Світ нескінченних клинків (1 сезон)](https://anitube.in.ua/2048-dolya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [Доля/Початок (1 сезон)](https://anitube.in.ua/1867-dolya.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [Доля/Початок (2 сезон)](https://anitube.in.ua/1942-dolya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [ДРАМАтичне вбивство](https://anitube.in.ua/2116-dramatichne-vbivstvo.html) · ? · 12/12 · complete · Пригоди, Фантастика, Шьонен-аї · переклад: bills_spirit
+- [Замаскований крик](https://anitube.in.ua/3020-zamaskovaniy-krik.html) · ? · 12/12 · complete · Музичний, Романтика, Шьоджьо · переклад: bills_spirit
+- [Злодійка-камікадзе Жанна](https://anitube.in.ua/2057-zlodyka-kamkadze-zhanna.html) · ? · 44/44 · complete · Драма, Комедія, Махо-шьоджьо, Романтика, Шьоджьо · переклад: bills_spirit
+- [Інуяша](https://anitube.in.ua/2159-nuyasha.html) · ? · 83/167 · ongoing · Бойовик, Драма, Ісекай, Комедія, Пригоди, Романтика, Фентезі, Шьонен · переклад: bills_spirit
+- [Колишній наречений сестри закохується в знедолену леді](https://anitube.in.ua/5391-kolishny-narecheniy-sestri-zakohuyetsya-v-znedolenu-led.html) · ? · 12/12 · complete · Джьосей, Комедія, Романтика · переклад: TiBrick, Рей Рей, bills_spirit
+- [Короткий метр](https://anitube.in.ua/2097-korotkiy-metr.html) · ? · 5/5 · complete · Драма, Історія, Містика · переклад: bills_spirit, Тунець
+- [Кохає чи не кохає](https://anitube.in.ua/3828-kohaye-chi-ne-kohaye.html) · ? · 1/1 · complete · Драма, Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Кошик фруктів (2019) (1 сезон)](https://anitube.in.ua/3371-koshik-fruktv.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Романтика, Фентезі, Шьоджьо · переклад: bills_spirit, Bonico
+- [Кошик фруктів (Сезон 2)](https://anitube.in.ua/3119-koshik-fruktv-sezon-2.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Надприродне, Романтика, Шьоджьо · переклад: bills_spirit
+- [Кошик фруктів. Прелюдія](https://anitube.in.ua/4224-koshik-fruktv-prelyudya.html) · ? · 1/1 · complete · Драма, Романтика · переклад: bills_spirit
+- [Кошик фруктів. Фінал (3 сезон)](https://anitube.in.ua/3779-koshik-fruktv-fnal.html) · ? · 13/13 · complete · Буденність, Драма, Комедія, Надприродне, Романтика, Шьоджьо · переклад: bills_spirit
+- [Красуня-воїн Сейлор Мун Кришталева](https://anitube.in.ua/1997-krasunya-voyin-seylor-mun-krishtaleva.html) · ? · 39/39 · complete · Махо-шьоджьо, Пригоди · переклад: bills_spirit
+- [Ласкаво просимо на паркет](https://anitube.in.ua/2981-laskavo-prosimo-na-parket.html) · ? · 24/24 · complete · Драма, Комедія, Романтика, Спорт, Школа, Шьонен · переклад: bills_spirit
+- [Легенда про легендарних героїв](https://anitube.in.ua/2648-legenda-pro-legendarnih-geroyiv.html) · ? · 24/24 · complete · Драма, Комедія, Пригоди, Фентезі · переклад: bills_spirit, Lea
+- [Легенди Зестірії: Перетин](https://anitube.in.ua/2518-legendi-zestryi-peretin.html) · ? · 26/26 · complete · Надприродне, Пригоди, Фентезі · переклад: bills_spirit, Nik_Fear
+- [Лісовий Рояль](https://anitube.in.ua/1950-lsoviy-royal.html) · ? · 1/1 · complete · Драма, Музичний, Пригоди, Школа · переклад: bills_spirit
+- [Лісовий рояль (ТБ)](https://anitube.in.ua/3165-lsoviy-royal-tb.html) · ? · 24/24 · complete · Драма, Комедія, Музичний, Пригоди, Школа · переклад: bills_spirit
+- [Любі серцю](https://anitube.in.ua/2417-lyub-sercyu.html) · ? · 10/10 · complete · Буденність, Комедія, Шьонен-аї · переклад: bills_spirit, curu
+- [Любі серцю (2 сезон)](https://anitube.in.ua/2736-super-lovers-2-lyub-sercyu-tb-2.html) · ? · 10/10 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Любов як коктейль / П'яна дружина](https://anitube.in.ua/3018-lyubov-yak-kokteyl-osake-wa-fuufu-ni-natte-kara.html) · ? · 14/14 · complete · Буденність, Комедія, Романтика · переклад: Elfes, bills_spirit, Shiki m&d
+- [Любовна сцена!!](https://anitube.in.ua/2691-lyubovna-scena.html) · ? · 10/10 · complete · Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Маґі: Королівство Магії (2 сезон)](https://anitube.in.ua/1885-mamagi-korolvstvo-magyi.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі · переклад: bills_spirit
+- [Маґі: Лабіринт магії (1 сезон)](https://anitube.in.ua/1969-labrint-magyi.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, KatMaster
+- [Маґі: Пригоди Сіндбада](https://anitube.in.ua/2376-ma-prigodi-sndbada-ova.html) · ? · 5/5 · complete · Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Найкраще у світі перше кохання (1 сезон)](https://anitube.in.ua/1989-naykrasche-u-svt-pershe-kohannya-1-sezon.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання (2 сезон)](https://anitube.in.ua/2849-naykrasche-u-svt-pershe-kohannya-2-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання ОВА](https://anitube.in.ua/2808-naykrasche-u-svt-pershe-kohannya-ova.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання: Випадок Йокодзави Такафумі](https://anitube.in.ua/2796-naykrasche-u-svt-pershe-kohannya-vipadok-yokodzavi-takafum.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання. Освідчення](https://anitube.in.ua/3622-naykrasche-u-svt-pershe-kohannya-osvdchennya.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Напівкровна принцеса демонів](https://anitube.in.ua/3666-napvkrovna-princesa-demonv.html) · ? · 24/24 · complete · Бойовик, Історія, Комедія, Надприродне, Пригоди, Фентезі · переклад: bills_spirit
+- [Напівкровна принцеса демонів 2](https://anitube.in.ua/3864-napvkrovna-princesa-demonv-2.html) · ? · 24/24 · complete · Історія, Комедія, Надприродне, Пригоди, Фентезі · переклад: bills_spirit
+- [Незнайомець на узбережжі](https://anitube.in.ua/3758-neznayomec-na-uzberezhzh.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї · переклад: bills_spirit, Wadlock
+- [Ніч за трикутним вікном](https://anitube.in.ua/3879-nch-za-trikutnim-vknom.html) · ? · 12/12 · complete · Детектив, Драма, Надприродне, Шьонен-аї · переклад: bills_spirit, MattGuy
+- [Ноблес (Сезон 1)](https://anitube.in.ua/3670-no.html) · ? · 13/13 · complete · Бойовик, Надприродне, Школа · переклад: bills_spirit
+- [Ноблес: початок руйнування](https://anitube.in.ua/2448-nobles-pochatok-ruynuvannya.html) · ? · 1/1 · complete · Жахи, Надприродне, Фентезі · переклад: bills_spirit
+- [Ноблес. Пробудження](https://anitube.in.ua/3254-nobles-probudzhennya.html) · ? · 1/1 · complete · Бойовик, Надприродне, Школа · переклад: bills_spirit
+- [Обставини у моїй ванній](https://anitube.in.ua/2402-obstavini-u-moyiy-vanny.html) · ? · 13/13 · complete · Джьосей, Комедія, Фентезі · переклад: bills_spirit
+- [Однокласники](https://anitube.in.ua/2690-odnoklasniki.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї, Школа · переклад: bills_spirit
+- [Опір крові (1 сезон)](https://anitube.in.ua/1876-opr-krov.html) · ? · 24/24 · complete · Жахи, Містика, Пригоди, Фентезі · переклад: bills_spirit
+- [Останній: Наруто фільм](https://anitube.in.ua/3049-ostanny-flm.html) · ? · 1/1 · complete · Бойовик, Надприродне, Романтика, Шьонен · переклад: bills_spirit, Saturn Union
+- [Острів Джованні](https://anitube.in.ua/2453-ostrv-dzhovann.html) · ? · 1/1 · complete · Драма, Історія · переклад: bills_spirit
+- [Перехрестя](https://anitube.in.ua/2073-perehrestya.html) · ? · 1/1 · complete · Буденність, Шьонен · переклад: bills_spirit
+- [Плин часу ~ СТАНЦІЯ ТОКІО](https://anitube.in.ua/2069-plin-chasu-stancya-toko.html) · ? · 1/1 · complete · Буденність · переклад: bills_spirit
+- [По той бік скла](https://anitube.in.ua/2558-po-toy-bk-skla.html) · ? · 13/13 · complete · Буденність, Драма, Надприродне, Романтика · переклад: bills_spirit
+- [Повість Зестірії: пришестя Пастиря](https://anitube.in.ua/2399-povst-zestryi-prishestya-pastirya.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: bills_spirit
+- [Поліана](https://anitube.in.ua/2986-polana.html) · ? · 51/51 · complete · Буденність, Драма, Для дітей, Пригоди · переклад: bills_spirit
+- [Приємно познайомитись, Бог (1 сезон)](https://anitube.in.ua/1938-priyemno-poznayomitis-bog-1-sezon.html) · ? · 13/13 · complete · Комедія, Містика, Романтика, Шьоджьо · переклад: bills_spirit, Nik_Fear
+- [Приємно познайомитись, Бог (2 сезон)](https://anitube.in.ua/2089-priyemno-poznayomitis-bog-2-sezon.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьоджьо · переклад: bills_spirit, Surgeon
+- [Прогресивна панянка Фільм 1: Беніо, 17-річна квітка](https://anitube.in.ua/3678-progresivna-panyanka-flm-1-beno-17-rchna-kvtka.html) · ? · 1/1 · complete · Історія, Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Прогресивна панянка Фільм 2: Великий роман токійської квітки](https://anitube.in.ua/3684-progresivna-panyanka-flm-2-velikiy-roman-tokyskoyi-kvtki.html) · ? · 1/1 · complete · Історія, Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Рибка-бананка](https://anitube.in.ua/3342-ribka-bananka.html) · ? · 24/24 · complete · Бойовик, Драма, Пригоди, Шьоджьо · переклад: bills_spirit
+- [Розслабтеся, хлопці](https://anitube.in.ua/5726-rozslabtesya-hlopc.html) · ? · 20/24 · ongoing · Буденність · переклад: SonDra, bills_spirit
+- [Рудоволоса Білосніжка](https://anitube.in.ua/2450-rudovolosa-blosnzhka.html) · ? · 24/24 · complete · Пригоди, Фентезі, Шьоджьо · переклад: bills_spirit
+- [Сарусубері. Дочка Хокусая](https://anitube.in.ua/2398-sarusuber-dochka-hokusaya.html) · ? · 1/1 · complete · Драма, Історія, Надприродне · переклад: bills_spirit
+- [Світанкова Йона](https://anitube.in.ua/2430-svtankova-yna.html) · ? · 24/24 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: bills_spirit, Marí
+- [Святі юнаки](https://anitube.in.ua/1983-svyat-yunaki.html) · ? · 1/1 · complete · Буденність, Комедія · переклад: bills_spirit
+- [Святі юнаки ОВА](https://anitube.in.ua/3800-svyat-yunaki-ova.html) · ? · 2/2 · complete · Буденність, Комедія, Сейнен · переклад: bills_spirit
+- [Сестри-відьми Йойо та Нене](https://anitube.in.ua/2083-sestri-vdmi-yoyo-ta-nene-magical-sisters-yoyo-nene.html) · ? · 1/1 · complete · Для дітей, Махо-шьоджьо, Фантастика · переклад: bills_spirit
+- [Сім Смертних Гріхів](https://anitube.in.ua/2219-sm-smertnih-grhv.html) · ? · 24/24 · complete · Пригоди, Фентезі, Шьонен · переклад: bills_spirit, KingGalant, Rain, ENXICHI
+- [Сім Смертних Гріхів - Сліди Священної Війни](https://anitube.in.ua/2630-sm-smertnih-grhv-sldi-svyaschennoyi-vyni.html) · ? · 4/4 · complete · Еччі, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. В'язні небес](https://anitube.in.ua/3358-sm-smertnih-grhv-vyazn-nebes.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Відродження Заповідей](https://anitube.in.ua/3186-sm-smertnih-grhv-vdrodzhennya-zapovdey.html) · ? · 24/24 · complete · Бойовик, Надприродне, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Гнів Богів](https://anitube.in.ua/3496-sm-smertnih-grhv-gnv-bogv.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Образа Единбурга. Частина 1](https://anitube.in.ua/5160-sm-smertnih-grhv-obraza-edinburga-chastina-1.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Образа Единбурга. Частина 2](https://anitube.in.ua/5161-sm-smertnih-grhv-obraza-edinburga-chastina-2.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Суд Гніву](https://anitube.in.ua/3743-sm-smertnih-grhv-sud-gnvu.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Чотири лицарі Апокаліпсису (1 сезон)](https://anitube.in.ua/4513-sm-smertnih-grhv-chotiri-licar-apokalpsisu.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Чотири лицарі Апокаліпсису (2 сезон)](https://anitube.in.ua/5027-sm-smertnih-grhv-chotiri-licar-apokalpsisu-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сказання про Арслана (1 сезон)](https://anitube.in.ua/2129-skazannya-pro-arslana-1-sezon.html) · ? · 25/25 · complete · Історія, Пригоди, Фентезі · переклад: bills_spirit
+- [Сказання про Арслана. Танок піщаної бурі / Сказання про Арслана [ТБ-2]](https://anitube.in.ua/2516-skazannya-pro-arslana-tanok-pschanoyi-bur.html) · ? · 8/8 · complete · Пригоди, Фентезі · переклад: bills_spirit
+- [Спини цей звук! (Втримай цей звук!)](https://anitube.in.ua/3378-spini-cey-zvuk-vtrimay-cey-zvuk.html) · ? · 26/26 · complete · Драма, Музичний, Школа, Шьонен · переклад: bills_spirit
+- [Співуча пташка крильцями не тріпоче. Збираються хмари](https://anitube.in.ua/3663-spvoch-ptashki-ne-ltayut-zbirayutsya-hmari.html) · ? · 1/1 · complete · Драма, Еротика, Шьонен-аї · переклад: bills_spirit, Вітер у полі
+- [Спогади про Марні](https://anitube.in.ua/2172-spogadi-pro-marn.html) · ? · 1/1 · complete · Містика, Психологія · переклад: bills_spirit
+- [Сталева тривога! IV Невидима Перемога](https://anitube.in.ua/3182-staleva-trivoga-iv-nevidima-peremoga.html) · ? · 10/12 · ongoing · Бойовик, Війна, Меха · переклад: AckiyBolt, bills_spirit, Джек Ріден
+- [Тайфун Норуда](https://anitube.in.ua/2311-tayfun.html) · ? · 1/1 · complete · Драма, Надприродне, Фентезі, Школа · переклад: bills_spirit, Surgeon
+- [Так, ні, можливо...](https://anitube.in.ua/3940-tak-n-mozhlivo.html) · ? · 1/1 · complete · Драма, Шьонен-аї · переклад: bills_spirit
+- [Твоя квітнева брехня](https://anitube.in.ua/2407-tvoya-kvtneva-brehnya.html) · ? · 22/22 · complete · Драма, Музичний, Романтика, Школа, Шьонен · переклад: bills_spirit, AtomicSubs
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (1 сезон)](https://anitube.in.ua/4597-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-1-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Furunze, Shiman, Тенно з тонкором, Bodi4ka, bills_spirit, KingGalant, NikFear
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (2 сезон)](https://anitube.in.ua/5139-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-2-sezon.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Shiman, Тенно з тонкором, Spiral Team, Furunze, NikFear, bills_spirit
+- [Фантазія місячного світла (1 сезон)](https://anitube.in.ua/3822-fantazya-msyachnogo-svtla.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: bills_spirit, Яна Павелко
+- [Фантазія місячного світла (2 сезон)](https://anitube.in.ua/4604-fantazya-msyachnogo-svtla-2.html) · ? · 25/25 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Surgeon, bills_spirit, SuZZuK
+- [Хал](https://anitube.in.ua/1937-hal.html) · ? · 1/1 · complete · Романтика, Фантастика, Шьоджьо · переклад: bills_spirit
+- [Хлопчик і Чудовисько](https://anitube.in.ua/2638-hlopchik-chudovisko.html) · ? · 1/1 · complete · Ісекай, Пригоди, Фентезі · переклад: bills_spirit
+- [Хлопчик, що бачив вітер](https://anitube.in.ua/2324-hlopchik-scho-bachiv-vter.html) · ? · 1/1 · complete · Драма, Пригоди, Фантастика · переклад: bills_spirit
+- [Цубаса та світлячки](https://anitube.in.ua/1993-cubasa-ta-svtlyachki.html) · ? · 1/1 · complete · Буденність, Романтика, Шьоджьо · переклад: bills_spirit
+- [Цукровий солдатик](https://anitube.in.ua/1946-cukroviy-soldatik.html) · ? · 3/3 · complete · Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Цуруне. Єднальний постріл (2 сезон)](https://anitube.in.ua/4375-curune-yednalniy-postrl.html) · ? · 13/13 · complete · Спорт, Школа · переклад: bills_spirit
+- [Цуруне. Клуб кюдо старшої школи Кадземай](https://anitube.in.ua/3283-curune-klub-kyudo-starshoyi-shkoli-kadzemay.html) · ? · 13/13 · complete · Драма, Спорт, Школа · переклад: bills_spirit
+- [Цуруне. Перший постріл](https://anitube.in.ua/4359-curune-pershiy-postrl.html) · ? · 1/1 · complete · Спорт, Школа · переклад: bills_spirit
+- [Чиста романтика](https://anitube.in.ua/2685-chista-romantika.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чиста романтика (3 сезон)](https://anitube.in.ua/2687-chista-romantika-3-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чиста романтика (ТБ-2)](https://anitube.in.ua/2686-chista-romantika-tb-2.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чистий звук](https://anitube.in.ua/3796-chistiy-zvuk.html) · ? · 12/12 · complete · Буденність, Драма, Музичний, Школа, Шьонен · переклад: bills_spirit
+- [Чорна конюшина](https://anitube.in.ua/3008-chorna-konyushina.html) · ? · 170/170 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, Surgeon, KatMaster
+- [Шінко з чуприною і Тисячолітня Магія](https://anitube.in.ua/2177-shnko-z-chuprinoyu-tisyacholtnya-magya.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: bills_spirit
+- [Шлях юності](https://anitube.in.ua/1999-shlyah-yunost.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Ще одне майбутнє](https://anitube.in.ua/1975-sche-odne-maybutnye.html) · ? · 3/3 · complete · Пригоди, Фантастика · переклад: bills_spirit
+- [Юрі на льоду!](https://anitube.in.ua/2604-yur-na-lodu.html) · ? · 12/12 · complete · Драма, Комедія, Спорт · переклад: bills_spirit

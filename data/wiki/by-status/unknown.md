@@ -1,0 +1,44 @@
+# Status: unknown
+
+Titles: 40
+
+- [Агов, Курча!](https://anitube.in.ua/2361-agov-kurcha.html) · ? · 13 · unknown · Еччі, Комедія, Романтика, Школа · переклад: The Author, Hana, Bodi4ka
+- [Багряна маска](https://anitube.in.ua/6153-bagryana-maska.html) · ? · 8 · unknown · Бойовик, Сейнен, Фентезі · переклад: MrCrashFox, Iceblood
+- [Банда єнотів Калкал-дан](https://anitube.in.ua/5335-banda-yenotv-kalkal-dan.html) · ? · 7 · unknown · Комедія, Надприродне · переклад: Dementor, Vaitov
+- [Весілля світлячків: замальовки](https://anitube.in.ua/6160-vesllya-svtlyachkv-zamalovki.html) · ? · 7 · unknown · Історія, Комедія, Романтика · переклад: Sinko
+- [Висхідне сонце](https://anitube.in.ua/3575-vishdne-sonce.html) · ? · 1 · unknown · Бойовик, Фентезі · переклад: не потребує
+- [Військові хроніки Ромелії](https://anitube.in.ua/6089-vyskov-hronki-romelyi.html) · ? · 9 · unknown · Бойовик, Війна, Фентезі · переклад: Legat, Ейдж
+- [Володар прикордоння: старт із нулем підданих](https://anitube.in.ua/5938-volodar-prikordonnya-start-z-nulem-pddanih.html) · ? · 12 · unknown · Буденність, Пригоди, Фентезі · переклад: Lea
+- [Герб демонів](https://anitube.in.ua/6186-gerb-demonv.html) · ? · 5 · unknown · Бойовик, Пригоди, Постапокаліптика, Фентезі · переклад: Akula
+- [Гра Джокера](https://anitube.in.ua/2413-gra-dzhokera.html) · ? · 12 · unknown · Драма, Історія, Пригоди · переклад: terrorist_cat
+- [Ґілті Ґір](https://anitube.in.ua/5276-lt-r.html) · ? · 8 · unknown · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Кофій
+- [Детектив Конан](https://anitube.in.ua/2760-detektiv-konan.html) · ? · 1 · unknown · Детектив, Комедія, Містика, Пригоди, Шьонен · переклад: Мамай, bills_spirit, Ryanha Son, pl1_pasha
+- [Діґімони: Прорив Ритму](https://anitube.in.ua/5529-dmoni-proriv-ritmu.html) · ? · 49 · unknown · Бойовик, Комедія, Пригоди, Фантастика, Фентезі · переклад: Gor, Doctor Os'
+- [Дядечко любить милі штучки](https://anitube.in.ua/6096-dyadechko-lyubit-mil-shtuchki.html) · ? · 9 · unknown · Комедія · переклад: li_st, Lea
+- [З'явився дикий останній бос! (Сезон 2)](https://anitube.in.ua/6068-zyavivsya-dikiy-ostanny-bos-sezon-2.html) · ? · 10 · unknown · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Stayler, Lea
+- [Зростаючий щоденник Нюви](https://anitube.in.ua/2438-zrostayuchiy-schodennik-nyuvi.html) · ? · 3 · unknown · Комедія, Фентезі · переклад: —
+- [Кишенькові Монстри Сонце та Місяць](https://anitube.in.ua/2635-pokmon-the-series-sun-moon.html) · ? · 5 · unknown · Для дітей, Комедія, Пригоди, Фентезі · переклад: Ейдж, Syperia, Жевжик, Волкісса, ZюK
+- [Кішка-куряга (Міні-серії)](https://anitube.in.ua/5910-kshka-kuryaga-mn-seryi.html) · ? · 20 · unknown · Комедія, Сейнен · переклад: MadGuy
+- [Клас чорного кота та відьми](https://anitube.in.ua/5861-klas-chornogo-kota-ta-vdmi.html) · ? · 24 · unknown · Комедія, Фентезі, Школа · переклад: Va'al
+- [Король розкрадачів гробниць](https://anitube.in.ua/5915-korol-rozkradachv-grobnic.html) · ? · 12 · unknown · Бойовик, Пригоди, Фантастика, Фентезі · переклад: Ейдж
+- [Крісло-танк](https://anitube.in.ua/6097-krslo-tank.html) · ? · 8 · unknown · Бойовик, Готика, Надприродне · переклад: K0wbassa, Enli
+- [Місія сім'ї Йодзакура (2 сезон)](https://anitube.in.ua/5859-msya-smyi-yodzakura-2-sezon.html) · ? · 20 · unknown · Бойовик, Комедія, Шьонен · переклад: Ейдж, Eredelka
+- [Монолог Маомао 3](https://anitube.in.ua/6115-monolog-maomao-3.html) · ? · 9 · unknown · Історія, Комедія, Містика · переклад: Luthien
+- [Моя романтична комедія не зовсім те, на що я очікував (2 сезон)](https://anitube.in.ua/2130-moya-romantichna-komedya-ne-zovsm-te-na-scho-ya-ochkuvav-2.html) · ? · 14 · unknown · Буденність, Комедія · переклад: Dandelion, Gamma
+- [Навіки мій Санта!](https://anitube.in.ua/2085-navki-my-santa.html) · ? · 2 · unknown · Комедія, Романтика · переклад: Nelkis, veila_valeriia
+- [Небезпечний цілодобовий магазин](https://anitube.in.ua/5436-nebezpechniy-clodoboviy-magazin.html) · ? · 2 · unknown · Еротика · переклад: Yeskind, Zero Seven
+- [Обмежений у часі геніальний темний лицар](https://anitube.in.ua/4842-obmezheniy-u-chas-genalniy-temniy-licar.html) · ? · 15 · unknown · Пригоди, Сейнен, Фентезі · переклад: і День і Ніч
+- [Останній Серафим (1 сезон)](https://anitube.in.ua/2211-ostanny-serafim-tb-1.html) · ? · 12 · unknown · Містика, Пригоди · переклад: Dandelion, Crowdee, KatMaster
+- [Покебуд](https://anitube.in.ua/2533-pokebud.html) · ? · 8 · unknown · Комедія, Фантастика · переклад: MadGuy
+- [Покемон: Подорож у Джото (3 сезон)](https://anitube.in.ua/3193-pokemon-podorozh-u-dzhoto-3-sezon.html) · ? · 119 · unknown · Бойовик, Для дітей, Комедія, Пригоди, Фентезі · переклад: —
+- [Пригоди Муромі-сан](https://anitube.in.ua/1763-prigodi-murom-san.html) · ? · 13 · unknown · Комедія, Пригоди, Фентезі · переклад: MadGuy
+- [Рамма ½ (Сезон 3)](https://anitube.in.ua/6098-ramma-sezon-3.html) · ? · 9 · unknown · Бойове мистецтво, Бойовик, Еччі, Комедія, Романтика, Школа, Шьонен · переклад: Ейдж, Surgeon, John Doe, Hoffer
+- [Сатана на заробітках!](https://anitube.in.ua/1809-satana-na-zarobtkah.html) · ? · 13 · unknown · Комедія, Пародія, Романтика, Фантастика · переклад: MadGuy, Yunko
+- [Сон Літнього Дня](https://anitube.in.ua/2534-son-ltnogo-dnya.html) · ? · 4 · unknown · Буденність, Комедія, Фентезі · переклад: Deimos, _Umeko_Shijo_
+- [Торадора!](https://anitube.in.ua/2209-tyorraddora.html) · ? · 30 · unknown · Буденність, Драма, Комедія, Романтика · переклад: Пан_Олександр, спільнота SubAutumn
+- [Хост Щодня](https://anitube.in.ua/5291-host-schodnya.html) · ? · 23 · unknown · Комедія · переклад: Davoust, Zero Seven, Імператор кроликів
+- [Чорна конюшина (2 сезон)](https://anitube.in.ua/6088-chorna-konyushina-sezon-2.html) · ? · 9 · unknown · Бойовик, Фентезі, Шьонен · переклад: Ейдж, Surgeon, f3nrir
+- [Ю-ґі-о! Хроніки карткової гри: Падші та Праведні](https://anitube.in.ua/5448-yu-o-hronki-kartkovoyi-gri-padsh-ta-pravedn.html) · ? · 6 · unknown · Бойовик, Буденність, Надприродне, Пригоди, Фентезі · переклад: UaGiOh
+- [Я не можу зрозуміти, про що говорить мій чоловік (1 сезон)](https://anitube.in.ua/2042-ya-ne-mozhu-zrozumti-pro-scho-govorit-my-cholovk.html) · ? · 13 · unknown · Комедія, Романтика · переклад: Cheshka
+- [Я не можу зрозуміти, про що говорить мій чоловік (2 сезон)](https://anitube.in.ua/2128-ya-ne-mozhu-zrozumti-pro-scho-govorit-my-cholovk-2.html) · ? · 13 · unknown · Комедія, Романтика · переклад: Dandelion
+- [Яйця Дракона Супер: Пивус](https://anitube.in.ua/6134-yaycya-drakona-super-pivus.html) · ? · 8 · unknown · Бойове мистецтво, Бойовик, Пригоди, Фентезі, Шьонен · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Дзура

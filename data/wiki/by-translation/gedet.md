@@ -1,0 +1,85 @@
+# Translation: Gedet
+
+Titles: 81
+
+- [Академія Юних Відьом](https://anitube.in.ua/2816-akademya-yunih-vdom.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі, Школа · переклад: Gedet, opa79
+- [Березневий лев (1 сезон)](https://anitube.in.ua/2609-berezneviy-lev.html) · ? · 22/22 · complete · Буденність, Комедія, Романтика, Спорт · переклад: Gedet
+- [Берсерк (1 сезон)](https://anitube.in.ua/1701-berserk-1-sezon.html) · ? · 25/25 · complete · Драма, Жахи, Пригоди, Фентезі · переклад: Gedet, IT_IS_ME1987, Delta, Folld, Kamehun
+- [Берсерк (2 сезон)](https://anitube.in.ua/2506-berserk-2-sezon.html) · ? · 12/12 · complete · Бойовик, Жахи, Пригоди, Фентезі · переклад: Gedet
+- [Берсерк (ТБ-3)](https://anitube.in.ua/2845-berserk-tb-3.html) · ? · 12/12 · complete · Війна, Драма, Жахи, Пригоди, Романтика, Фентезі · переклад: Gedet
+- [Блискотіння](https://anitube.in.ua/3482-tamayura.html) · ? · 4/4 · complete · Буденність, Драма, Комедія · переклад: Серафікус, Furunze, Gedet
+- [Брама;Штейна / Штейнова Брама (1 сезон)](https://anitube.in.ua/1886-shteynova-brama.html) · ? · 24/24 · complete · Драма, Триллер, Фантастика · переклад: Gedet, ihabi
+- [Веселі Веселощі](https://anitube.in.ua/3849-vesel-veselosch.html) · ? · 12/12 · complete · Комедія, Сейнен, Школа · переклад: Starlight, Gedet
+- [Відлуння терору](https://anitube.in.ua/2023-vdlunnya-teroru.html) · ? · 11/11 · complete · Драма, Пригоди, Триллер · переклад: Gedet, Trash
+- [Вільний!](https://anitube.in.ua/1808-vlniy.html) · ? · 12/12 · complete · Буденність, Комедія, Спорт · переклад: Gedet, sovenya
+- [Вільний! Безкінечне Літо](https://anitube.in.ua/2001-vlniy-bezknechne-lto.html) · ? · 13/13 · complete · Буденність, Комедія, Спорт · переклад: Gedet
+- [Ґотика](https://anitube.in.ua/2327-gotika.html) · ? · 24/24 · complete · Детектив, Драма, Комедія, Романтика · переклад: Gedet, VOLCUA, Murasaki Sumire
+- [Дек0мани](https://anitube.in.ua/4018-dek0mani.html) · ? · 12/12 · complete · Детектив, Фентезі · переклад: Gedet
+- [Декаданс](https://anitube.in.ua/3609-dekadans.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Maslinka, Gedet
+- [Дитя погоди](https://anitube.in.ua/2590-ditya-pogodi.html) · ? · 1/1 · complete · Буденність, Драма, Містика, Романтика · переклад: Gedet
+- [Діти вовка: Аме та Юкі](https://anitube.in.ua/1786-dti-vovka-ame-ta-yuk.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: Sensetivity, Gedet
+- [Євангеліон 3.0 Ти (Не) Зміниш](https://anitube.in.ua/1807-yeva.html) · ? · 1/1 · complete · Меха, Пригоди, Фантастика · переклад: Gedet
+- [За гранню](https://anitube.in.ua/1882-za-grannyu.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: Sensetivity, Gedet
+- [Заборонена дедукція детектива Рона (2 сезон)](https://anitube.in.ua/5002-zaboronena-dedukcya-detektiva-rona-2-sezon.html) · ? · 13/13 · complete · Детектив, Комедія · переклад: Luthien, Gedet, Maslinka
+- [Заборонена дедукція Рона Камонохаші (1 сезон)](https://anitube.in.ua/4470-zaboronena-dedukcya-rona-kamonohash-1-sezon.html) · ? · 13/13 · complete · Детектив, Комедія, Шьонен · переклад: Luthien, JohnnyFranke, Rain, Gedet
+- [Звучи! Еуфоніум (1 сезон)](https://anitube.in.ua/2158-zvuchi.html) · ? · 13/13 · complete · Буденність, Драма, Музичний · переклад: Gedet
+- [Звучи! Еуфоніум (2 сезон)](https://anitube.in.ua/2607-zvuchi-eufonum-hibike-euphonium.html) · ? · 13/13 · complete · Буденність, Драма, Музичний · переклад: Gedet
+- [Зі схилів Кокуріко / З макових схилів](https://anitube.in.ua/2680-z-shilv-kokurko.html) · ? · 1/1 · complete · Драма, Історія, Романтика · переклад: K0wbassa, Gedet
+- [Зникнення Сузумії Харухі](https://anitube.in.ua/2859-zniknennya-suzumyi-haruh.html) · ? · 1/1 · complete · Комедія, Містика, Надприродне, Романтика, Школа · переклад: Gedet
+- [Іксіон: Сказання про НЗ](https://anitube.in.ua/4199-kson-skazannya-pro-nz.html) · ? · 25/25 · complete · Бойовик, Комедія, Фентезі · переклад: Gedet
+- [Інша](https://anitube.in.ua/29-insha.html) · ? · 12/12 · complete · Жахи, Містика, Триллер · переклад: Gedet, Phönix
+- [Історія кохання Тамако](https://anitube.in.ua/2204-storya-kohannya-tamako.html) · ? · 1/1 · complete · Буденність, Комедія, Романтика · переклад: Gedet
+- [Картоловка Сакура](https://anitube.in.ua/1824-kartolovka.html) · ? · 70/70 · complete · Комедія, Махо-шьоджьо, Пригоди, Романтика · переклад: Gedet, Kimimyra
+- [Картоловка Сакура: Фільм](https://anitube.in.ua/2222-kartolovka-sakura-flm.html) · ? · 1/1 · complete · Драма, Комедія, Фантастика, Шьоджьо · переклад: Gedet
+- [Картоловка Сакура. Фільм 2](https://anitube.in.ua/3741-kartolovka-sakura-flm-2.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Фентезі · переклад: Gedet
+- [Кізнайвер](https://anitube.in.ua/2420-kznayver.html) · ? · 12/12 · complete · Драма, Фантастика · переклад: Gedet
+- [Кланнад (1 сезон)](https://anitube.in.ua/67-klannad-1-sezon.html) · ? · 22/22 · complete · Драма, Комедія, Романтика, Школа · переклад: Gedet
+- [Кланнад: Післяслово (сезон 2)](https://anitube.in.ua/3132-klannad-pslya-slova-2.html) · ? · 22/22 · complete · Драма, Комедія, Надприродне, Романтика · переклад: Gedet
+- [Клятий Курйозний Кубик](https://anitube.in.ua/2180-klyatiy-kuryozniy-kubik.html) · ? · 12/12 · complete · Еччі, Містика, Пригоди · переклад: Gedet
+- [Кнур Багряний / Порко Россо](https://anitube.in.ua/2625-porko-roso.html) · ? · 1/1 · complete · Драма, Історія, Комедія, Містика, Пригоди, Романтика · переклад: Gedet
+- [Королева демонів і Герой](https://anitube.in.ua/1732-koroleva-demonv-geroy.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: Gedet
+- [Королівство (1 сезон)](https://anitube.in.ua/2621-korolvstvo.html) · ? · 38/38 · complete · Бойовик, Війна, Історія, Пригоди, Шьонен · переклад: error, Gedet
+- [Королівство (5 сезон)](https://anitube.in.ua/4631-korolvstvo-5.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Пригоди, Шьонен · переклад: Gedet
+- [Королівство (6 сезон)](https://anitube.in.ua/5538-korolvstvo-6-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Сейнен · переклад: Hajime, Gedet, Fanat22012
+- [Космо Денді](https://anitube.in.ua/1922-kosmo-dend.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика · переклад: Gedet, Джмелинка
+- [Космо Денді (2 сезон)](https://anitube.in.ua/5573-kosmo-dend-2-sezon.html) · ? · 13/13 · complete · Комедія, Фантастика · переклад: Gedet
+- [Краплі спогадів](https://anitube.in.ua/2954-krapl-spogadv.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Gedet
+- [Легка музика! Фільм!!!](https://anitube.in.ua/1675-legka-muzika-flm.html) · ? · 1/1 · complete · Комедія, Музичний, Школа · переклад: Gedet, Shein
+- [Літо, коли помер Хікару](https://anitube.in.ua/5394-lto-koli-pomer-hkaru.html) · ? · 12/12 · complete · Жахи, Містика · переклад: John Doe, Andr, Zmiona, Gedet, Горілка з Перцем, Kiru, Kuromi, Lyolik, Mark Chernenko, Veila, Veltty, Ashim Nikoros, Marí, Ryanha Son, Tristana Izoldivna, Розкажи мені Серімко
+- [Маленькі серії: Чюнібьо теж хочуть кохати!](https://anitube.in.ua/1779-malenk-seryi-chyunbo-tezh-hochut-kohati.html) · ? · 5/6 · ongoing · Комедія, Школа · переклад: Gedet, Русалка
+- [Ми досі не знаємо імені квіточки, яку бачили того дня](https://anitube.in.ua/2267-mi-dos-ne-znayemo-men-kvtochki-yaku-bachili-togo-dnya.html) · ? · 11/11 · complete · Буденність, Драма · переклад: Gedet, Mormor
+- [Місто, де мене немає](https://anitube.in.ua/2335-msto-de-mene-nemaye.html) · ? · 12/12 · complete · Детектив, Містика, Надприродне, Шьонен · переклад: Gedet, Delta
+- [Небесні записи / Записник Бога](https://anitube.in.ua/9-nebesn-zapisi-zapisnik-boga.html) · ? · 12/12 · complete · Детектив, Драма · переклад: Gedet, Rain
+- [Оповідь Акане](https://anitube.in.ua/5829-opovd-akane.html) · ? · 12/12 · complete · Драма, Шьонен · переклад: K0wbassa, Тора, Gedet
+- [Патема догори дриґом](https://anitube.in.ua/1984-patema-dogori-drigom.html) · ? · 1/1 · complete · Антиутопія, Фентезі, Шьонен · переклад: Gedet
+- [Патема догори дриґом - початок нового дня](https://anitube.in.ua/93-patema-dogori-driom.html) · ? · 4/4 · complete · Антиутопія, Пригоди, Фантастика · переклад: Gedet
+- [Помпоко: Боротьба єнотів в епоху Хейсей](https://anitube.in.ua/2973-puppumko.html) · ? · 1/1 · complete · Драма, Комедія, Надприродне, Пригоди · переклад: Gedet, Емілі
+- [Посланці пір року](https://anitube.in.ua/5806-poslanc-pr-roku.html) · ? · 14/14 · complete · Драма, Романтика, Фентезі · переклад: Crupt, Maslinka, AngelBagel, Gedet, Gubr
+- [Примарний світ безмежжя барв](https://anitube.in.ua/2341-primarniy-svt-bezmezhzhya-barv.html) · ? · 13/13 · complete · Містика, Фантастика, Шьонен · переклад: Gedet, Такаші
+- [Проект К](https://anitube.in.ua/72-k.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: Gedet
+- [Проект К: Зниклі Королі](https://anitube.in.ua/2190-proekt-k-znikl-korol.html) · ? · 1/1 · complete · Бойовик, Надприродне · переклад: Gedet
+- [Ринок Тамако](https://anitube.in.ua/1706-rinok-tama.html) · ? · 12/12 · complete · Буденність, Комедія, Пригоди, Романтика · переклад: Gedet
+- [Сад слів](https://anitube.in.ua/1817-sad-clv.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Gedet, Sensetivity
+- [Санкареа](https://anitube.in.ua/24-snka.html) · ? · 12/12 · complete · Еччі, Зомбі, Комедія, Містика, Романтика · переклад: Gedet, MetalFreak
+- [Сворд Арт Онлайн / Мистецтво Меча Онлайн (1 сезон)](https://anitube.in.ua/54-sao.html) · ? · 25/25 · complete · Бойове мистецтво, Пригоди, Романтика, Фентезі · переклад: Gedet, Danyil Vas
+- [Сворд Арт Онлайн / Мистецтво Меча Онлайн (2 сезон)](https://anitube.in.ua/1998-svord-art-onlayn-2-sezon.html) · ? · 24/24 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Gedet, Legat
+- [СІТІ](https://anitube.in.ua/5413-st.html) · ? · 13/13 · complete · Буденність, Комедія, Сейнен · переклад: Gedet, AngelBagel
+- [Старша школа DхD](https://anitube.in.ua/5-shkola.html) · ? · 14/14 · complete · Еччі, Комедія, Містика, Пригоди · переклад: Gedet, unnvl
+- [Сутінкова дівчина і Амнезія](https://anitube.in.ua/28-sutnkova-dvchina-amnezya.html) · ? · 13/13 · complete · Містика, Пригоди, Романтика · переклад: Gedet, MetalFreak
+- [Твоє ім'я](https://anitube.in.ua/2591-tvoye-mya.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: MadGuy, Gedet, Yeskind, Ukrainskiygul, lillavka, Andr
+- [Типовий роман в Коулуні](https://anitube.in.ua/5272-tipoviy-roman-v-koulun.html) · ? · 13/13 · complete · Романтика, Сейнен, Фантастика · переклад: AngelBagel, Maslinka, Helldiaboli, Dorriko, RED-selig, taero, nonheas, Рей Рей, Gedet, Твоя Проффесорка
+- [Токійські хресні](https://anitube.in.ua/1921-tokysk-hresn.html) · ? · 1/1 · complete · Драма, Комедія · переклад: Gedet, Hoshi, Lioss, Yog Sothoth
+- [У Комі проблеми зі спілкуванням (1 сезон)](https://anitube.in.ua/3856-u-kom-problemi-z-splkuvannyam.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka, Gedet, AniSky, Surgeon
+- [Фландрійський пес](https://anitube.in.ua/71-flandryskiy-pes.html) · ? · 1/1 · complete · Драма, Історія · переклад: Gedet
+- [ФЛКЛ](https://anitube.in.ua/2561-fff.html) · ? · 6/6 · complete · Бойовик, Деменція, Комедія, Меха, Пародія, Фентезі · переклад: Gedet
+- [Хьока](https://anitube.in.ua/2079-hoka.html) · ? · 22/22 · complete · Детектив, Романтика, Школа · переклад: Gedet, Вояка Schweik
+- [Чарівниця Мадока Маґіка Фільм 1: Початок](https://anitube.in.ua/2496-dvchinka-charvnicya-madoka-maka-mahou-shoujo-madoka-magica.html) · ? · 1/1 · complete · Драма, Жахи, Махо-шьоджьо · переклад: Gedet
+- [Чарівниця Мадока Маґіка Фільм 2: Історія вічності](https://anitube.in.ua/3278-charvnicya-madoka-magka-flm-2-storya-vchnost.html) · ? · 1/1 · complete · Драма, Триллер · переклад: Gedet
+- [Чарівниця Мадока Маґіка Фільм 3: Історія повстання](https://anitube.in.ua/3279-charvnicya-madoka-magka-flm-3-storya-povstannya.html) · ? · 1/1 · complete · Детектив, Драма, Триллер · переклад: Gedet, Maslinka
+- [Чорний Кам'яний Стрілець](https://anitube.in.ua/2389-blek-rok-shuter.html) · ? · 8/8 · complete · Драма, Містика, Школа · переклад: Gedet
+- [Чорний Кам'яний Стрілець ОВА](https://anitube.in.ua/6-chorniy-kamyaniy-strlec-ova.html) · ? · 1/1 · complete · Буденність, Драма, Містика · переклад: Gedet
+- [Чуйний погляд / Чийсь погляд](https://anitube.in.ua/1933-chuyniy-poglyad.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Maslinka, Gedet, Аліне
+- [Чюнібьо теж хочуть кохати! (1 сезон)](https://anitube.in.ua/76-chyunbo-tezh-hochut-kohati.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Школа · переклад: Gedet, Andr, Olimark.voice
+- [Щоденник майбутнього](https://anitube.in.ua/62-schodennik-maybutnogo.html) · ? · 26/26 · complete · Драма, Містика, Пригоди · переклад: Gedet, Levi
+- [Щоденник майбутнього ОВА](https://anitube.in.ua/1694-schodennik-maybu.html) · ? · 1/1 · complete · Бойовик, Надприродне, Шьонен · переклад: Gedet
+- [Як квітнуть квіти](https://anitube.in.ua/3971-yak-kvtnut-kvti.html) · ? · 26/26 · complete · Буденність, Драма, Комедія · переклад: Gedet

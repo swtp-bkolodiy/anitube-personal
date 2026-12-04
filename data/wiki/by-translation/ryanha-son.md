@@ -1,0 +1,59 @@
+# Translation: Ryanha Son
+
+Titles: 55
+
+- [365 днів до весілля](https://anitube.in.ua/4982-vesllya.html) · ? · 12/12 · complete · Буденність, Романтика · переклад: Bgagia, Zaromir, 37ий, Ryanha Son
+- [Агент Айка](https://anitube.in.ua/4880-agent-ayka.html) · ? · 7/7 · complete · Бойовик, Еччі, Комедія, Пригоди, Фантастика · переклад: Ryanha Son
+- [Адвокати Чаклунів: Метелик Сесіл / Адвокатка магів Сесіл](https://anitube.in.ua/5089-advokati-chaklunv-metelik-sesl-advokatka-magv-sesl.html) · ? · 12/12 · complete · Бойовик, Меха, Фентезі · переклад: KatMaster, Ryanha Son
+- [Андроїд-покоївка](https://anitube.in.ua/5532-androyid-pokoyivka.html) · ? · 12/12 · complete · Війна, Еччі, Комедія, Романтика, Фантастика · переклад: Ryanha Son
+- [Аптека іншого світу](https://anitube.in.ua/4034-apteka-nshogo-svtu.html) · ? · 12/12 · complete · Ісекай, Сейнен, Фентезі · переклад: Ryanha Son, Hoffer
+- [Асистент із квартири-студії](https://anitube.in.ua/6128-asistent-z-kvartiri-studyi.html) · ? · 7/7 · complete · Шьонен-аї · переклад: Ryanha Son
+- [Бакуґан: Гундалійські загарбники](https://anitube.in.ua/5557-bakuan-gundalysk-zagarbniki.html) · ? · 38/39 · ongoing · Бойовик, Пригоди, Фентезі · переклад: Ryanha Son
+- [Гуртожиток Іккоку](https://anitube.in.ua/4569-gurtozhitok-kkoku.html) · ? · 11/96 · ongoing · Драма, Комедія, Романтика · переклад: Ryanha Son, Lalily
+- [Ґокічя](https://anitube.in.ua/5081-okchya.html) · ? · 1/2 · ongoing · Комедія · переклад: Ryanha Son
+- [Ґолґо 13](https://anitube.in.ua/5092-olo-13.html) · ? · 39/50 · ongoing · Бойовик, Драма, Пригоди, Триллер · переклад: Ryanha Son
+- [Детектив Конан](https://anitube.in.ua/2760-detektiv-konan.html) · ? · 1 · unknown · Детектив, Комедія, Містика, Пригоди, Шьонен · переклад: Мамай, bills_spirit, Ryanha Son, pl1_pasha
+- [Детектив Конан: Кулак синього сапфіру](https://anitube.in.ua/5456-detektiv-konan-kulak-sinogo-sapfru.html) · ? · 1/1 · complete · Бойовик, Детектив, Драма, Комедія, Шьонен · переклад: Ryanha Son
+- [Детектив світу духів](https://anitube.in.ua/4125-detektiv-svtu-duhv.html) · ? · 79/112 · ongoing · Бойове мистецтво, Бойовик, Комедія, Надприродне, Шьонен · переклад: Ryanha Son, Горобчик
+- [Дзіпанґ](https://anitube.in.ua/5071-dzpan.html) · ? · 7/26 · ongoing · Бойовик, Війна, Драма, Історія, Фантастика · переклад: Ryanha Son
+- [Драґонболл Супер](https://anitube.in.ua/4855-draonboll-super.html) · ? · 17/131 · ongoing · Бойове мистецтво, Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: maksmikuu, Ryanha Son
+- [Зізнання Фуміко](https://anitube.in.ua/4653-zznannya-fumko.html) · ? · 1/1 · complete · Комедія · переклад: Ryanha Son
+- [Знищення світу](https://anitube.in.ua/5352-znischennya-svtu.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Ryanha Son, nanashi
+- [Коджіро з клану Фума](https://anitube.in.ua/6044-kodzhro-z-klanu-fuma.html) · ? · 4/6 · ongoing · Бойове мистецтво, Бойовик, Фентезі, Шьонен · переклад: Ryanha Son
+- [Лазуровий шлях: Малий вперед! (2 сезон)](https://anitube.in.ua/6080-lazuroviy-shlyah-maliy-vpered-2-sezon.html) · ? · 10/12 · ongoing · Війна, Комедія, Фантастика · переклад: Ryanha Son
+- [Лазуровий шлях: Малий, вперед!](https://anitube.in.ua/6039-lazuroviy-shlyah-maliy-vpered.html) · ? · 12/12 · complete · Війна, Комедія, Фантастика · переклад: Ryanha Son
+- [Літо, коли помер Хікару](https://anitube.in.ua/5394-lto-koli-pomer-hkaru.html) · ? · 12/12 · complete · Жахи, Містика · переклад: John Doe, Andr, Zmiona, Gedet, Горілка з Перцем, Kiru, Kuromi, Lyolik, Mark Chernenko, Veila, Veltty, Ashim Nikoros, Marí, Ryanha Son, Tristana Izoldivna, Розкажи мені Серімко
+- [Люпен ІІІ: Острів асасинів](https://anitube.in.ua/5465-lyupen-ostrv-asasinv.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III](https://anitube.in.ua/4913-lyupen-iii.html) · ? · 15/23 · ongoing · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son, smoked_viburnum
+- [Люпен III: Бай-Бай Статуя Свободи](https://anitube.in.ua/5577-lyupen-iii-bay-bay-statuya-svobodi.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Живий або мертвий](https://anitube.in.ua/5453-lyupen-iii-zhiviy-abo-mertviy.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Жінка на ім'я Фуджіко Міне](https://anitube.in.ua/4956-lyupen-iii-zhnka-na-mya-fudzhko-mne.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Змова Фуми](https://anitube.in.ua/5489-lyupen-iii-zmova-fumi.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Легенда про золото Бабилону](https://anitube.in.ua/5488-lyupen-iii-legenda-pro-zoloto-babilonu.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Перший](https://anitube.in.ua/5490-lyupen-iii-pershiy.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Пілотний фільм](https://anitube.in.ua/5737-lyupen-iii-plotniy-flm.html) · ? · 1/1 · complete · Бойовик, Комедія · переклад: pl1_pasha, Ryanha Son
+- [Люпен III: Таємниця Мамо](https://anitube.in.ua/5487-lyupen-iii-tayemnicya-mamo.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Таємниця Сутінкових Близнюків](https://anitube.in.ua/5348-lyupen-iii-tayemnicya-sutnkovih-bliznyukv.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Шьонен · переклад: Ryanha Son
+- [Макросс Фронтір](https://anitube.in.ua/4654-makross-frontr.html) · ? · 25/25 · complete · Бойовик, Війна, Меха, Музичний, Романтика, Фантастика · переклад: Тунець, Ryanha Son
+- [Мармеладний хлопчик](https://anitube.in.ua/4912-marmeladniy-hlopchik.html) · ? · 9/76 · ongoing · Драма, Комедія, Романтика · переклад: Ryanha Son, darr
+- [Мій власний герой](https://anitube.in.ua/4885-my-vlasniy-geroy.html) · ? · 12/12 · complete · Драма, Шьонен-аї, Школа · переклад: Ryanha Son
+- [Мій миленький тиран](https://anitube.in.ua/4549-my-milenkiy-tiran.html) · ? · 25/25 · complete · Джьосей, Комедія, Романтика, Школа · переклад: Ryanha Son, CrashDub
+- [Момокурі](https://anitube.in.ua/4657-momokur.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Ryanha Son
+- [Моя дружина стала молодшокласницею](https://anitube.in.ua/4997-moya-druzhina-stala-molodshoklasniceyu.html) · ? · 12/12 · complete · Драма, Комедія, Романтика · переклад: Ейдж, NS4CH, AngelBagel, Ryanha Son
+- [На залізничному переїзді](https://anitube.in.ua/4808-na-zalznichnomu-pereyizd.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Ryanha Son
+- [Пара зозуль (2 сезон)](https://anitube.in.ua/5417-para-zozul-2-sezon.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Ryanha Son
+- [Перший крок (1 сезон)](https://anitube.in.ua/4026-pershiy-krok.html) · ? · 75/75 · complete · Драма, Комедія, Спорт, Шьонен · переклад: Kagawa, Adam99, Malim0n, Ryanha Son
+- [Покемон: Зимові канікули Пікачу](https://anitube.in.ua/5678-zimov-kankuli-pkachu.html) · ? · 1/2 · ongoing · Для дітей, Комедія, Пригоди, Фентезі · переклад: Ryanha Son
+- [Примхи помаранчевої вулиці](https://anitube.in.ua/4194-primhi-pomaranchevoyi-vulic.html) · ? · 48/48 · complete · Буденність, Драма, Комедія, Романтика, Школа, Шьонен · переклад: Ryanha Son, veronika_dandelion, KiKeyzee
+- [Принцеса чарівниця Мінкі Момо](https://anitube.in.ua/4882-princesa-charvnicya-mnk-momo.html) · ? · 15/63 · ongoing · Фентезі · переклад: Ryanha Son, Надія
+- [Проєкт Ей-ко: Фінал](https://anitube.in.ua/5240-proyekt-ey-ko-fnal.html) · ? · 1/1 · complete · Меха, Фантастика · переклад: Ryanha Son
+- [Сейлор Мун (1 сезон)](https://anitube.in.ua/4152-seylor-mun-1-sezon.html) · ? · 46/46 · complete · Романтика · переклад: Ryanha Son, Бджілка
+- [Сейлор Мун S: Коханий принцеси Каґуї](https://anitube.in.ua/4559-seylor-mun-s-kohaniy-princesi-kaguyi.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Романтика, Фентезі · переклад: Ryanha Son, Gelena Tkaczenko
+- [Сонячний день](https://anitube.in.ua/4243-sonyachniy-den.html) · ? · 24/48 · ongoing · Комедія, Романтика, Спорт, Школа · переклад: Ryanha Son, Zaromir
+- [Справа ювеліра Річарда](https://anitube.in.ua/4432-sprava-yuvelra-rcharda.html) · ? · 12/12 · complete · Детектив, Драма · переклад: plyushkk, Ryanha Son
+- [Справжня Краса](https://anitube.in.ua/4899-spravzhnya-krasa.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Legat, Ryanha Son, Пельмень, Kimimyra
+- [Хранителі мрій / Чара-охоронці](https://anitube.in.ua/5566-hranitel-mry-chara-ohoronc.html) · ? · 35/51 · ongoing · Комедія, Фентезі, Школа · переклад: Ryanha Son, RyukaStudio
+- [Хроніки Крил](https://anitube.in.ua/3224-hronki-kril.html) · ? · 26/26 · complete · Бойовик, Пригоди, Романтика, Фентезі, Шьонен · переклад: Тоша, Ryanha Son
+- [Щоденник Тортова Роддла](https://anitube.in.ua/4459-schodennik-tortova-roddla.html) · ? · 6/6 · complete · Пригоди, Фентезі · переклад: Ryanha Son
+- [Я — космічний шахтар](https://anitube.in.ua/5362-ya-kosmchniy-shahtar.html) · ? · 2/2 · complete · Пригоди, Фантастика · переклад: Ryanha Son
+- [Я благаю її на колінах](https://anitube.in.ua/5902-ya-blagayu-yiyi-na-kolnah.html) · ? · 13/13 · complete · Еччі, Комедія · переклад: Anun, Ryanha Son, Avaken

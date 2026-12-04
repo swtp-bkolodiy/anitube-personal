@@ -1,0 +1,43 @@
+# Translation: Luthien
+
+Titles: 39
+
+- [Ательє чаклунських капелюхів](https://anitube.in.ua/5837-atelye-chaklunskih-kapelyuhv.html) · ? · 13/13 · complete · Сейнен, Фентезі · переклад: Ейдж, Тенно з тонкором, Suit0n, Irinniada, Fanat22012, Ноті, Luthien
+- [Барвистий світ завтрашнього дня](https://anitube.in.ua/4009-barvistiy-svt-zavtrashnogo-dnya.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: Luthien
+- [Будні Сакамото (2 частина)  / Дні Сакамото (2 частина)](https://anitube.in.ua/5433-budn-sakam-2.html) · ? · 11/11 · complete · Бойовик, Комедія · переклад: Surgeon, John Doe, Luthien, Серафікус, Kit Anomaliya, Schalenabilka
+- [Будні Сакамото / Дні Сакамото (1 сезон)](https://anitube.in.ua/5179-budn-sakamoto-dn-sakamoto.html) · ? · 11/11 · complete · Бойовик, Комедія, Шьонен · переклад: John Doe, Luthien, Серафікус, Масік, Горілка з Перцем, Kit Anomaliya, Schalenabilka, Christopher, kabyre, Цятич
+- [Велика операція!](https://anitube.in.ua/5054-velika-operacya.html) · ? · 4/4 · complete · Буденність, Фантастика · переклад: Luthien
+- [Від усіх наших сердець](https://anitube.in.ua/5872-vd-ush-nashih-serdec.html) · ? · 1/1 · complete · Фентезі · переклад: Luthien
+- [Володар таємниць: Здобич](https://anitube.in.ua/5918-volodar-tayemnic-zdobich.html) · ? · 3/3 · complete · Бойовик, Ісекай, Містика, Триллер, Фентезі · переклад: Ейдж, Luthien, Surgeon, Elein Dark, Liliia Alon
+- [Володар таємниць: Театр Кью](https://anitube.in.ua/5437-volodar-tayemnic-teatr-kyu.html) · ? · 9/13 · ongoing · Бойовик, Детектив, Надприродне, Триллер · переклад: Luthien, Elein Dark, Liliia Alon
+- [Ворон господаря не обирає](https://anitube.in.ua/4773-voron-gospodarya-ne-obiraye.html) · ? · 20/20 · complete · Бойовик, Історія, Надприродне · переклад: Luthien
+- [Додому!](https://anitube.in.ua/3835-dodomu.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: TrIgeR, Luthien
+- [Донька убивць демонів: реванш](https://anitube.in.ua/5873-donka-ubivc-demonv-revansh.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик · переклад: Luthien
+- [Заборонена дедукція детектива Рона (2 сезон)](https://anitube.in.ua/5002-zaboronena-dedukcya-detektiva-rona-2-sezon.html) · ? · 13/13 · complete · Детектив, Комедія · переклад: Luthien, Gedet, Maslinka
+- [Заборонена дедукція Рона Камонохаші (1 сезон)](https://anitube.in.ua/4470-zaboronena-dedukcya-rona-kamonohash-1-sezon.html) · ? · 13/13 · complete · Детектив, Комедія, Шьонен · переклад: Luthien, JohnnyFranke, Rain, Gedet
+- [Заклинання Фрірен](https://anitube.in.ua/4640-zaklinannya-frren.html) · ? · 22/22 · complete · Комедія, Фентезі · переклад: Shermahn, li_st, Bodi4ka, Luthien
+- [Кіт-господар сьогодні знову сумує](https://anitube.in.ua/4390-kt-gospodar-sogodn-znovu-sumuye.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: Luthien, Surgeon
+- [Мій домашній герой](https://anitube.in.ua/4262-my-domashny-geroy.html) · ? · 12/12 · complete · Драма, Триллер · переклад: Ейдж, Luthien
+- [Мій щасливий шлюб (1 сезон)](https://anitube.in.ua/4381-my-schasliviy-shlyub-1-sezon.html) · ? · 12/12 · complete · Історія, Романтика, Фентезі · переклад: JohnnyFranke, AngelBagel, Luthien
+- [Мій щасливий Шлюб (2 сезон)](https://anitube.in.ua/5194-my-schasliviy-shlyub-2-sezon.html) · ? · 13/13 · complete · Драма, Історія, Романтика, Фентезі · переклад: Christopher, Luthien, John Doe
+- [Міст: Мої маленькі друзі](https://anitube.in.ua/5479-mst-moyi-malenk-druz.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: Luthien
+- [Місто протоколів](https://anitube.in.ua/5324-msto-protokolv.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Luthien, Maslinka
+- [Монолог Маомао](https://anitube.in.ua/4555-mon.html) · ? · 24/24 · complete · Детектив, Історія · переклад: Luthien, Maslinka
+- [Монолог Маомао 2](https://anitube.in.ua/5186-monolog-maomao-2.html) · ? · 24/24 · complete · Історія, Комедія, Містика · переклад: Luthien, Maslinka
+- [Монолог Маомао 3](https://anitube.in.ua/6115-monolog-maomao-3.html) · ? · 9 · unknown · Історія, Комедія, Містика · переклад: Luthien
+- [Монолог травниці (1 сезон)](https://anitube.in.ua/4523-monolog-travnic-1-sezon.html) · ? · 24/24 · complete · Детектив, Драма, Історія · переклад: Maslinka, Luthien, Furunze, Slobozhanec, MariEpic, Мері, Чара, Наві, AngelBagel, Idzanami
+- [Монолог травниці (2 сезон)](https://anitube.in.ua/5172-monolog-travnic-2-sezon.html) · ? · 24/24 · complete · Драма, Історія, Містика · переклад: Maslinka, Surgeon, Luthien, AngelBagel
+- [Моя гірко-солодка дівчинка-оні](https://anitube.in.ua/5129-moya-grko-solodka-dvchinka-on.html) · ? · 1/1 · complete · Надприродне, Пригоди, Романтика · переклад: Luthien
+- [Мумі-тролі на Рів'єрі](https://anitube.in.ua/5802-mum-trol-na-rvyer.html) · ? · 1/1 · complete · Комедія, Пригоди · переклад: Luthien
+- [Ножний браслет і синє море](https://anitube.in.ua/5325-nozhniy-braslet-sinye-more.html) · ? · 1/1 · complete · Фентезі · переклад: Luthien
+- [Повість про дім Тайра](https://anitube.in.ua/5066-povst-pro-dm-tayra.html) · ? · 11/11 · complete · Драма, Історія · переклад: Luthien
+- [Поклик ночі (2 сезон)](https://anitube.in.ua/5387-poklik-noch-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен · переклад: Irinniada, Maslinka, Aspid, Luthien, SupGen
+- [Поруч з тобою](https://anitube.in.ua/5326-poruch-z-toboyu.html) · ? · 1/1 · complete · Музичний, Фентезі · переклад: Luthien
+- [Промари](https://anitube.in.ua/4054-promari.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Maslinka, Luiza585, Luthien
+- [Сасакі та Міяно](https://anitube.in.ua/3912-sasak-ta-myano.html) · ? · 12/12 · complete · Буденність, Шьонен-аї, Школа · переклад: Surgeon, Anatoly136UA, Luthien
+- [Сасакі та Міяно: Випуск](https://anitube.in.ua/4725-sasak-ta-myano-vipusk.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї, Школа · переклад: Luthien
+- [Сасакі та Міяно: Маленька пригода, яка сталася до того, як він усвідомив свої почуття](https://anitube.in.ua/4888-sasak-ta-myano-malenka-prigoda-yaka-stalasya-do-togo-yak-vn-usvdomiv-svoyi-pochuttya.html) · ? · 1/1 · complete · Школа · переклад: Luthien
+- [Світ Удону Поко](https://anitube.in.ua/3744-svt-udonu-poko.html) · ? · 12/12 · complete · Буденність, Сейнен, Фентезі · переклад: OriginalBacer, Luthien
+- [Фрірен, що проводжає в останню путь (2 сезон)](https://anitube.in.ua/5663-frren-scho-provodzhaye-v-ostannyu-put-2-sezon.html) · ? · 10/10 · complete · Драма, Пригоди, Фентезі · переклад: Ейдж, Surgeon, li_st, Luthien, Andr, Lira_100barvna
+- [Хованки / Гра в хованки](https://anitube.in.ua/2189-hovanki-gra-v-hovanki.html) · ? · 1/1 · complete · Жахи, Надприродне, Психологія · переклад: Dauphin, Luthien
+- [Чорний смолоскип](https://anitube.in.ua/5948-chorniy-smoloskip.html) · ? · 12/12 · complete · Бойовик, Надприродне, Шьонен · переклад: Morys, Marí, Miroi, Luthien

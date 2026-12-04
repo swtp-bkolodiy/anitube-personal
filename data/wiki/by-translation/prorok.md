@@ -1,0 +1,5 @@
+# Translation: Prorok
+
+Titles: 1
+
+- [Майстер на всі руки Сайто в іншому світі](https://anitube.in.ua/4184-mayster-na-vs-ruki-sayto-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Suit0n, Yudgi, Prorok, Зореліт

@@ -1,0 +1,3514 @@
+# Status: complete
+
+Titles: 3510
+
+- [.ЗЛАМ// Поза світом](https://anitube.in.ua/2948-zlam-poza-svtom.html) · ? · 1/1 · complete · Буденність, Комедія, Містика, Пригоди, Фентезі · переклад: EvGaS
+- [«Героїні» у відставці](https://anitube.in.ua/4670-geroyin-u-vdstavc.html) · ? · 1/1 · complete · Драма, Комедія · переклад: HypnoHarvest
+- [«Сотня»](https://anitube.in.ua/5330-sotnya.html) · ? · 12/12 · complete · Бойовик, Еччі, Романтика, Фантастика, Школа · переклад: Arier-sub
+- [10 Сміливців](https://anitube.in.ua/22-10-smlivcv.html) · ? · 12/12 · complete · Бойове мистецтво, Історія, Пригоди, Шьонен · переклад: Юльця, Сноу
+- [100 дівчат, які дуже, дуже, дуже, дуже, дуже тебе кохають (1 сезон)](https://anitube.in.ua/4499-100-dvchat-yak-duzhe-duzhe-duzhe-duzhe-duzhe-tebe-kohayut.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика, Школа · переклад: Сноу
+- [100 дівчат, які дуже, дуже, дуже, дуже, дуже тебе кохають (2 сезон)](https://anitube.in.ua/5184-100-dvchat-yak-duzhe-duzhe-duzhe-duzhe-duzhe-tebe-kohayut-2-sezon.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика, Школа · переклад: Сноу
+- [100 дівчат, які дуже, дуже, дуже, дуже, дуже тебе кохають (3 сезон)](https://anitube.in.ua/5958-100-dvchat-yak-duzhe-duzhe-duzhe-duzhe-duzhe-tebe-kohayut-3-sezon.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика, Сейнен, Школа · переклад: Aliceinhunterlnd
+- [100 Метрів](https://anitube.in.ua/5598-100-metrv.html) · ? · 1/1 · complete · Драма, Психологія, Спорт · переклад: Maxx Light
+- [16-ти бітне Сприйняття Інший Рівень](https://anitube.in.ua/4515-16-ti-btne-spriynyattya-nshiy-rven.html) · ? · 13/13 · complete · Ісекай, Комедія · переклад: Ейдж, Portalboy, Лісовий Вітер
+- [2.5 Вимірна Спокуса](https://anitube.in.ua/4841-25-vimrna-spokusa.html) · ? · 24/24 · complete · Еччі, Комедія, Школа, Шьонен · переклад: Legat, Любисток
+- [24-й район Токіо](https://anitube.in.ua/3908-24-y-rayon-toko.html) · ? · 12/12 · complete · Пригоди, Шьонен · переклад: Surgeon
+- [35-й тестовий шкільний антимагічний загін](https://anitube.in.ua/2268-35-y-testoviy-shklniy-antimagchniy-zagn.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Надприродне, Романтика, Фентезі · переклад: Mad_Company
+- [365 днів до весілля](https://anitube.in.ua/4982-vesllya.html) · ? · 12/12 · complete · Буденність, Романтика · переклад: Bgagia, Zaromir, 37ий, Ryanha Son
+- [3х3 Ока: Безсмертні](https://anitube.in.ua/4158-3h3-oka-bezsmertn.html) · ? · 4/4 · complete · Бойовик, Жахи, Романтика, Фентезі · переклад: Malnormalulo
+- [3х3 Ока: Легенда про Божественного Демона](https://anitube.in.ua/4159-3h3-oka-legenda-pro-bozhestvennogo-demona.html) · ? · 3/3 · complete · Бойовик, Жахи, Пригоди, Романтика, Фентезі · переклад: Malnormalulo
+- [5 сантиметрів за секунду](https://anitube.in.ua/2310-5-santimetrv-za-sekundu.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Nahasaki
+- [7 насінин](https://anitube.in.ua/3414-7-nasnin.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Жахи, Пригоди, Психологія, Романтика, Фантастика, Шьоджьо · переклад: Gwean, Maslinka
+- [7FATES: Чакхо - Тигролови](https://anitube.in.ua/5345-7fates-chakho-tigrolovi.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Tetiana Yurchenko
+- [9 історій про кохання](https://anitube.in.ua/1936-9-story-pro-kohannya.html) · ? · 2/2 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [91 день](https://anitube.in.ua/2510-91-den.html) · ? · 12/12 · complete · Детектив, Драма · переклад: Gwean, Rain
+- [А все ж таки місто обертається](https://anitube.in.ua/4128-a-vse-zh-taki-msto-obertayetsya.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Iceblood
+- [А ти думав, що твоя дружина в грі насправді не дівчина?](https://anitube.in.ua/2515-a-ti-dumav-scho-tvoya-druzhina-v-gr-naspravd-ne-dvchina.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: error
+- [А3 Сезон Весна та Літо](https://anitube.in.ua/5320-a3-sezon-vesna-ta-lto.html) · ? · 12/12 · complete · Драма · переклад: sankaku, Vurado
+- [Абсолютний Дует](https://anitube.in.ua/5238-absolyutniy-duet.html) · ? · 12/12 · complete · Бойовик, Еччі, Романтика, Фентезі, Школа · переклад: BenjiSG
+- [Аватар Короля](https://anitube.in.ua/2834-korolya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди · переклад: Морейн, Su Mingxue, Wang Lan
+- [Аватар Короля (2 сезон)](https://anitube.in.ua/5314-avatar-korolya-2-sezon.html) · ? · 12/12 · complete · Бойовик · переклад: Su Mingxue, Wang Lan, BenjiSG
+- [Аватар Короля (3 сезон)](https://anitube.in.ua/5471-avatar-korolya-3-sezon.html) · ? · 17/17 · complete · Бойовик · переклад: Su Mingxue, Wang Lan, BenjiSG
+- [Аватар Короля: Вершина Слави](https://anitube.in.ua/2075-beyonetta-krivava-dolya-bayonetta-bloody-fate-sub.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди · переклад: Морейн
+- [Аватар короля: Спешл](https://anitube.in.ua/3355-avatar-korolya-speshl.html) · ? · 3/3 · complete · Бойовик, Пригоди · переклад: SHEVA777, Su Mingxue, Wang Lan
+- [Агенство небезпечних послуг "Мецо"](https://anitube.in.ua/4307-agenstvo-nebezpechnih-poslug-meco.html) · ? · 13/13 · complete · Бойовик, Детектив, Комедія, Пригоди, Фантастика · переклад: Maslinka
+- [Агент Айка](https://anitube.in.ua/4880-agent-ayka.html) · ? · 7/7 · complete · Бойовик, Еччі, Комедія, Пригоди, Фантастика · переклад: Ryanha Son
+- [Агент параної](https://anitube.in.ua/2895-agent-paranoyi.html) · ? · 13/13 · complete · Деменція, Драма, Містика, Надприродне, Психологія, Триллер · переклад: Mikola_sat
+- [Агенти Часу: Проблеми звичайних людей](https://anitube.in.ua/5151-agenti-chasu-problemi-zvichaynih-lyudey.html) · ? · 1/1 · complete · Комедія · переклад: Maxx Light
+- [Агенти Часу: Розділ Їнду](https://anitube.in.ua/5152-agenti-chasu-rozdl-yindu.html) · ? · 6/6 · complete · Драма, Надприродне · переклад: Maxx Light, Shermahn
+- [Агов, в тебе вушка видно! 2](https://anitube.in.ua/3498-agov-v-tebe-vushka-vidno-2.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен-аї · переклад: Вояка Schweik
+- [Агов, у тебе вушка видно!](https://anitube.in.ua/3307-agov-u-tebe-vushka-vidno.html) · ? · 12/12 · complete · Комедія, Шьонен-аї · переклад: Вояка Schweik
+- [Агресивна Рецуко](https://anitube.in.ua/3209-aggressive-retsuko-ona.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: Avion, Gunner
+- [Агресивна Рецуко (сезон 2)](https://anitube.in.ua/3439-agresivna-recuko-sezon-2.html) · ? · 10/10 · complete · Буденність, Комедія, Музичний · переклад: Furunze, Серафікус
+- [Агресивна Рецуко (Сезон 3)](https://anitube.in.ua/3651-agresivna-recuko-sezon-3.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: Furunze, Серафікус
+- [Адачі та Шімамура](https://anitube.in.ua/3676-adach-ta-shmamura.html) · ? · 12/12 · complete · Буденність, Романтика, Шьоджьо-аї, Школа · переклад: Току, Мінарі, Червона Дзюбка
+- [Адвокати Чаклунів: Метелик Сесіл / Адвокатка магів Сесіл](https://anitube.in.ua/5089-advokati-chaklunv-metelik-sesl-advokatka-magv-sesl.html) · ? · 12/12 · complete · Бойовик, Меха, Фентезі · переклад: KatMaster, Ryanha Son
+- [Адже ти любиш свою матусю, атаки якої завдають подвійної шкоди?](https://anitube.in.ua/3434-adzhe-ti-lyubish-svoyu-matusyu-ataki-yakoyi-zavdayut-podvynoyi-shkodi.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Аджіму - пляжна історія](https://anitube.in.ua/4363-adzhmu-plyazhna-storya.html) · ? · 4/4 · complete · Драма, Комедія, Музичний, Романтика, Школа · переклад: Jima Lostintime
+- [Адзуманґа Дайо](https://anitube.in.ua/4137-adzumana.html) · ? · 26/26 · complete · Буденність, Комедія, Школа · переклад: Olexa_S4l0, AlmostB, Gor
+- [Азуманґа Дайо: Дуже Короткий Фільм](https://anitube.in.ua/2017-azumana.html) · ? · 1/1 · complete · Буденність, Комедія, Школа · переклад: Arch_Enemy
+- [Айра](https://anitube.in.ua/2681-ayra.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: error
+- [Академія Небесних Чарівників](https://anitube.in.ua/5881-akademya-nebesnih-charvnikv.html) · ? · 12/12 · complete · Бойовик, Драма, Фентезі, Школа · переклад: Endiff
+- [Академія Небесних Чарівників OVA](https://anitube.in.ua/6000-akademya-nebesnih-charvnikv-ova.html) · ? · 1/1 · complete · Драма, Фентезі, Школа · переклад: Endiff
+- [Академія Сетон: Вступай у зграю!](https://anitube.in.ua/3691-akademya-seton-vstupay-u-zgrayu.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Starlight
+- [Академія Юних Відьом](https://anitube.in.ua/2816-akademya-yunih-vdom.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі, Школа · переклад: Gedet, opa79
+- [Академія Юних Відьом](https://anitube.in.ua/1815-akademya-yunih-vdom.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика · переклад: Емілі, Neuromaniac, Sensetivity
+- [Академія Юних Відьом: Зачарований Парад](https://anitube.in.ua/3250-akademya-yunih-vdom-zacharovaniy-parad.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі, Школа · переклад: opa79
+- [Аканеманія](https://anitube.in.ua/6026-akanemanya.html) · ? · 3/3 · complete · Комедія, Меха, Романтика · переклад: Endiff
+- [Акватоп білого піску](https://anitube.in.ua/3827-akvatop-blogo-psku.html) · ? · 24/24 · complete · Буденність · переклад: Suit0n
+- [Акіра](https://anitube.in.ua/1881-akra.html) · ? · 1/1 · complete · Жахи, Надприродне, Пригоди, Фантастика · переклад: —
+- [АККА: наглядовий відділ 13-го регіону](https://anitube.in.ua/2709-akka-naglyadoviy-vddl-13-go-regonu.html) · ? · 12/12 · complete · Драма, Пригоди, Фентезі · переклад: Морейн, LEEROY
+- [Актори міста Мекаку](https://anitube.in.ua/2930-aktori-msta-mekaku.html) · ? · 12/12 · complete · Комедія, Містика, Надприродне, Романтика · переклад: Uta, Kohut
+- [Акторка Тисячоліття, Зірка на віки](https://anitube.in.ua/2777-aktorka-tisyacholttya.html) · ? · 1/1 · complete · Драма, Історія, Пригоди, Романтика, Фентезі · переклад: EvGaS
+- [Акудама драйв](https://anitube.in.ua/3687-akudama-drayv.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Surgeon
+- [Акума](https://anitube.in.ua/5585-akuma.html) · ? · 12/12 · complete · Жахи, Надприродне, Триллер · переклад: MadGuy
+- [Акціонерне товариство Магілюм'єр](https://anitube.in.ua/4985-akconerne-tovaristvo-maglyumyer.html) · ? · 12/12 · complete · Бойовик, Фентезі, Шьонен · переклад: Ейдж, K0wbassa
+- [Акціонерне товариство Магілюм'єр (2 сезон)](https://anitube.in.ua/5951-akconerne-tovaristvo-maglyumyer-2-sezon.html) · ? · 12/12 · complete · Бойовик, Махо-шьоджьо, Шьонен · переклад: Ейдж, K0wbassa
+- [Алдноа.Зеро (1 сезон)](https://anitube.in.ua/2280-aldnoazero-aldnoahzero.html) · ? · 24/24 · complete · Меха, Пригоди, Фантастика · переклад: Dandelion, Simona
+- [Алель Кідзуне (1 сезон)](https://anitube.in.ua/4271-alel-kdzune.html) · ? · 12/12 · complete · Музичний · переклад: Anzya
+- [Алель Кідзуне (2 сезон)](https://anitube.in.ua/4497-alel-kdzune-2.html) · ? · 12/12 · complete · Музичний, Школа · переклад: nonheas, Anzya, tagil
+- [Аліса або Аліса](https://anitube.in.ua/6048-alsa-abo-alsa.html) · ? · 12/12 · complete · Буденність · переклад: Переклади Владислава
+- [Аліса в Прикордонні](https://anitube.in.ua/4804-alsa-v-prikordonn.html) · ? · 3/3 · complete · Бойовик, Надприродне, Психологія, Триллер, Шьонен · переклад: Jebb, Алекса
+- [Аліса й Зороку](https://anitube.in.ua/3009-alsa-y-zoroku.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: Wildfire
+- [Алхімічна крамничка Сараси](https://anitube.in.ua/5147-alhmchna-kramnichka-sarasi.html) · ? · 12/12 · complete · Буденність, Пригоди, Фентезі · переклад: Optimist
+- [Альдерамін у небесах](https://anitube.in.ua/2513-alderamn-u-nebesah.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Surgeon, Mad_Company
+- [Альмочка хоче мати сім'ю](https://anitube.in.ua/5516-moch.html) · ? · 11/11 · complete · Комедія, Романтика, Фантастика · переклад: Пательня
+- [Альтаїр: Хроніки Битв](https://anitube.in.ua/2936-altayir-hronki-bitv.html) · ? · 24/24 · complete · Драма, Історія, Пригоди, Фентезі, Шьонен · переклад: K0wbassa
+- [Альтернативний Сворд Арт Онлайн: Ґан Ґейл Онлайн](https://anitube.in.ua/3164-alternativniy-svord-art-onlayn-gan-geyl-onlayn.html) · ? · 12/12 · complete · Війна, Пригоди, Фантастика, Фентезі · переклад: Surgeon, VOLCUA
+- [Аманчю (2 сезон)](https://anitube.in.ua/3163-amanchyu-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Sashi Chak, Мао
+- [Аманчю! (1 сезон)](https://anitube.in.ua/2509-ama.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Sashi Chak, Пан_Олександр
+- [Амеку: Лікарка-детектив](https://anitube.in.ua/5128-ameku-lkarka-detektiv.html) · ? · 12/12 · complete · Буденність, Детектив, Містика · переклад: Ейдж, феномен, Surgeon
+- [Амнезія](https://anitube.in.ua/4789-amnezya.html) · ? · 12/12 · complete · Детектив, Джьосей, Романтика, Фентезі · переклад: AngelBagel, KatMaster
+- [Амон: Апокаліпсис Людини-Диявола](https://anitube.in.ua/1783-apokalpsis-lyudini-diyavola.html) · ? · 1/1 · complete · Жахи, Надприродне, Психологія · переклад: MetalFreak
+- [Аморальна гільдія](https://anitube.in.ua/4127-amoralna-gldya.html) · ? · 12/12 · complete · Еччі, Комедія, Фентезі, Шьонен · переклад: Нотіка, Сноу
+- [Амурний шоколад, Шоколад купідона](https://anitube.in.ua/2467-amurniy-shokolad-shokolad-kupdona.html) · ? · 15/15 · complete · Еччі, Комедія, Романтика, Школа · переклад: Elly, Goodlack 62
+- [Ан-Ґо. Приквел](https://anitube.in.ua/3461-an-o-prikvel.html) · ? · 1/1 · complete · Детектив, Містика, Надприродне · переклад: Olanaki, SerJBanN
+- [Ангельська білизна](https://anitube.in.ua/5483-angelska-blizna.html) · ? · 1/1 · complete · Бойовик, Еччі, Фентезі · переклад: Arier-sub
+- [Анґолмуа: Хроніки монгольського вторгнення](https://anitube.in.ua/3234-angolmua-hronki-mongolskogo-vtorgnennya.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Історія · переклад: HeavyUA, Серафікус, Mari Sabel, Reytar, Lich, Electric Kettle, Ksenia Land, Romix
+- [Андроїд-покоївка](https://anitube.in.ua/5532-androyid-pokoyivka.html) · ? · 12/12 · complete · Війна, Еччі, Комедія, Романтика, Фантастика · переклад: Ryanha Son
+- [АНЗ: Абсолютно новий звір](https://anitube.in.ua/3578-anz.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: K0wbassa, Kimimyra
+- [Ані-твори 15](https://anitube.in.ua/5773-an-tvori-15.html) · ? · 1/1 · complete · Бойове мистецтво, Буденність, Драма, Комедія, Меха, Надприродне, Пригоди, Фантастика, Фентезі, Школа · переклад: Altron320
+- [Аніме для дорослих жінок](https://anitube.in.ua/5575-anme-dlya-doroslih-zhnok.html) · ? · 4/4 · complete · Джьосей, Драма, Романтика · переклад: SonDra
+- [Аніме історії](https://anitube.in.ua/4876-anme-storyi.html) · ? · 12/12 · complete · Комедія, Пародія, Школа · переклад: sankaku, Vurado
+- [Аніме-тренування з Хінако!](https://anitube.in.ua/4933-anme-trenuvannya-z-hnako.html) · ? · 1/1 · complete · Еччі, Спорт · переклад: Джек Ріден
+- [Аніме-тренування! (2 сезон)](https://anitube.in.ua/2599-anme-trenuvannya-2-sezon.html) · ? · 12/12 · complete · Комедія, Спорт · переклад: Sashi Chak, Vectro
+- [Анна із зелених дахів](https://anitube.in.ua/2583-anna-z-zelenih-dahv.html) · ? · 50/50 · complete · Буденність, Драма, Історія · переклад: —
+- [Анна із зелених дахів](https://anitube.in.ua/2578-anna-z-zelenih-dahv.html) · ? · 1/1 · complete · Буденність, Драма, Історія · переклад: —
+- [Аой Ашіто / Ао Аші. Шлях Аоя Ашіто](https://anitube.in.ua/4246-aoy-ashto.html) · ? · 24/24 · complete · Сейнен, Спорт · переклад: Det, Dared
+- [Аполлон зі схилу](https://anitube.in.ua/1795-apollon-z-shilu.html) · ? · 12/12 · complete · Джьосей, Драма, Музичний, Романтика · переклад: Houkiboshi
+- [Аппаре Рамман](https://anitube.in.ua/3576-app.html) · ? · 13/13 · complete · Історія, Комедія · переклад: Areyssword
+- [Аптека в іншому світі. Неквапливе життя аптекаря](https://anitube.in.ua/3831-apteka-v-nshomu-svt-nekvaplive-zhittya-aptekarya.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Shmyga
+- [Аптека іншого світу](https://anitube.in.ua/4034-apteka-nshogo-svtu.html) · ? · 12/12 · complete · Ісекай, Сейнен, Фентезі · переклад: Ryanha Son, Hoffer
+- [Ар-тонеліко](https://anitube.in.ua/3101-ar-tonelko.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: VOLCUA
+- [Араньє: Оболонка для комах](https://anitube.in.ua/5051-aranye-obolonka-dlya-komah.html) · ? · 1/1 · complete · Детектив, Жахи, Фентезі · переклад: JestAK
+- [Арв Резл: Механічні феї](https://anitube.in.ua/1782-arv-rezl-mehanchn-feyi.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: Gwean
+- [Арія (1 сезон)](https://anitube.in.ua/3937-arya-1-sezon.html) · ? · 13/13 · complete · Буденність, Фантастика, Фентезі, Шьонен · переклад: Gwean
+- [Арія (2 сезон)](https://anitube.in.ua/5123-arya-2-sezon.html) · ? · 26/26 · complete · Буденність, Фантастика, Фентезі, Шьонен · переклад: Нотіка
+- [Арія (сезон 3)](https://anitube.in.ua/5603-arya-sezon-3.html) · ? · 14/14 · complete · Буденність, Фантастика, Фентезі, Шьонен · переклад: Нотіка
+- [Арія: Аріетта](https://anitube.in.ua/5602-arya-aretta.html) · ? · 1/1 · complete · Буденність, Фантастика, Фентезі, Шьонен · переклад: Лєнка
+- [Аркнайт Прелюдія до Світанку](https://anitube.in.ua/4126-ark.html) · ? · 8/8 · complete · Бойовик, Фентезі · переклад: Joer, Stayler
+- [Аркнайт: Повернення в крижану в'язницю](https://anitube.in.ua/4492-arknayt-zagibel-na-moroz.html) · ? · 8/8 · complete · Бойовик, Фентезі · переклад: Stayler, Joer
+- [Аркнайт: Повсталі з попелу](https://anitube.in.ua/5397-arknayt-povstal-z-popelu.html) · ? · 10/10 · complete · Бойовик, Фентезі · переклад: Stayler, Aspid
+- [Аркнайтс: Cвята лицарська зоря](https://anitube.in.ua/5606-arknayts-cvyata-licarska-zorya.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: Aspid
+- [Армітаж III](https://anitube.in.ua/2426-armtazh-iii.html) · ? · 4/4 · complete · Кіберпанк, Пригоди, Романтика, Фантастика · переклад: Sashi Chak
+- [Армітаж: Подвійна Матриця](https://anitube.in.ua/2970-armtazh-tretya-dvomatricya.html) · ? · 1/1 · complete · Бойовик, Кіберпанк, Меха, Романтика, Триллер, Фантастика · переклад: Maslinka
+- [Аромати юності](https://anitube.in.ua/3564-aromati-yunost.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Maslinka
+- [Ароматна квітка цвіте з гідністю](https://anitube.in.ua/5390-aromatna-kvtka-cvte-z-gdnstyu.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: феномен, Сноу, Optimist, AngelBagel, Lana
+- [Арпеджіо блакитної сталі](https://anitube.in.ua/2745-arpedzho-blakitnoyi-stal.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: Морейн
+- [Арпеджіо блакитної сталі -Арс Нова- DC](https://anitube.in.ua/4645-arpedzho-blakitnoyi-stal-ars-nova-dc.html) · ? · 2/2 · complete · Бойовик, Фантастика · переклад: Lerie
+- [Арте](https://anitube.in.ua/3571-ar.html) · ? · 12/12 · complete · Буденність, Драма, Історія, Романтика, Сейнен · переклад: Simona
+- [Артісвіч](https://anitube.in.ua/4200-artsvch.html) · ? · 1/1 · complete · Буденність, Надприродне · переклад: Furunze
+- [Асасінс Прайд](https://anitube.in.ua/3477-asasns-prayd.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Akoman UA
+- [Асистент із квартири-студії](https://anitube.in.ua/6128-asistent-z-kvartiri-studyi.html) · ? · 7/7 · complete · Шьонен-аї · переклад: Ryanha Son
+- [Аска - дівчинка-чарівниця спецпідрозділу](https://anitube.in.ua/5480-aska-dvchinka-charvnicya-specpdrozdlu.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фентезі · переклад: Legat
+- [Астеріск - місто шкільних воєн (1 сезон)](https://anitube.in.ua/2259-astersk-msto-shklnih-voyen-1-sezon.html) · ? · 12/12 · complete · Еччі, Фантастика · переклад: Di-Vers
+- [Астеріск - місто шкільних воєн (2 сезон)](https://anitube.in.ua/2406-astersk-msto-shklnih-voyen-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Шьонен · переклад: Mad_Company
+- [Астрономічний записник](https://anitube.in.ua/4728-astronomchniy-zapisnik.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: NS4CH
+- [Атака титанів - Втрачені дівчата](https://anitube.in.ua/3168-ataka-titanv-vtrachen-dvchata.html) · ? · 3/3 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [Атака титанів (1 сезон)](https://anitube.in.ua/1759-na-by-proti-titanv.html) · ? · 25/25 · complete · Бойовик, Драма, Пригоди, Шьонен · переклад: MetalFreak, ТАТАКАЕ
+- [Атака титанів (2 сезон)](https://anitube.in.ua/2822-ataka-titanv-2.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Шьонен · переклад: Surgeon, Suit0n, Andr
+- [Атака титанів (3 сезон)](https://anitube.in.ua/3229-ataka-titanv-sezon-3.html) · ? · 12/12 · complete · Детектив, Драма, Містика, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Suit0n
+- [Атака титанів (ОВА-2)](https://anitube.in.ua/2117-ataka-titanv-ova-2.html) · ? · 2/2 · complete · Бойовик, Драма · переклад: Surgeon
+- [Атака титанів (сезон 3, частина 2)](https://anitube.in.ua/3386-ataka-titanv-sezon-3-chastina-2.html) · ? · 10/10 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон](https://anitube.in.ua/3700-ataka-titanv-fnalniy-sezon.html) · ? · 16/16 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон (сезон 4, частина 2)](https://anitube.in.ua/3911-ataka-titanv-fnalniy-sezon-sezon-4-chastina-2.html) · ? · 12/12 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон (сезон 4, частина 3-4)](https://anitube.in.ua/4239-ataka-titanv-fnalniy-sezon-sezon-4-chastina-3.html) · ? · 2/2 · complete · Бойовик, Війна, Драма, Шьонен · переклад: Avaken, Титанська кухня, Sherond, Студія "Качур", Lifecycle, Surgeon, Suit0n, Christopher, Affunaki
+- [Ательє Райдзи: Королева вічної темряви та таємна схованка](https://anitube.in.ua/4367-atelye-raydzi-koroleva-vchnoyi-temryavi-ta-tayemna-shovanka.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Ейдж
+- [Ательє чаклунських капелюхів](https://anitube.in.ua/5837-atelye-chaklunskih-kapelyuhv.html) · ? · 13/13 · complete · Сейнен, Фентезі · переклад: Ейдж, Тенно з тонкором, Suit0n, Irinniada, Fanat22012, Ноті, Luthien
+- [Ательє часу / Агенти часу (1 сезон)](https://anitube.in.ua/3926-atelye-chasu-agenti-chasu.html) · ? · 11/11 · complete · Драма, Надприродне · переклад: BambooUA, Maxx Light, Блискавичний Патрон, IvanUlit
+- [Ательє часу / Агенти часу (2 сезон)](https://anitube.in.ua/4416-agenti-chasu-2.html) · ? · 12/12 · complete · Драма, Надприродне · переклад: Maxx Light, Shermahn, Lawwwy, Блискавичний Патрон, IvanUlit
+- [Атрі: Мої найдорожчі миті](https://anitube.in.ua/4873-atr-moyi-naydorozhch-mit.html) · ? · 13/13 · complete · Драма, Романтика · переклад: Shiman, Portalboy
+- [Аура: остання битва Ікла Світла, демона-обранця драконів](https://anitube.in.ua/2276-aura-ostannya-bitva-kla-svtla-demona-obrancya-drakonv.html) · ? · 1/1 · complete · Драма, Романтика, Школа · переклад: bills_spirit
+- [Афросамурай](https://anitube.in.ua/1978-afmuray.html) · ? · 1/1 · complete · Пригоди · переклад: —
+- [Ах, моя богиня!](https://anitube.in.ua/3634-ah-moya-boginya.html) · ? · 5/5 · complete · Комедія, Надприродне, Романтика, Сейнен · переклад: Шtrudeльоk
+- [Ачі та Шіпак](https://anitube.in.ua/3069-ach-y-shpak-aachi-and-ssipak-ach-spak.html) · ? · 1/1 · complete · Бойовик, Комедія, Фантастика · переклад: Elfes
+- [Ашюра](https://anitube.in.ua/4001-ashyura.html) · ? · 1/1 · complete · Драма, Історія · переклад: TrIgeR
+- [Ая та відьма](https://anitube.in.ua/5746-aya-ta-vdma.html) · ? · 1/1 · complete · Комедія, Пригоди · переклад: —
+- [Аяка: Історія Ран та зв'язків](https://anitube.in.ua/4368-ayaka-storya-ran-ta-zvyazkv.html) · ? · 12/12 · complete · Фентезі · переклад: K0wbassa
+- [Аякаші: Хроніки японських жахів](https://anitube.in.ua/5209-ayakash-hronki-yaponskih-zhahv.html) · ? · 11/11 · complete · Детектив, Жахи, Історія, Надприродне, Психологія · переклад: Аневризма Мозку
+- [Багатогранність акторів озвучення на радіо](https://anitube.in.ua/4750-bagatogrannst-aktorv-ozvuchennya-na-rado.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Cat_Alex, K0wbassa
+- [Багатоцільова вихована дівчина-кішка](https://anitube.in.ua/2959-iiti.html) · ? · 6/6 · complete · Комедія, Пригоди, Фантастика · переклад: Thrary
+- [Багряна куля Арія](https://anitube.in.ua/5072-bagryana-kulya-arya.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Школа · переклад: Kas
+- [Бажана тобою вічність](https://anitube.in.ua/5581-bazhana-toboyu-vchnst.html) · ? · 14/14 · complete · Драма, Романтика · переклад: Legat, Endiff
+- [Бакі турнір Райтай](https://anitube.in.ua/4326-bak-turnr-raytay.html) · ? · 13/13 · complete · Спорт, Шьонен · переклад: UraNeor, FireRover
+- [Бакі Ханма проти Кенґана Асури](https://anitube.in.ua/6209-proti.html) · ? · 1/1 · complete · Бойовик · переклад: —
+- [Бакі Ханма син велетня](https://anitube.in.ua/4387-bak-hanma-sin-veletnya.html) · ? · 12/12 · complete · Спорт, Шьонен · переклад: UraNeor, FireRover
+- [Бакуган: Бойова планета](https://anitube.in.ua/3458-bakugan-boyova-planeta.html) · ? · 26/26 · complete · Бойовик, Фентезі · переклад: —
+- [Бакуґан: Запеклі бійці](https://anitube.in.ua/5056-bakuan-zapekl-byc.html) · ? · 52/52 · complete · Бойовик, Фентезі · переклад: Cichorium
+- [Бакуґан: Нова Вестроя](https://anitube.in.ua/5556-bakuan-nova-vestroya.html) · ? · 52/52 · complete · Пригоди, Фентезі, Шьонен · переклад: —
+- [Бакуман (1 сезон)](https://anitube.in.ua/2121-bak.html) · ? · 25/25 · complete · Буденність, Комедія · переклад: Simona
+- [Бакуман (сезон 2)](https://anitube.in.ua/3397-bakuman-sezon-2.html) · ? · 25/25 · complete · Драма, Комедія, Романтика, Шьонен · переклад: Simona
+- [Бакуман (сезон 3)](https://anitube.in.ua/3435-bakuman-sezon-3.html) · ? · 25/25 · complete · Драма, Комедія, Романтика, Шьонен · переклад: Simona
+- [Бакуон!](https://anitube.in.ua/5063-bakuon.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Sodmol
+- [Бао](https://anitube.in.ua/2395-ba.html) · ? · 1/1 · complete · Бойовик, Містика, Пригоди, Фентезі, Шьонен · переклад: Kohinsan
+- [Барвистий світ завтрашнього дня](https://anitube.in.ua/4009-barvistiy-svt-zavtrashnogo-dnya.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: Luthien
+- [Бармен](https://anitube.in.ua/3257-bar.html) · ? · 11/11 · complete · Драма, Сейнен · переклад: Вояка Schweik, Lee Lai
+- [Бармен: Божественний келих](https://anitube.in.ua/4717-barmen-bozhestvenniy-kelih.html) · ? · 12/12 · complete · Буденність, Драма, Сейнен · переклад: JohnnyFranke, Irinniada, Сноу, Lee Lai
+- [Баскетбол Куроко (1 сезон)](https://anitube.in.ua/1890-basketbol-kuro.html) · ? · 25/25 · complete · Комедія, Спорт, Школа · переклад: bills_spirit, Surgeon, Helldiaboli, taero, Рей Рей
+- [Баскетбол Куроко (2 сезон)](https://anitube.in.ua/3702-basketbol-kuroko-2.html) · ? · 25/25 · complete · Комедія, Спорт, Школа, Шьонен · переклад: Mina, Yulynka
+- [Баскетбол Куроко (3 сезон)](https://anitube.in.ua/4817-basketbol-kuroko-3.html) · ? · 25/25 · complete · Спорт, Школа, Шьонен · переклад: Legat
+- [Баскетбол Куроко: Це найкращий подарунок](https://anitube.in.ua/4567-basketbol-kuroko-ce-naykraschiy-podarunok.html) · ? · 1/1 · complete · Спорт, Школа, Шьонен · переклад: Fortik
+- [Баскетбол Куроко. Остання гра](https://anitube.in.ua/3993-basketbol-kuroko-ostannya-gra.html) · ? · 1/1 · complete · Спорт, Школа, Шьонен · переклад: kinggalant
+- [Батарея забуття / Забуття Беттері](https://anitube.in.ua/4756-batareya-zabuttya-zabuttya-better.html) · ? · 12/12 · complete · Спорт, Школа, Шьонен · переклад: Zaromir, MadMax
+- [Баунті Доґ](https://anitube.in.ua/3573-baunt-dog.html) · ? · 2/2 · complete · Бойовик, Фантастика · переклад: MrWednesday
+- [Бджілка Майя](https://anitube.in.ua/5769-bdzhlka-mayya.html) · ? · 52/52 · complete · Для дітей, Комедія, Пригоди · переклад: —
+- [Бджілка Майя (2 сезон)](https://anitube.in.ua/5770-bdzhlka-mayya-2-sezon.html) · ? · 52/52 · complete · Комедія, Пригоди · переклад: —
+- [Без гри нема життя](https://anitube.in.ua/3127-bez-gri-nema-zhittya.html) · ? · 12/12 · complete · Еччі, Ісекай, Комедія, Надприродне, Пригоди, Фентезі · переклад: Noviy Geroy, Stepalex
+- [Без гри нема життя: Зеро](https://anitube.in.ua/3619-bez-gri-nema-zhittya-zero.html) · ? · 1/1 · complete · Драма, Ісекай, Надприродне, Романтика, Фентезі · переклад: Mantikor
+- [Безвладдя епохи Сенґоку](https://anitube.in.ua/2142-bezvladdya-epohi-sengoku.html) · ? · 13/13 · complete · Бойове мистецтво, Історія · переклад: AdrianZP
+- [Бездарна Нана](https://anitube.in.ua/3693-bezdarna-na.html) · ? · 13/13 · complete · Надприродне, Психологія, Триллер, Шьонен · переклад: Maslinka
+- [Безжальна королева на шляху до виправлення (1 сезон)](https://anitube.in.ua/4391-bezzhalna-koroleva-na-shlyahu-do-vipravlennya-1-sezon.html) · ? · 12/12 · complete · Джьосей, Ісекай, Романтика, Фентезі · переклад: Slobozhanec, Сноу
+- [Безжальна королева на шляху до виправлення (2 сезон)](https://anitube.in.ua/5841-bezzhalna-koroleva-na-shlyahu-do-vipravlennya-2-sezon.html) · ? · 12/12 · complete · Джьосей, Ісекай, Фентезі · переклад: Ейдж, Сноу
+- [Безіменна пам'ять / Безіменний спогад (1 сезон)](https://anitube.in.ua/4718-bezmenna-pamyat-bezmenniy-spogad.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Maslinka, AI, Lex, Hoffer
+- [Безіменна пам'ять акт 2](https://anitube.in.ua/5164-bezmenna-pamyat-akt-2.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: AI, K0wbassa
+- [Безмовний дім](https://anitube.in.ua/6204-ya-she.html) · ? · 12/12 · complete · Містика, Надприродне, Фентезі · переклад: BeySub Studio
+- [Безнадійний ледацюга Танака](https://anitube.in.ua/3638-beznadyniy-ledacyuga-tanaka.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Fanat22012
+- [Безсмертна література](https://anitube.in.ua/2080-bezsmertna-lteratura.html) · ? · 12/12 · complete · Драма, Історія · переклад: Rosava
+- [Безсоння після школи](https://anitube.in.ua/4296-bezsonnya-pslya-shkoli.html) · ? · 13/13 · complete · Буденність, Школа · переклад: Ейдж, Shermahn
+- [Безтурботна старшокласниця](https://anitube.in.ua/3392-bezturbotna-starshoklasnicya.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: дЖиґуль Ъулк0wskї
+- [Безтурботні дні старшокласниць](https://anitube.in.ua/4441-bezturbotn-dn-starshoklasnic.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Хоттабич
+- [Безтурботні часи (1 сезон)](https://anitube.in.ua/3598-bezturbotn-chasi.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Helga Victim
+- [Безтурботні часи: Канікули](https://anitube.in.ua/5786-bezturbotn-chasi-kankuli.html) · ? · 1/1 · complete · Буденність · переклад: Noritur
+- [Безтурботні часи: На біс (2 сезон)](https://anitube.in.ua/3650-bezturbotn-chasi-na-bs.html) · ? · 12/12 · complete · Буденність, Комедія, Сейнен, Школа · переклад: Helga Victim
+- [Безтурботні часи: Нонстоп (3 сезон)](https://anitube.in.ua/3727-bezturbotn-chasi-nonstop.html) · ? · 12/12 · complete · Буденність, Комедія, Сейнен · переклад: Helga Victim
+- [Безхатній Бог - нораґамі](https://anitube.in.ua/1920-bezhatny-bog-noragam.html) · ? · 12/12 · complete · Комедія, Містика, Шьонен · переклад: Emily, NikFear, Dmytro, Kimimyra, AngelBagel, Файний леґінь
+- [Безхатній Бог - нораґамі ОВА](https://anitube.in.ua/1982-bezhatny-bog-noragam-ova.html) · ? · 2/2 · complete · Комедія, Містика, Шьонен · переклад: Emily, Nik_Fear, DasiaMyr, Файний леґінь
+- [Безхатній Бог - Нораґамі: Араґото](https://anitube.in.ua/2316-bezhatny-bog.html) · ? · 13/13 · complete · Містика, Пригоди, Шьонен · переклад: bills_spirit, spectator, DasiaMyr, Файний леґінь
+- [Безхатній Бог - Нораґамі: Араґото ОВА](https://anitube.in.ua/5083-bezhatny-bog-noraam-araoto-ova.html) · ? · 2/2 · complete · Комедія, Фентезі, Шьонен · переклад: DasiaMyr
+- [Бейонетта: Кривава доля](https://anitube.in.ua/2498-beyonetta-krivava-dolya.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: bills_spirit
+- [Бек: східний ударний гурт](https://anitube.in.ua/2891-shdniy.html) · ? · 26/26 · complete · Буденність, Драма, Комедія, Музичний · переклад: MadGuy
+- [Беладона смутку](https://anitube.in.ua/4236-beladona-smutku.html) · ? · 1/1 · complete · Деменція, Драма, Історія · переклад: Altron320
+- [БЕМ](https://anitube.in.ua/3433-bm.html) · ? · 12/12 · complete · Жахи, Надприродне · переклад: K0wbassa, SHMYGA
+- [БЕМ: Стати людиною](https://anitube.in.ua/5790-bem-stati-lyudinoyu.html) · ? · 1/1 · complete · Бойовик, Жахи, Надприродне · переклад: K0wbassa
+- [Бен-то](https://anitube.in.ua/5347-ben-to.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Комедія · переклад: Bodi4ka
+- [Бенкет Амріти](https://anitube.in.ua/4794-benket-amrti.html) · ? · 1/1 · complete · Детектив, Жахи, Фентезі · переклад: JestAK
+- [Березневий лев (1 сезон)](https://anitube.in.ua/2609-berezneviy-lev.html) · ? · 22/22 · complete · Буденність, Комедія, Романтика, Спорт · переклад: Gedet
+- [Березневий лев (2 сезон)](https://anitube.in.ua/3025-berezneviy-lev-2.html) · ? · 22/22 · complete · Буденність, Комедія, Романтика, Спорт · переклад: Aspid
+- [Берсерк - Золота Ера: Частина друга - Битва за Долдрі](https://anitube.in.ua/2994-berserk-zolota-era-chastina-druga-bitva-za-doldr.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Жахи, Пригоди, Фентезі · переклад: Oklen
+- [Берсерк - Золота Ера: Частина третя - Занепад](https://anitube.in.ua/2996-berserk-zolota-era-chastina-tretya-zanepad-berserk-gon-jidai-hen-iii-krin.html) · ? · 1/1 · complete · Бойовик, Війна, Жахи, Містика, Пригоди, Фентезі · переклад: Oklen
+- [Берсерк (1 сезон)](https://anitube.in.ua/1701-berserk-1-sezon.html) · ? · 25/25 · complete · Драма, Жахи, Пригоди, Фентезі · переклад: Gedet, IT_IS_ME1987, Delta, Folld, Kamehun
+- [Берсерк (2 сезон)](https://anitube.in.ua/2506-berserk-2-sezon.html) · ? · 12/12 · complete · Бойовик, Жахи, Пригоди, Фентезі · переклад: Gedet
+- [Берсерк (ТБ-3)](https://anitube.in.ua/2845-berserk-tb-3.html) · ? · 12/12 · complete · Війна, Драма, Жахи, Пригоди, Романтика, Фентезі · переклад: Gedet
+- [Берсерк Золота Ера: Яйце Верховного Повелителя](https://anitube.in.ua/2991-berserk-zolota-era-yayce-verhovnogo-povelitelya.html) · ? · 1/1 · complete · Бойовик, Жахи, Містика, Пригоди, Фентезі · переклад: Sensetivity, Rise
+- [Берсерк Ненажерливості](https://anitube.in.ua/4468-berk-nenazherlivost.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Enlee, Пельмень
+- [Берсерк: Пам'ятне Видання](https://anitube.in.ua/4440-berserkpamyatne-vidannya.html) · ? · 13/13 · complete · Бойовик, Війна, Драма, Жахи, Пригоди, Фентезі · переклад: Della, Наївний
+- [Бетмен-ніндзя](https://anitube.in.ua/3563-betmen-nndzya.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик · переклад: AniSky, Мільцент
+- [Битва за 5 секунд після зустрічі](https://anitube.in.ua/3829-bitva-za-5-sekund-pslya-zustrch.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Бібліотечні війни:Крила революції](https://anitube.in.ua/1951-bblotechn-vyni-krila-revolyucyi.html) · ? · 1/1 · complete · Комедія, Романтика · переклад: —
+- [Бійці будуть відправлені! /  Комбатанти будуть вислані!](https://anitube.in.ua/3771-byc-budut-vdpravlen.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Surgeon, Хоттабич
+- [Біла змія](https://anitube.in.ua/3547-bla-zmya.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Драма, Історія, Пригоди, Романтика, Фентезі · переклад: Анута, Ayla, Marí
+- [Біла Коробка](https://anitube.in.ua/4089-bla-korobka.html) · ? · 24/24 · complete · Драма, Комедія · переклад: K0wbassa
+- [Біла Коробка Спецвипуск](https://anitube.in.ua/4553-bla-korobka-specvipusk.html) · ? · 2/2 · complete · Комедія, Пригоди · переклад: K0wbassa
+- [Біла Коробка: Кіно](https://anitube.in.ua/4566-bla-korobka-kno.html) · ? · 1/1 · complete · Драма, Комедія · переклад: K0wbassa
+- [Білд Дівайд: Код чорний](https://anitube.in.ua/4641-bld-dvayd-kod-chorniy.html) · ? · 12/12 · complete · Надприродне, Фентезі · переклад: 37ий
+- [Білий альбом](https://anitube.in.ua/5586-bliy-albom.html) · ? · 13/13 · complete · Драма, Музичний, Романтика · переклад: Iceblood
+- [Білий альбом 2](https://anitube.in.ua/4242-bliy-albom-2.html) · ? · 13/13 · complete · Драма, Музичний, Романтика · переклад: Тунець
+- [Білий маг якого вигнали з групи героя був підібраний шукачем пригод рангу S: Цей білий маг далеко за межами звичайності!](https://anitube.in.ua/5429-bliy-mag-yakogo-vignali-z-grupi-geroya-buv-pdbraniy-shukachem-prigod-rangu-s-cey-bliy-mag-daleko-za-mezhami-zvichaynost.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Yasumi
+- [Білий хрест: Полум'я](https://anitube.in.ua/7-bliy-hrest-polumya-sezon-2.html) · ? · 13/13 · complete · Драма, Пригоди · переклад: Shiroyuki
+- [Більше, ніж подружжя, але не коханці](https://anitube.in.ua/4107-blshe-nzh-podruzhzhya-ale-ne-kohanc.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Школа · переклад: JohnnyFranke, Kitsune studio
+- [Біомисливець](https://anitube.in.ua/3930-bomislivec.html) · ? · 1/1 · complete · Бойовик, Жахи · переклад: MadGuy
+- [Благословення небожителів](https://anitube.in.ua/3732-blagoslovennya-nebozhitelv.html) · ? · 11/11 · complete · Бойовик, Драма, Історія, Надприродне, Пригоди · переклад: error, Nebulous team, Maxx Light
+- [Благословення небожителів (2 сезон)](https://anitube.in.ua/4587-blagoslovennya-nebozhitelv-2.html) · ? · 12/12 · complete · Бойовик, Драма, Історія, Пригоди, Фентезі · переклад: Maxx Light, Bloody_camelia
+- [Блакитна коробка](https://anitube.in.ua/4975-blakitna-korobka.html) · ? · 25/25 · complete · Романтика, Спорт, Школа, Шьонен · переклад: John Doe, Сноу, Andr
+- [Блакитна раса](https://anitube.in.ua/3408-blakitna-rasa.html) · ? · 26/26 · complete · Війна, Драма, Жахи, Меха, Пригоди, Романтика, Фантастика · переклад: Morilon
+- [Блакитна Раса: Воїн](https://anitube.in.ua/5107-blakitna-rasa-voyin.html) · ? · 1/1 · complete · Війна, Драма, Жахи, Меха, Пригоди, Романтика, Фантастика · переклад: Джек Ріден
+- [Блакитна риба-метелик](https://anitube.in.ua/4138-blakitna-riba-metelik.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Амалія
+- [Блакитна №6](https://anitube.in.ua/2538-blakitna-6.html) · ? · 4/4 · complete · Пригоди, Фантастика · переклад: mogusam
+- [Блакитне небо та гольф](https://anitube.in.ua/5135-blakitne-nebo-ta-golf.html) · ? · 12/12 · complete · Буденність, Спорт · переклад: Джек Ріден, Ейдж
+- [Блакитний Архів](https://anitube.in.ua/4737-blakitniy-arhv.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: K0wbassa, Portalboy
+- [Блакитний гігант](https://anitube.in.ua/4564-blakitniy-ggant.html) · ? · 1/1 · complete · Драма, Музичний, Сейнен · переклад: Aishin
+- [Блакитний Екзорцист (ФІЛЬМ)](https://anitube.in.ua/2679-blakitniy-ekzorcist-flm.html) · ? · 1/1 · complete · Драма, Комедія, Містика, Пригоди · переклад: MadGuy
+- [Блакитний Екзорцист / Синій Екзорцист (1 сезон)](https://anitube.in.ua/1836-blakitniy-ekzorcist-siny-ekzorcist-1-sezon.html) · ? · 25/25 · complete · Драма, Комедія, Містика, Пригоди · переклад: MadGuy, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Джексон, Aoi Baka
+- [Блакитний Екзорцист: Нечестивий Король Кіото (2 сезон)](https://anitube.in.ua/2705-blakitniy-ekzorcist-nechestiviy-korol-koto-2-sezon.html) · ? · 12/12 · complete · Надприродне, Фентезі, Шьонен · переклад: MadGuy, Surgeon
+- [Блакитний Мібуро (1 сезон)](https://anitube.in.ua/5033-siny.html) · ? · 24/24 · complete · Бойовик, Історія, Шьонен · переклад: Рей Рей
+- [Блакитний Мібуро (2 сезон)](https://anitube.in.ua/5600-blakitniy-mburo-2-sezon.html) · ? · 14/14 · complete · Бойовик, Історія · переклад: Рей Рей
+- [Блакитний оркестр (2 сезон)](https://anitube.in.ua/5537-blakitniy-orkestr-2.html) · ? · 21/21 · complete · Драма, Музичний, Школа · переклад: Ейдж
+- [Блакитний період](https://anitube.in.ua/6147-blakitniy-perod.html) · ? · 12/12 · complete · Драма, Сейнен, Школа · переклад: —
+- [Блам!](https://anitube.in.ua/2889-blam-blame.html) · ? · 1/1 · complete · Драма, Постапокаліптика, Фантастика · переклад: MadGuy
+- [Блам!](https://anitube.in.ua/2104-blam.html) · ? · 6/6 · complete · Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Блейд](https://anitube.in.ua/4950-bleyd.html) · ? · 12/12 · complete · Бойовик, Драма, Жахи · переклад: Ейдж, Tenebris
+- [Блек Джек](https://anitube.in.ua/3064-blek-dzhek.html) · ? · 62/62 · complete · Драма, Комедія, Пригоди · переклад: —
+- [Блек Джек 21](https://anitube.in.ua/3188-blek-dzhek-21.html) · ? · 17/17 · complete · Детектив, Пригоди · переклад: —
+- [Блек Джек: Два чорні лікарі](https://anitube.in.ua/5229-blek-dzhek-dva-chorn-lkar.html) · ? · 1/1 · complete · Драма, Шьонен · переклад: anavrin
+- [Блек Джек: Лісові пригоди лікаря Піноко](https://anitube.in.ua/4223-lsov-prigodi-lkarya-pnoko.html) · ? · 1/1 · complete · Комедія · переклад: ASG21
+- [Блек Джек: Старенька](https://anitube.in.ua/5218-blek-dzhek-starenka.html) · ? · 1/1 · complete · Драма, Шьонен · переклад: anavrin
+- [Блек Джек: Хлопчик Що З'явився з Неба](https://anitube.in.ua/4901-blek-dzhek-hlopchik-scho-zyavivsya-z-neba.html) · ? · 1/1 · complete · Драма, Шьонен · переклад: anavrin, ASG21
+- [Близнючки Хіна і Хіма](https://anitube.in.ua/5373-bliznyuchki-hna-hma.html) · ? · 1/1 · complete · Буденність, Ісекай · переклад: Рей Рей
+- [Блискотіння](https://anitube.in.ua/3482-tamayura.html) · ? · 4/4 · complete · Буденність, Драма, Комедія · переклад: Серафікус, Furunze, Gedet
+- [Блідий кокон](https://anitube.in.ua/1699-bldiy-kokon.html) · ? · 1/1 · complete · Драма, Фентезі · переклад: Mirra
+- [Бліч](https://anitube.in.ua/37-blich.html) · ? · 366/366 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: AniSky, Roboute Guilliman, Antisociofob333, KohinSan, grimmjow, aloe, Addict, Kimimyra, Kamehun
+- [Бліч: Дорога в пекло](https://anitube.in.ua/2984-blch-doroga-v-peklo.html) · ? · 1/1 · complete · Комедія, Надприродне, Пригоди, Шьонен · переклад: MadGuy
+- [Бліч: Зникаючи в пітьмі, я кличу тебе](https://anitube.in.ua/2915-blch-znikayuchi-v-ptm-ya-klichu-tebe.html) · ? · 1/1 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: MadGuy
+- [Бліч: Повстання алмазного пилу. Інший Хьорінмару](https://anitube.in.ua/2853-blch-povstannya-almaznogo-pilu-nshiy-hornmaru.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Шьонен · переклад: MadGuy
+- [Бліч: Спогади в забутті](https://anitube.in.ua/2171-blch-spogadi-v-zabutt-gekijouban.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: MadGuy
+- [Бліч: Спогади під дощем](https://anitube.in.ua/6167-memories-in-the-rain.html) · ? · 1/1 · complete · Бойовик, Драма, Надприродне, Пригоди, Шьонен · переклад: pl1_pasha
+- [Бліч: Тисячолітня кривава війна](https://anitube.in.ua/4111-blch-tisyacholtnya-krivava-vyna.html) · ? · 13/13 · complete · Бойовик, Комедія, Надприродне, Пригоди, Шьонен · переклад: Сноу, Ranisathrys, SkiDUB, AkihitoSubs, Дідько, Surgeon, AniMur, Studio Sengoku
+- [Бліч: Тисячолітня кривава війна - Суперництво](https://anitube.in.ua/4990-blch-tisyacholtnya-krivava-vyna-supernictvo.html) · ? · 14/14 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Дідько, Tako, Ekans
+- [Бліч: Тисячолітня кривава війна — Лихо](https://anitube.in.ua/6011-blch-tisyacholtnya-krivava-vyna-liho.html) · ? · 10/10 · complete · Бойовик, Надприродне, Пригоди, Шьонен · переклад: Ейдж, Ekans, Eredelka
+- [Бліч: Тисячолітня кривава війна. Відокремлення](https://anitube.in.ua/4397-blch-tisyacholtnya-krivava-vyna-vdokremlennya.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Дідько, Сноу, Surgeon
+- [Блудний син](https://anitube.in.ua/4691-bludniy.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: феномен
+- [Блукач Кеншін – Оповідь про мечника епохи Мейджі. Минуле](https://anitube.in.ua/3141-blukach-kenshn-opovd-pro-mechnika-epohi-meydzh-minule.html) · ? · 4/4 · complete · Драма, Історія, Пригоди, Романтика · переклад: HeavyUA, Vadym_Vadym
+- [Блукач Кеншін: Буремне Кіото (2 сезон)](https://anitube.in.ua/5018-blukach-kenshn-buremne-koto.html) · ? · 23/23 · complete · Бойовик, Історія, Комедія, Пригоди, Романтика, Шьонен · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Блукач Кеншін: Романтичне сказання про мечника епохи Мейджі (1 сезон)](https://anitube.in.ua/4386-ruron-kenshn-skazannya-pro-mechnika-epohi-meydzh.html) · ? · 24/24 · complete · Бойове мистецтво, Бойовик, Історія, Романтика, Шьонен · переклад: ICO, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Блюз машини часу про чотири з половиною татамі](https://anitube.in.ua/4765-blyuz-mashini-chasu-pro-chotiri-z-polovinoyu-tatam.html) · ? · 6/6 · complete · Детектив, Комедія, Психологія, Романтика, Триллер · переклад: Білі Джин, Furunze, Серафікус
+- [Бог - учениця середньої школи!](https://anitube.in.ua/5169-bog-uchenicya-serednoyi-shkoli.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Надприродне · переклад: Endiff
+- [Бог Війни Асура](https://anitube.in.ua/4803-bog-vyni-asura.html) · ? · 16/16 · complete · Бойове мистецтво, Бойовик, Фентезі · переклад: Raffaelle
+- [Бог старшої школи](https://anitube.in.ua/3617-bog-starshoyi-shkoli.html) · ? · 13/13 · complete · Бойове мистецтво, Бойовик, Комедія, Надприродне, Пригоди, Фантастика, Фентезі · переклад: Tasia, ChikiDUB
+- [Богам Ідатен відомий лише мир](https://anitube.in.ua/3923-bogam-daten-vdomiy-lishe-mir.html) · ? · 11/11 · complete · Пригоди, Фентезі · переклад: Bicolino34
+- [Богиня жадає ігор](https://anitube.in.ua/4758-boginya-zhadaye-gor.html) · ? · 13/13 · complete · Еччі, Фентезі · переклад: Рулет
+- [Богиня з косичками](https://anitube.in.ua/3160-boginya-z-kosichkami.html) · ? · 1/1 · complete · Антиутопія, Буденність, Драма · переклад: Maslinka
+- [Богиня кулінарії](https://anitube.in.ua/6066-boginya-kulnaryi.html) · ? · 12/12 · complete · Драма, Історія, Комедія, Романтика, Фантастика · переклад: Переклади Владислава
+- [Богиня кулінарії (2 сезон)](https://anitube.in.ua/6074-boginya-kulnaryi-2-sezon.html) · ? · 12/12 · complete · Драма, Історія, Комедія, Пригоди, Романтика, Фантастика · переклад: Переклади Владислава
+- [Богиня кулінарії (3 сезон)](https://anitube.in.ua/6132-boginya-kulnaryi-3-sezon.html) · ? · 12/12 · complete · Драма, Історія, Комедія, Романтика · переклад: Переклади Владислава
+- [Боєць Бакі](https://anitube.in.ua/4510-boyec-bak.html) · ? · 24/24 · complete · Спорт, Шьонен · переклад: Raddy
+- [Боєць Бакі](https://anitube.in.ua/4245-bakeee.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Шьонен · переклад: FireRover, UraNeor, StarGalaxyOnly
+- [Боєць Бакі (ОВА)](https://anitube.in.ua/4455-boyec-bak-ova.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: Kagawa
+- [Боєць Бакі: Найвеличніший турнір](https://anitube.in.ua/4746-boyec-bak-nayvelichnshiy-turnr.html) · ? · 24/24 · complete · Спорт, Шьонен · переклад: Raddy
+- [Божественна брама](https://anitube.in.ua/2337-bozhestvenna-brama.html) · ? · 12/12 · complete · Бойовик, Фантастика, Шьонен · переклад: Di-Vers
+- [Божественний коваль](https://anitube.in.ua/3040-seiken-no-blacksmith.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: llayony, Akoman UA
+- [Божественні діяння у світі без богів](https://anitube.in.ua/4281-bozhestvenn-dyannya-u-svt-bez-bogv.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Комедія, Сейнен, Фентезі · переклад: Tymkolt, Fanat22012
+- [Бойова Шінкі: Місячний Янгол](https://anitube.in.ua/84-boyova-shnk-msyachniy-yangol.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: Sensetivity
+- [Бойовий Півень](https://anitube.in.ua/5791-boyoviy-pven.html) · ? · 12/12 · complete · Бойовик, Комедія · переклад: Hajime, Misofast
+- [Бойовий поцілунок](https://anitube.in.ua/4004-boyoviy-poclunok.html) · ? · 13/13 · complete · Бойовик, Комедія, Романтика, Фантастика · переклад: mari_mark
+- [Боруто: День, коли Наруто став Хокаґе](https://anitube.in.ua/2792-borto-den-koli.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Surgeon, bills_spirit
+- [Боруто: Наруто фільм](https://anitube.in.ua/2784-b-n-flm.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Surgeon
+- [Боруто: Нове покоління Наруто](https://anitube.in.ua/2827-borto-nove-pokolnnya-nauto.html) · ? · 293/293 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: bills_spirit, Surgeon, Avaken, FireRover, Endiff
+- [Босоногий Ґен](https://anitube.in.ua/2535-bosonogiy-gen.html) · ? · 1/1 · complete · Драма, Історія · переклад: Sana Ro, Оля Остапович
+- [Босоногий Ґен 2](https://anitube.in.ua/5888-bosonogiy-en-2.html) · ? · 1/1 · complete · Драма, Історія, Шьонен · переклад: Ейдж
+- [Боязкий велосипедист](https://anitube.in.ua/5905-boyazkiy-velosipedist.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: —
+- [Боязкий велосипедист](https://anitube.in.ua/2371-boyazkiy-velosipedist.html) · ? · 38/38 · complete · Комедія, Спорт, Школа · переклад: Джек Ріден
+- [Бракована Людина в Іншому світі](https://anitube.in.ua/4849-brakovana-lyudina-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: K0wbassa, Irinniada, BeardBear
+- [Брама;Штейна / Штейнова Брама (1 сезон)](https://anitube.in.ua/1886-shteynova-brama.html) · ? · 24/24 · complete · Драма, Триллер, Фантастика · переклад: Gedet, ihabi
+- [Брама;Штейна Область Перезавантаження Дежавю](https://anitube.in.ua/1977-brama-shteyna-oblast-perezavantazhennya-dezhavyu.html) · ? · 1/1 · complete · Ісекай, Триллер, Фантастика · переклад: ihabi
+- [Брама: Самооборона в зоні конфлікту (1 сезон)](https://anitube.in.ua/2195-brama-samooborona-v-zon-konflktu-1-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Gwird, Nik_Fear, HaguFicti
+- [Брама: Самооборона в зоні конфлікту (2 сезон)](https://anitube.in.ua/2338-brama-samooborona-v-zon-konflktu-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Gwird
+- [Братерство Чорної крові](https://anitube.in.ua/49-braterstvo-chornoyi-krov.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: —
+- [Братерство: Остання фантазія XV](https://anitube.in.ua/2403-braterstvo-ostannya-fantazya-xv.html) · ? · 5/5 · complete · Пригоди, Фантастика · переклад: Surgeon, Gwean
+- [Брехун Брехун](https://anitube.in.ua/4396-brehun-brehun.html) · ? · 12/12 · complete · Еччі, Школа · переклад: Ейдж, K0wbassa, Foxy, MariEpic
+- [Бруд до бруду (1 сезон)](https://anitube.in.ua/3531-brud-do-brudu-1-sezon.html) · ? · 12/12 · complete · Бойовик, Жахи, Комедія, Сейнен, Фентезі · переклад: Maslinka, Plyuh, Geronimo
+- [Бруд до бруду / Дорохедоро (2 сезон)](https://anitube.in.ua/5810-brud-do-brudu-dorohedoro-2-sezon.html) · ? · 11/11 · complete · Бойовик, Жахи, Комедія, Фентезі · переклад: Пательня, Maslinka, Surgeon, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, BeOk
+- [Брухтенбург](https://anitube.in.ua/2370-bruhtenburg.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: Orotandr
+- [Брюнгільда з пітьми](https://anitube.in.ua/1962-bryunglda-z-ptmi.html) · ? · 13/13 · complete · Драма, Містика, Фентезі · переклад: MetalFreak
+- [Бтум!](https://anitube.in.ua/87-btm.html) · ? · 12/12 · complete · Драма, Пригоди, Фентезі · переклад: Spectator, ANIME_original
+- [Буґіпоп не сміється](https://anitube.in.ua/3321-bugpop-ne-smyetsya.html) · ? · 18/18 · complete · Детектив, Жахи, Психологія · переклад: Gwean, Maslinka
+- [Буґіпоп не сміється (1 сезон)](https://anitube.in.ua/3696-bugpop-ne-smyetsya.html) · ? · 12/12 · complete · Детектив, Деменція, Драма, Жахи, Надприродне, Психологія · переклад: Мінус-один, Джек Ріден
+- [Будинок загублених на мисі](https://anitube.in.ua/4220-budinok-zagublenih-na-mis.html) · ? · 1/1 · complete · Драма · переклад: TrIgeR
+- [Будні з монстроподружкою](https://anitube.in.ua/2202-monmusu.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: Mad_Company
+- [Будні ката-фрилансера](https://anitube.in.ua/5614-budn-kata-frilansera.html) · ? · 12/12 · complete · Комедія · переклад: Va'al
+- [Будні на узбережжі](https://anitube.in.ua/3630-budn-na-uzberezhzh.html) · ? · 12/12 · complete · Буденність, Комедія, Сейнен, Школа · переклад: Surgeon
+- [Будні Сакамото (2 частина)  / Дні Сакамото (2 частина)](https://anitube.in.ua/5433-budn-sakam-2.html) · ? · 11/11 · complete · Бойовик, Комедія · переклад: Surgeon, John Doe, Luthien, Серафікус, Kit Anomaliya, Schalenabilka
+- [Будні Сакамото / Дні Сакамото (1 сезон)](https://anitube.in.ua/5179-budn-sakamoto-dn-sakamoto.html) · ? · 11/11 · complete · Бойовик, Комедія, Шьонен · переклад: John Doe, Luthien, Серафікус, Масік, Горілка з Перцем, Kit Anomaliya, Schalenabilka, Christopher, kabyre, Цятич
+- [Будні Яно](https://anitube.in.ua/5511-budn-yano.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: K0wbassa
+- [Будь ласка, вчителько](https://anitube.in.ua/2410-please-teacher.html) · ? · 13/13 · complete · Комедія, Пригоди, Романтика · переклад: Simona
+- [Букет для некрасивої](https://anitube.in.ua/5407-buket-dlya-nekrasivoyi.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: K0wbassa
+- [Булбастер](https://anitube.in.ua/4571-bul.html) · ? · 12/12 · complete · Бойовик, Меха, Фантастика · переклад: 37ий
+- [Бульбашка](https://anitube.in.ua/5766-bulbashka.html) · ? · 1/1 · complete · Бойовик, Для дітей, Музичний, Фантастика · переклад: —
+- [Бунтарка в снікерах](https://anitube.in.ua/5787-buntarka-v-snkerah.html) · ? · 1/1 · complete · Фантастика · переклад: Maslinka
+- [Буремне життя карательки](https://anitube.in.ua/3944-buremne-zhittya-karatelki.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Stayler
+- [Буря Втрат: Знищення Цивілізації](https://anitube.in.ua/2980-burya-vtrat.html) · ? · 24/24 · complete · Драма, Пригоди, Психологія, Фентезі · переклад: Surgeon, Bodi4ka
+- [Бута](https://anitube.in.ua/3631-bu.html) · ? · 1/1 · complete · Історія, Комедія, Пригоди, Фентезі · переклад: Шtrudeльоk
+- [Бути героєм](https://anitube.in.ua/4677-buti-geroyem.html) · ? · 12/12 · complete · Комедія, Фантастика · переклад: Nik_Fear
+- [Бути героєм X](https://anitube.in.ua/5301-geroy.html) · ? · 24/24 · complete · Бойовик · переклад: Anzya, taero, Helldiaboli, Рей Рей, Kit Anomaliya, Schalenabilka
+- [Бути сильнішим! Нова сага](https://anitube.in.ua/5398-buti-silnshim-nova-saga.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Zmiona
+- [Буттобі!!](https://anitube.in.ua/2421-buttob-buttobi.html) · ? · 3/3 · complete · Еротика, Комедія, Фантастика · переклад: Orotandr
+- [Бучіґірі?!](https://anitube.in.ua/4622-buch.html) · ? · 12/12 · complete · Фентезі, Школа · переклад: onedezz, 37ий
+- [Буші Роуд](https://anitube.in.ua/2233-bush-roud.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика, Фентезі · переклад: Patlati
+- [Бюро надприродних розслідувань Мухьо та Роджі](https://anitube.in.ua/4824-byuro-nadprirodnih-rozslduvan-muho-ta-rodzh.html) · ? · 12/12 · complete · Детектив, Надприродне, Шьонен · переклад: NS4CH
+- [Бюро надприродних розслідувань Мухьо та Роджі 2](https://anitube.in.ua/5205-byuro-nadprirodnih-rozslduvan-muho-ta-rodzh-2.html) · ? · 12/12 · complete · Детектив, Надприродне, Шьонен · переклад: NS4CH
+- [Бюро управління пам'яттю](https://anitube.in.ua/6070-byuro-upravlnnya-pamyattyu.html) · ? · 7/7 · complete · Бойовик, Містика, Надприродне, Психологія · переклад: Red-sel1g, Наївний, Maxx Light
+- [Бâан: Межа зрілості](https://anitube.in.ua/5560-baan-mezha-zrlost.html) · ? · 1/1 · complete · Ісекай, Фентезі · переклад: Okashi
+- [В іншому світі є пухнастий рай!](https://anitube.in.ua/4584-v-nshomu-svt-ye-puhnaystiy-ray.html) · ? · 12/12 · complete · Буденність, Ісекай, Пригоди, Фентезі · переклад: Anzya, RED-sel1g, taero
+- [В іншому світі зі смартфоном](https://anitube.in.ua/2969-v-nshomu-svt-z-smartfonom.html) · ? · 12/12 · complete · Ісекай, Пригоди, Романтика, Фентезі · переклад: VOLCUA
+- [В іншому світі зі смартфоном (2 сезон)](https://anitube.in.ua/4959-v-nshomu-svt-z-smartfonom-2.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: KatMaster
+- [В наступному житті краще бути незнайомцями](https://anitube.in.ua/5001-v-nastupnomu-zhitt-krasche-buti-neznayomcyami.html) · ? · 12/12 · complete · Романтика, Триллер · переклад: Ейдж, феномен, KatMaster, Anzya, taero, Рей Рей, lazy_mlyn4ik, Yona
+- [В цьому клубі, пішло щось не так!](https://anitube.in.ua/2728-v-comu-klub-pshlo-schos-ne-tak.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: VOLCUA
+- [ВаВамВаВамВам Вампір](https://anitube.in.ua/5180-vavamvavamvam-vampr.html) · ? · 12/12 · complete · Комедія, Містика, Надприродне, Шьонен-аї · переклад: Твоя ПроФФесорка, John Doe
+- [Вавилон](https://anitube.in.ua/3489-vavilon.html) · ? · 12/12 · complete · Детектив, Триллер · переклад: Maslinka
+- [Важкий об'єкт](https://anitube.in.ua/2257-vazhkiy-obyekt.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Mad_Company
+- [Вакфу (1 сезон)](https://anitube.in.ua/3453-vakfu-1-sezon.html) · ? · 26/26 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу (2 сезон)](https://anitube.in.ua/3494-vakfu-2-sezon.html) · ? · 26/26 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу (3 сезон)](https://anitube.in.ua/3545-vakfu-3-sezon.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу: У пошуках шести дофусів](https://anitube.in.ua/3538-vakfu-u-poshukah-shesti-dofusv.html) · ? · 3/3 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вампір миттєвого вмирання (1 сезон)](https://anitube.in.ua/3867-vampr-mittyevogo-vmirannya-1-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен · переклад: Fanat22012
+- [Вампір миттєвого вмирання (2 сезон)](https://anitube.in.ua/4206-vampr-mittyevogo-vmirannya-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен · переклад: Fanat22012, Aishin
+- [Вампір у саду](https://anitube.in.ua/5757-vampr-u-sadu.html) · ? · 5/5 · complete · Бойовик, Війна, Фентезі · переклад: —
+- [Вампірка не вміє смоктати правильно](https://anitube.in.ua/5543-vamprka-ne-vmye-smoktati-pravilno.html) · ? · 12/12 · complete · Комедія, Надприродне, Фантастика, Школа · переклад: K0wbassa, Zmiona
+- [Ван Піс (Фільм 5): Прокляття священного меча](https://anitube.in.ua/5043-van-ps-flm-5-proklyattya-svyaschennogo-mecha.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Brook, Vikkocchka
+- [Ван Піс (Фільм 7): Гігантський Механічний Воїн Замку Каракурі](https://anitube.in.ua/5364-van-ps-flm-7-ggantskiy-mehanchniy-voyin-zamku-karakur.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Lifay, Булочка
+- [Ван Піс / Великий куш](https://anitube.in.ua/94-van-pis.html) · ? · 1180/1180 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: Зореліт, Jakob, akainu19, KingGalant, Eredelka, AlmostB, nana_walker, Nazel, Andr, вічка, Chizuru, Айко, DH, Olexa24, Lina, Dmexo, Rain, ДиркторВідОга
+- [Ван піс фільм 13: Золото](https://anitube.in.ua/4244-van-ps-flm-13-zoloto.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: FireRover
+- [Ван Піс Фільм 4: Мандрівка в один кінець](https://anitube.in.ua/4865-van-ps-flm-4-mandrvka-v-odin-knec.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Масік
+- [Ван Піс: Лист від шанувальниці](https://anitube.in.ua/5040-van-ps-list-vd-shanuvalnic.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Масік, Lina
+- [Ван Піс: Пригода в Алабасті — Принцеса пустелі та пірати (Фільм 8)](https://anitube.in.ua/5596-van-ps-prigoda-v-alabast-princesa-pustel-ta-prati-flm-8.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: KingGalant, Vikkocchka
+- [Ван Піс: Рудий](https://anitube.in.ua/4292-one-piece-film-red.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Пригоди, Фентезі, Шьонен · переклад: Зореліт, Shatter, vikkocchka, Aloe
+- [Ван Піс: Фільм 10 - Сильний Світ](https://anitube.in.ua/3680-van-ps-flm-10-silniy-svt.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Пригоди, Фентезі, Шьонен · переклад: Eredelka, Granny char
+- [Ван Піс: Фільм 14 - Панічна Втеча](https://anitube.in.ua/3747-van-ps-flm-14-panchna-vtecha.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Пригоди, Фентезі, Шьонен · переклад: AniSky, Fanat22012
+- [Ван Піс: Фільм 2 - Пригоди на острові Клокворк](https://anitube.in.ua/4570-van-ps-flm-2-prigodi-na-ostrov-klokvork.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: KingGalant
+- [Ван Піс: Фільм 6 - Фестивальний Барон та Таємничий Острів](https://anitube.in.ua/5108-van-ps-flm-6-festivalniy-baron-ta-tayemnichiy-ostrv.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Фентезі, Шьонен · переклад: AlmostB, Масік
+- [Ван Піс: Фільм 9 - Історія Чоппера: Дивовижна квітуча сакура, що цвіте взимку](https://anitube.in.ua/3528-one-piece-movie-9.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: Sashi Chak, Пан_Олександр
+- [Ван Піс. Історія про золотого пірата Унана / Великий куш. Фільм 1](https://anitube.in.ua/2689-van-ps.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: bills_spirit, KingGalant
+- [Ванґан Міднайт](https://anitube.in.ua/4080-vangan-mdnayt.html) · ? · 26/26 · complete · Бойовик, Меха, Спорт · переклад: Waterloo, NS4CH
+- [Ванпанчмен (1 сезон)](https://anitube.in.ua/2255-vanpanchmen.html) · ? · 12/12 · complete · Бойовик, Комедія · переклад: Mad_Company, Duskiy, Andr, феномен, Zikhayovich
+- [Ванпанчмен (3 сезон)](https://anitube.in.ua/5513-vanpan-3-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Пародія, Сейнен, Фантастика · переклад: Surgeon, Zikhayovich, Va'al, Andr, Nik_Fear
+- [Ванпанчмен (сезон 2)](https://anitube.in.ua/3372-muzhik-bye-raz-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Пародія, Сейнен, Фантастика · переклад: Simona, Duskiy, Lina, Наївний, Andr, Zikhayovich
+- [Варіації казок братів Ґрімм](https://anitube.in.ua/4761-varacyi-kazok-bratv-rmm.html) · ? · 6/6 · complete · Жахи, Фентезі · переклад: John Doe, AngelBagel
+- [Вартові кривавого бар'єру (1 сезон)](https://anitube.in.ua/3137-vartov-krivavogo-baryeru.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Фантастика, Шьонен · переклад: Eredelka
+- [Вартові кривавого бар'єру. По той бік](https://anitube.in.ua/2458-vartov-krivavogo-baryeru-po-toy-bk.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Фентезі, Шьонен · переклад: Fanat22012
+- [Вартові снів](https://anitube.in.ua/5587-vartov-snv.html) · ? · 12/12 · complete · Буденність, Драма, Фентезі · переклад: K0wbassa
+- [Вас заарештовано!](https://anitube.in.ua/2232-vas-zaareshtovano.html) · ? · 4/4 · complete · Комедія, Пригоди, Сейнен · переклад: Areyssword, Zaromir, Jebb
+- [Вас заарештовано! Фільм](https://anitube.in.ua/5217-vas-zaareshtovano-flm.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія · переклад: Jebb
+- [Вас знову вбили, пане детективе](https://anitube.in.ua/5818-vas-znovu-vbili-pane-detektive.html) · ? · 12/12 · complete · Містика, Романтика · переклад: Va'al
+- [Васалорд](https://anitube.in.ua/4040-vord.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Надприродне, Фентезі · переклад: Surgeon
+- [Ватарі вже на межі](https://anitube.in.ua/5389-vatar-vzhe-na-mezh.html) · ? · 26/26 · complete · Драма, Комедія, Школа · переклад: Irinniada, Рулет, Mara
+- [Ваша величносте, прошу, забудьте мене](https://anitube.in.ua/5539-vasha-velichnoste-proshu-zabudte-mene.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Yasumi
+- [Вбиваючи слиз 300 років, я досягла найвищого рівня (1 сезон)](https://anitube.in.ua/3783-vbivayuchi-sliz-300-rokv-ya-dosyagla-nayvischogo-rvnya-1-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Simona
+- [Вбиваючи слиз 300 років, я досягла найвищого рівня (2 сезон)](https://anitube.in.ua/5271-vbivayuchi-sliz-300-rokv-ya-dosyagla-nayvischogo-rvnya-2-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, Optimist, Kimimyra
+- [Вбивця романтики](https://anitube.in.ua/5731-romantichniy-ubivcya.html) · ? · 12/12 · complete · Комедія, Надприродне, Пародія, Романтика, Шьонен · переклад: —
+- [Вбивча принцеса](https://anitube.in.ua/2225-vbivcha-princesa.html) · ? · 6/6 · complete · Пригоди, Фентезі · переклад: Dauphin
+- [Вбивче янголятко Докуро](https://anitube.in.ua/3110-vbivche-yangolyatko-dokuro.html) · ? · 6/6 · complete · Еччі, Комедія, Надприродне, Пародія · переклад: AckiyBolt
+- [Вбивчі укуси](https://anitube.in.ua/4309-vbivch-ukusi.html) · ? · 12/12 · complete · Бойовик, Еччі, Фантастика · переклад: Stayler, Nik_Fear
+- [Вбий мене, крихітко](https://anitube.in.ua/3607-vbiy-mene-krihtko.html) · ? · 13/13 · complete · Комедія, Сейнен, Школа · переклад: Starlight
+- [Вевара в твоєму сні](https://anitube.in.ua/3546-vevara-v-tvoyemu-sn.html) · ? · 1/1 · complete · Фентезі · переклад: Gwean, Maslinka
+- [Ведмедики-кумедики](https://anitube.in.ua/4428-vedmediki-kumediki.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Taran
+- [Ведмедики-кумедики (2 сезон)](https://anitube.in.ua/6008-vedmediki-kumediki-2-sezon.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: MrCrashFox
+- [Вежа Бога (1 сезон)](https://anitube.in.ua/3572-vezha-boga.html) · ? · 13/13 · complete · Бойовик, Детектив, Драма, Пригоди, Фентезі · переклад: Schreibikus, Crazy Tentacle, Shermahn, Kimimyra
+- [Вежа Бога 2: Повернення Принца (2 сезон)](https://anitube.in.ua/4840-vezha-boga-2-povernennya-princa.html) · ? · 26/26 · complete · Бойовик, Детектив, Драма, Пригоди, Фентезі · переклад: Тенно з тонкором, Kyxylin, Anzya, Zaromir, RED-sel1g, taero, Рей Рей, Kimimyra, Furunze, Doffi, Lifay, Panguus, K0wbassa
+- [Велика дерейнджеризація (1 сезон)](https://anitube.in.ua/4733-velika-dereyndzherizacya.html) · ? · 12/12 · complete · Бойовик, Фантастика, Шьонен · переклад: 37ий
+- [Велика дерейнджеризація (сезон 2)](https://anitube.in.ua/5316-velika-dereyndzherizacya-sezon-2.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: 37ий
+- [Велика операція!](https://anitube.in.ua/5054-velika-operacya.html) · ? · 4/4 · complete · Буденність, Фантастика · переклад: Luthien
+- [Велика риба та яблуня](https://anitube.in.ua/3382-velika-riba-ta-yablunya.html) · ? · 1/1 · complete · Драма, Надприродне, Пригоди, Романтика · переклад: Areyssword
+- [Велика рибка з гачка зірвалася, але натомість жирніша попалася](https://anitube.in.ua/5812-velika-ribka-z-gachka-zrvalasya-ale-natomst-zhirnsha-popalasya.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Iceblood, Va'al
+- [Велика різниця](https://anitube.in.ua/2734-velika-rznicya.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: VOLCUA
+- [Великий Клірик](https://anitube.in.ua/4388-velikiy-klrik.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Stayler
+- [Великий О](https://anitube.in.ua/3446-velikiy-o.html) · ? · 26/26 · complete · Бойовик, Детектив, Меха, Психологія, Фантастика · переклад: Maslinka
+- [Великий шахрай](https://anitube.in.ua/3114-velikiy-shahray.html) · ? · 23/23 · complete · Комедія, Пригоди · переклад: невідомо
+- [Великий шахрай: Разблюто](https://anitube.in.ua/4692-velikiy-shahray-razblyuto.html) · ? · 1/1 · complete · Бойовик, Детектив, Пригоди · переклад: Maslinka
+- [Велична пані Джахі НЕ падає духом!](https://anitube.in.ua/3848-velichna-pan-dzhah-ne-padaye-duhom.html) · ? · 20/20 · complete · Комедія, Надприродне, Шьонен · переклад: Hohodeist
+- [Вельзепуз](https://anitube.in.ua/2020-velzepuz.html) · ? · 60/60 · complete · Комедія, Пригоди, Шьонен · переклад: Stayler, Nik_Fear
+- [Венеріанські війни](https://anitube.in.ua/4185-veneransk-vyni.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фантастика · переклад: AniUa
+- [Верхи на журавлику: подорож Томоко](https://anitube.in.ua/3150-verhi-na-zhuravliku-podorozh-tomoko.html) · ? · 1/1 · complete · Драма, Історія · переклад: MadGuy
+- [Вершини магії - остання надія аристократа](https://anitube.in.ua/5149-vershini-magyi-ostannya-nadya-aristokrata.html) · ? · 12/12 · complete · Ісекай, Махо-шьоджьо, Фентезі · переклад: Davoust, Мірія Драгос
+- [Вершник апокаліпсису Міноґра Завоювання світу починається з цивілізації руїн](https://anitube.in.ua/5408-vershnik-apokalpsisu-mnora-zavoyuvannya-svtu-pochinayetsya-z-civlzacyi-ruyin.html) · ? · 13/13 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, sodori
+- [Веселе управління володіннями аристократа моя виробнича магія перетворить безіменне село на наймогутніше місто-фортецю](https://anitube.in.ua/5651-vesele-upravlnnya-volodnnyami-aristokrata-moya-virobnicha-magya-peretvorit-bezmenne-selo-na-naymogutnshe-msto-fortecyu.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Пательня
+- [Веселі Веселощі](https://anitube.in.ua/3849-vesel-veselosch.html) · ? · 12/12 · complete · Комедія, Сейнен, Школа · переклад: Starlight, Gedet
+- [Веселка: Cемеро з шостої камери другого блоку](https://anitube.in.ua/4928-veselka-cemero-z-shostoyi-kameri-drugogo-bloku.html) · ? · 26/26 · complete · Драма, Історія, Триллер · переклад: Endiff, Regis, JohnnyFranke
+- [Весна і хаос: Історія життя Міядзави Кенджі](https://anitube.in.ua/4781-vesna-haos-storya-zhittya-myadzavi-kendzh.html) · ? · 1/1 · complete · Буденність, Драма, Історія · переклад: Горобчик
+- [Ви — пані Служниця](https://anitube.in.ua/4994-pa.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: KatMaster, Файний леґінь, Рей Рей
+- [Ви можете привести це до ладу?](https://anitube.in.ua/5653-vi-mozhete-privesti-ce-do-ladu.html) · ? · 12/12 · complete · Буденність, Сейнен · переклад: CoolVi, Trickster
+- [Ви ще не знаєте Ґумму](https://anitube.in.ua/4694-vi-sche-ne-znayete-ummu.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Zaromir, CNS
+- [Вибір, який змусив моє життя рухатися!](https://anitube.in.ua/2019-vibr-yakiy-zmusiv-moye-zhittya-ruhatisya.html) · ? · 10/10 · complete · Еччі, Комедія, Пародія, Школа · переклад: Ralf, Nelkis, Lumen, Імператор кроликів
+- [Вибух відваги: Брейварн](https://anitube.in.ua/6027-vibuh-vdvagi-breyvarn.html) · ? · 12/12 · complete · Війна, Комедія, Меха, Пародія, Фантастика · переклад: Endiff
+- [Вибухова мрія Ave Muhica](https://anitube.in.ua/5132-vibuhova-mrya-ave-muhica.html) · ? · 13/13 · complete · Драма, Музичний · переклад: KatMaster, Книгарня Нене
+- [Вибухова Мрія!](https://anitube.in.ua/4889-vibuhova-mrya.html) · ? · 13/13 · complete · Буденність, Музичний, Школа · переклад: Gubr
+- [Вибухова мрія! Розваги.](https://anitube.in.ua/5057-vibuhova-mrya-rozvagi.html) · ? · 1/1 · complete · Буденність, Музичний · переклад: Gubr
+- [Вигнанець Моґура](https://anitube.in.ua/5415-vignanec-moura.html) · ? · 12/12 · complete · Комедія, Містика, Надприродне, Сейнен · переклад: Anasteysha
+- [Вигнані з раю](https://anitube.in.ua/2108-vignan-z-rayu.html) · ? · 1/1 · complete · Бойовик, Меха, Фентезі · переклад: Gwean, Maslinka
+- [Видатні звірі (1 сезон)](https://anitube.in.ua/3481-vidatn-zvr.html) · ? · 12/12 · complete · Буденність, Драма, Психологія, Шьонен · переклад: MariAm
+- [Видатні звірі (3 сезон, 1 частина)](https://anitube.in.ua/6184-vidatn-zvr-3-sezon-1-chastina.html) · ? · 12/12 · complete · Драма, Психологія, Триллер, Шьонен · переклад: —
+- [Видатні звірі (3 сезон, 2 частина)](https://anitube.in.ua/6185-vidatn-zvr-3-sezon-2-chastina.html) · ? · 12/12 · complete · Драма, Психологія, Триллер, Шьонен · переклад: —
+- [Видатні звірі (Сезон 2)](https://anitube.in.ua/3722-vidatn-zvr-2.html) · ? · 12/12 · complete · Буденність, Драма, Психологія, Шьонен · переклад: Surgeon
+- [Видозмінений вуглець: Відновлений](https://anitube.in.ua/3589-vidozmneniy-vuglec-vdnovleniy.html) · ? · 1/1 · complete · Бойовик, Драма, Фантастика · переклад: Maslinka
+- [Викрадення кумира](https://anitube.in.ua/3312-vikradennya-kumira.html) · ? · 1/1 · complete · Драма, Романтика, Шьонен-аї · переклад: Kohinsan
+- [Викривлений Дивокрай Анімація](https://anitube.in.ua/5562-vikrivleniy-divokray-anmacya.html) · ? · 8/8 · complete · Ісекай, Надприродне, Школа, Шьонен · переклад: Пательня, Мелні, SaltySonya
+- [Вимір W](https://anitube.in.ua/2340-vimr-w.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: sei
+- [Винагорода](https://anitube.in.ua/3059-vinagoroda.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі · переклад: EvGaS
+- [Винищувач гоблінів (2 сезон) / Убивця Гоблінів (2 сезон)](https://anitube.in.ua/4490-ubivcya-goblnv-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Сергій Кислюк, Ingvar, Surgeon
+- [Винищувач танків Меллолінк](https://anitube.in.ua/3688-vinischuvach-tankv-mellolnk.html) · ? · 12/12 · complete · Бойовик, Війна, Меха, Фантастика · переклад: Furunze, Серафікус
+- [Винокурня родини Комада](https://anitube.in.ua/5738-vinokurnya-rodini-komada.html) · ? · 1/1 · complete · Буденність · переклад: Olanaki, alkaanina
+- [Випускний курс](https://anitube.in.ua/5328-vipuskniy-kurs.html) · ? · 1/1 · complete · Драма, Романтика · переклад: феномен
+- [Виродок!!](https://anitube.in.ua/2977-virodok-bastard-bastard.html) · ? · 6/6 · complete · Бойовик, Еччі, Комедія, Пригоди, Фантастика, Шьонен · переклад: Akoman UA
+- [Виродок!! Темна богиня руйнування](https://anitube.in.ua/5753-virodok-temna-boginya-ruynuvannya.html) · ? · 24/24 · complete · Бойовик, Еччі, Комедія, Пригоди, Фентезі · переклад: —
+- [Виродок!! Темна богиня руйнування (2 сезон)](https://anitube.in.ua/5754-virodok-temna-boginya-ruynuvannya-2-sezon.html) · ? · 15/15 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: —
+- [Високий удар Аяне!](https://anitube.in.ua/3677-visokiy-udar-ayane.html) · ? · 2/2 · complete · Комедія, Спорт, Шьонен · переклад: Пан_Олександр
+- [Високошвидкісна Етуаль](https://anitube.in.ua/4770-visokoshvidksna-etual.html) · ? · 12/12 · complete · Спорт · переклад: Дядько Ґрей
+- [Височінь](https://anitube.in.ua/2505-visochn.html) · ? · 12/12 · complete · Буденність, Драма, Надприродне, Романтика · переклад: Twidunbr, yamaha373, 37ий
+- [Височінь. Фільм](https://anitube.in.ua/5103-visochn-flm.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика · переклад: 37ий
+- [Висхідний удар](https://anitube.in.ua/6187-vishdniy-udar.html) · ? · 12/12 · complete · Спорт, Шьонен · переклад: —
+- [Висхідний удар (2 сезон)](https://anitube.in.ua/6188-vishdniy-udar-2-sezon.html) · ? · 14/14 · complete · Спорт, Шьонен · переклад: —
+- [Витівки богів](https://anitube.in.ua/1964-vitvki-bogv.html) · ? · 12/12 · complete · Джьосей, Ісекай, Романтика · переклад: bills_spirit
+- [Витівки під сакурою](https://anitube.in.ua/2331-vitvki-pd-sakuroyu.html) · ? · 12/12 · complete · Комедія, Шьоджьо, Шьоджьо-аї, Школа · переклад: Дмитро
+- [Вихідний Пана Лиходія](https://anitube.in.ua/4624-vihdniy-pana-lihodya.html) · ? · 12/12 · complete · Комедія · переклад: Шtrudeльоk, onedezz, Kalem, Lee Lai
+- [Вишнева Магія! 30-тиліття незайманості зробить з вас чарівника?!](https://anitube.in.ua/4608-vishneva-magya-30-tilttya-nezaymanost-zrobit-z-vas-charvnika.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен-аї · переклад: K0wbassa, Lee Lai
+- [Віві: Пісня флюоритового ока](https://anitube.in.ua/3765-vv-psnya-flyuoritovogo-oka.html) · ? · 13/13 · complete · Музичний, Фантастика · переклад: Gwean, Maslinka
+- [Від усіх наших сердець](https://anitube.in.ua/5872-vd-ush-nashih-serdec.html) · ? · 1/1 · complete · Фентезі · переклад: Luthien
+- [Відвага лицаря-невдахи](https://anitube.in.ua/2263-vdvaga-licarya-nevdahi.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Відео Дівчинка Ай](https://anitube.in.ua/4744-vdeo-dvchinka-ay.html) · ? · 6/6 · complete · Драма, Еччі, Комедія, Романтика · переклад: Джек Ріден
+- [Відзавтра буде штиль](https://anitube.in.ua/2122-vdzavtra-bude-shtil.html) · ? · 26/26 · complete · Драма, Романтика, Фентезі · переклад: bills_spirit
+- [Відкрий двері](https://anitube.in.ua/5323-vdkriy-dver.html) · ? · 1/1 · complete · Деменція, Фентезі · переклад: Arch_Enemy
+- [Відкрий свій розум](https://anitube.in.ua/2543-vdkriy-svy-rozum.html) · ? · 1/1 · complete · Музичний, Фантастика · переклад: не потребує
+- [Відлуння терору](https://anitube.in.ua/2023-vdlunnya-teroru.html) · ? · 11/11 · complete · Драма, Пригоди, Триллер · переклад: Gedet, Trash
+- [Відлюдькувата Ельфійка з епохи Едо](https://anitube.in.ua/4283-elfyka-otaku.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: K0wbassa
+- [Віднесена вітром Цукікаґе Ран](https://anitube.in.ua/4834-vdnesena-vtrom-cukkae-ran.html) · ? · 13/13 · complete · Бойове мистецтво, Історія, Комедія, Пригоди · переклад: Misofast
+- [Відображення зорепаду](https://anitube.in.ua/1758-vdobrazhennya-zorepadu.html) · ? · 1/1 · complete · Романтика, Шьоджьо · переклад: Iriya, Maslinka
+- [Відплата святої, покритої рубцями](https://anitube.in.ua/5428-vdplata-svyatoyi-pokritoyi-rubcyami.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Optimist
+- [Відпочинок у іншому світі з надчитерськими здібностями з другого рівня](https://anitube.in.ua/4747-vdp.html) · ? · 12/12 · complete · Бойовик, Ісекай, Романтика, Фентезі · переклад: bills_spirit
+- [Відпустка аристократа](https://anitube.in.ua/5650-vdpustka-aristokrata.html) · ? · 12/12 · complete · Буденність, Пригоди, Фентезі · переклад: Sind_Arytiy, SaltySonya
+- [Відтворювачі](https://anitube.in.ua/2835-vdtvoryuvach.html) · ? · 22/22 · complete · Бойовик, Ісекай, Фантастика · переклад: Nekohime, opa79, Lea
+- [Відчуй Вітер](https://anitube.in.ua/3681-vdchuy-vter.html) · ? · 23/23 · complete · Драма, Комедія, Сейнен, Спорт · переклад: Suit0n, Yuri, bills_spirit
+- [Відьма та чудовисько / Відьма та звір](https://anitube.in.ua/4613-vdma-ta-chudovisko.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Enli, Сноу, Irinniada, Jenna-chan, JohnnyFranke, Michae, Rain, Відьма
+- [Відьма-грибниця](https://anitube.in.ua/5641-vdma-gribnicya.html) · ? · 12/12 · complete · Драма, Романтика, Фентезі · переклад: Banshee
+- [Відьмак: Жахіття вовка](https://anitube.in.ua/3847-vdmak-zhahttya-vovka.html) · ? · 1/1 · complete · Бойовик, Драма, Містика, Пригоди, Фентезі · переклад: Олена Скібіцька
+- [Відьмацька служба доставки / Відьмина експрес-пошта](https://anitube.in.ua/4802-vdmacka-sluzhba-dostavki-vdmina-ekspres-poshta.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Фентезі · переклад: —
+- [Відьмин клинок](https://anitube.in.ua/3316-vdmin-klinok.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Areyssword
+- [Візуальна в'язниця](https://anitube.in.ua/4417-vzualna-vyaznicya.html) · ? · 12/12 · complete · Музичний, Надприродне · переклад: Anzya
+- [Війна дванадцяти](https://anitube.in.ua/4372-vyna-dvanadcyati.html) · ? · 12/12 · complete · Бойовик · переклад: dhvgop, StarGalaxyOnly, Surgeon
+- [Війна майбутнього 198Х](https://anitube.in.ua/4334-vyna-maybutnogo-198h.html) · ? · 1/1 · complete · Війна, Драма · переклад: KingGalant, Джек Ріден
+- [Війна Покоївок Акіби](https://anitube.in.ua/4105-vyna-pokoyivok-akbi.html) · ? · 12/12 · complete · Бойовик, Триллер · переклад: K0wbassa, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊
+- [Війни Сакури](https://anitube.in.ua/4573-vyni-sakuri.html) · ? · 12/12 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: Джек Ріден
+- [Війни Сакури. Цвітіння вишні](https://anitube.in.ua/3103-vbivche-yangolyatko-dokuro-chan-bokusatsu-tenshi-dokuro-chan.html) · ? · 4/4 · complete · Меха, Надприродне, Пригоди, Шьонен · переклад: Дядько Ґрей
+- [Військова історія маленької дівчинки](https://anitube.in.ua/2751-stor.html) · ? · 12/12 · complete · Війна, Ісекай, Містика, Пригоди · переклад: Kisske, Surgeon
+- [Військова історія маленької дівчинки (2 сезон)](https://anitube.in.ua/5981-vyskova-storya-malenkoyi-dvchinki-2-sezon.html) · ? · 12/12 · complete · Бойовик, Війна, Ісекай, Фентезі · переклад: Va'al, Surgeon, Kisske
+- [Військова історія маленької дівчинки фільм](https://anitube.in.ua/3460-vyskova-storya-malenkoyi-dvchinki-flm.html) · ? · 1/1 · complete · Війна, Ісекай, Пародія · переклад: Kisske
+- [Військова історія маленької дівчинки: Операція «Паста в пустелі»](https://anitube.in.ua/5312-vyskova-storya-malenkoyi-dvchinki-operacya-pasta-v-pustel.html) · ? · 1/1 · complete · Бойовик, Війна, Фентезі · переклад: Arier-sub
+- [Вікторія з козирями в рукаві / Багатолика Вікторія](https://anitube.in.ua/5975-vktorya-z-koziryami-v-rukav-bagatolika-vktorya.html) · ? · 9/9 · complete · Пригоди, Фентезі · переклад: Akula
+- [Вільний!](https://anitube.in.ua/1808-vlniy.html) · ? · 12/12 · complete · Буденність, Комедія, Спорт · переклад: Gedet, sovenya
+- [Вільний! Безкінечне Літо](https://anitube.in.ua/2001-vlniy-bezknechne-lto.html) · ? · 13/13 · complete · Буденність, Комедія, Спорт · переклад: Gedet
+- [Віндарія: Казка про війну](https://anitube.in.ua/6233-vndarya-kazka-pro-vynu.html) · ? · 1/1 · complete · Бойовик, Драма, Романтика, Фантастика, Фентезі · переклад: Endiff
+- [Вінець грiхiв / Вінець Провини](https://anitube.in.ua/13-vnec-provini.html) · ? · 22/22 · complete · Меха, Пригоди, Фентезі · переклад: Sensetivity, PhilosophUA
+- [Вінець Грiхiв: Втрачене різдво - Епізод у портовому місті](https://anitube.in.ua/1834-vnec-grihiv-vtrac.html) · ? · 1/1 · complete · Меха, Фантастика, Шьонен · переклад: Sensetivity
+- [Віолета Еверґарден / Вайолет Еверґарден](https://anitube.in.ua/3084-voleta-everarden.html) · ? · 13/13 · complete · Драма, Фентезі · переклад: Maslinka, Mira, aflai_so, Омар, kachurivska, AngelBagel
+- [Віолета Еверґарден. Вічність і автозапам’ятовуюча лялька](https://anitube.in.ua/3588-voleta-evergarden-vchnst-avtozapamyatovuyucha-lyalka.html) · ? · 1/1 · complete · Буденність, Драма, Фентезі · переклад: Maslinka, Mira
+- [Віолета Еверґарден. Фільм](https://anitube.in.ua/3890-voleta-evergarden-flm.html) · ? · 1/1 · complete · Буденність, Драма, Фентезі · переклад: невідома
+- [Вірджин Панк: Завідна Дівчина](https://anitube.in.ua/5799-vrdzhin-pank-zavdna-dvchina.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Ейдж, Legat, Віто
+- [Вісімдесят шість (1 сезон)](https://anitube.in.ua/3784-vsmdesyat-shst-1-sezon.html) · ? · 11/11 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka, Shermahn, KatMaster, Lira_100barvna, MadMax, Surgeon
+- [Вісімдесят шість (сезон 2)](https://anitube.in.ua/3862-vsmdesyat-shst-sezon-2.html) · ? · 12/12 · complete · Драма, Пригоди, Фантастика · переклад: Maslinka, Lira_100barvna
+- [Вісторія: Паличка та Меч / Вісторія: Чарівна паличка і Меч (1 сезон)](https://anitube.in.ua/4843-vstorya-palichka-ta-mech-vstorya-charvna-palichka-mech-1-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Morys, Zaromir, феномен, Kalem
+- [Вісторія: Чарівна паличка і Меч (2 сезон)](https://anitube.in.ua/5834-vstorya-charvna-palichka-mech-2-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа, Шьонен · переклад: Morys, Kalem
+- [Вітаємо в Парадокс Лайв](https://anitube.in.ua/4503-vtayemo-v-paradoks-layv.html) · ? · 12/12 · complete · Драма, Музичний · переклад: Slobozhanec, SonDra
+- [Вітаємо в пеклі, Ірумо (1 сезон)](https://anitube.in.ua/4031-vtayemo-v-pekl-rumo.html) · ? · 23/23 · complete · Ісекай, Комедія, Надприродне, Фентезі, Школа, Шьонен · переклад: Bodi4ka
+- [Вітаємо в пеклі, Ірумо (2 сезон)](https://anitube.in.ua/4073-vtayemo-v-pekl-rumo-2-sezon.html) · ? · 21/21 · complete · Ісекай, Комедія, Надприродне, Фентезі, Школа, Шьонен · переклад: Bodi4ka
+- [Вітаємо в пеклі, Ірумо (3 сезон)](https://anitube.in.ua/4101-vtayemo-v-pekl-rumo-3.html) · ? · 21/21 · complete · Ісекай, Комедія, Надприродне, Фентезі, Школа, Шьонен · переклад: Bodi4ka
+- [Вітаємо в пеклі, Ірумо (4 сезон)](https://anitube.in.ua/5825-vtayemo-v-pekl-rumo-4-sezon.html) · ? · 24/24 · complete · Комедія, Фентезі, Школа, Шьонен · переклад: Va'al, Surgeon
+- [Вітаємо у ресторані вигнанця!](https://anitube.in.ua/5382-vtayemo-u-restoran-vignancya.html) · ? · 12/12 · complete · Фантастика · переклад: Пательня, Surgeon
+- [Вітер дужчає](https://anitube.in.ua/2041-vter-duzhchaye.html) · ? · 1/1 · complete · Драма, Історія, Романтика · переклад: —
+- [Вітер забуття](https://anitube.in.ua/2637-vter-zabuttya.html) · ? · 1/1 · complete · Драма, Постапокаліптика, Фантастика · переклад: Віталій Данмер
+- [Вітер кохання](https://anitube.in.ua/5359-vter-kohannya.html) · ? · 13/13 · complete · Драма, Психологія, Романтика, Сейнен · переклад: Endiff
+- [Вітролом (1 сезон)](https://anitube.in.ua/4720-vtrolom.html) · ? · 13/13 · complete · Бойовик, Школа · переклад: Furunze, 37ий, Folld
+- [Вітролом (Сезон 2)](https://anitube.in.ua/5267-vtrolom-sezon-2.html) · ? · 12/12 · complete · Бойовик, Школа · переклад: Ейдж, Andr, Відьма, Malynove varennya
+- [Вічко](https://anitube.in.ua/5482-vchko.html) · ? · 1/1 · complete · Драма, Еротика, Комедія · переклад: NS4CH
+- [Вічна Воля](https://anitube.in.ua/5668-vchna-volya.html) · ? · 52/52 · complete · Бойове мистецтво, Бойовик, Історія, Комедія, Фентезі · переклад: Dreamer
+- [Вічна воля (Сезон 2)](https://anitube.in.ua/5669-vchna-volya-sezon-2.html) · ? · 54/54 · complete · Бойове мистецтво, Бойовик, Історія, Пригоди, Фентезі · переклад: Dreamer
+- [Власний Шлях](https://anitube.in.ua/5789-vlasniy-shlyah.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Історія, Пригоди, Фентезі · переклад: Raffaelle
+- [Вовча злива](https://anitube.in.ua/3368-vovcha-zliva.html) · ? · 30/30 · complete · Бойовик, Детектив, Драма, Пригоди, Фантастика, Фентезі · переклад: Віталій Данмер
+- [Вовчиця та прянощі: Купець зустрічає мудру вовчицю](https://anitube.in.ua/4709-vovchicya-ta-pryanosch-kupec-zustrchaye-mudru-vovchicyu.html) · ? · 25/25 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Ейдж, Лісовий Вітер, Maslinka, Irinniada, AngelBagel, Bicolino34, анкетка
+- [Вовчиця та спеції (1 сезон)](https://anitube.in.ua/1851-vovchicya-ta-specyi.html) · ? · 13/13 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Deimos, Омар
+- [Вовчиця та спеції (2 сезон)](https://anitube.in.ua/2154-vovchicya-ta-specyi-2-sezon.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Вовчиця та Чорний Принц](https://anitube.in.ua/2712-vovchicya-ta-chorniy-princ.html) · ? · 12/12 · complete · Комедія, Романтика, Шьоджьо, Школа · переклад: Nekohime
+- [Вогні піску](https://anitube.in.ua/5734-vogn-psku.html) · ? · 1/1 · complete · Музичний, Фентезі · переклад: —
+- [Войовниці Сіґрдріви](https://anitube.in.ua/3804-voyovnic-sgrdrvi.html) · ? · 12/12 · complete · Бойовик, Війна · переклад: Дядько Ґрей
+- [Волейбол (Сезон 2)](https://anitube.in.ua/3596-voleybol-sezon-2.html) · ? · 25/25 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: sovenya
+- [Волейбол! (Сезон 1)](https://anitube.in.ua/2231-voleybol-sub.html) · ? · 25/25 · complete · Драма, Комедія, Спорт · переклад: sovenya
+- [Волейбол! (Сезон 3)](https://anitube.in.ua/2603-voleybol-3-seson.html) · ? · 10/10 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Волейбол!!! Битва на сміттєзвалищі](https://anitube.in.ua/5050-voleybol-bitva-na-smttyezvalisch.html) · ? · 1/1 · complete · Спорт, Школа, Шьонен · переклад: Surgeon, JohnnyFranke, Ukrainskiygul, Fenvici
+- [Волейбол!!! До вершини (сезон 4, частина 1)](https://anitube.in.ua/3653-voleybol-do-vershini-sezon-4-chastina-1.html) · ? · 13/13 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Волейбол!!! До вершини (сезон 4, частина 2)](https://anitube.in.ua/3685-voleybol-do-vershini-sezon-4-chastina-2.html) · ? · 12/12 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Волейбол!!! Земля проти Неба](https://anitube.in.ua/3808-voleybol-zemlya-proti-neba.html) · ? · 2/2 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: sovenya
+- [Володар демонів з гальорки](https://anitube.in.ua/2295-volodar-demonv-z-galorki.html) · ? · 12/12 · complete · Еччі, Комедія, Пригоди, Фентезі · переклад: Surgeon
+- [Володар демонів, повтори! (1 сезон)](https://anitube.in.ua/4678-volodar-demonv-povtori.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Trypwer, Dementor, Vaitov, JestAK, DasiaMyr, Raddy
+- [Володар демонів. Спробуй ще раз! R](https://anitube.in.ua/5006-volodar-demonv-sprobuy-sche-raz-r.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Raffaelle, Trypwer
+- [Володар Таємниць: Арка Блазня](https://anitube.in.ua/5375-volodar-tayemnic-arka-blaznya.html) · ? · 13/13 · complete · Бойовик, Детектив, Надприродне, Триллер · переклад: Optimist, Surgeon, Shiman
+- [Володар таємниць: Здобич](https://anitube.in.ua/5918-volodar-tayemnic-zdobich.html) · ? · 3/3 · complete · Бойовик, Ісекай, Містика, Триллер, Фентезі · переклад: Ейдж, Luthien, Surgeon, Elein Dark, Liliia Alon
+- [Вона - довершена зброя](https://anitube.in.ua/1801-vona-dovershena-zbroya.html) · ? · 13/13 · complete · Драма, Містика, Пригоди · переклад: Gwean, Maslinka
+- [Вона – довершена зброя. Інша пісня кохання](https://anitube.in.ua/2273-vona-dovershena-zbroya.html) · ? · 2/2 · complete · Драма, Романтика, Фантастика, Школа · переклад: Gwean, Maslinka
+- [Вона визнала себе ученицею мудреця](https://anitube.in.ua/4409-vona-viznala-sebe-ucheniceyu-mudrecya.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Trypwer, Maxx Light
+- [Вона пізнала неба блакить](https://anitube.in.ua/3728-vona-pznala-neba-blakit.html) · ? · 1/1 · complete · Драма, Музичний · переклад: Shermahn
+- [Вона та її кіт](https://anitube.in.ua/2865-vona-ta-yiyi-kt.html) · ? · 1/1 · complete · Буденність, Драма, Психологія, Романтика · переклад: UKS, amoeba
+- [Вона та її кіт. Усе змінюється](https://anitube.in.ua/2392-vona-ta-yiyi-kt-use-zmnyuyetsya.html) · ? · 4/4 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [Ворон господаря не обирає](https://anitube.in.ua/4773-voron-gospodarya-ne-obiraye.html) · ? · 20/20 · complete · Бойовик, Історія, Надприродне · переклад: Luthien
+- [Ворона з глибин палацу](https://anitube.in.ua/4096-vorona-z-glibin-palacu.html) · ? · 13/13 · complete · Історія, Фентезі · переклад: Bicolino34
+- [Восьмий син? Та ви знущаєтеся!](https://anitube.in.ua/3566-vosmiy-sin-ta-vi-znuschayetesya.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Simona
+- [Вперед Кайкіґумі](https://anitube.in.ua/5955-vpered-kaykum.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Stayler
+- [Вперед! Акмен](https://anitube.in.ua/3768-vpered-ak.html) · ? · 1/1 · complete · Бойовик, Комедія, Надприродне · переклад: Altron320
+- [Врятуй мене, бойова феє Мейв!](https://anitube.in.ua/3628-vryatuy-mene-boyova-feye-meyv.html) · ? · 1/1 · complete · Комедія, Пародія, Фантастика, Шьонен · переклад: Суан
+- [Все, що вам потрібно, це вбити](https://anitube.in.ua/5875-vse-scho-vam-potrbno-ce-vbiti.html) · ? · 1/1 · complete · Бойовик, Війна, Фантастика · переклад: Ейдж, феномен
+- [Все, що мені потрібно, це ти!](https://anitube.in.ua/3973-hitori-shika-inai-jibun.html) · ? · 1/1 · complete · Для дітей, Історія · переклад: TrIgeR
+- [Всепоглинаючий Майстер Повернення](https://anitube.in.ua/5342-vsepoglinayuchiy-mayster-povernennya.html) · ? · 12/12 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: Raffaelle
+- [Втілення богині: повість про цифрового диявола](https://anitube.in.ua/2131-vtlennya-bogin-povst-pro-cifrovogo-diyavola.html) · ? · 1/1 · complete · Драма, Містика, Надприродне, Пригоди, Психологія, Школа · переклад: XFX
+- [Вторгнення Кальмарки](https://anitube.in.ua/3490-vtorgnennya-kalmarki.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен · переклад: Пан_Олександр, Sashi Chak
+- [Вторгнення Кальмарки (2 сезон)](https://anitube.in.ua/4187-vtorgnennya-kalmarki-2.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен · переклад: Шtrudeльоk
+- [Втрата людяності](https://anitube.in.ua/3626-vtrata-lyudyanost.html) · ? · 1/1 · complete · Драма, Історія, Психологія, Сейнен · переклад: Maslinka
+- [Втрачена небом](https://anitube.in.ua/2071-vtrachena-nebom.html) · ? · 13/13 · complete · Еччі, Комедія, Романтика, Фантастика · переклад: Deus, k0wbassa
+- [Вулиця демонів](https://anitube.in.ua/2440-vulicya-demonv.html) · ? · 24/24 · complete · Містика, Пригоди, Фентезі · переклад: error, Sind_Arytiy
+- [Вуличний боєць 2](https://anitube.in.ua/5475-vulichniy-boyec-2.html) · ? · 29/29 · complete · Бойовик, Детектив, Драма, Пригоди, Шьонен · переклад: Legat
+- [Вундеркіндери що прибули в Інший Світ!,](https://anitube.in.ua/3483-vunderknderi-scho-pribuli-v-nshiy-svt.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: DevilDarkSider, Raikurente, Chishi, KatMaster
+- [Вуста заміжньої жінки на смак як алкоголь](https://anitube.in.ua/5431-vusta-zamzhnoyi-zhnki-na-smak-yak-alkogol.html) · ? · 9/9 · complete · Еротика, Сейнен · переклад: Davoust
+- [Гайвер: Могутня біоброня](https://anitube.in.ua/4-gayver-mogutnya-bobronya.html) · ? · 26/26 · complete · Меха, Пригоди, Фентезі · переклад: Surgeon, Shiroyuki, Snezhka
+- [Гайвер: Поза контролем](https://anitube.in.ua/2021-gayver-poza-kontrolem.html) · ? · 1/1 · complete · Жахи, Меха, Пригоди, Фантастика · переклад: Surgeon
+- [Галактика по сусідству](https://anitube.in.ua/4293-galaktika-po-susdstvu.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: JohnnyFranke
+- [Галактична риба](https://anitube.in.ua/5761-galaktichna-riba.html) · ? · 1/1 · complete · Для дітей, Фентезі · переклад: —
+- [Галактичний експрес «Чумацьке☆метро»](https://anitube.in.ua/5493-galaktichniy-ekspres-chumackemetro.html) · ? · 12/12 · complete · Комедія, Фантастика · переклад: Deeman
+- [Галактичний експрес 999](https://anitube.in.ua/3886-galaktichniy-ekspres-999.html) · ? · 1/1 · complete · Драма, Пригоди, Фантастика, Фентезі · переклад: Furunze
+- [Галактичний загін Величного принца](https://anitube.in.ua/3928-galaktichniy-zagn-velichnogo-princa.html) · ? · 25/25 · complete · Бойовик, Меха, Фантастика, Школа · переклад: Maslinka
+- [Галактичний загін Величного принца. Пробуджені гени](https://anitube.in.ua/4153-galaktichniy-zagn-velichnogo-princa-probudzhen-geni.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика, Школа · переклад: Maslinka
+- [Гало: Легенди](https://anitube.in.ua/4116-galo-legendi.html) · ? · 8/8 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Kagawa
+- [Гамівна сорочка](https://anitube.in.ua/90-gamvna-sorochka.html) · ? · 3/3 · complete · Жахи, Містика, Пригоди · переклад: —
+- [Гарем кінця світу](https://anitube.in.ua/4948-garem-kncya-svtu.html) · ? · 11/11 · complete · Еротика, Фантастика, Шьонен · переклад: Arier-sub, Sodmol
+- [Гарем рабів у лабіринті іншого світу](https://anitube.in.ua/4020-garem-rabv-u-labrint-nshogo-svtu.html) · ? · 12/12 · complete · Бойовик, Еротика, Ісекай, Пригоди, Романтика, Фентезі · переклад: Хоттабич, Нотіка
+- [Гармонія](https://anitube.in.ua/2457-garmonya.html) · ? · 1/1 · complete · Психологія, Фентезі · переклад: MadGuy
+- [Гармонія](https://anitube.in.ua/1971-garmonya.html) · ? · 1/1 · complete · Драма, Школа · переклад: Gwean, Maslinka
+- [Гелк](https://anitube.in.ua/4404-gelk.html) · ? · 24/24 · complete · Бойовик, Фентезі · переклад: Bodi4ka
+- [Геллсінґ / Хеллсінг / Хелсінг](https://anitube.in.ua/17-helsng-ova.html) · ? · 10/10 · complete · Драма, Жахи, Містика · переклад: Sensetivity, Reytar1, SamBennett, IT_IS_ME1987, Yeskind, Lifay
+- [Геллсінґ: Огляд для чудиків](https://anitube.in.ua/5883-gellsn-oglyad-dlya-chudikv.html) · ? · 1/1 · complete · Бойовик, Війна, Готика, Жахи, Надприродне, Сейнен · переклад: Flayzer
+- [Геллсінґ: Псалом темряви](https://anitube.in.ua/5800-gellsn-psalom-temryavi.html) · ? · 1/1 · complete · Бойовик, Надприродне · переклад: Flayzer
+- [Гелсінґ](https://anitube.in.ua/3887-gelsn.html) · ? · 13/13 · complete · Бойовик, Жахи, Надприродне · переклад: Draakull, Viktoriа
+- [Гелсінґ: Світанок](https://anitube.in.ua/3232-gelsng-svtanok.html) · ? · 3/3 · complete · Бойовик, Жахи, Надприродне, Шьонен · переклад: Sensetivity
+- [Гени штучного інтелекту](https://anitube.in.ua/4389-geni-shtuchnogo-ntelektu.html) · ? · 12/12 · complete · Драма, Психологія, Триллер, Фантастика, Шьонен · переклад: Maslinka, Ейдж
+- [Геніальна вечірка](https://anitube.in.ua/2593-genalna-vechrka.html) · ? · 7/7 · complete · Меха, Музичний, Надприродне, Психологія, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Генокібер](https://anitube.in.ua/2589-genokber.html) · ? · 5/5 · complete · Жахи, Кіберпанк, Меха, Фантастика · переклад: Mikola_sat
+- [Герої шести квітів](https://anitube.in.ua/2196-geroyi-shesti-kvtv.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: sei
+- [Героїні Ван Піс](https://anitube.in.ua/5967-geroyin-van-ps.html) · ? · 1/1 · complete · Буденність, Пригоди, Фентезі, Шьонен · переклад: Iceblood, Dmexo, AlmostB, Віто
+- [Героїня? Свята? Та ні, я — універсальна покоївка (і пишаюся цим)!](https://anitube.in.ua/5925-geroyinya-svyata-ta-n-ya-unversalna-pokoyivka-pishayusya-cim.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Akula
+- [Герой без класу: кому взагалі потрібні вміння?!](https://anitube.in.ua/5499-geroy-bez-klasu-komu-vzagal-potrbn-vmnnya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Ейдж
+- [Герой покидьок](https://anitube.in.ua/5642-geroy-pokidok.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Lea
+- [Герой та Велика Четвірка](https://anitube.in.ua/4894-geroy-ta-velika-chetvrka.html) · ? · 10/10 · complete · Бойовик, Комедія, Пародія, Пригоди, Романтика, Фентезі · переклад: Vitosub, Ua_vita
+- [Герцог Смерті і його темна покоївка (1 сезон)](https://anitube.in.ua/3817-gercog-smert-yogo-temna-pokoyivka.html) · ? · 12/12 · complete · Драма, Комедія, Надприродне, Романтика · переклад: Anatoly136UA
+- [Герцог Смерті і його темна покоївка (2 сезон)](https://anitube.in.ua/4437-gercog-smert-yogo-temna-pokoyivka-2.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Ейдж
+- [Герцог Смерті і його темна покоївка (3 сезон)](https://anitube.in.ua/4760-gercog-smert-yogo-temna-pokoyivka-3.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Ейдж
+- [Герцог, який сказав: «Я не збираюся тебе кохати», чомусь тепер мене обожнює](https://anitube.in.ua/5957-gercog-yakiy-skazav-ya-ne-zbirayusya-tebe-kohati-chomus-teper-mene-obozhnyuye.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Sind_Arytiy
+- [Геть неробство!](https://anitube.in.ua/4289-get-nerobstvo.html) · ? · 12/12 · complete · Драма, Школа · переклад: Nyavka, Гутя
+- [Гібридна дитина](https://anitube.in.ua/2111-gbridna-ditina.html) · ? · 4/4 · complete · Драма, Історія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Гігантські звірі з Арсу](https://anitube.in.ua/4177-ggantsk-zvr-z-arsu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Bodi4ka
+- [Гімнастичний самурай](https://anitube.in.ua/3674-gmnastichniy-samuray.html) · ? · 11/11 · complete · Спорт · переклад: Серафікус
+- [Гіпервентиляція](https://anitube.in.ua/5665-gperventilyacya.html) · ? · 6/6 · complete · Драма, Еротика, Шьонен-аї · переклад: bills_spirit
+- [Глибини Чорної Компанії](https://anitube.in.ua/3825-glibini-chornoyi-kompanyi.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Fanat22012
+- [Глибоке шаленство. Втрачене дитя](https://anitube.in.ua/3882-gliboke-shalenstvo-vtrachene-ditya.html) · ? · 12/12 · complete · Бойовик, Драма, Фантастика · переклад: Shmyga
+- [Гніздо дракона](https://anitube.in.ua/3558-gnzdo-drakona.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: —
+- [Годинник романтики](https://anitube.in.ua/1945-godinnik-romantiki.html) · ? · 3/3 · complete · Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Годі з мене героїзму!](https://anitube.in.ua/3978-god-z-mene-geroyizmu.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Shmyga
+- [Голова учради - моя наречена! (2 сезон)](https://anitube.in.ua/3641-golova-uchradi-moya-narechena-2.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа, Шьонен · переклад: Хробак
+- [Голова учради — моя наречена! (1 сезон)](https://anitube.in.ua/2454-golova-uchradi-moya-narechena.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon, Хробак
+- [Голодні сестри Міякава](https://anitube.in.ua/6047-golodn-sestri-myakava.html) · ? · 10/10 · complete · Буденність · переклад: SillySashkes
+- [Голос далекої зірки](https://anitube.in.ua/53-golos-dalekoyi-zrki.html) · ? · 1/1 · complete · Драма, Меха, Романтика, Фентезі · переклад: Amoeba
+- [Гора духовного меча: Банкет зоряного неба](https://anitube.in.ua/2636-gora-duhovnogo-mecha-banket-zoryanogo-neba.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Морейн
+- [Гордість зірок](https://anitube.in.ua/3931-gordst-zrok.html) · ? · 12/12 · complete · Музичний · переклад: Nyavka
+- [Горянин: У пошуках помсти](https://anitube.in.ua/3704-goryanin-u-poshukah-pomsti.html) · ? · 1/1 · complete · Бойовик, Жахи, Фантастика · переклад: Час_настал
+- [Господар майстерні через непорозуміння: історія про колишнього різноробочого групи, який насправді мав ранг SSS у всьому, крім бою.](https://anitube.in.ua/5255-istorya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Optimist, Surgeon, HopeHopper
+- [Готель Апокаліпсис](https://anitube.in.ua/5298-apoka.html) · ? · 12/12 · complete · Буденність, Фантастика · переклад: Ейдж, 37ий
+- [Готель нелюдей](https://anitube.in.ua/5410-gotel-nelyudey.html) · ? · 13/13 · complete · Бойовик, Драма · переклад: Kurama, Zmiona, Iceblood
+- [Готель потойбічного світу](https://anitube.in.ua/5700-gotel-potoybchnogo-svtu.html) · ? · 26/26 · complete · Джьосей, Драма, Романтика, Фентезі · переклад: Endiff, Файний леґінь
+- [Готель потойбічного світу (2 сезон)](https://anitube.in.ua/5792-gotel-potoybchnogo-svtu-2-sezon.html) · ? · 12/12 · complete · Джьосей, Драма, Романтика, Фентезі · переклад: Endiff
+- [Готування просто неба з абсурдними здібностями](https://anitube.in.ua/4190-gotuvannya-prosto-neba-z-absurdnimi-zdbnostyami.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Andr, Yeskind, ксюша, CoolVi, воскресіння
+- [Готування просто неба з абсурдними здібностями (2 сезон)](https://anitube.in.ua/5521-gotuvannya-prosto-neba-z-absurdnimi-zdbnostyami-2-sezon.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Ейдж, Andr
+- [Готуємо разом з Валькіріями](https://anitube.in.ua/5142-gotuyemo-razom-z-valkryami.html) · ? · 10/10 · complete · Комедія · переклад: Zero Seven
+- [Готуємо разом з Валькіріями 2](https://anitube.in.ua/5497-gotuyemo-razom-z-valkryami-2.html) · ? · 8/8 · complete · Буденність, Комедія · переклад: Zero Seven
+- [Готуємо разом з Валькіріями: Спеціальний весняний фестиваль](https://anitube.in.ua/5498-gotuyemo-razom-z-valkryami-specalniy-vesnyaniy-festival.html) · ? · 1/1 · complete · Комедія · переклад: Zero Seven
+- [Гра Брехунів](https://anitube.in.ua/5840-gra-brehunv.html) · ? · 26/26 · complete · Драма, Психологія, Сейнен, Триллер, Фантастика · переклад: Legat, сірий кардинал, Anasteysha
+- [Гра в друзів](https://anitube.in.ua/3942-gra-v-druzv.html) · ? · 12/12 · complete · Психологія, Шьонен · переклад: mari_mark
+- [Гра в піраміду](https://anitube.in.ua/6217-gra-v-pramdu.html) · ? · 9/9 · complete · Драма, Психологія, Школа · переклад: Переклади Владислава, Maxx Light
+- [Гра Дарвіна](https://anitube.in.ua/3518-gra-darvna.html) · ? · 11/11 · complete · Бойовик, Детектив, Шьонен · переклад: Hoshi, VOLCUA, Вояка Schweik, Stepalex
+- [Гра Короля](https://anitube.in.ua/3013-gra-korolya.html) · ? · 12/12 · complete · Деменція, Драма, Жахи, Містика, Надприродне, Школа · переклад: Jeka
+- [Гра на трильйон](https://anitube.in.ua/4974-gra-na-trilyon.html) · ? · 26/26 · complete · Драма · переклад: Ейдж, K0wbassa
+- [Грабіжник](https://anitube.in.ua/3523-grabzhnik.html) · ? · 24/24 · complete · Бойовик, Еччі, Фентезі, Шьонен · переклад: Simona
+- [Гравітація / Тяжіння](https://anitube.in.ua/2757-gravtacya-tyazhnnya.html) · ? · 2/2 · complete · Комедія, Романтика, Шьоджьо, Шьонен-аї · переклад: Kohinsan, Gelena_Tkaczenko
+- [Графіті Гурманки](https://anitube.in.ua/2109-graft-gurmanki.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Harinezumi Sakura
+- [Гренадерка: Усміхнена Воїтелька](https://anitube.in.ua/5699-grenaderka-usmhnena-voyitelka.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Пригоди, Шьонен · переклад: Endiff
+- [Гріхи Кяшана](https://anitube.in.ua/3689-grhi-kyashana.html) · ? · 24/24 · complete · Бойовик, Драма, Пригоди, Психологія, Фантастика · переклад: Maslinka
+- [Гувернер доньки герцога](https://anitube.in.ua/5426-guverner-donki-gercoga.html) · ? · 12/12 · complete · Фентезі · переклад: Пательня, Рулет
+- [Гуртожиток вампірів](https://anitube.in.ua/4757-gurtozhitok-vamprv.html) · ? · 12/12 · complete · Надприродне, Романтика · переклад: Ейдж
+- [Ґабріель кидає школу](https://anitube.in.ua/2870-gabrel-kidaye-shkolu.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа, Шьонен · переклад: VOLCUA, Bodi4ka
+- [Ґалілей Донна](https://anitube.in.ua/2397-galley-donna.html) · ? · 11/11 · complete · Пригоди, Фантастика · переклад: Mikkie
+- [Ґангрейв](https://anitube.in.ua/1739-angreyv.html) · ? · 26/26 · complete · Драма, Містика, Пригоди, Фентезі · переклад: —
+- [Ґанґліон](https://anitube.in.ua/5922-anlon.html) · ? · 24/24 · complete · Бойовик, Комедія, Пародія · переклад: Endiff
+- [Ґанґста / Гангстери](https://anitube.in.ua/2194-gn.html) · ? · 12/12 · complete · Бойовик, Драма · переклад: sei, MadGuy
+- [Ґанц](https://anitube.in.ua/2963-anc.html) · ? · 26/26 · complete · Бойовик, Драма, Еротика, Жахи, Фантастика · переклад: Mikola_sat, MadGuy
+- [Ґанц:О](https://anitube.in.ua/2825-ganc-o.html) · ? · 1/1 · complete · Драма, Жахи, Пригоди, Фантастика · переклад: MadGuy, Mikola_sat
+- [Ґарґантія на зеленій планеті](https://anitube.in.ua/2191-gargantya-na-zeleny-planet.html) · ? · 13/13 · complete · Меха, Фантастика · переклад: Surgeon
+- [Ґачіакута](https://anitube.in.ua/5405-achakuta.html) · ? · 24/24 · complete · Бойовик, Фентезі, Шьонен · переклад: 37ий, Optimist, Tefia, Hordi
+- [Ґеймери!](https://anitube.in.ua/3140-geymeri.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: sorochan.orest
+- [Ґенешафт](https://anitube.in.ua/4370-gene.html) · ? · 13/13 · complete · Меха, Пригоди, Фантастика · переклад: Jima Lostintime
+- [Ґеншікен](https://anitube.in.ua/6072-enshken.html) · ? · 12/12 · complete · Комедія, Пародія, Сейнен · переклад: Рулет
+- [Ґівен](https://anitube.in.ua/3432-hiwen.html) · ? · 11/11 · complete · Драма, Музичний, Романтика, Шьонен-аї · переклад: bills_spirit, Kitsune studio
+- [Ґівен фільм 3: До моря](https://anitube.in.ua/5732-ven-flm-3-do-morya.html) · ? · 1/1 · complete · Драма, Музичний, Шьонен-аї · переклад: taero
+- [Ґівен: З іншого боку](https://anitube.in.ua/4265-gven-z-nshogo-boku.html) · ? · 1/1 · complete · Драма, Музичний, Романтика, Шьонен-аї, Школа · переклад: bills_spirit
+- [Ґівен. Фільм](https://anitube.in.ua/3753-gven-flm.html) · ? · 1/1 · complete · Буденність, Драма, Музичний, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Ґівен. Фільм 2. Збірка Хіїраґі](https://anitube.in.ua/5042-ven-flm-2-zbrka-hyira.html) · ? · 1/1 · complete · Драма, Музичний, Шьонен-аї · переклад: taero, bills_spirit, Wadlock, Мірія Драгос, Homuyakiren
+- [Ґімпачі Сенсей: Клас 3-Я](https://anitube.in.ua/5561-mpach-sensey-klas-3-ya.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: Gehrman
+- [ҐІНТАМА: Новий переказ історії про Бенідзакуру](https://anitube.in.ua/6029-ntama-noviy-perekaz-storyi-pro-bendzakuru.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Історія, Комедія, Пародія, Фантастика, Шьонен · переклад: Одруківка
+- [Ґлейпнір](https://anitube.in.ua/3577-gleypnr.html) · ? · 13/13 · complete · Бойовик, Детектив, Еччі, Надприродне, Сейнен · переклад: Fanat22012
+- [Ґносія](https://anitube.in.ua/5547-n.html) · ? · 21/21 · complete · Фантастика · переклад: Plus Ultra, Surgeon
+- [Ґодзіла: планета монстрів](https://anitube.in.ua/3105-odzla-planeta-monstrv-chastina-1-godzilla-part-1-planet-of-the-monsters.html) · ? · 1/1 · complete · Бойовик, Драма, Постапокаліптика, Фантастика · переклад: MadGuy
+- [Ґодзіла. Точка сингулярності](https://anitube.in.ua/3766-godzla-tochka-singulyarnost.html) · ? · 13/13 · complete · Бойовик, Меха, Фантастика · переклад: Fanat22012, спільнота SubAutumn
+- [Ґокусен](https://anitube.in.ua/4648-kusen.html) · ? · 13/13 · complete · Буденність, Джьосей, Драма, Комедія, Школа · переклад: Junker Erl
+- [Ґотика](https://anitube.in.ua/2327-gotika.html) · ? · 24/24 · complete · Детектив, Драма, Комедія, Романтика · переклад: Gedet, VOLCUA, Murasaki Sumire
+- [Ґранбелм](https://anitube.in.ua/3423-gran.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Ґрімґар із ілюзій та попелу](https://anitube.in.ua/2344-grmgar-z-lyuzy-ta-popelu.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Mad_Company, KatMaster
+- [Ґрісая: Фантомний Триґер](https://anitube.in.ua/5137-rsaya-fantomniy-trier.html) · ? · 13/13 · complete · Бойовик, Школа · переклад: Legat
+- [Ґрісая: Фантомний Триґер - СОРД](https://anitube.in.ua/5100-rsaya-fantomniy-trier-sord.html) · ? · 2/2 · complete · Бойовик, Школа · переклад: Legat
+- [Ґрісая: Фантомний Триґер - Спостерігаюча за зорями](https://anitube.in.ua/5136-rsaya-fantomniy-trier-sostergayucha-za-zoryami.html) · ? · 1/1 · complete · Бойовик, Школа · переклад: Legat
+- [Ґуррен Лаґанн](https://anitube.in.ua/2113-gurrrlaggg.html) · ? · 27/27 · complete · Бойовик, Драма, Комедія, Меха, Пригоди, Фантастика · переклад: MadGuy, Andrulik_original
+- [Ґуррен Лаґанн: Вогні у небі - то зорі](https://anitube.in.ua/5728-urren-laann-vogn-u-neb-to-zor.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Andrulik_original
+- [Ґьорлз Бенд Край / Крик дівочого гурту](https://anitube.in.ua/4759-orlz-bend.html) · ? · 13/13 · complete · Буденність, Музичний · переклад: Ейдж, Aishin, Gubr, Fanat22012
+- [Д-Фраг!](https://anitube.in.ua/4079-d-frag.html) · ? · 12/12 · complete · Комедія, Школа · переклад: mari_mark, Bodi4ka
+- [Дайте цій скорботній душі піти у відставку](https://anitube.in.ua/4965-dayte-cy-skorbotny-dush-pti-u-vdstavku.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Andr
+- [Дайте цій скорботній душі піти у відставку частина 2](https://anitube.in.ua/5540-dayte-cy-skorbotny-dush-pti-u-vdstavku-chastina-2.html) · ? · 11/11 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Andr
+- [Даллос](https://anitube.in.ua/3437-dall.html) · ? · 4/4 · complete · Бойовик, Меха, Фантастика · переклад: Вояка Schweik
+- [Данганронпа: школа надії та відчаю](https://anitube.in.ua/3967-danganronpa-shkola-nadyi-ta-vdchayu.html) · ? · 13/13 · complete · Детектив, Жахи, Психологія, Школа · переклад: Kohut
+- [Дандадан (1 сезон)](https://anitube.in.ua/4896-dan.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Любисток, Irinniada, Legat, Tanaroshu, Aishin, Рустам Ткаченко, Furunze, Ukrainskiygul, Масік
+- [Дандадан (2 сезон)](https://anitube.in.ua/5380-dand-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Ейдж, Legat, Irinniada, Рустам Ткаченко, Fanat22012, Масік, Lifay
+- [Дванадцять місяців](https://anitube.in.ua/5344-dvanadcyat-msyacv.html) · ? · 1/1 · complete · Для дітей, Фентезі · переклад: феномен
+- [Дволика сестричка Умару (1 сезон)](https://anitube.in.ua/2369-dvolika-sestrichka-umaru-1-sezon.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Sashi Chak, Вояка Schweik
+- [Дволика сестричка Умару (сезон 2)](https://anitube.in.ua/3012-umaru-chan-r-dvolika-sestrichka-umaru-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Sashi Chak, Вояка Schweik
+- [Дев'ятиколірний олень](https://anitube.in.ua/4696-devyatikolrniy-olen.html) · ? · 1/1 · complete · Надприродне · переклад: Надія
+- [Дев'ятнадцять](https://anitube.in.ua/2952-19.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Gwean, Maslinka
+- [Девілмен: Плаксій](https://anitube.in.ua/3393-devlmen-plaksy.html) · ? · 10/10 · complete · Бойовик, Деменція, Жахи, Надприродне · переклад: Furunze, Серафікус, ChikiDUB
+- [Деджі зустрічає дівчину](https://anitube.in.ua/4448-dedzh-zustrchaye-dvchinu.html) · ? · 12/12 · complete · Буденність · переклад: —
+- [Дек0мани](https://anitube.in.ua/4018-dek0mani.html) · ? · 12/12 · complete · Детектив, Фентезі · переклад: Gedet
+- [Декаданс](https://anitube.in.ua/3609-dekadans.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Maslinka, Gedet
+- [Демон-лисиця](https://anitube.in.ua/4616-demon-lisicya.html) · ? · 35/35 · complete · Бойовик, Драма, Пригоди, Фентезі, Шьонен · переклад: Aspid
+- [Демоничка з нашого району (1 сезон)](https://anitube.in.ua/4351-demonichka-z-nashogo-rayonu.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: Марічка
+- [Демоничка з нашого району (2 сезон)](https://anitube.in.ua/4528-demonichka-z-nashogo-rayonu-2.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: Irinniada
+- [День гніву](https://anitube.in.ua/5869-den-gnvu.html) · ? · 17/17 · complete · Бойовик, Війна, Надприродне · переклад: NS4CH
+- [День, коли я стала богом](https://anitube.in.ua/3672-den-koli-ya-stala-bogom.html) · ? · 12/12 · complete · Драма, Фентезі · переклад: Simona
+- [Держслужбовці опівнічних таємниць](https://anitube.in.ua/3513-derzhsluzhbovc-opvnchnih-tayemnic.html) · ? · 12/12 · complete · Детектив, Надприродне, Фентезі · переклад: Nobunaga, Надія
+- [Деріда, що стрибає крізь час](https://anitube.in.ua/3264-derda-scho-stribaye-krz-chas.html) · ? · 12/12 · complete · Бойовик, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Детектив Конан      проти Кайто Кіда](https://anitube.in.ua/5223-detektiv.html) · ? · 1/1 · complete · Детектив, Комедія, Пригоди, Шьонен · переклад: KingGalant, Vikkocchka
+- [Детектив Конан Впіймане у її очах](https://anitube.in.ua/3361-detektiv.html) · ? · 1/1 · complete · Детектив, Комедія, Пригоди, Шьонен · переклад: Мамай
+- [Детектив Конан Замінований Хмарочос](https://anitube.in.ua/2893-detektiv.html) · ? · 1/1 · complete · Детектив, Драма, Комедія, Містика · переклад: Мамай
+- [Детектив Конан Останній чарівник століття](https://anitube.in.ua/3196-detektiv.html) · ? · 1/1 · complete · Детектив, Комедія, Пригоди, Шьонен · переклад: Мамай
+- [Детектив Конан Чотирнадцять жертв](https://anitube.in.ua/2995-detektiv.html) · ? · 1/1 · complete · Детектив, Драма, Комедія, Містика, Пригоди · переклад: Мамай
+- [Детектив Конан: Історія Хайбари Ай](https://anitube.in.ua/4522-detective.html) · ? · 1/1 · complete · Детектив, Шьонен · переклад: KingGalant
+- [Детектив Конан: Кулак синього сапфіру](https://anitube.in.ua/5456-detektiv-konan-kulak-sinogo-sapfru.html) · ? · 1/1 · complete · Бойовик, Детектив, Драма, Комедія, Шьонен · переклад: Ryanha Son
+- [Детектив Конан: Чорна залізна Субмарина](https://anitube.in.ua/4671-detektiv.html) · ? · 1/1 · complete · Детектив, Шьонен · переклад: KingGalant, Vikkocchka
+- [Детектив-медіум Якумо](https://anitube.in.ua/1954-detektiv-medum-yakumo.html) · ? · 13/13 · complete · Детектив, Містика, Пригоди · переклад: AdrianZP, Endiff
+- [Детектив-мільйонер: Невичерпний баланс](https://anitube.in.ua/3581-detektiv-mlyoner-nevicherpniy-balans.html) · ? · 11/11 · complete · Детектив, Пригоди · переклад: Surgeon
+- [Детективи в ці дні...](https://anitube.in.ua/5383-detektivi-v-c-dn.html) · ? · 12/12 · complete · Детектив, Комедія, Сейнен · переклад: Raddy, Рей Рей
+- [Детективи Фууто: Портрет Камен Райдера Скала](https://anitube.in.ua/5804-detektivi-fuuto-portret-kamen-raydera-skala.html) · ? · 1/1 · complete · Бойовик, Детектив, Містика, Надприродне · переклад: Doctor Os'
+- [Детективка вже мертва](https://anitube.in.ua/3823-detektivka-vzhe-mertva.html) · ? · 12/12 · complete · Детектив, Драма, Комедія, Романтика · переклад: AniSky, Miroi, Kniger, Lana
+- [Детективка-хуліганка](https://anitube.in.ua/6032-detektivka-hulganka.html) · ? · 2/2 · complete · Бойовик, Детектив, Драма, Містика, Шьоджьо, Школа · переклад: NS4CH
+- [Детективне агентство Лі](https://anitube.in.ua/4322-detektivne-agentstvo-l.html) · ? · 6/6 · complete · Детектив, Комедія · переклад: Yeskind
+- [Детективне агентство прекрасних хлопчиків](https://anitube.in.ua/3788-detektivne-agentstvo-prekrasnih-hlopchikv.html) · ? · 12/12 · complete · Детектив, Школа · переклад: Furunze
+- [Детройт Місто Металу / Детройт метал сіті](https://anitube.in.ua/2452-detroyt-msto-metalu.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: MadGuy
+- [Джинг - король злодіїв](https://anitube.in.ua/2951-dzhing-korol-zlodyiv-jing-king-of-bandits-king-of-bandit-jing-jing.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: Eredelka
+- [Джинг - король злодіїв. На сьомому небі](https://anitube.in.ua/3884-dzhing-korol-zlodyiv-na-somomu-neb.html) · ? · 3/3 · complete · Комедія, Пригоди, Психологія, Фентезі, Шьонен · переклад: Eredelka
+- [Джібіейт](https://anitube.in.ua/3640-dzhbeyt.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Жахи, Фентезі · переклад: спільнота SubAutumn
+- [Джульєтта зі школи-інтернату](https://anitube.in.ua/5227-dzhulyetta-z-shkoli-nternatu.html) · ? · 12/12 · complete · Бойовик, Комедія, Романтика, Школа, Шьонен · переклад: Sinko
+- [Джюоосей](https://anitube.in.ua/1924-dzhyuoosey.html) · ? · 11/11 · complete · Драма, Пригоди, Фантастика, Шьоджьо · переклад: Mirra
+- [Дзвіночок Чіріна](https://anitube.in.ua/3202-chirin.html) · ? · 1/1 · complete · Драма, Казка, Пригоди · переклад: —
+- [Дзеншю: Переробити все](https://anitube.in.ua/5144-dzenshyu-pererobiti-vse.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Ейдж, Джек Ріден, 37ий, Furunze, taero, Рей Рей, Anzya, nonheas
+- [Дзиґа](https://anitube.in.ua/1996-dziga.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: bills_spirit
+- [Дива на день народження](https://anitube.in.ua/3587-diva-na-den-narodzhennya.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Areyssword
+- [Диваки з маєтку Кавай (1 сезон)](https://anitube.in.ua/1988-divaki-z-mayetku-kavay-1-sezon.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Атер Катта
+- [Дивне таксі](https://anitube.in.ua/3791-divne-taks.html) · ? · 13/13 · complete · Буденність, Детектив · переклад: спільнота SubAutumn
+- [Диво зоряного неба](https://anitube.in.ua/1751-divo-zoryanogo-neba.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Maslinka
+- [Дивовижна юність сиблінгів](https://anitube.in.ua/1955-divovizhna-yunst-siblngv.html) · ? · 14/14 · complete · Буденність, Джьосей, Комедія, Шьоджьо · переклад: bills_spirit
+- [Дивовижне космічне кохання](https://anitube.in.ua/3816-divovizhne-kosmchne-kohannya.html) · ? · 1/1 · complete · Драма, Романтика, Фантастика, Шьонен-аї · переклад: bills_spirit
+- [Дитина улюбленця / Моя зірка (1 сезон)](https://anitube.in.ua/4306-ditina-ulyublencya-moya-zrka.html) · ? · 11/11 · complete · Драма, Надприродне · переклад: Mashiro, Foxy, mileena, Лісовий Вітер, Va'al
+- [Дитина улюбленця / Моя зірка (2 сезон)](https://anitube.in.ua/4823-ditina-ulyublencya-moya-zrka-2-sezon.html) · ? · 13/13 · complete · Драма, Надприродне · переклад: Mashiro, KatMaster, Jebb, Asp, Джек Ріден, Tefia, Va'al
+- [Дитина улюбленця / Моя зірка (3 сезон)](https://anitube.in.ua/5661-ditina-ulyublencya-moya-zrka-3-sezon.html) · ? · 11/11 · complete · Драма, Надприродне, Сейнен · переклад: Va'al, Gubr, Sinko, Nani
+- [Дитсадок Деліко / Гніздо Деліко](https://anitube.in.ua/4963-ditsadok-delko-gnzdo-delko.html) · ? · 13/13 · complete · Містика, Фентезі · переклад: Ейдж, Kotyavr, Enlee, Anzya, Надія
+- [Дитя Місячних Богів](https://anitube.in.ua/4590-ditya-msyachnih-bogv.html) · ? · 1/1 · complete · Детектив · переклад: R. Neve, Tanaroshu
+- [Дитя погоди](https://anitube.in.ua/2590-ditya-pogodi.html) · ? · 1/1 · complete · Буденність, Драма, Містика, Романтика · переклад: Gedet
+- [Дитя хаосу](https://anitube.in.ua/2713-ditya-haosu.html) · ? · 12/12 · complete · Містика, Надприродне, Психологія, Фантастика · переклад: MadGuy
+- [Диявол теж плаче](https://anitube.in.ua/32-diyavol-tezh-plache.html) · ? · 12/12 · complete · Містика, Пригоди, Фентезі · переклад: Diagendevil, Okashi
+- [Диявол теж Плаче](https://anitube.in.ua/5303-diyavol-tezh-plache.html) · ? · 8/8 · complete · Бойовик, Містика, Надприродне, Фентезі · переклад: xilliane, Дамбест, Andr, Marí, Nastinda
+- [Диявол теж Плаче 2](https://anitube.in.ua/5900-diyavol-tezh-plache-2.html) · ? · 8/8 · complete · Бойовик, Містика, Надприродне, Фентезі · переклад: —
+- [Дияволиця](https://anitube.in.ua/2114-diyavolicya.html) · ? · 26/26 · complete · Еротика, Жахи, Фентезі · переклад: Kallaider
+- [Дияволичка Мемумему](https://anitube.in.ua/3207-diyavolichka-memumemu.html) · ? · 1/1 · complete · Комедія · переклад: Sashi Chak
+- [Диявольські коханці (1 сезон)](https://anitube.in.ua/1883-diyavolsk-kohanc-1-sezon.html) · ? · 12/12 · complete · Готика, Містика, Шьоджьо · переклад: Русалка
+- [Диявольські коханці: Більше крові](https://anitube.in.ua/3035-diyavolsk-kohanc-blshe-krov.html) · ? · 12/12 · complete · Містика, Шьоджьо, Школа · переклад: AtomicSubs
+- [Ді Ґрей-мен (ТБ-1)](https://anitube.in.ua/80-d-rey-men.html) · ? · 103/103 · complete · Драма, Комедія, Пригоди, Фентезі · переклад: Joone
+- [Ді.Ґрей-мен: Святі (ТБ-2)](https://anitube.in.ua/2501-d-grey-men-svyat-tb-2.html) · ? · 13/13 · complete · Бойовик, Містика, Фентезі · переклад: Simona
+- [Діва Розена, Діви Розена (сезон 1)](https://anitube.in.ua/3113-dva-rozena.html) · ? · 12/12 · complete · Драма, Комедія, Містика · переклад: Mikkie
+- [Діва Розена, Діви Розена: Перезаведення (сезон 3)](https://anitube.in.ua/3147-dvi-rozena-perezavedennya.html) · ? · 13/13 · complete · Драма, Комедія, Пригоди · переклад: kotobenko, Animeguy
+- [Діва Розена, Діви Розена: Сни (сезон 2)](https://anitube.in.ua/3123-dvi-rozena-sni.html) · ? · 12/12 · complete · Драма, Комедія, Містика, Пригоди · переклад: kotobenko, Atir, Plyuh
+- [Діви дикого сезону](https://anitube.in.ua/3436-dvi-dikogo-sezonu.html) · ? · 12/12 · complete · Драма, Школа, Шьонен · переклад: PriFak, Haku, Lia Kim, Суан
+- [Дівки з Задвірків](https://anitube.in.ua/3240-dvki-z-zadvrkv.html) · ? · 10/10 · complete · Еччі, Комедія, Сейнен · переклад: Simona
+- [Дівчата & Танки Фільм](https://anitube.in.ua/4576-dvchata-tanki-flm.html) · ? · 1/1 · complete · Бойовик, Війна, Школа · переклад: NS4CH
+- [Дівчата & Танки: Фінал](https://anitube.in.ua/4577-dvchata-tanki-fnal.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH, Maxx Light
+- [Дівчата в обладунках](https://anitube.in.ua/4721-dvchata-v-obladunkah.html) · ? · 12/12 · complete · Бойовик, Війна, Фентезі · переклад: Aspid
+- [Дівчата і танки](https://anitube.in.ua/2979-dvchata.html) · ? · 12/12 · complete · Війна, Школа · переклад: Noviy Geroy, Mao, NS4CH
+- [Дівчата і танки: Битва за дайкон!](https://anitube.in.ua/4633-dvchata-tanki-bitva-za-daykon.html) · ? · 2/2 · complete · Війна, Комедія, Школа · переклад: NS4CH
+- [Дівчата і танки: Спецвипуски](https://anitube.in.ua/4580-dvchata-tanki-specvipuski.html) · ? · 6/6 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Справжній матч з Анціо](https://anitube.in.ua/4579-dvchata-tanki-spravzhny-match-z-anco.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Справжній матч з Анціо! -Лекція Акіями Юкарі на тему італійських танків](https://anitube.in.ua/4635-dvchata-tanki-spravzhny-match-z-anco-lekcya-akyami-yukar-na-temu-talyskih-tankv.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Танковий курс Акіями Юкарі](https://anitube.in.ua/4634-dvchata-tanki-tankoviy-kurs-akyami-yukar.html) · ? · 6/6 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал Частина 2](https://anitube.in.ua/4578-dvchata-tanki-fnal-chastina-2.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал Частина 3](https://anitube.in.ua/4581-dvchata-tanki-fnal-chastina-3.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал частина 4](https://anitube.in.ua/4935-dvchata-tanki-fnal-chastina-4.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH, Maxx Light
+- [Дівчата-скелелази](https://anitube.in.ua/3671-dvchata-skelelazi.html) · ? · 12/12 · complete · Комедія, Спорт, Школа · переклад: Шtrudeльоk
+- [Дівчатка в окулярах](https://anitube.in.ua/2016-dvchatka-v-okulyarah.html) · ? · 4/4 · complete · Буденність, Комедія, Романтика · переклад: Chewey
+- [Дівчатка з Хоккайдо дуже милі](https://anitube.in.ua/4610-dvchatka-z-hokkaydo-duzhe-mil.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: taero, nonheas, DIMON4IK5K, Deorix
+- [Дівчачий Табір - Фільм](https://anitube.in.ua/4176-dvchachiy-tabr-flm.html) · ? · 1/1 · complete · Буденність, Комедія · переклад: K0wbassa
+- [Дівчачий Табір (1 сезон)](https://anitube.in.ua/3118-dvchachiy-tabr.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: K0wbassa, TrIgeR
+- [Дівчачий табір (Сезон 2)](https://anitube.in.ua/3716-dvchachiy-tabr-sezon-2.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: K0wbassa
+- [Дівчачий табір (Сезон 3)](https://anitube.in.ua/4723-dvchachiy-tabr-sezon-3.html) · ? · 12/12 · complete · Буденність, Пригоди · переклад: K0wbassa
+- [Дівчина Боббі](https://anitube.in.ua/3244-dvchina-bobb.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Gunner
+- [Дівчина з опери](https://anitube.in.ua/5449-dvchina-z-operi.html) · ? · 13/13 · complete · Драма, Шьоджьо, Школа · переклад: Endiff
+- [Дівчина з Того Боку](https://anitube.in.ua/4454-dvchina-z-togo-boku.html) · ? · 1/1 · complete · Надприродне, Шьонен · переклад: R. Neve
+- [Дівчина з червоної книги](https://anitube.in.ua/5940-dvchina-z-chervonoyi-knigi.html) · ? · 12/12 · complete · Драма, Надприродне, Романтика, Фентезі, Школа · переклад: Endiff
+- [Дівчина знизу / Причина закохатися](https://anitube.in.ua/4338-dvchina-znizu-prichina-zakohatisya.html) · ? · 22/22 · complete · Драма, Романтика, Школа · переклад: Shiman, Іннокентій
+- [Дівчина і ще дівчина (1 сезон)](https://anitube.in.ua/3834-dvchina-sche-dvchina.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Дівчина і ще дівчина (2 сезон)](https://anitube.in.ua/4502-dvchina-sche-dvchina-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Дівчина напрокат (1 сезон)](https://anitube.in.ua/3616-dvchina-naprokat.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Furunze, Romix, Sekishi
+- [Дівчина напрокат (2 сезон)](https://anitube.in.ua/4003-dvchina-naprokat-sezon-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Furunze, SashkoSan72, Olimark.voice
+- [Дівчина напрокат (3 сезон)](https://anitube.in.ua/4395-dvchina-naprokat-3-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Furunze
+- [Дівчина напрокат (4 сезон)](https://anitube.in.ua/5376-dvchina-naprokat-4-sezon.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Furunze, Optimist
+- [Дівчина напрокат (5 сезон)](https://anitube.in.ua/5847-dvchina-naprokat-5-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Optimist
+- [Дівчина та її сторожовий пес](https://anitube.in.ua/4466-dvchina-ta-yiyi-storozhoviy-pes.html) · ? · 13/13 · complete · Романтика, Школа · переклад: Suit0n, Білі Джин
+- [Дівчина-йокай Дзакуро](https://anitube.in.ua/5446-dvchina-yokay-dzakuro.html) · ? · 13/13 · complete · Війна, Історія, Надприродне, Романтика · переклад: Sinko
+- [Дівчина-циклоп Сайпу](https://anitube.in.ua/3790-dvchina-ciklop-saypu.html) · ? · 12/12 · complete · Буденність, Еччі, Комедія, Школа · переклад: Starlight
+- [Дівчина, що мені подобається розмовляє окінавською](https://anitube.in.ua/5141-dvchina-scho-men-podobayetsya-rozmovlyaye-oknavskoyu.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Ейдж
+- [Дівчина, що мені подобається, забула свої окуляри](https://anitube.in.ua/4378-dvchina-scho-men-podobayetsya-zabula-svoyi-okulyari.html) · ? · 13/13 · complete · Комедія, Школа, Шьонен · переклад: ICO, Aishin, JohnnyFranke
+- [Дівчинка з Потойбіччя](https://anitube.in.ua/3484-dvchinka-z-potoybchchya.html) · ? · 1/1 · complete · Надприродне, Шьонен · переклад: не потребує
+- [Дівчинка чарівниця Лірична Наноха](https://anitube.in.ua/6001-dvchinka-charvnicya-lrichna-nanoha.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха Фільм 2](https://anitube.in.ua/6012-dvchinka-charvnicya-lrichna-nanoha-flm-2.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха: Відображення (Фільм 3)](https://anitube.in.ua/6023-dvchinka-charvnicya-lrichna-nanoha-vdobrazhennya-flm-3.html) · ? · 1/1 · complete · Бойовик, Драма, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха: Детонація (Фільм 4)](https://anitube.in.ua/6031-dvchinka-charvnicya-lrichna-nanoha-detonacya-flm-4.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо · переклад: Stayler
+- [Дівчинка-вбивця (1 сезон)](https://anitube.in.ua/3442-dvchinka-vbivcya-1-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Драма, Психологія, Фантастика · переклад: Furunze, Hananika
+- [Дівчинка-супутник і молочна корова](https://anitube.in.ua/4072-dvchinka-suputnik-molochna-korova.html) · ? · 1/1 · complete · Для дітей, Комедія, Містика, Романтика, Фантастика · переклад: Анчоус
+- [Дівчинка, що бачить](https://anitube.in.ua/3871-dvchinka-scho-bachit.html) · ? · 12/12 · complete · Жахи, Комедія, Надприродне · переклад: Surgeon
+- [Дівчинка, що стрибала крізь час](https://anitube.in.ua/2-dvchinka-scho-stribala-krz-chas.html) · ? · 1/1 · complete · Драма, Пригоди, Романтика, Фантастика · переклад: Houkiboshi, Seyn Een
+- [Дідуган Зед](https://anitube.in.ua/2958-ddugan-zed-roujin-z-rjin-z-dd-zet.html) · ? · 1/1 · complete · Драма, Комедія, Кіберпанк, Меха, Фантастика · переклад: EvGaS
+- [Дім із маленьких кубиків](https://anitube.in.ua/3590-dm-z-malenkih-kubikv.html) · ? · 1/1 · complete · Драма · переклад: Леді22
+- [Діти вовка: Аме та Юкі](https://anitube.in.ua/1786-dti-vovka-ame-ta-yuk.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: Sensetivity, Gedet
+- [Діти моря](https://anitube.in.ua/3560-dti-morya.html) · ? · 1/1 · complete · Детектив, Драма, Містика, Надприродне, Сейнен · переклад: Maslinka
+- [Діти сім'ї Шіунджі](https://anitube.in.ua/5295-ditu.html) · ? · 12/12 · complete · Комедія · переклад: Ейдж, Legat
+- [Діти, що женуться за зорями](https://anitube.in.ua/25-dti-scho-zhenutsya-za-zoryami.html) · ? · 1/1 · complete · Пригоди, Романтика, Фентезі · переклад: Sensetivity
+- [Діяльність звичайного чоловіка у віртуальному світі VRMMO](https://anitube.in.ua/4701-dyalnst-zvichaynogo-cholovka-u-vrtualnomu-svt-vrmmo.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Raffaelle
+- [До забутих священних звірів](https://anitube.in.ua/4147-do-zabutih-svyaschennih-zvrv.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фентезі, Шьонен · переклад: Plyuh
+- [До зустрічі влітку](https://anitube.in.ua/2161-do-zustrch-vltku.html) · ? · 13/13 · complete · Буденність, Комедія, Романтика, Фантастика · переклад: феномен
+- [До нас завітав тигр](https://anitube.in.ua/6176-do-nas-zavtav-tigr.html) · ? · 8/8 · complete · Комедія, Надприродне · переклад: Переклади Владислава
+- [До самої смерті однієї відьми](https://anitube.in.ua/5261-do-samoyi-smert-odnyeyi-vdmi.html) · ? · 12/12 · complete · Драма, Пригоди, Фантастика · переклад: Optimist, Sinko
+- [Добраніч, світе](https://anitube.in.ua/4743-dobranch-svte.html) · ? · 12/12 · complete · Драма, Фентезі · переклад: —
+- [Добрий Пастир Великої Бібліотеки](https://anitube.in.ua/4268-dobriy-pastir-velikoyi-bbloteki.html) · ? · 12/12 · complete · Романтика, Школа · переклад: BenjiSG
+- [Догма дракона](https://anitube.in.ua/3701-dogma-drakona.html) · ? · 7/7 · complete · Бойовик, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Додому!](https://anitube.in.ua/3835-dodomu.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: TrIgeR, Luthien
+- [Доказ на двох](https://anitube.in.ua/4221-dokaz-na-dvoh.html) · ? · 1/1 · complete · Драма · переклад: TrIgeR, ArkiBuserka
+- [Доктор Стоун (1 сезон)](https://anitube.in.ua/3419-kamin.html) · ? · 24/24 · complete · Пригоди, Фантастика, Шьонен · переклад: error, Суан, KingGalant, Lawwwyy
+- [Доктор Стоун: Наука майбутнього (4 сезон 2 частина)](https://anitube.in.ua/5427-doktor-stoun-nauka-maybutnogo-4-sezon-2-chastina.html) · ? · 12/12 · complete · Комедія, Надприродне, Пригоди · переклад: Gor, taero, Рей Рей, Va'al
+- [Доктор Стоун: Наука майбутнього (4 сезон 3 частина)](https://anitube.in.ua/5817-doktor-stoun-nauka-maybutnogo-4-sezon-3-chastina.html) · ? · 13/13 · complete · Комедія, Надприродне, Пригоди · переклад: Va'al, taero, Gor
+- [Доктор Стоун: Наука майбутнього (4 сезон)](https://anitube.in.ua/5167-doktor-stoun-nauka-maybutnogo-4-sezon.html) · ? · 12/12 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: taero, Рей Рей, Gor, Aspid
+- [Доктор Стоун: Новий світ (3 сезон 2 частина)](https://anitube.in.ua/4516-noviy-svt-3-sezon-2-chastina.html) · ? · 11/11 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: KingGalant, Вояка Schweik, Aspid
+- [Доктор Стоун: Новий світ (3 сезон)](https://anitube.in.ua/4280-doktor-stoun-noviy-svt-3-sezon.html) · ? · 11/11 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: Вояка Schweik, FireRover, Slobozhanec
+- [Доктор Стоун: Рюсуй](https://anitube.in.ua/4234-doktor-stoun-ryusuy.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: Awesomo, Вояка Schweik, Yog Sothoth
+- [Доктор Стоун. Кам’яні війни (Сезон 2)](https://anitube.in.ua/3738-doktor-kamn-vyni.html) · ? · 11/11 · complete · Пригоди, Фантастика, Шьонен · переклад: Суан
+- [Долина п'яти стихій](https://anitube.in.ua/4077-dolina-pyati-stihy.html) · ? · 3/3 · complete · Бойове мистецтво, Бойовик, Історія, Фентезі · переклад: Кіото
+- [Доля / Великий наказ: Остання сингулярність - Великий храм часу: Соломон](https://anitube.in.ua/4482-dolya.html) · ? · 1/1 · complete · Бойовик, Надприродне, Фентезі · переклад: —
+- [Доля: дивна Фальшивка. Світанковий шепіт](https://anitube.in.ua/4379-dolya-divna-falshivka-svtankoviy-shept.html) · ? · 1/1 · complete · Бойовик, Надприродне, Фентезі · переклад: Maslinka, Sinko, Ейдж
+- [Доля/Апокриф](https://anitube.in.ua/2917-dolya.html) · ? · 25/25 · complete · Бойовик, Фентезі · переклад: Surgeon
+- [Доля/Великий карнавал](https://anitube.in.ua/4329-dolya-velikiy-karnaval.html) · ? · 2/2 · complete · Комедія, Надприродне, Фентезі · переклад: Fate UA
+- [Доля/Великий Наказ - Абсолютний демонічний фронт Вавилону](https://anitube.in.ua/3473-dolya.html) · ? · 21/21 · complete · Бойовик, Надприродне, Фентезі · переклад: Surgeon
+- [Доля/Великий наказ - Перший наказ](https://anitube.in.ua/2683-dolya.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: Mad_Company
+- [Доля/Великий Наказ: Камелот. Мандрівка](https://anitube.in.ua/4263-dolya.html) · ? · 1/1 · complete · Бойовик, Надприродне, Фентезі · переклад: Sato
+- [Доля/Великий Наказ: Камелот. Паладін](https://anitube.in.ua/4305-dolya.html) · ? · 1/1 · complete · Бойовик, Надприродне, Фентезі · переклад: Sato
+- [Доля/дивна Фальшивка](https://anitube.in.ua/5087-dolya-divna-falshivka.html) · ? · 13/13 · complete · Бойовик, Надприродне, Фантастика · переклад: Ейдж, Sinko, Maslinka
+- [Доля/Дівчинка-чарівниця Ілія](https://anitube.in.ua/2367-dolya-dvchinka-charvnicya.html) · ? · 10/10 · complete · Махо-шьоджьо, Пригоди · переклад: Surgeon
+- [Доля/Дівчинка-чарівниця Ілія (2 сезон, 1 частина)](https://anitube.in.ua/4422-dolya.html) · ? · 10/10 · complete · Бойовик, Комедія, Фентезі · переклад: Sinko
+- [Доля/Дівчинка-чарівниця Ілія (2 сезон, 2 частина)](https://anitube.in.ua/4779-dolya-dvchinka-charvnicya-lya-2-sezon-2-chastina.html) · ? · 10/10 · complete · Бойовик, Комедія, Фентезі · переклад: Sinko
+- [Доля/Дівчинка-чарівниця Ілія 3](https://anitube.in.ua/4780-dolya-dvchinka-charvnicya-lya-3.html) · ? · 12/12 · complete · Бойовик, Комедія, Фентезі · переклад: Sinko
+- [Доля/Дівчинка-чарівниця Ілія: Безіменна дівчинка світла](https://anitube.in.ua/5009-dolya-dvchinka-charvnicya-lya-bezmenna-dvchinka-svtla.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: Здоровий Глузд
+- [Доля/Дівчинка-чарівниця Ілія: Клятва під снігом](https://anitube.in.ua/3225-dolya.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: Mihaello
+- [Доля/Екстра: Востаннє на біс](https://anitube.in.ua/3104-dolya.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Surgeon, Helga Victim, Simona
+- [Доля/Ніч битви](https://anitube.in.ua/2321-dolya.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Surgeon, Akoman UA, Helga Victim
+- [Доля/Ніч битви: Дотик Небес](https://anitube.in.ua/3451-dolya.html) · ? · 3/3 · complete · Бойовик, Надприродне, Фентезі · переклад: Akoman UA, Sodori
+- [Доля/Ніч битви: Світ нескінченних клинків (1 сезон)](https://anitube.in.ua/2048-dolya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [Доля/Ніч битви: Світ нескінченних клинків (2 сезон)](https://anitube.in.ua/2140-dolya-nch-bitvi-svt-nesknchennih-klinkv-2-sezon.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Surgeon, Sinko
+- [Доля/Початок (1 сезон)](https://anitube.in.ua/1867-dolya.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [Доля/Початок (2 сезон)](https://anitube.in.ua/1942-dolya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: bills_spirit, Sinko
+- [Домашня дівчина](https://anitube.in.ua/3339-domashnya-dvchina.html) · ? · 12/12 · complete · Драма, Романтика, Школа, Шьонен · переклад: Uta
+- [Домашня тваринка, що сидить у мене на колінах, а іноді на голові](https://anitube.in.ua/3329-domashnya-tvarinka-scho-sidit-u-mene-na-kolnah-a-nod-na-golov.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Домініон: Танкова поліція](https://anitube.in.ua/3502-domnon-tankova-polcya.html) · ? · 4/4 · complete · Комедія, Меха, Фантастика, Шьонен · переклад: Ukrop_Bob, Хоттабич
+- [Донька короля демонів занадто добра](https://anitube.in.ua/5636-donka-korolya-demonv-zanadto-dobra.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Lea
+- [Донька убивць демонів: реванш](https://anitube.in.ua/5873-donka-ubivc-demonv-revansh.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик · переклад: Luthien
+- [Допоки я, ставши найсильнішим з нікудишніми навичками дебафів, не знищу все](https://anitube.in.ua/4828-dopoki-ya-stavshi-naysilnshim-z-nkudishnmi-navichkami-debafv-ne-znischu-vse.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: JohnnyFranke, Folld, Maslinka
+- [Дораемон. Динозавр Нобіти](https://anitube.in.ua/2464-doraemon-dinozavr-nobti-doraemon-dino-nobity.html) · ? · 1/1 · complete · Казка, Комедія, Пригоди · переклад: Eredelka
+- [Дороро](https://anitube.in.ua/3334-dururu.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Шьонен · переклад: HeavyUA, Арія, Rainy984, Vova_ss, Ivan_Crystal, PriFak, Серафікус, Mari Sabel, Petrichork, Валевіафан, Nyavka, Аліне, Сафо
+- [Дороро: Пілотний епізод](https://anitube.in.ua/5230-dororo-plotniy-epzod.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: ASG21
+- [Дороронпа!](https://anitube.in.ua/5388-drrdrrdrr.html) · ? · 114/114 · complete · Буденність, Комедія, Надприродне · переклад: Endiff
+- [Досконала журба](https://anitube.in.ua/2334-doskonala-zhurba.html) · ? · 1/1 · complete · Деменція, Драма, Еротика, Жахи, Музичний, Триллер · переклад: EvGaS
+- [Дослідники див із Ватикану](https://anitube.in.ua/2924-dosldniki-div-z-vatikanu-vatican.html) · ? · 12/12 · complete · Детектив, Містика, Надприродне, Шьонен · переклад: Surgeon, Esme
+- [Досьє Арне / Кримінальна книга Арне](https://anitube.in.ua/5622-ak.html) · ? · 12/12 · complete · Містика, Фентезі · переклад: Ейдж, Irinniada
+- [Досьє Лорда Ель-Мелоя ІІ](https://anitube.in.ua/3415-dosye-lorda-el-meloya.html) · ? · 13/13 · complete · Детектив, Надприродне, Фентезі · переклад: Surgeon
+- [Досягти Терри](https://anitube.in.ua/1889-dosyagti-terri.html) · ? · 24/24 · complete · Драма, Пригоди, Фантастика · переклад: Наталія Дев'ятко
+- [Дотягнутися до тебе (1 сезон)](https://anitube.in.ua/2054-dotyagnutisya-do-tebe-1-sezon.html) · ? · 25/25 · complete · Буденність, Романтика, Шьоджьо, Школа · переклад: Di-Vers
+- [Дотягнутися до тебе (2 сезон)](https://anitube.in.ua/3998-dotyagnutisya-do-tebe-2-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Романтика, Школа · переклад: —
+- [Дотягнутися до тебе (3 сезон)](https://anitube.in.ua/5201-dotyagnutisya-do-tebe-3-sezon.html) · ? · 5/5 · complete · Драма, Романтика, Школа · переклад: —
+- [Дочки Мнемосіни](https://anitube.in.ua/2208-dochki-mnemosni.html) · ? · 6/6 · complete · Бойовик, Еротика, Жахи, Містика · переклад: Gwean, Maslinka
+- [Дощ у сонячному світлі](https://anitube.in.ua/2596-dosch-u-sonyachnomu-svtl.html) · ? · 1/1 · complete · Пригоди, Романтика, Фентезі · переклад: error
+- [Дощ, ти, та...](https://anitube.in.ua/5396-dosch-ti-ta.html) · ? · 12/12 · complete · Буденність, Сейнен · переклад: Optimist, Gubr, Homuyakiren
+- [Драґон Бол Дайма](https://anitube.in.ua/5019-draon-bol-dayma.html) · ? · 20/20 · complete · Бойове мистецтво, Бойовик, Пригоди, Фентезі, Шьонен · переклад: Maslinka, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Драґон Болл](https://anitube.in.ua/3985-draon-boll.html) · ? · 153/153 · complete · Бойове мистецтво, Комедія, Пригоди, Фентезі, Шьонен · переклад: Eredelka, Studio Sengoku, BERSERK
+- [Драґон Болл Зет Фільм 01: Поверніть мені Ґохана!!](https://anitube.in.ua/5327-draon-boll-zet-flm-01-povernt-men-ohana.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Flayzer
+- [Драґон Болл Зет. Спецвипуск 1: Остання, Самотня Битва – Батько Зет-Воїна Сона Ґоку, Який Кинув Виклик Фрізі](https://anitube.in.ua/5584-draon-boll-zet-specvipusk-1-ostannya-samotnya-bitva-batko-zet-voyina-sona-oku-yakiy-kinuv-viklik-frz.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Flayzer
+- [Драґон Болл Зет. Фільм 02: Найсильніший у світі](https://anitube.in.ua/5783-draon-boll-zet-flm-02-naysilnshiy-u-svt.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі · переклад: Flayzer
+- [Драґон Болл. Фільм 3: Велика таємнича пригода](https://anitube.in.ua/5822-draon-boll-flm-3-velika-tayemnicha-prigoda.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі · переклад: Flayzer
+- [Драґон Болл. Фільм 4: Шлях до найвищої сили](https://anitube.in.ua/6017-draon-boll-flm-4-shlyah-do-nayvischoyi-sili.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Flayzer
+- [Драґонбол супер: Бролі](https://anitube.in.ua/4450-bol-sup.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Пригоди, Фентезі, Шьонен · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Драґонбол: Епізод Бардока](https://anitube.in.ua/4867-draonbol-epzod-bardoka.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: maksmikuu
+- [Дракон і принцеса з ластовинням](https://anitube.in.ua/3927-drakon-princesa-z-lastovinnyam.html) · ? · 1/1 · complete · Драма, Музичний, Фентезі · переклад: Арія, sovenya
+- [Дракон Раджа / Клан дракона](https://anitube.in.ua/4109-drakon-radzha-klan-drakona.html) · ? · 16/16 · complete · Пригоди, Фентезі · переклад: Yeskind, Surgeon
+- [Дракон хаосу: Війна багряного дракона](https://anitube.in.ua/2201-drakon-haosu-vyna-bagryanogo-drakona.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Mad_Company
+- [Драконопокоївка Кобаяші (1 сезон)](https://anitube.in.ua/2908-drakonopokoyivka-kobayash.html) · ? · 13/13 · complete · Буденність, Комедія, Фентезі · переклад: Simona, Назарій Цюпка, Kimimyra
+- [Драконопокоївка Кобаяші (Сезон 2)](https://anitube.in.ua/3826-drakonopokoyivka-kobaiash-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Фентезі · переклад: Simona
+- [Драконопокоївка пані Кобаяші: самотній дракон мріє про любов](https://anitube.in.ua/6036-drakonopokoyivka-pan-kobayash-samotny-drakon-mrye-pro-lyubov.html) · ? · 1/1 · complete · Буденність, Надприродне · переклад: Fusion
+- [Драконячий дантист](https://anitube.in.ua/2894-drakonyachiy-dantist.html) · ? · 2/2 · complete · Пригоди, Фентезі · переклад: Gamma, Alan
+- [ДРАМАтичне вбивство](https://anitube.in.ua/2116-dramatichne-vbivstvo.html) · ? · 12/12 · complete · Пригоди, Фантастика, Шьонен-аї · переклад: bills_spirit
+- [Дрейфуючий дім](https://anitube.in.ua/5764-dreyfuyuchiy-dm.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: —
+- [Друга молодість дідуся та бабусі](https://anitube.in.ua/4736-druga-molodst-ddusya-ta-babus.html) · ? · 11/11 · complete · Комедія, Надприродне, Романтика · переклад: Irinniada, NS4CH, Anzya, taero, RED-sel1g
+- [Друге життя шляхетної панни: підкорення Імператора Драконів](https://anitube.in.ua/5016-druge-zhittya.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж, KatMaster, Legat, Мірія Драгос, Lex
+- [Друзі на тиждень](https://anitube.in.ua/2975-druz-na-tizhden.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Volcua, Stepalex, SamBennett, Folld, Відьма
+- [Дует екзорцистів, Дві зірки онмьоджі](https://anitube.in.ua/2408-duet-ekzorcistv.html) · ? · 50/50 · complete · Бойовик, Містика, Фентезі · переклад: Gwird
+- [Дурненьке янголятко гарцює з демоном](https://anitube.in.ua/4606-durnenke-yangolyatko-garcyuye-z-demonom.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Phönix, Max Solo
+- [Дурні, Тести, Викликані Істоти (1сезон)](https://anitube.in.ua/5259-durn-testi-viklikan-stoti-1sezon.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: K0wbassa
+- [Дурні, Тести, Викликані Істоти (2 сезон)](https://anitube.in.ua/5403-durn-testi-viklikan-stoti-2-sezon.html) · ? · 13/13 · complete · Комедія, Романтика, Фантастика, Школа · переклад: K0wbassa
+- [Дух в оболонці](https://anitube.in.ua/2384-duh-v-obolonc.html) · ? · 1/1 · complete · Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Дух в Оболонці](https://anitube.in.ua/5977-duh-v-obolonc.html) · ? · 10/10 · complete · Бойовик, Детектив, Містика, Психологія, Сейнен, Триллер, Фантастика · переклад: Legat, Irinniada
+- [Дух в оболонці: Синдром самітника 2045](https://anitube.in.ua/3591-duh-v-obolonc-sindrom-samtnika-2045.html) · ? · 12/12 · complete · Бойовик, Війна, Меха, Сейнен, Фантастика · переклад: Maslinka
+- [Дух в оболонці. Початок](https://anitube.in.ua/2000-duh-v-obolonc-pochatok.html) · ? · 4/4 · complete · Бойовик, Кіберпанк, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Дух у Латах: Синдром Самітника - Суспільство Спаяного Стану](https://anitube.in.ua/2933-duh-u-latah-ss.html) · ? · 1/1 · complete · Бойовик, Детектив, Кіберпанк, Пригоди, Фантастика · переклад: EvGaS
+- [Духовидиця / Принцеса духовного світу](https://anitube.in.ua/6162-duhovidicya-princesa-duhovnogo-svtu.html) · ? · 16/16 · complete · Драма, Історія, Комедія, Романтика · переклад: Переклади Владислава
+- [Духовидиця / Принцеса духовного світу (2 сезон)](https://anitube.in.ua/6169-duhovidicya-princesa-duhovnogo-svtu-2-sezon.html) · ? · 24/24 · complete · Драма, Історія, Комедія, Романтика · переклад: Переклади Владислава
+- [Духовні Хроніки (1 сезон)](https://anitube.in.ua/4362-duhovn-hronki.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Пригоди, Романтика, Фентезі · переклад: mileena, LunarShadow
+- [Дюгонь Дюдя](https://anitube.in.ua/2618-dyugon-dyudya.html) · ? · 1/1 · complete · Буденність, Для дітей, Фентезі · переклад: Eredelka
+- [Дюймовочка](https://anitube.in.ua/5294-dyuymovochka.html) · ? · 1/1 · complete · Для дітей, Фентезі · переклад: Legat
+- [Дюрарара! Х2 Хаос!](https://anitube.in.ua/4583-dyurarara-h2-haos.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне · переклад: Legat, Simona
+- [Дюрарара!!](https://anitube.in.ua/2229-brrrum.html) · ? · 25/25 · complete · Детектив, Містика, Пригоди, Шьонен · переклад: Simona
+- [Дядечко з іншого світу](https://anitube.in.ua/4014-dyadechko-z-nshogo-svtu.html) · ? · 13/13 · complete · Ісекай, Комедія, Фентезі · переклад: MadGuy, mari_mark
+- [Дядечко Оджі Який перевтілився у кота!](https://anitube.in.ua/6158-dyadechko-odzh-yakiy-perevtlivsya-u-kota.html) · ? · 48/48 · complete · Ісекай, Комедія · переклад: Джек Ріден
+- [Дядько і зефірки](https://anitube.in.ua/2374-dyadko-zefrki.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Sashi Chak
+- [Дядько, що переродився лиходійкою](https://anitube.in.ua/5168-dyadko-scho-pererodivsya-lihodykoyu.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: Irinniada, Optimist, K0wbassa
+- [Дякую за гру: Панночки в файтинги не грають](https://anitube.in.ua/5972-dyakuyu-za-gru-pannochki-v-faytingi-ne-grayut.html) · ? · 12/12 · complete · Комедія, Сейнен, Фантастика, Шьоджьо-аї, Школа · переклад: Akula
+- [Дятлове детективне агентство](https://anitube.in.ua/3586-dyatlove-detektivne-agentstvo.html) · ? · 12/12 · complete · Детектив, Історія, Містика · переклад: Серафікус, Червона Дзюбка
+- [Егоїст високої специфікації](https://anitube.in.ua/2525-egoyist-visokoyi-specifkacyi.html) · ? · 12/12 · complete · Еччі, Комедія, Школа · переклад: error
+- [Едем](https://anitube.in.ua/3806-edem.html) · ? · 4/4 · complete · Буденність, Драма, Пригоди, Фантастика, Фентезі · переклад: —
+- [Ейр Ґір](https://anitube.in.ua/5095-eyr-r.html) · ? · 28/28 · complete · Бойовик, Еччі, Шьонен · переклад: KatMaster, Stayler
+- [Екс-Арм](https://anitube.in.ua/3729-eks-ar.html) · ? · 12/12 · complete · Бойовик, Еччі, Сейнен, Фантастика · переклад: Stayler
+- [Екселла](https://anitube.in.ua/1796-eksella.html) · ? · 4/4 · complete · Драма, Кіберпанк · переклад: Gwean
+- [Експерименти Лейн](https://anitube.in.ua/1981-eksperimenti-leyn.html) · ? · 13/13 · complete · Деменція, Драма, Фантастика · переклад: Gwean, Maslinka, Kimimyra
+- [Ексцентрична Салатниця](https://anitube.in.ua/4724-ekscentrichna-salatnicya.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: K0wbassa, Nik_Fear
+- [Ексцентрична сімейка](https://anitube.in.ua/5996-ekscentrichna-smeyka.html) · ? · 13/13 · complete · Драма, Надприродне · переклад: Файний леґінь
+- [Еліксир краси](https://anitube.in.ua/5887-elksir-krasi.html) · ? · 1/1 · complete · Жахи, Триллер · переклад: Iceblood
+- [Елісон та Лілія](https://anitube.in.ua/2520-elson-ta-llya.html) · ? · 26/26 · complete · Буденність, Пригоди, Романтика · переклад: Minori, Sten
+- [Елсворд: Леді Ель](https://anitube.in.ua/6200-elsvord-led-el.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Переклади Владислава
+- [Ельфійка не може схуднути](https://anitube.in.ua/4845-elfyka-ne-mozhe-shudnuti.html) · ? · 12/12 · complete · Еччі, Комедія, Фентезі · переклад: Hoffer
+- [Ельфійська пісня](https://anitube.in.ua/46-elfyska-psnya.html) · ? · 13/13 · complete · Жахи, Пригоди, Фентезі · переклад: Raider, Olanaki
+- [Емблема Вогню](https://anitube.in.ua/5073-emblema-vognyu.html) · ? · 2/2 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Джек Ріден
+- [Емма: вікторіанська романтика](https://anitube.in.ua/3509-vktoranska-romantika.html) · ? · 12/12 · complete · Буденність, Драма, Історія, Романтика, Сейнен · переклад: Yarturia
+- [Ендо та Кобаяші Live! Останні новини про лиходійку Цундере Лізелотту](https://anitube.in.ua/4247-ostann-novini-pro-lihodyku.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж
+- [Ендро](https://anitube.in.ua/3336-end.html) · ? · 12/12 · complete · Махо-шьоджьо, Фентезі · переклад: Furunze, Ichimaru Gin, Току
+- [Енергодівча з паралельного світу](https://anitube.in.ua/3876-energodvcha-z-paralelnogo-svtu.html) · ? · 12/12 · complete · Бойовик, Меха, Фантастика · переклад: Fanat22012
+- [Енма, шляхетний демон вогню](https://anitube.in.ua/3001-enma-shlyahetniy-demon-vognyu.html) · ? · 4/4 · complete · Еччі, Жахи, Надприродне, Фентезі, Шьонен · переклад: Virake
+- [Енн Ширлі](https://anitube.in.ua/5273-shrl-en.html) · ? · 24/24 · complete · Буденність · переклад: li_st, Ейдж, Okashi, Junker Erl, Hoffer
+- [Епічно-потворний боєць](https://anitube.in.ua/5404-epchno-potvorniy-boyec.html) · ? · 12/12 · complete · Ісекай, Пригоди, Сейнен, Фентезі · переклад: K0wbassa, Yasumi
+- [Ерго Проксі](https://anitube.in.ua/1705-ergo-proks.html) · ? · 23/23 · complete · Кіберпанк, Містика · переклад: Houkiboshi
+- [Ероманґа сенсей](https://anitube.in.ua/2883-ero-sen.html) · ? · 12/12 · complete · Драма, Комедія, Романтика · переклад: Arry Darg, Вояка Schweik
+- [Ескафлон](https://anitube.in.ua/2799-esk.html) · ? · 1/1 · complete · Меха, Пригоди, Романтика, Фантастика, Шьоджьо · переклад: Houkiboshi
+- [Естетика героя-вигнанця](https://anitube.in.ua/55-estetika-geroya-vignancya.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Ісекай, Фантастика · переклад: Rosava
+- [Еф - історія спогадів](https://anitube.in.ua/1710-ef-storya-spogad.html) · ? · 12/12 · complete · Драма, Комедія, Містика · переклад: Tata
+- [Еф: історія мелодій](https://anitube.in.ua/1979-ef-storya-melody.html) · ? · 12/12 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Ефемерність](https://anitube.in.ua/5727-efemernst.html) · ? · 1/1 · complete · Фантастика · переклад: Maslinka
+- [Євангеліон 1.11 Ти (Не) Самотній](https://anitube.in.ua/18-yevangelon-111-ti-ne-samotny.html) · ? · 1/1 · complete · Меха, Пригоди, Фантастика · переклад: Sensetivity, Роман Саломатін
+- [Євангеліон 3.0 Ти (Не) Зміниш](https://anitube.in.ua/1807-yeva.html) · ? · 1/1 · complete · Меха, Пригоди, Фантастика · переклад: Gedet
+- [Євангеліон 3.0+1.0 Одного разу](https://anitube.in.ua/3850-yevan.html) · ? · 1/1 · complete · Бойовик, Драма, Меха, Психологія, Фантастика · переклад: Марина Падалко
+- [Євобуд](https://anitube.in.ua/2292-yevobud-evabridged.html) · ? · 4/4 · complete · Комедія, Пародія · переклад: MadGuy
+- [Єдина, хто кохає Великого Мене — це ти?!](https://anitube.in.ua/3499-yedina-hto-kohaye-velikogo-mene-ce-ti.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: спільнота SubAutumn
+- [Єднання Сердець](https://anitube.in.ua/2456-yednannya-serdec.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика · переклад: K0wbassa
+- [Єнотик Раскаль](https://anitube.in.ua/2737-yenotik-raskal.html) · ? · 52/52 · complete · Буденність, Драма, Для дітей · переклад: Малятко ТБ
+- [Жар-птиця Едем 17](https://anitube.in.ua/4452-zhar-pticya-edem-17.html) · ? · 4/4 · complete · Драма, Історія, Надприродне, Психологія, Романтика, Триллер, Фантастика, Фентезі, Шьонен · переклад: Ейдж, Maslinka
+- [Жертовна принцеса та Король звірів](https://anitube.in.ua/4313-zhertovna-princesa-ta-korol-zvrv.html) · ? · 24/24 · complete · Романтика, Фентезі, Шьоджьо · переклад: Хоттабич
+- [Житиму довго, щоб милуватися своїм старшим братом!](https://anitube.in.ua/5609-zhitimu-dovgo-schob-miluvatisya-svoyim-starshim-bratom.html) · ? · 12/12 · complete · Ісекай, Романтика, Фентезі, Шьонен-аї · переклад: Banshee
+- [Житловий комплекс С](https://anitube.in.ua/4431-zhitloviy-kompleks-s.html) · ? · 4/4 · complete · Жахи · переклад: Trypwer
+- [Життєві уроки з Братиком Урамічі](https://anitube.in.ua/4667-zhittyev-uroki-z-bratikom-uramch.html) · ? · 13/13 · complete · Комедія · переклад: taero, DeT
+- [Життєпис Ґуско Будорі / Життя Будорі Ґуско](https://anitube.in.ua/5901-zhittyepis-usko-budor-zhittya-budor-usko.html) · ? · 1/1 · complete · Драма, Кодомо, Фентезі · переклад: Sind_Arytiy, Endiff
+- [Життя в манґа-кафе площею в одне татамі!](https://anitube.in.ua/5868-zhittya-v-mana-kafe-ploscheyu-v-odne-tatam.html) · ? · 11/11 · complete · Еччі, Комедія · переклад: Banshee
+- [Життя дракона прощавай, привіт людське життя](https://anitube.in.ua/4983-zhittya-drakona-proschavay-privt-lyudske-zhittya.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Дядько Ґрей
+- [Життя зі зведеною сестрою](https://anitube.in.ua/4822-zhittya-z-zvedenoyu-sestroyu.html) · ? · 12/12 · complete · Романтика · переклад: 37ий
+- [Життя майже сорокалітнього чоловіка в іншому світі завдяки інтернет-магазинам](https://anitube.in.ua/5166-zhittya-mayzhe-sorokaltnogo-cholovka-v-nshomu-svt-zavdyaki-nternet-magazinam.html) · ? · 13/13 · complete · Еччі, Ісекай, Фентезі · переклад: Ейдж, Gor
+- [Життя триває](https://anitube.in.ua/2313-zhittya-trivaye.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Ню
+- [Жозе, тигр і риба](https://anitube.in.ua/3846-zhoze-tigr-riba.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Gwean, Maslinka
+- [Журнал теплих моментів, Журнал теплих почуттiв](https://anitube.in.ua/2643-zhurnal-teplih-momentv.html) · ? · 10/10 · complete · Буденність, Романтика · переклад: Harinezumi Sakura, Myauritsia, Ряшин Артем
+- [З днем народження! Надія на життя](https://anitube.in.ua/5378-z-dnem-narodzhennya-nadya-na-zhittya.html) · ? · 1/1 · complete · Буденність, Драма, Для дітей · переклад: Dolia
+- [З любов'ю Хіна: Різдвяна історія](https://anitube.in.ua/4565-z-lyubovyu-hna-rzdvyana-storya.html) · ? · 1/1 · complete · Комедія, Романтика, Шьонен · переклад: Женя
+- [З милості Богів (1 сезон)](https://anitube.in.ua/4614-z-milost-bogv.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: Vitosub, Simona
+- [З милості Богів (2 сезон)](https://anitube.in.ua/4683-z-milost-bogv-2.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: Vitosub
+- [З нового світу](https://anitube.in.ua/75-z-novogo-svtu.html) · ? · 25/25 · complete · Містика, Пригоди, Фентезі · переклад: Віталій Данмер
+- [З Псом та Котом, що не день — то веселощі!](https://anitube.in.ua/4119-z-psom-ta-kotom-scho-ne-den-to-veselosch.html) · ? · 24/24 · complete · Буденність, Комедія · переклад: RedMind
+- [З'єднайся зі мною!](https://anitube.in.ua/3521-zyednaysya-z-mnoyu.html) · ? · 12/12 · complete · Буденність, Драма · переклад: TrIgeR
+- [З'явився дикий останній бос!](https://anitube.in.ua/5496-zyavivsya-dikiy-ostanny-bos.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Va'al, Yeskind
+- [За гранню](https://anitube.in.ua/1882-za-grannyu.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: Sensetivity, Gedet
+- [За гранню 2: Я буду поряд - Майбутнє](https://anitube.in.ua/4373-za-grannyu-2-ya-budu-poryad-maybutnye.html) · ? · 1/1 · complete · Бойовик, Романтика, Фентезі, Школа · переклад: Legat
+- [За гранню. Фільм 1: Я буду поряд - Минуле](https://anitube.in.ua/2400-za-grannyu-flm-1-ya-budu-poryad-minule.html) · ? · 1/1 · complete · Комедія, Містика, Пригоди · переклад: Sensetivity
+- [За межею небес](https://anitube.in.ua/2437-za-mezheyu-nebes.html) · ? · 26/26 · complete · Історія, Пригоди · переклад: error
+- [За хмарами, місце обіцяне в дитинстві](https://anitube.in.ua/2102-za-hmarami-msce-obcyane-v-ditinstv.html) · ? · 1/1 · complete · Драма, Романтика, Фентезі · переклад: Houkiboshi
+- [Забагато програвших героїнь](https://anitube.in.ua/4863-gor.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: K0wbassa, Stayler
+- [Забігайлівка «Медуза»](https://anitube.in.ua/2471-zabgaylvka-meduza.html) · ? · 1/1 · complete · Буденність, Драма · переклад: error
+- [Заборонена дедукція детектива Рона (2 сезон)](https://anitube.in.ua/5002-zaboronena-dedukcya-detektiva-rona-2-sezon.html) · ? · 13/13 · complete · Детектив, Комедія · переклад: Luthien, Gedet, Maslinka
+- [Заборонена дедукція Рона Камонохаші (1 сезон)](https://anitube.in.ua/4470-zaboronena-dedukcya-rona-kamonohash-1-sezon.html) · ? · 13/13 · complete · Детектив, Комедія, Шьонен · переклад: Luthien, JohnnyFranke, Rain, Gedet
+- [Заборонене тату](https://anitube.in.ua/2504-zaboronene-tatu.html) · ? · 12/12 · complete · Бойове мистецтво, Комедія, Містика, Надприродне · переклад: Surgeon
+- [Забута принцеса хоче спокійного життя](https://anitube.in.ua/6170-zabuta-princesa-hoche-spokynogo-zhittya.html) · ? · 10/10 · complete · Романтика, Фентезі · переклад: Переклади Владислава
+- [Завантаження: Пісня пошани до Аміда будди](https://anitube.in.ua/3654-zavantazhennya-psnya-poshani-do-amda-buddi.html) · ? · 1/1 · complete · Бойовик, Пригоди, Психологія, Фантастика · переклад: Пан_Олександр
+- [Завдання Диявола](https://anitube.in.ua/5060-zavdannya-diyavola.html) · ? · 13/13 · complete · Бойовик, Школа · переклад: nova
+- [Завтрашнє листя](https://anitube.in.ua/5736-zavtrashnye-listya.html) · ? · 1/1 · complete · Фентезі · переклад: —
+- [Завтрашній Джо](https://anitube.in.ua/4228-zavtrashny-dzho.html) · ? · 79/79 · complete · Драма, Спорт, Шьонен · переклад: Kraken, Страхолюд, Hajime
+- [Завтрашній Джо. Пілоти](https://anitube.in.ua/6063-zavtrashny-dzho-ploti.html) · ? · 2/2 · complete · Драма, Спорт, Шьонен · переклад: pl1_pasha
+- [Загадки за вечерею](https://anitube.in.ua/5274-zagadki-za-vechereyu.html) · ? · 12/12 · complete · Детектив, Комедія · переклад: феномен, Ейдж
+- [Загибель Японії 2020](https://anitube.in.ua/3611-zagibel-yaponyi-2020.html) · ? · 10/10 · complete · Драма, Фантастика · переклад: Maslinka
+- [Загін самогубців в іншому світі](https://anitube.in.ua/4813-zagn-samogubcv-v-nshomu-svt.html) · ? · 10/10 · complete · Бойовик, Пригоди, Фантастика · переклад: JohnnyFranke, Yeskind, Delta, Ashim Nikoros, Чара
+- [Загроза для хлопця No.1](https://anitube.in.ua/3267-zagroza-dlya-hlopcya-no-1.html) · ? · 13/13 · complete · Драма, Романтика, Шьонен-аї · переклад: Simona
+- [Загублена в космосі Астра](https://anitube.in.ua/3500-zagublena-v-kosmos-astra.html) · ? · 12/12 · complete · Пригоди, Фантастика, Шьонен · переклад: Surgeon
+- [Загублені в зоряному сяйві](https://anitube.in.ua/5353-zagublen-v-zoryanomu-syayv.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Fusion, Veila, John Doe, Morigan
+- [Загублені?](https://anitube.in.ua/3417-zagublen.html) · ? · 12/12 · complete · Комедія, Пригоди, Сейнен · переклад: Surgeon
+- [Заклинання Фрірен](https://anitube.in.ua/4640-zaklinannya-frren.html) · ? · 22/22 · complete · Комедія, Фентезі · переклад: Shermahn, li_st, Bodi4ka, Luthien
+- [Заковане Літописання: Світло Хеккейтаса](https://anitube.in.ua/2848-zakovane-ltopisannya-svtlo-hekkeytasa.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Maxx Light, Johnny Bruh, Lifuss, MaxSolo
+- [Закоханий Астероїд](https://anitube.in.ua/3516-zakohaniy-asteroyid.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Furunze, Romix, Току
+- [Закоханий Білий Ведмідь](https://anitube.in.ua/6181-zakohaniy-bliy-vedmd.html) · ? · 1/1 · complete · Джьосей, Комедія, Шьонен-аї · переклад: Джек Ріден
+- [Закоханий Мурай](https://anitube.in.ua/4954-zakohaniy-muray.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Davoust
+- [Закохані лілії](https://anitube.in.ua/2789-zakohan-llyi.html) · ? · 12/12 · complete · Буденність, Комедія, Шьоджьо-аї · переклад: Морейн, Legat
+- [Закохані лілії (Сезон 2)](https://anitube.in.ua/5796-zakohan-llyi-sezon-2.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Морейн, Legat
+- [Закохані лілії: Літні Канікули](https://anitube.in.ua/6040-zakohan-llyi-ltn-kankuli.html) · ? · 1/1 · complete · Комедія, Шьоджьо-аї · переклад: Legat
+- [Закохані лілії: Літні Канікули +](https://anitube.in.ua/6046-zakohan-llyi-ltn-kankuli-.html) · ? · 2/2 · complete · Комедія, Шьоджьо-аї · переклад: Legat
+- [Залізна Людина](https://anitube.in.ua/4776-zalzna-lyudina.html) · ? · 12/12 · complete · Бойовик, Драма, Меха · переклад: Legat
+- [Залізна людина: Повстання Техновора](https://anitube.in.ua/4419-zalzna-lyudina-povstannya-tehnovora.html) · ? · 1/1 · complete · Бойовик, Меха · переклад: Морейн
+- [Залізний Вок Джан](https://anitube.in.ua/5952-zalzniy-vok-dzhan.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Hajime, Zmiona
+- [Залізнична романтика](https://anitube.in.ua/3669-zalznichna-romantika.html) · ? · 12/12 · complete · Буденність, Фантастика · переклад: Суан
+- [Залізнична романтика (2 сезон)](https://anitube.in.ua/6064-zalznichna-romantika-2-sezon.html) · ? · 13/13 · complete · Буденність · переклад: Переклади Владислава
+- [Залізничні війни!](https://anitube.in.ua/4356-zalznichn-vyni.html) · ? · 12/12 · complete · Бойовик, Еччі · переклад: Хоттабич
+- [Залізобетон](https://anitube.in.ua/3228-zalzobeton.html) · ? · 1/1 · complete · Драма, Пригоди, Психологія · переклад: Houkiboshi
+- [Замальовки йокаїв Кітаро](https://anitube.in.ua/2608-zamalovki-yokayiv-ktaro.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Bitari
+- [Замальовки Хідамарі](https://anitube.in.ua/5995-zamalovki-hdamar.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Джек Ріден
+- [Замальовки Хідамарі х365 (2 сезон)](https://anitube.in.ua/6077-zamalovki-hdamar-h365-2-sezon.html) · ? · 13/13 · complete · Буденність, Школа · переклад: Джек Ріден
+- [Замальовки Хідамарі x ☆☆☆ (3 сезон)](https://anitube.in.ua/6219-zamalovki-x-3-sezon.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Джек Ріден
+- [Замаскований крик](https://anitube.in.ua/3020-zamaskovaniy-krik.html) · ? · 12/12 · complete · Музичний, Романтика, Шьоджьо · переклад: bills_spirit
+- [Замовляли кролика? (1 сезон)](https://anitube.in.ua/4498-zamovlyali-krolika-1-sezon.html) · ? · 12/12 · complete · Буденність · переклад: BenjiSG
+- [Замовляли Кролика? Розквіт (3 сезон)](https://anitube.in.ua/5077-zamovlyali-krolika-rozkvt-3-sezon.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: BenjiSG
+- [Замовляли кролика?? (2 сезон)](https://anitube.in.ua/4637-zamovlyali-krolika-2-sezon.html) · ? · 12/12 · complete · Буденність · переклад: BenjiSG
+- [Замовляли кролика?? Моя Дорога Сестра](https://anitube.in.ua/4775-zamovlyali-krolika-moya-doroga-sestra.html) · ? · 1/1 · complete · Буденність, Комедія · переклад: BenjiSG
+- [Замовляли кролика?? Співаю Для Тебе](https://anitube.in.ua/4788-zamovlyali-krolika-spvayu-dlya-tebe.html) · ? · 1/1 · complete · Буденність · переклад: BenjiSG
+- [Заморозка](https://anitube.in.ua/2595-zamorozka.html) · ? · 12/12 · complete · Еччі, Містика, Пригоди · переклад: Di-Vers
+- [Занаду: Легенда про Вбивцю Драконів](https://anitube.in.ua/5444-zanadu-legenda-pro-vbivcyu-drakonv.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі · переклад: Datatsuki
+- [Запис](https://anitube.in.ua/40-zapis.html) · ? · 10/10 · complete · Буденність, Драма, Комедія, Романтика · переклад: kроха, Leo
+- [Запис Дубля](https://anitube.in.ua/3984-zapis-dublya.html) · ? · 10/10 · complete · Комедія, Фентезі · переклад: Eredelka
+- [Запис про діяльність клубу Хіфуу: Запечатана езотерична історія](https://anitube.in.ua/5478-zapis-pro-dyalnst-klubu-hfuu-zapechatana-ezoterichna-storya.html) · ? · 3/3 · complete · Фентезі · переклад: _Umeko_Shijo_
+- [Записки робототехніки](https://anitube.in.ua/4541-zapiski-robototehnki.html) · ? · 22/22 · complete · Детектив, Драма, Меха, Фантастика, Школа · переклад: Surgeon
+- [Записник Смерті / Зошит смерті](https://anitube.in.ua/31-zapisnik-smert.html) · ? · 37/37 · complete · Детектив, Драма, Містика, Психологія, Триллер · переклад: Ейдж, Animesh, Surgeon
+- [Заради моєї донечки я навіть Володаря Демонів здолаю](https://anitube.in.ua/3418-zaradi-moyeyi-donechki-ya-navt-volodarya-demonv-zdolayu.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: K0wbassa
+- [Зараз і потім, тут і там](https://anitube.in.ua/3187-zaraz-potm-tut-tam.html) · ? · 13/13 · complete · Війна, Драма, Надприродне, Пригоди, Фентезі · переклад: Yarturia
+- [Заручена з Незнайомцем](https://anitube.in.ua/4157-zaruchena-z-neznayomcem.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа · переклад: Florentia Mysteria, Ейдж
+- [Засніжена Земля](https://anitube.in.ua/5871-zasnzhena-zemlya.html) · ? · 13/13 · complete · Меха, Пригоди, Сейнен, Фантастика · переклад: Endiff
+- [Заспівай мені «Yesterday»](https://anitube.in.ua/3569-zaspvay-men-yesterday.html) · ? · 12/12 · complete · Буденність, Драма, Романтика, Сейнен · переклад: Maslinka, Romix, Furunze, Току
+- [Заспівай трохи гармонії](https://anitube.in.ua/4231-zaspvay-trohi-garmonyi.html) · ? · 1/1 · complete · Драма, Музичний, Фантастика, Школа · переклад: FireRover
+- [Засуджений бути героєм](https://anitube.in.ua/5605-zasudzheniy-buti-geroyem.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, AngelBagel, Сяна, Maslinka, Nik_Fear
+- [Захисник Відьми / Відьомський Нагляд](https://anitube.in.ua/5279-zahisnik-vdmi-vdomskiy-naglyad.html) · ? · 25/25 · complete · Комедія, Надприродне, Шьонен · переклад: Рей Рей, Рулет, Віто, Max Solo, Ганнуся Соболева
+- [Захований скарб Рюґаджьо Нанани](https://anitube.in.ua/5691-zahovaniy-skarb-ryuadzho-nanani.html) · ? · 11/11 · complete · Детектив, Комедія, Надприродне, Пригоди · переклад: Endiff
+- [Збирач Душ](https://anitube.in.ua/5913-zbirach-dush.html) · ? · 13/13 · complete · Жахи, Надприродне, Фентезі · переклад: Endiff, Джек Ріден
+- [Збірка оповідань Аоями Ґошьо](https://anitube.in.ua/3192-zbrka-opovdan.html) · ? · 7/7 · complete · Детектив, Комедія, Містика, Пригоди, Шьонен · переклад: Мамай
+- [Збочена експериментальна анімаційна Ексаль Сага](https://anitube.in.ua/3135-zbochena-eksperimentalna-anmacyna-eksel-saga.html) · ? · 26/26 · complete · Комедія, Пародія · переклад: Surgeon
+- [Збочені рятівники: Hx-герої](https://anitube.in.ua/3748-zbochen-ryatvniki-hx-geroyi.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Надприродне, Школа, Шьонен · переклад: Surgeon
+- [Збоченка з другим розміром / Розмір - другий, інтим - пропонувати](https://anitube.in.ua/1968-zbochenka-z-drugim-rozmrom.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: SHED, Yamaha373, Нотіка
+- [Зв'язок принцес: Повторне занурення](https://anitube.in.ua/2842-zvyazok-princes-povtorne-zanurennya.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Зв'язок принцес: Повторне занурення (2 сезон)](https://anitube.in.ua/3939-zvyazok-princes-povtorne-zanurennya-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Зв'язуючи долю з сестрами Амаґамі](https://anitube.in.ua/4969-zvyazuyuchi-dolyu-z-sestrami-amaam.html) · ? · 24/24 · complete · Комедія, Романтика, Шьонен · переклад: Джек Ріден, Homuyakiren
+- [Звичайна подорож](https://anitube.in.ua/5288-zvichayna-podorozh.html) · ? · 12/12 · complete · Буденність, Пригоди · переклад: Ейдж
+- [Звичайна професія - найсильніший у світі](https://anitube.in.ua/3427-zvichayna-profesya-naysilnshiy-u-svt.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Akoman UA
+- [Звичайна професія - найсильніший у світі (3 сезон)](https://anitube.in.ua/5046-zvichayna-profesya-naysilnshiy-u-svt-3.html) · ? · 16/16 · complete · Бойовик, Пригоди, Фентезі · переклад: Bicolino34, Рей Рей
+- [Звичайна професія - найсильніший у світі 2](https://anitube.in.ua/3980-zvichayna-profesya-naysilnshiy-u-svt-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Fanat22012
+- [Звільнення / Орієнт](https://anitube.in.ua/4664-zvlnennya-oryent.html) · ? · 12/12 · complete · Бойовик, Історія, Пригоди, Фентезі, Шьонен · переклад: Yana Pavelko, Рулет
+- [Звільнити ту відьму](https://anitube.in.ua/5749-zvlniti-tu-vdmu.html) · ? · 8/8 · complete · Ісекай, Фентезі · переклад: Surgeon, Raymund
+- [Звірячий інцидент](https://anitube.in.ua/3724-zvryachiy-ncident.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне, Шьонен · переклад: Simona
+- [Звук Неба](https://anitube.in.ua/3306-zvuk.html) · ? · 13/13 · complete · Війна, Музичний, Фантастика · переклад: Gunner
+- [Звучи! Еуфоніум (1 сезон)](https://anitube.in.ua/2158-zvuchi.html) · ? · 13/13 · complete · Буденність, Драма, Музичний · переклад: Gedet
+- [Звучи! Еуфоніум (2 сезон)](https://anitube.in.ua/2607-zvuchi-eufonum-hibike-euphonium.html) · ? · 13/13 · complete · Буденність, Драма, Музичний · переклад: Gedet
+- [Звучи! Еуфоніум (3 сезон)](https://anitube.in.ua/4741-zvuchi-eufonum-3-sezon.html) · ? · 13/13 · complete · Драма, Музичний, Школа · переклад: Bodi4ka
+- [Звучи! Еуфоніум: Наша обіцянка: Новий день](https://anitube.in.ua/4929-zvuchi-eufonum-nasha-obcyanka-noviy-den.html) · ? · 1/1 · complete · Драма, Музичний, Школа · переклад: Shein
+- [Звучи! Еуфоніум: Спеціальний випуск - «Конкурс ансамблів»](https://anitube.in.ua/4930-zvuchi-eufonum-specalniy-vipusk-konkurs-ansamblv.html) · ? · 1/1 · complete · Драма, Музичний, Школа · переклад: Shein
+- [Здібна дівчинка-дракон](https://anitube.in.ua/6069-zdbna-dvchinka-drakon.html) · ? · 10/10 · complete · Комедія, Романтика, Фентезі, Школа · переклад: Modeo
+- [Зеґапейн](https://anitube.in.ua/3799-zegapeyn.html) · ? · 26/26 · complete · Бойовик, Меха, Романтика, Фантастика · переклад: Furunze
+- [Зелена змія](https://anitube.in.ua/5771-zelena-zmya.html) · ? · 1/1 · complete · Бойове мистецтво, Пригоди, Фентезі · переклад: Marí
+- [Зелена легенда Ран](https://anitube.in.ua/6019-zelena-legenda-ran.html) · ? · 3/3 · complete · Драма, Пригоди, Фантастика · переклад: NS4CH
+- [Зелені дні. Динозавр і Я](https://anitube.in.ua/3637-zelen-dn-dinozavr-ya.html) · ? · 1/1 · complete · Драма, Комедія, Романтика · переклад: Суан
+- [Зетмен](https://anitube.in.ua/51-zm.html) · ? · 13/13 · complete · Пригоди, Фентезі, Шьонен · переклад: Snaik
+- [Зі схилів Кокуріко / З макових схилів](https://anitube.in.ua/2680-z-shilv-kokurko.html) · ? · 1/1 · complete · Драма, Історія, Романтика · переклад: K0wbassa, Gedet
+- [Зізнання Фуміко](https://anitube.in.ua/4653-zznannya-fumko.html) · ? · 1/1 · complete · Комедія · переклад: Ryanha Son
+- [Зірка Дрімлюги](https://anitube.in.ua/3404-zrka-drmlyugi.html) · ? · 1/1 · complete · Для дітей, Пригоди · переклад: error
+- [Зірка Пухнастії](https://anitube.in.ua/3981-zrka-puhnastyi.html) · ? · 1/1 · complete · Драма, Психологія, Романтика, Фентезі · переклад: Maslinka
+- [Зірка, яскравіша за Сонце](https://anitube.in.ua/5565-zrka-yaskravsha-za-sonce.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: KatMaster
+- [Зірки★Класики](https://anitube.in.ua/5318-zrkiklasiki.html) · ? · 13/13 · complete · Музичний, Школа · переклад: TenNo Yami
+- [Зламана шкала закоханості Маріки](https://anitube.in.ua/5833-zlamana-shkala-zakohanost-marki.html) · ? · 8/8 · complete · Еччі, Комедія, Романтика · переклад: Va'al
+- [Зламаний Меч](https://anitube.in.ua/1888-zlamaniy-mech.html) · ? · 6/6 · complete · Меха, Пригоди, Фентезі · переклад: MadGuy, Shatter
+- [Злиднєбожка ж!](https://anitube.in.ua/65-ah-ti-zh-zlidnya.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: Kallaider
+- [Злидні найбагатшого: Як спустити все щоб розбагатіти?](https://anitube.in.ua/5356-zlidn-naybagatshogo-yak-spustiti-vse-schob-rozbagatti.html) · ? · 16/16 · complete · Комедія, Фентезі · переклад: Stayler
+- [Злови мене на бейсбольному стадіоні!](https://anitube.in.ua/5260-zlovi-mene-na-beysbolnomu-stadon.html) · ? · 12/12 · complete · Комедія, Спорт · переклад: Ейдж, Джек Ріден
+- [Злодійка-камікадзе Жанна](https://anitube.in.ua/2057-zlodyka-kamkadze-zhanna.html) · ? · 44/44 · complete · Драма, Комедія, Махо-шьоджьо, Романтика, Шьоджьо · переклад: bills_spirit
+- [Злощасне життя псионіка Сайкі (1 сезон)](https://anitube.in.ua/3878-zloschasne-zhittya-psionka-sayk.html) · ? · 24/24 · complete · Буденність, Комедія, Надприродне, Школа, Шьонен · переклад: Bodya500icq
+- [Злощасне життя псионіка Сайкі (2 сезон)](https://anitube.in.ua/3997-zloschasne-zhittya-psionka-sayk-2-sezon.html) · ? · 24/24 · complete · Буденність, Комедія, Надприродне, Школа, Шьонен · переклад: Bodya500icq
+- [Змилуйтеся наді мною, могутній Лорде! (1 сезон)](https://anitube.in.ua/4385-zmiluytesya-nad-mnoyu-mogutny-lorde.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Білі Джин, Ory, Куля, Luft, Styler
+- [Знак Тесли](https://anitube.in.ua/4546-znak-tesli.html) · ? · 13/13 · complete · Бойовик, Триллер, Шьонен · переклад: sankaku, Vurado
+- [Зникле Місто](https://anitube.in.ua/3401-znikle-msto.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Зниклі феї](https://anitube.in.ua/3370-znikl-feyi.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фентезі · переклад: Maslinka
+- [Зникнення Сузумії Харухі](https://anitube.in.ua/2859-zniknennya-suzumyi-haruh.html) · ? · 1/1 · complete · Комедія, Містика, Надприродне, Романтика, Школа · переклад: Gedet
+- [Знищення світу](https://anitube.in.ua/5352-znischennya-svtu.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Ryanha Son, nanashi
+- [Знущання](https://anitube.in.ua/3153-znuschannya.html) · ? · 1/1 · complete · Драма, Школа · переклад: Gwean
+- [Зобрази огиду і покажи мені своє спіднє (1 сезон)](https://anitube.in.ua/3470-zobrazi-ogidu-pokazhi-men-svoye-spdnye.html) · ? · 6/6 · complete · Еччі · переклад: Surgeon, error
+- [Зобрази огиду і покажи мені своє спіднє (2 сезон)](https://anitube.in.ua/3552-zobrazi-ogidu-pokazhi-men-svoye-spdnye-sezon-2.html) · ? · 6/6 · complete · Еччі · переклад: Surgeon
+- [Зобрази огиду і покажи мені свої трусики: Повернення (Сезон 3)](https://anitube.in.ua/5907-zobrazi-ogidu-pokazhi-men-svoyi-trusiki-povernennya-sezon-3.html) · ? · 6/6 · complete · Еччі · переклад: —
+- [Золота Вермейл](https://anitube.in.ua/4012-zolota-vermeyl.html) · ? · 12/12 · complete · Фентезі, Школа, Шьонен · переклад: Bovi4
+- [Золота Мозаїка](https://anitube.in.ua/4921-zolota-mozayika.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Джек Ріден
+- [Золота Мозаїка:Дякую!!](https://anitube.in.ua/5239-zolota-mozayikadyakuyu.html) · ? · 1/1 · complete · Буденність, Школа · переклад: Джек Ріден
+- [Золота пора](https://anitube.in.ua/2328-zolota-pora.html) · ? · 24/24 · complete · Буденність, Романтика · переклад: Surgeon, Lotos
+- [Золоте божество (1 сезон)](https://anitube.in.ua/3449-zolote-bozhestvo-1-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Пригоди, Сейнен · переклад: спільнота SubAutumn
+- [Золоте божество (2 сезон)](https://anitube.in.ua/3655-zolote-bozhestvo-2-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Пригоди, Сейнен · переклад: спільнота SubAutumn
+- [Золоте божество (3 сезон)](https://anitube.in.ua/3838-zolote-bozhestvo-3-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Пригоди, Сейнен · переклад: спільнота SubAutumn
+- [Золоте божество (4 сезон)](https://anitube.in.ua/4115-zolote-bozhestvo-4-sezon.html) · ? · 13/13 · complete · Бойовик, Історія, Пригоди · переклад: спільнота SubAutumn
+- [Золоте божество (5 сезон)](https://anitube.in.ua/5619-zolote-bozhestvo-5-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Пригоди · переклад: спільнота SubAutumn, Hajime
+- [Золотий жевжик](https://anitube.in.ua/8-zolotiy-zhevzhik.html) · ? · 6/6 · complete · Еччі, Комедія, Пригоди · переклад: Oni, Raizekol
+- [Золочений чорний ключ від зачинених дверей](https://anitube.in.ua/3151-zolocheniy-chorniy-klyuch-vd-zachinenih-dverey.html) · ? · 2/2 · complete · Буденність, Еротика, Романтика · переклад: Elfes
+- [Зом 100: Сотня справ, які треба зробити перш ніж стати зомбаком](https://anitube.in.ua/4399-zom-100-sotnya-sprav-yak-treba-zrobiti-persh-nzh-stati-zombakom.html) · ? · 12/12 · complete · Бойовик, Жахи, Зомбі, Комедія, Надприродне · переклад: Furunze, Bodi4ka, Януш, mlyn4ik, Det, nonheas, Anzya, Zero Two, righles, Foxy, MonAx, Sherond
+- [Зомбіленд Саґа (1 сезон)](https://anitube.in.ua/3299-zomblend-saga.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: Noviy Geroy, Суан, Вояка Schweik
+- [Зомбіленд Саґа: Реванш (2 сезон)](https://anitube.in.ua/5485-zomblend-saa-revansh-2-sezon.html) · ? · 12/12 · complete · Комедія, Музичний, Надприродне, Пародія · переклад: Endiff
+- [Зомбіленд Саґа: Фільм — Рай Галактики Мрій](https://anitube.in.ua/6136-nazva-zomblend-saa-flm-ray-galaktiki-mry.html) · ? · 1/1 · complete · Комедія, Музичний, Надприродне, Пародія · переклад: Endiff
+- [Зона 88](https://anitube.in.ua/4412-88.html) · ? · 3/3 · complete · Бойовик, Війна, Драма, Пригоди, Романтика · переклад: JohnnyFranke
+- [Зона ізоляції: Рівень X](https://anitube.in.ua/4938-zona-zolyacyi-rven-x.html) · ? · 6/6 · complete · Жахи, Містика · переклад: Raffaelle, SCSUB, William Minerva
+- [Зона ізоляції: Рівень X (2 сезон)](https://anitube.in.ua/5228-zona-zolyacyi-rven-x-2-sezon.html) · ? · 6/6 · complete · Жахи, Містика · переклад: Raffaelle
+- [Зона-6 / 6-та зона](https://anitube.in.ua/2536-6.html) · ? · 11/11 · complete · Пригоди, Фантастика · переклад: Jeet, Sashi Chak, MaxSolo
+- [Зоомагазин жахів](https://anitube.in.ua/4202-zoomagazin-zhahv.html) · ? · 4/4 · complete · Детектив, Джьосей, Жахи, Надприродне · переклад: Iceblood
+- [Зоряне небо](https://anitube.in.ua/4430-zoryane-nebo.html) · ? · 12/12 · complete · Драма, Спорт, Школа · переклад: hikaru
+- [Зоряний герб](https://anitube.in.ua/3708-zoryaniy-gerb.html) · ? · 13/13 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний десант: Вторгнення](https://anitube.in.ua/2445-zoryaniy-desant-vtorgnennya.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: MadGuy
+- [Зоряний десант: Зрадник Марса](https://anitube.in.ua/3047-zoryaniy-desant-zradnik-marsa.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: MadGuy
+- [Зоряний стяг (1 сезон)](https://anitube.in.ua/3777-zoryaniy-styag-1-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний стяг (2 сезон)](https://anitube.in.ua/3821-zoryaniy-styag-2-sezon.html) · ? · 10/10 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний стяг (3 сезон)](https://anitube.in.ua/3852-zoryaniy-styag-3-sezon.html) · ? · 2/2 · complete · Бойовик, Війна, Романтика, Фантастика · переклад: Maslinka
+- [Зоряний шлях. Народження](https://anitube.in.ua/2916-zoryaniy-shlyah-narodzhennya.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: Di-Vers
+- [Зоряні лицарі з Зірки Самовольців](https://anitube.in.ua/4874-zoryan-licar-z-zrki-samovolcv.html) · ? · 26/26 · complete · Бойовик, Комедія, Пригоди, Фантастика · переклад: Файний леґінь, SHEVA777, Sensetivity
+- [Зразок простолюдина](https://anitube.in.ua/4294-zrazok-prostolyudina.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Stayler
+- [Зроби це сам!!](https://anitube.in.ua/4102-zrobi-ce-sam.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Shermahn
+- [Зруйнований світ. Прокляття святого лицаря](https://anitube.in.ua/3300-world-break.html) · ? · 12/12 · complete · Бойовик, Романтика, Фентезі, Школа · переклад: SHEVA777
+- [Зустрінемось у понеділок](https://anitube.in.ua/3902-zustrnemos-u-ponedlok.html) · ? · 12/12 · complete · Буденність, Еччі · переклад: Lil_Che
+- [Зустрінемось у понеділок 2](https://anitube.in.ua/3936-zustrnemos-u-ponedlok-2.html) · ? · 12/12 · complete · Буденність, Еччі · переклад: Lil_Che
+- [Зустріч під літнім снігом](https://anitube.in.ua/1721-zustrch-pd-ltnm-sngom.html) · ? · 11/11 · complete · Буденність, Джьосей, Драма, Романтика · переклад: Kaoru kimi-sama
+- [І все-таки світ прекрасний](https://anitube.in.ua/3383-vse-taki-svt-prekrasniy.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі, Шьоджьо · переклад: VasyIT, Hananika, KatMaster
+- [Ігрища розуму](https://anitube.in.ua/3073-gra-rozumu.html) · ? · 1/1 · complete · Деменція, Драма, Комедія, Пригоди, Психологія, Романтика · переклад: Areyssword, Анатолій Сергєєв
+- [Ідеальна залежність](https://anitube.in.ua/5987-dealna-zalezhnst.html) · ? · 12/12 · complete · Шьонен-аї · переклад: Banshee
+- [Ідіотка](https://anitube.in.ua/2919-dotka.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Arry Darg
+- [Ізетта – остання відьма](https://anitube.in.ua/2598-zetta-ostannya-vdma.html) · ? · 12/12 · complete · Історія, Пригоди, Фентезі · переклад: Gwean, Maslinka
+- [Іксіон: Сказання про НЗ](https://anitube.in.ua/4199-kson-skazannya-pro-nz.html) · ? · 25/25 · complete · Бойовик, Комедія, Фентезі · переклад: Gedet
+- [Ілюзія раю](https://anitube.in.ua/4257-lyuzya-rayu.html) · ? · 13/13 · complete · Пригоди · переклад: Maslinka, Furunze, Sherond
+- [Імперія мерців](https://anitube.in.ua/2394-mperya-mercv.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: MadGuy, Ito, Olanaki
+- [Інарі, Кон Кон Та Чарівне Кохання](https://anitube.in.ua/6199-nar-kon-kon-ta-charvne-kohannya.html) · ? · 1/1 · complete · Комедія, Надприродне, Романтика, Сейнен, Фентезі · переклад: Рулет
+- [Інарі, Кон-Кон, Азбука Кохання.](https://anitube.in.ua/3905-nar-kon-kon-azbuka-kohannya.html) · ? · 10/10 · complete · Комедія, Надприродне, Романтика, Школа · переклад: K0wbassa, Рулет
+- [Інґрес](https://anitube.in.ua/3445-ngres.html) · ? · 11/11 · complete · Бойовик, Детектив, Фантастика · переклад: Gwean, Maslinka
+- [Ініціал Д: Додатковий етап](https://anitube.in.ua/2905-ncal-d-dodatkoviy-etap.html) · ? · 2/2 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Другий етап](https://anitube.in.ua/2887-ncal-d-drugiy-etap.html) · ? · 13/13 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Змагальний етап](https://anitube.in.ua/2911-ncal-d-zmagalniy-etap.html) · ? · 1/1 · complete · Драма, Сейнен, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Легенда 1 – Пробудження](https://anitube.in.ua/5102-ncal-d-legenda-1-probudzhennya.html) · ? · 1/1 · complete · Буденність, Пригоди, Сейнен · переклад: NS4CH
+- [Ініціал Д: Легенда 2 – Гонщик](https://anitube.in.ua/5683-ncal-d-legenda-2-gonschik.html) · ? · 1/1 · complete · Сейнен, Спорт · переклад: NS4CH
+- [Ініціал Д: Легенда 3 – Мрія](https://anitube.in.ua/5803-ncal-d-legenda-3-mrya.html) · ? · 1/1 · complete · Драма, Спорт · переклад: NS4CH
+- [Ініціал Д: П'ятий етап](https://anitube.in.ua/2976-ncal-d-pyatiy-etap.html) · ? · 14/14 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Перший етап](https://anitube.in.ua/2875-ncal-d-pershiy-etap.html) · ? · 26/26 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей, AA
+- [Ініціал Д: Третій етап](https://anitube.in.ua/2897-ncal-d-trety-etap.html) · ? · 1/1 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Фінальний етап](https://anitube.in.ua/3231-ncal-d-fnalniy-etap.html) · ? · 4/4 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Ініціал Д: Четвертий етап](https://anitube.in.ua/2912-ncal-d-chetvertiy-etap.html) · ? · 24/24 · complete · Драма, Романтика, Спорт · переклад: Дядько Ґрей
+- [Інтерлюдія ОВА](https://anitube.in.ua/2024-nterlyudya-ova.html) · ? · 3/3 · complete · Драма, Містика, Пригоди · переклад: Kohinsan
+- [Інтерстелла 5555](https://anitube.in.ua/2060-nterstella-5555.html) · ? · 1/1 · complete · Драма, Музичний, Пригоди, Фентезі · переклад: —
+- [Іну-О](https://anitube.in.ua/4211-nu-o.html) · ? · 1/1 · complete · Історія, Музичний, Фентезі · переклад: TrIgeR
+- [Інуґамі-сан та Некояма-сан](https://anitube.in.ua/2100-nugam-san-ta-nekoyama-san.html) · ? · 13/13 · complete · Комедія, Романтика, Шьоджьо-аї, Школа · переклад: sei
+- [Інукамі!](https://anitube.in.ua/2286-nukam.html) · ? · 26/26 · complete · Еччі, Комедія, Містика, Романтика · переклад: Lihand
+- [Інуяша. Фільм 1 - Кохання, яке здолало час](https://anitube.in.ua/2932-nuyasha-flm-1-kohannya-yake-zdolalo-chas.html) · ? · 1/1 · complete · Драма, Історія, Комедія, Пригоди, Фентезі, Шьонен · переклад: Олеся Левицька
+- [Інуяша. Фільм 2 - Палац із задзеркалля](https://anitube.in.ua/2999-nuyasha-flm-2-palac-z-zadzerkallya.html) · ? · 1/1 · complete · Драма, Історія, Надприродне, Пригоди, Романтика, Фентезі, Шьонен · переклад: Олеся Левицька
+- [Інуяшікі](https://anitube.in.ua/3344-nuyashk.html) · ? · 11/11 · complete · Бойовик, Драма, Психологія, Сейнен, Фантастика · переклад: k_gesake, mari_mark
+- [Інфініті Надо (3 сезон)](https://anitube.in.ua/3347-nfnt-nado-3-sezon.html) · ? · 40/40 · complete · Бойовик, Для дітей, Шьонен · переклад: —
+- [Інцидент Дарвіна](https://anitube.in.ua/5633-ncident-darvna.html) · ? · 13/13 · complete · Сейнен, Фантастика · переклад: Endiff, Hajime
+- [Інша](https://anitube.in.ua/29-insha.html) · ? · 12/12 · complete · Жахи, Містика, Триллер · переклад: Gedet, Phönix
+- [Інша країна](https://anitube.in.ua/3621-nsha-krayina.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: K0wbassa
+- [Інший світ](https://anitube.in.ua/3464-nshiy-svt.html) · ? · 3/3 · complete · Фантастика · переклад: Sensetivity
+- [Іржоїд Біско / Пожирач іржі Біско](https://anitube.in.ua/3913-rzhoyid-bsko.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Хоттабич, Mina
+- [Ірія](https://anitube.in.ua/4665-rya.html) · ? · 6/6 · complete · Бойовик, Пригоди, Фантастика · переклад: Тунець
+- [Ісекайна сестричка бʼє раз](https://anitube.in.ua/4286-sekayna-sestrichka-bye-raz.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Bodi4ka
+- [Істинне кохання: Альтернатива](https://anitube.in.ua/5886-stinne-kohannya-alternativa.html) · ? · 12/12 · complete · Війна, Драма, Меха, Фантастика · переклад: Surgeon
+- [Істинне кохання: Альтернатива (Сезон 2)](https://anitube.in.ua/5923-stinne-kohannya-alternativa-sezon-2.html) · ? · 12/12 · complete · Війна, Драма, Меха, Фантастика · переклад: Surgeon
+- [Історії дівчат, які не змогли стати чарівницями](https://anitube.in.ua/4986-storyi-dvchat-yak-ne-zmogli-stati-charvnicyami.html) · ? · 12/12 · complete · Драма, Фентезі, Школа · переклад: Ейдж, Okashi
+- [Історії Койомі](https://anitube.in.ua/2342-storyi-koyom.html) · ? · 12/12 · complete · Комедія, Містика, Пригоди · переклад: MadGuy
+- [Історії мечів](https://anitube.in.ua/2214-storyi-mechv.html) · ? · 12/12 · complete · Бойове мистецтво, Історія, Пригоди, Романтика · переклад: Surgeon, Koteiko
+- [Історії монстрів](https://anitube.in.ua/2355-storyi-monstrv.html) · ? · 15/15 · complete · Містика, Романтика, Школа · переклад: MadGuy
+- [Історії монстрів (Сезон 2)](https://anitube.in.ua/3900-storyi-monstrv-sezon-2.html) · ? · 23/23 · complete · Детектив, Комедія, Надприродне, Романтика · переклад: MadGuy
+- [Історії підробок](https://anitube.in.ua/3364-storyi-pdrobok.html) · ? · 11/11 · complete · Детектив, Еччі, Комедія, Надприродне · переклад: MadGuy
+- [Історії про Святого Мехамайстра з Іншого світу](https://anitube.in.ua/5121-storyi-pro-svyatogo-mehamaystra-z-nshogo-svtu.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Меха, Фентезі, Школа · переклад: Panguus, K0wbassa
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (4 cезон)](https://anitube.in.ua/5823-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu-4-cezon.html) · ? · 24/24 · complete · Ісекай, Пригоди, Фентезі · переклад: Va'al, Surgeon
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (сезон 1) / Становлення книжкового хробака (сезон 1)](https://anitube.in.ua/3582-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu.html) · ? · 14/14 · complete · Буденність, Ісекай, Фентезі · переклад: Хару, Току, Войлок, Simona
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (сезон 2)](https://anitube.in.ua/3605-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Surgeon
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну 3](https://anitube.in.ua/3953-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu-3.html) · ? · 10/10 · complete · Буденність, Ісекай, Фентезі · переклад: Simona
+- [Історія квітів](https://anitube.in.ua/4061-storya-kvtv.html) · ? · 5/5 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy
+- [Історія кішки](https://anitube.in.ua/2735-storya-kshki.html) · ? · 4/4 · complete · Комедія, Надприродне, Романтика · переклад: MadGuy
+- [Історія кохання венеріанки](https://anitube.in.ua/6206-jinxing-ren-aiqing-gushi.html) · ? · 1/1 · complete · Комедія, Шьоджьо-аї · переклад: Джек Ріден
+- [Історія кохання Тамако](https://anitube.in.ua/2204-storya-kohannya-tamako.html) · ? · 1/1 · complete · Буденність, Комедія, Романтика · переклад: Gedet
+- [Історія Марі](https://anitube.in.ua/3221-storya-mar.html) · ? · 1/1 · complete · Буденність, Драма, Фентезі · переклад: Sashi Chak, Wildfire, yamaha373
+- [Історія мого кохання!!](https://anitube.in.ua/4122-storya-mogo-kohannya.html) · ? · 24/24 · complete · Комедія, Романтика, Шьоджьо · переклад: Junker Erl, Hoffer
+- [Історія наших побачень: досвідчена ти і недосвідчений я](https://anitube.in.ua/4486-storya-nashih-pobachen-dosvdchena-ti-nedosvdcheniy-ya.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Нотіка, Junker Erl, Bodi4ka
+- [Історія одержимості](https://anitube.in.ua/4149-storya-oderzhimost.html) · ? · 4/4 · complete · Детектив, Еччі, Комедія, Надприродне · переклад: MadGuy
+- [Історія про те, як офісний працівник потрапив у інший світ і став одним із генералів короля демонів](https://anitube.in.ua/5125-storya-pro-te-yak-ofsniy-pracvnik-potrapiv-u-nshiy-svt-stav-odnim-z-generalv-korolya-demonv.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Morys, Ейдж, Dementor, Vaitov, Stayler
+- [Історія ран I. Залізна кров](https://anitube.in.ua/2529-storya-ran-i-zalzna-krov.html) · ? · 1/1 · complete · Детектив, Жахи, Надприродне · переклад: MadGuy
+- [Історія ран II. Палка кров](https://anitube.in.ua/2649-storya-ran-ii-palka-krov.html) · ? · 1/1 · complete · Драма, Еччі, Комедія, Містика, Романтика · переклад: MadGuy
+- [Історія ран III. Холодна кров](https://anitube.in.ua/2944-storya-ran-iii-holodna-krov.html) · ? · 1/1 · complete · Драма, Еччі, Комедія, Містика, Романтика · переклад: MadGuy
+- [Історія речей](https://anitube.in.ua/4188-storya-rechey.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: li_st
+- [Історія речей (Сезон 2)](https://anitube.in.ua/4377-storya-rechey-sezon-2.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: li_st
+- [Історія Таємничої Сім'ї Аркана](https://anitube.in.ua/1682-storya-tayemnichoyi-smyi-arkana.html) · ? · 12/12 · complete · Комедія, Пригоди · переклад: Sneik
+- [Історія хлопчини з села перед Останнім Підземеллям, який вирушив до стартового міста](https://anitube.in.ua/3712-storya-hlopchini-z-sela-pered-ostannm-pdzemellyam-yakiy-virushiv-do-startovogo-msta.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Simona
+- [Історія юного Ханади](https://anitube.in.ua/4861-storya-yunogo-hanadi.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Надприродне · переклад: Endiff
+- [Ісука](https://anitube.in.ua/5720-suka.html) · ? · 10/10 · complete · Бойовик, Еччі, Комедія, Надприродне, Романтика, Школа · переклад: Джек Ріден
+- [Ішура (1 сезон)](https://anitube.in.ua/4620-shura.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Legat
+- [Ішура (2 сезон)](https://anitube.in.ua/5207-shura-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: KatMaster
+- [Їжа для душі](https://anitube.in.ua/5441-yizha-dlya-dush.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: bodya, Річка
+- [Їжак Сонік Фільм](https://anitube.in.ua/3769-yizhak-sonk-flm.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: player00713
+- [Їх було одинадцять](https://anitube.in.ua/3216-yih-bulo-odinadcyat.html) · ? · 1/1 · complete · Бойовик, Детектив, Драма, Пригоди, Романтика, Фантастика, Шьоджьо · переклад: Indifference Synthetic
+- [Йобі - п'ятихвоста лисичка](https://anitube.in.ua/3128-yob-pyatihvosta-lisichka.html) · ? · 1/1 · complete · Драма, Комедія, Надприродне, Пригоди, Фантастика · переклад: Dauphin
+- [Йокай-сан по сусідству](https://anitube.in.ua/4924-yokay-san-po-susdstvu.html) · ? · 13/13 · complete · Буденність, Надприродне · переклад: Shiman
+- [Йома: посланці царства темряви](https://anitube.in.ua/2938-yoma-poslanc-carstva-temryavi-blood-reign-curse-of-the-undead-yoma.html) · ? · 2/2 · complete · Жахи, Пригоди, Фентезі · переклад: Kohinsan
+- [Йормунґанд (1 сезон)](https://anitube.in.ua/26-yormunand.html) · ? · 12/12 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: Sensetivity, Simona
+- [Йормунґанд: Тотальний порядок (2 сезон)](https://anitube.in.ua/3203-yormungand-totalniy-poryadok-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Шьонен · переклад: Sensetivity
+- [Кабанері зі сталевої фортеці](https://anitube.in.ua/2411-kabaner-z-stalevoyi-fortec.html) · ? · 12/12 · complete · Бойовик, Драма, Жахи · переклад: Surgeon
+- [Кабанері зі сталевої фортеці: Битва за Унато](https://anitube.in.ua/3480-kabaner-z-stalevoyi-fortec-bitva-za-unato.html) · ? · 3/3 · complete · Бойовик, Драма, Жахи, Надприродне, Фентезі · переклад: Surgeon
+- [Каворай](https://anitube.in.ua/4551-kavoray.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Надприродне, Фантастика · переклад: Анчоус
+- [Каґарі, що освітлює шлях](https://anitube.in.ua/5555-kaar-scho-osvtlyuye-shlyah.html) · ? · 1/1 · complete · Детектив, Триллер, Фантастика · переклад: Надія, Anzya, Рей Рей
+- [Каґінадо](https://anitube.in.ua/4130-kaga.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: AlVoron
+- [Каґуя хоче, щоб їй зізналися ~Війна любові та розуму геніїв~ (Сезон 2)](https://anitube.in.ua/3583-kauya-hoche-schob-yiy-zznalisya-vyna-lyubov-ta-rozumu-genyiv-sezon-2.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Сейнен, Школа · переклад: Surgeon
+- [Каґуя хоче, щоб їй зізналися ~Ультра-романтика~ (Cезон 3)](https://anitube.in.ua/3946-kauya-hoche-schob-yiy-zznalisya-cezon-3.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Школа · переклад: Surgeon
+- [Каґуя-сама, Кохання як війна / Каґуя хоче, щоб їй зізналися ~Війна любові та розуму геніїв~ (1 сезон)](https://anitube.in.ua/3351-kauya-sama-kohannya-yak-vyna-kauya-hoche-schob-yiy-zznalisya-vyna-lyubov-ta-rozumu-genyiv-1-sezon.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Сейнен, Школа · переклад: k0wbassa, Surgeon
+- [Кадо: правильна відповідь](https://anitube.in.ua/3726-kado-pravilna-vdpovd.html) · ? · 12/12 · complete · Драма, Фантастика · переклад: Maslinka
+- [Каєчка не страшна / Каї не страшно!](https://anitube.in.ua/5646-kayechka-ne-strashna-kayi-ne-strashno.html) · ? · 12/12 · complete · Надприродне, Школа · переклад: K0wbassa, Файний леґінь
+- [Казка братів Ґрімм: Золотий птах](https://anitube.in.ua/5466-kazka-bratv-rmm-zolotiy-ptah.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Altron320
+- [Казка про дівчину епохи Тайшьо](https://anitube.in.ua/3896-kazka-pro-dvchinu-epohi-tayse.html) · ? · 12/12 · complete · Буденність, Історія, Комедія, Романтика, Шьонен · переклад: MattGuy
+- [Казка про ізгоїв](https://anitube.in.ua/6198-kazka-pro-zgoyiv.html) · ? · 13/13 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: —
+- [Казка про принцесу Каґую](https://anitube.in.ua/2118-kazka-pro-princesu-kauyu.html) · ? · 1/1 · complete · Історія, Фантастика · переклад: Gwean, Maslinka
+- [Казка про хоробрість](https://anitube.in.ua/88-kazka-pro-horobrst.html) · ? · 1/1 · complete · Казка, Надприродне, Пригоди, Фентезі · переклад: —
+- [Казка про цукрове яблуко](https://anitube.in.ua/4193-kazka-pro-cukrove-yabluko.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Сноу
+- [Казка про цукрове яблуко. Частина 2](https://anitube.in.ua/4406-kazka-pro-cukrove-yabluko-chastina-2.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Сноу
+- [Казкова красуня: Забери мене на Місяць](https://anitube.in.ua/4144-kazkova-krasunya-zaberi-mene-na-msyac.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: MadAI
+- [Казкова красуня: Забери мене на Місяць (Сезон 2)](https://anitube.in.ua/4284-kazkova-krasunya-zaberi-mene-na-msyac-sezon-2.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Нотіка
+- [Казкова красуня: Забери мене на Місяць. Форма (ОВА)](https://anitube.in.ua/4142-kazkova-krasunya-zaberi-mene-na-msyac-forma-ova.html) · ? · 1/1 · complete · Комедія, Романтика, Шьонен · переклад: Maslinka
+- [Казкова красуня. Забери мене на Місяць: Шкільні дні](https://anitube.in.ua/4415-kazkova-krasunya-zaberi-mene-na-msyac-shkln-dn.html) · ? · 4/4 · complete · Комедія, Романтика, Шьонен · переклад: Нотіка
+- [Кайба](https://anitube.in.ua/1957-kayba.html) · ? · 12/12 · complete · Драма, Пригоди, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Кайджі: Жага вижити (1 сезон)](https://anitube.in.ua/3037-kaydzh-zhaga-vizhiti.html) · ? · 26/26 · complete · Психологія, Триллер · переклад: MadGuy, дайсанґен
+- [Кайджі: Проти всіх правил (2 сезон)](https://anitube.in.ua/4908-kaydzh-proti-vsh-pravil.html) · ? · 26/26 · complete · Психологія, Триллер · переклад: дайсанґен
+- [Кайджю №8 (1 сезон)](https://anitube.in.ua/4751-kaydzhyu-8.html) · ? · 12/12 · complete · Бойовик, Війна, Фантастика, Шьонен · переклад: Ейдж, Furunze, Maslinka, Momo, Aishin, KingGalant, Yeskind
+- [Кайджю №8 (2 сезон)](https://anitube.in.ua/5392-8-2-sezon.html) · ? · 11/11 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Maslinka, Furunze, Fanat22012, Brxken, Ebi no kami, BRUH 377
+- [Кайджю №8: Щоденне життя Нарумі](https://anitube.in.ua/6053-kaydzhyu-8-schodenne-zhittya-narum.html) · ? · 4/4 · complete · Фантастика, Шьонен · переклад: Va'al
+- [Кайна з великого сніжного моря](https://anitube.in.ua/4195-kayna-z-velikogo-snzhnogo-morya.html) · ? · 11/11 · complete · Фентезі · переклад: JohnnyFranke
+- [Кайна з Великого сніжного моря: Зоряний мудрець](https://anitube.in.ua/4892-kayna-z-velikogo-snzhnogo-morya-zoryaniy-mudrec.html) · ? · 1/1 · complete · Фентезі, Шьонен · переклад: JohnnyFranke
+- [Кайт](https://anitube.in.ua/4068-kayt.html) · ? · 1/1 · complete · Бойовик, Драма · переклад: li_st
+- [Кайт-визволителька](https://anitube.in.ua/4461-kayt-vizvolitelka.html) · ? · 1/1 · complete · Бойовик, Драма, Фантастика · переклад: Maslinka
+- [Какао дощового кольору](https://anitube.in.ua/4049-kakao-doschovogo-koloru.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Evol'a
+- [Калейдоскоп ілюзій: Спогади Фантома](https://anitube.in.ua/4238-kaleydoskop-lyuzy-spogadi-fantoma.html) · ? · 17/17 · complete · Махо-шьоджьо, Пригоди, Фентезі · переклад: _Umeko_Shijo_, Кофій
+- [Каліґула](https://anitube.in.ua/3169-kalgula.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: Stayler
+- [КаміЕрабі Застосунок Бога](https://anitube.in.ua/5681-kamerab-zastosunok-boga.html) · ? · 12/12 · complete · Бойовик, Триллер · переклад: onedezz
+- [Каміїна Ботан: у хмелю вона — мов лілія](https://anitube.in.ua/5857-kamyina-botan-u-hmelyu-vona-mov-llya.html) · ? · 12/12 · complete · Комедія, Шьоджьо-аї · переклад: Optimist, Okashi
+- [Кампіоне!](https://anitube.in.ua/41-kampone.html) · ? · 13/13 · complete · Романтика, Фентезі · переклад: MetalFreak
+- [Камуї, стоїть позаду](https://anitube.in.ua/5989-kamuyi-stoyit-pozadu.html) · ? · 12/12 · complete · Еротика, Комедія, Надприродне · переклад: Aliceinhunterlnd
+- [Каннаґі](https://anitube.in.ua/4655-kannag.html) · ? · 13/13 · complete · Комедія, Надприродне, Школа, Шьонен · переклад: Irinniada
+- [Канон](https://anitube.in.ua/5896-kn.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика · переклад: Джек Ріден
+- [Канон (2006)](https://anitube.in.ua/3593-kaa.html) · ? · 24/24 · complete · Буденність, Драма, Надприродне, Романтика · переклад: Twidunbr, Джек Ріден
+- [Капсула часу під сакурою](https://anitube.in.ua/3562-kapsula-chasu-pd-sakuroyu.html) · ? · 1/1 · complete · Буденність, Для дітей · переклад: Maslinka
+- [Карамелізація дівчини-монстра](https://anitube.in.ua/5936-karamelzacya-dvchini-monstra.html) · ? · 12/12 · complete · Надприродне, Романтика, Сейнен, Школа · переклад: Banshee
+- [Карамельний Мед](https://anitube.in.ua/6232-karamelniy-med.html) · ? · 30/30 · complete · Комедія, Шьонен-аї, Школа · переклад: Джек Ріден
+- [Карас](https://anitube.in.ua/1685-kars.html) · ? · 6/6 · complete · Містика, Пригоди, Триллер · переклад: Tanaroshu
+- [Карнавал роботів](https://anitube.in.ua/3028-karnaval-robotv.html) · ? · 9/9 · complete · Драма, Меха, Фантастика · переклад: Maslinka, Gwean
+- [Карнавальний Фантазм](https://anitube.in.ua/3154-karnavalniy-fantazm.html) · ? · 15/15 · complete · Комедія, Надприродне, Пародія · переклад: Akoman UA, Gor
+- [Картоловка Сакура](https://anitube.in.ua/1824-kartolovka.html) · ? · 70/70 · complete · Комедія, Махо-шьоджьо, Пригоди, Романтика · переклад: Gedet, Kimimyra
+- [Картоловка Сакура: Прозорі Карти — Пролог: Сакура і два ведмеді](https://anitube.in.ua/2997-kartolovka-sakura-prozor-karti-prolog.html) · ? · 1/1 · complete · Махо-шьоджьо, Романтика · переклад: Aspid
+- [Картоловка Сакура: Фільм](https://anitube.in.ua/2222-kartolovka-sakura-flm.html) · ? · 1/1 · complete · Драма, Комедія, Фантастика, Шьоджьо · переклад: Gedet
+- [Картоловка Сакура. Фільм 2](https://anitube.in.ua/3741-kartolovka-sakura-flm-2.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Фентезі · переклад: Gedet
+- [Касе-сан та Ранкове Сяйво](https://anitube.in.ua/4048-kase-san-ta-rankove-syayvo.html) · ? · 1/1 · complete · Романтика, Школа · переклад: Maxx Light, Aloe, vikkocchka
+- [Каталог електрики ХХ століття: Еврика, еурика](https://anitube.in.ua/5959-katalog-elektriki-hh-stolttya-evrika-eurika.html) · ? · 13/13 · complete · Драма, Історія · переклад: Ейдж, MadGuy, odis, Відьма, Malynove varennia
+- [Квартет Нічної Сакури: Море Зірок](https://anitube.in.ua/6052-kvartet-nchnoyi-sakuri-more-zrok.html) · ? · 3/3 · complete · Бойовик, Комедія, Фентезі, Шьонен · переклад: BenjiSG
+- [Квартет Нічної Сакури: Пісня Квітів](https://anitube.in.ua/5998-kvartet-nchnoyi-sakuri-psnya-kvtv.html) · ? · 13/13 · complete · Бойовик, Комедія, Фентезі · переклад: BenjiSG
+- [Квартет Потраплянців (1 сезон)](https://anitube.in.ua/3373-kvartet-potraplyancv.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Вояка Schweik, Yon
+- [Квартет Потраплянців (2 сезон)](https://anitube.in.ua/3534-kvartet-potraplyancv-2.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Вояка Schweik
+- [Квартет потраплянців (3 сезон)](https://anitube.in.ua/5552-kvartet-potraplyancv-3.html) · ? · 11/11 · complete · Ісекай · переклад: —
+- [Квартира-студія з хорошим освітленням і янголом на додачу](https://anitube.in.ua/4707-kvartira-studya-z-horoshim-osvtlennyam-yangolom-na-dodachu.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat, Імператор кроликів
+- [Квасолина Котишлях](https://anitube.in.ua/3094-kvasolina-kotishlyah.html) · ? · 1/1 · complete · Бойовик, Комедія, Пародія · переклад: EvGaS
+- [Квіти зла](https://anitube.in.ua/2176-kvti-zla.html) · ? · 13/13 · complete · Драма, Школа · переклад: Surgeon, феномен
+- [Кейджьо!!!](https://anitube.in.ua/2601-keydzho.html) · ? · 12/12 · complete · Еччі, Спорт, Шьонен · переклад: Сноу
+- [Кемурікуса - Димна трава](https://anitube.in.ua/3416-kemurkusa-dimna-trava.html) · ? · 12/12 · complete · Фантастика, Фентезі · переклад: спільнота SubAutumn
+- [Кенґан Ашура](https://anitube.in.ua/6190-kenan.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик · переклад: двоголосий закадровий
+- [Кенґан Ашура (2 сезон, 2 частина)](https://anitube.in.ua/6193-kenan-2-sezon-2-chastina.html) · ? · 16/16 · complete · Бойове мистецтво, Бойовик · переклад: —
+- [Кенґан Ашура (2 сезон)](https://anitube.in.ua/6192-kenan-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик · переклад: —
+- [Кенді бой](https://anitube.in.ua/4315-kend-boy.html) · ? · 8/8 · complete · Романтика, Школа · переклад: LunarShadow
+- [Кенді Кенді](https://anitube.in.ua/4340-kend-kend.html) · ? · 115/115 · complete · Буденність, Драма · переклад: Клаптик, Надія
+- [Керол і Т'юздей](https://anitube.in.ua/3380-carole-tuesday.html) · ? · 24/24 · complete · Драма, Музичний, Романтика, Фантастика · переклад: Серафікус, Furunze
+- [Кеслвенія / Кастлванія (2 сезон)](https://anitube.in.ua/3284-kastlvanya-2-sezon.html) · ? · 8/8 · complete · Драма, Жахи, Пригоди, Фентезі · переклад: Повітряний Змій
+- [Кеслвенія / Кастлванія (3 сезон)](https://anitube.in.ua/3561-kastlvanya-tb-3-castlevania-tv-3.html) · ? · 10/10 · complete · Бойовик, Жахи · переклад: Повітряний Змій
+- [Кеслвенія / Кастлванія (4 сезон)](https://anitube.in.ua/3929-keslvenya-kastlvanya-4-sezon.html) · ? · 10/10 · complete · Бойовик, Жахи, Фентезі · переклад: DniproFilm
+- [Кеслвенія / Кастлванія / Кастельванія](https://anitube.in.ua/2945-kastlvanya.html) · ? · 4/4 · complete · Драма, Жахи · переклад: Повітряний Змій, Kallaider
+- [Кинув групу рангу А, та з колишніми вихованцями підкорюю підземелля](https://anitube.in.ua/5181-kinuv-grupu-rangu-a-ta-z-kolishnmi-vihovancyami-pdkoryuyu-pdzemellya.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Optimist, NS4CH
+- [Кицина подяка](https://anitube.in.ua/85-vddyaka-kota-kicina-podyaka.html) · ? · 1/1 · complete · Драма, Пригоди, Фантастика · переклад: —
+- [Кібер-місто Едо 808](https://anitube.in.ua/1738-kber-msto-edo-808.html) · ? · 3/3 · complete · Пригоди, Фентезі · переклад: —
+- [Кібервиток](https://anitube.in.ua/5713-kbervitok.html) · ? · 26/26 · complete · Детектив, Драма, Комедія, Пригоди, Фантастика · переклад: —
+- [Кігті звіра](https://anitube.in.ua/4681-kgt-zvra.html) · ? · 13/13 · complete · Бойовик, Жахи, Надприродне, Романтика · переклад: Анатолій Сергєєв, Джек Ріден
+- [Кізнайвер](https://anitube.in.ua/2420-kznayver.html) · ? · 12/12 · complete · Драма, Фантастика · переклад: Gedet
+- [Кілер Сьомий (1 сезон)](https://anitube.in.ua/5153-kler-somiy.html) · ? · 14/14 · complete · Бойове мистецтво, Бойовик, Детектив, Драма, Комедія, Романтика · переклад: Dobra_Cobra, Maxx Light
+- [Кілер Сьомий (2 сезон)](https://anitube.in.ua/5154-kler-somiy-2.html) · ? · 10/10 · complete · Бойове мистецтво, Бойовик, Детектив, Драма, Комедія · переклад: Maxx Light
+- [Кілер Сьомий (3 сезон)](https://anitube.in.ua/5155-kler-somiy-3.html) · ? · 10/10 · complete · Бойове мистецтво, Бойовик, Детектив, Драма, Комедія, Пригоди · переклад: Maxx Light
+- [Кілер Сьомий (4 сезон)](https://anitube.in.ua/5156-kler-somiy-4.html) · ? · 10/10 · complete · Бойове мистецтво, Бойовик, Детектив, Драма, Комедія, Пригоди, Романтика · переклад: Maxx Light
+- [Кілер Сьомий (5 сезон)](https://anitube.in.ua/5157-kler-somiy-5.html) · ? · 10/10 · complete · Бойове мистецтво, Бойовик, Детектив, Драма, Комедія, Надприродне, Пригоди, Романтика · переклад: Maxx Light
+- [Кімнатний табір](https://anitube.in.ua/3932-kmnatniy-tabr.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: TrIgeR
+- [Кінець Євангеліону](https://anitube.in.ua/2143-knec-yevangelonu.html) · ? · 1/1 · complete · Деменція, Драма, Постапокаліптика, Психологія, Фантастика · переклад: Жевжик
+- [Кінець світу разом з тобою](https://anitube.in.ua/3792-knec-svtu-razom-z-toboyu.html) · ? · 12/12 · complete · Бойовик, Пригоди · переклад: Shmyga
+- [Кінець світу: Маєш плани на кінець світу? Ти не зайнятий? Врятуєш нас?](https://anitube.in.ua/3130-knec-svtu-mayesh-plani-na-knec-svtu-ti-ne-zaynyatiy-vryatuyesh-nas.html) · ? · 12/12 · complete · Драма, Надприродне, Романтика, Фентезі · переклад: Akoman UA
+- [Кірара](https://anitube.in.ua/2987-krara.html) · ? · 1/1 · complete · Буденність, Еччі, Комедія, Надприродне, Романтика · переклад: Maslinka
+- [Кіт і Дракон](https://anitube.in.ua/5927-kt-drakon.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: Lea
+- [Кіт у чоботях](https://anitube.in.ua/4961-kt-u-chobotyah.html) · ? · 1/1 · complete · Для дітей, Пригоди, Фентезі · переклад: Студія Качур
+- [Кіт-господар сьогодні знову сумує](https://anitube.in.ua/4390-kt-gospodar-sogodn-znovu-sumuye.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: Luthien, Surgeon
+- [Кіт-привид Анзу](https://anitube.in.ua/5694-kt-privid-anzu.html) · ? · 1/1 · complete · Фентезі, Шьонен · переклад: AniKoe
+- [Кішечка із Сакурасо, Дівчатко-звірятко із Сакура-со](https://anitube.in.ua/73-dvchatko-zvryatko-z-sakura-so.html) · ? · 24/24 · complete · Драма, Комедія, Романтика, Школа · переклад: Chewey, Nelkis, Shujin, Sashi Chak, BMK12, nelichka_t, Lee Lai, Aloe
+- [Кішка-куряга / Некотин / Пихкиця](https://anitube.in.ua/5934-kshka-kuryaga-nekotin-pihkicya.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Ейдж, Irinniada, Iceblood, Dementor, Vaitov, Miroi, Lana, Kaori, Горілка з перцем
+- [Кішки-зброярки](https://anitube.in.ua/2645-kshki-zbroyarki.html) · ? · 3/3 · complete · Детектив, Комедія, Пригоди · переклад: Mister_WHAT_, Fusion
+- [Клан дракона (сезон 2)](https://anitube.in.ua/5549-klan-drakona-sezon-2.html) · ? · 24/24 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Клан п’яти листків](https://anitube.in.ua/2243-klan-pyati-listkv.html) · ? · 12/12 · complete · Драма, Історія · переклад: Віталій Данмер
+- [Кланнад — Фільм](https://anitube.in.ua/5904-kl-flm.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: Ейдж
+- [Кланнад (1 сезон)](https://anitube.in.ua/67-klannad-1-sezon.html) · ? · 22/22 · complete · Драма, Комедія, Романтика, Школа · переклад: Gedet
+- [Кланнад: Післяслово (сезон 2)](https://anitube.in.ua/3132-klannad-pslya-slova-2.html) · ? · 22/22 · complete · Драма, Комедія, Надприродне, Романтика · переклад: Gedet
+- [Клас героїв](https://anitube.in.ua/4405-klas-geroyiv.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі, Школа · переклад: MonAx, Epsilon
+- [Клас убивць / Клас вбивць (1 сезон)](https://anitube.in.ua/2096-klas-ubivc-ansatsu-kyoushitsu.html) · ? · 22/22 · complete · Бойовик, Комедія · переклад: Surgeon
+- [Клас убивць / Клас вбивць (2 сезон)](https://anitube.in.ua/2336-klas-ubivc-2-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Фантастика · переклад: sei
+- [Клеватес ІІ: Король магічний звірів і легенда про фальшивих героїв (2 сезон)](https://anitube.in.ua/5982-klevates-korol-magchniy-zvrv-legenda-pro-falshivih-geroyiv-2-sezon.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Morys, Anzya
+- [Клеватес: король магічних звірів, дитя та герой-труп](https://anitube.in.ua/5381-klevates-korol-magchnih-zvrv-ditya-ta-geroy-trup.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Morys, Рей Рей, Anzya
+- [Клеймор](https://anitube.in.ua/1792-kleymor.html) · ? · 26/26 · complete · Драма, Пригоди, Фентезі · переклад: Ralf
+- [Клин кохання](https://anitube.in.ua/3282-klin-kohannya.html) · ? · 2/2 · complete · Драма, Романтика, Фантастика, Шьонен-аї · переклад: yamaha373, Maslinka
+- [Клинок Безсмертного](https://anitube.in.ua/3488-klinok-bezsmertnogo.html) · ? · 24/24 · complete · Бойове мистецтво, Бойовик, Драма, Історія, Надприродне, Пригоди, Сейнен · переклад: Fanat22012
+- [Клинок зла / Убелль Блатт](https://anitube.in.ua/5176-klinok-zla.html) · ? · 12/12 · complete · Бойовик, Пригоди, Сейнен, Фентезі · переклад: Джек Ріден, FelicityRW, Furunze, Gor, Surgeon, K0wbassa
+- [Клинок і душа](https://anitube.in.ua/1976-klinok-dusha.html) · ? · 13/13 · complete · Драма, Пригоди, Фантастика · переклад: Ralf
+- [Клинок, який знищує демонів (1 сезон)](https://anitube.in.ua/3376-klinok-yakiy-znischuye-demonv-1-sezon.html) · ? · 26/26 · complete · Бойовик, Історія, Надприродне, Шьонен · переклад: Simona, Deorix
+- [Клинок, який знищує демонів (2 сезон)](https://anitube.in.ua/3869-klinok-yakiy-znischuye-demonv-2-sezon.html) · ? · 18/18 · complete · Історія, Надприродне, Шьонен · переклад: Simona
+- [Клинок, який знищує демонів:  Арка селище ковалів (3 сезон)](https://anitube.in.ua/4295-vinischuvach-demonv-arka-selischa-kovalv.html) · ? · 11/11 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: Slobozhanec, Surgeon, Mefune, DIMON4IK5K, Shiman, A_madeus, tiny_match, Tatakae
+- [Клинок, який знищує демонів: Арка Безкінечного Замку](https://anitube.in.ua/5610-klinok-yakiy-znischuye-demonv-arka-bezknechnogo-zamku.html) · ? · 1/1 · complete · Містика, Шьонен · переклад: Surgeon
+- [Клинок, який знищує демонів: Арка Нескінченного потяга](https://anitube.in.ua/3813-inok-yakiy-znischuye-demonv-arka-nesknchennogo-potyaga.html) · ? · 1/1 · complete · Бойовик, Історія, Надприродне, Шьонен · переклад: Simona, Анатолій Герасіменко, Біжанов Сергій
+- [Клинок, який знищує демонів: Арка тренування зі стовпами (4 сезон)](https://anitube.in.ua/4786-klinok-yakiy-znischuye-demonv-arka-trenuvannya-z-stovpami-4-sezon.html) · ? · 8/8 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: Surgeon, Suit0n, Furunze, Brook, Noiji, LinLin, Christopher, Яна Ляснік, Tori
+- [Клітка духу: Втілення](https://anitube.in.ua/5675-kltka-duhu-vtlennya.html) · ? · 6/6 · complete · Бойовик, Драма, Жахи, Триллер, Фантастика · переклад: Dreamer
+- [Клітка духу: Втілення. Додатковий епізод](https://anitube.in.ua/5676-kltka-duhu-vtlennya-dodatkoviy-epzod.html) · ? · 1/1 · complete · Бойовик, Драма, Жахи, Триллер, Фантастика · переклад: Dreamer
+- [Клуб Ейкен](https://anitube.in.ua/3690-klub-eyken.html) · ? · 2/2 · complete · Еччі, Комедія, Школа · переклад: VladCastillo
+- [Клуб ігор на виживання!](https://anitube.in.ua/5463-klub-gor-na-vizhivannya.html) · ? · 12/12 · complete · Бойовик, Комедія, Школа · переклад: Bodi4ka
+- [Клуб красунчиків захисників Землі Хайкара](https://anitube.in.ua/5430-klub-krasunchikv-zahisnikv-zeml-haykara.html) · ? · 12/12 · complete · Історія, Комедія, Надприродне, Пародія, Фентезі · переклад: Optimist, Light_Yogoshi
+- [Клуб легкої музики (2 сезон)](https://anitube.in.ua/4462-klub-legkoyi-muziki-2-sezon.html) · ? · 26/26 · complete · Комедія, Музичний, Школа · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Shein
+- [Клуб легкої музики! (Кей-Он!)](https://anitube.in.ua/2821-klub.html) · ? · 13/13 · complete · Буденність, Комедія, Музичний, Школа · переклад: Nekohime, Sashi Chak, Мао, IT_IS_ME1987, Aloe
+- [Клуб настільних ігор](https://anitube.in.ua/3474-klub-nastlnih-gor.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: Fanat22012
+- [Клуб Раймана](https://anitube.in.ua/4201-klub-raymana.html) · ? · 12/12 · complete · Буденність, Спорт · переклад: Suit0n
+- [Клятий Курйозний Кубик](https://anitube.in.ua/2180-klyatiy-kuryozniy-kubik.html) · ? · 12/12 · complete · Еччі, Містика, Пригоди · переклад: Gedet
+- [Книга друзів Нацуме - Каменепробудник та Дивний гість](https://anitube.in.ua/5592-kniga-druzv-nacume-kameneprobudnik-ta-divniy-gst.html) · ? · 1/1 · complete · Буденність, Драма, Надприродне · переклад: Maslinka
+- [Книга друзів Нацуме (1 сезон)](https://anitube.in.ua/58-kniga-druziv.html) · ? · 13/13 · complete · Драма, Комедія, Містика · переклад: ksanka, Tata
+- [Книга друзів Нацуме (2 сезон)](https://anitube.in.ua/1790-kniga-druzv-nacume-2-sezon.html) · ? · 13/13 · complete · Драма, Комедія, Містика, Шьоджьо · переклад: Ralf
+- [Книга друзів Нацуме (3 сезон)](https://anitube.in.ua/2602-kniga-druzv-nacume-natsume-yuujinchou.html) · ? · 13/13 · complete · Містика, Фентезі, Шьоджьо · переклад: Gwean, Maslinka
+- [Книга друзів Нацуме (4 сезон)](https://anitube.in.ua/2749-kniga-druzv-nacume-natsume-yuujinchou.html) · ? · 13/13 · complete · Буденність, Містика, Фентезі, Шьоджьо · переклад: Maslinka
+- [Книга друзів Нацуме (5 сезон)](https://anitube.in.ua/3360-kniga-druzv-nacume-5.html) · ? · 11/11 · complete · Буденність, Драма, Надприродне, Фентезі, Шьоджьо · переклад: KseniaLand, Bellow Heaty, Nxxygen, Одєялов, Dotrox, india, Maslinka
+- [Книга друзів Нацуме (6 сезон)](https://anitube.in.ua/3839-kniga-druzv-nacume-6-cezon.html) · ? · 13/13 · complete · Буденність, Драма, Надприродне · переклад: Maslinka
+- [Книга друзів Нацуме (7 сезон)](https://anitube.in.ua/5011-kniga-druzv-nacume-7-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Надприродне · переклад: K0wbassa
+- [Книга друзів Нацуме (ОВА)](https://anitube.in.ua/2914-kniga-druzv-nacume-natsume-yuujinchou-natsumes-book-of-friends-ova-.html) · ? · 2/2 · complete · Буденність, Драма, Надприродне, Фентезі, Шьоджьо · переклад: Gwean, Maslinka
+- [Книга магії для початківців](https://anitube.in.ua/2866-kniga-magyi-dlya-pochatkvcv.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: K0wbassa
+- [Книжкова принцеса / Принцеса Бібліофілка](https://anitube.in.ua/4099-knizhkova-princesa.html) · ? · 12/12 · complete · Драма, Історія, Романтика · переклад: Bovi4, Hohodeist
+- [Кнур Багряний / Порко Россо](https://anitube.in.ua/2625-porko-roso.html) · ? · 1/1 · complete · Драма, Історія, Комедія, Містика, Пригоди, Романтика · переклад: Gedet
+- [Кобилички: Доленосне дербі](https://anitube.in.ua/3402-derb.html) · ? · 13/13 · complete · Буденність, Комедія, Спорт · переклад: Fanat22012, AniSky, дЖиґуль Ъулк0wskї
+- [Кобилички: Доленосне дербі - Початок Нової ери](https://anitube.in.ua/5360-kobilichki-dolenosne-derb-pochatok-novoyi-eri.html) · ? · 1/1 · complete · Драма, Комедія, Спорт · переклад: Endiff
+- [Кобилички: Доленосне Дербі - Шлях до вершини](https://anitube.in.ua/5358-kobilichki-dolenosne-derb-shlyah-do-vershini.html) · ? · 1/1 · complete · Драма, Комедія, Спорт · переклад: Endiff
+- [Кобилички: Доленосне дербі (3 сезон)](https://anitube.in.ua/5208-kobilichki-dolenosne-derb-3.html) · ? · 13/13 · complete · Драма, Спорт · переклад: li_st
+- [Кобилички: Доленосне Дербі 2](https://anitube.in.ua/3734-kobilichki-dolenosne-derb-2.html) · ? · 13/13 · complete · Буденність, Комедія, Спорт · переклад: AniSky
+- [Кобилички: Йонкома](https://anitube.in.ua/3770-kobilichki-yonkoma.html) · ? · 12/12 · complete · Буденність, Комедія, Спорт · переклад: AniSky
+- [Кобилички: Невимушені будні](https://anitube.in.ua/6150-kobilichki-nevimushen-budn.html) · ? · 24/24 · complete · Комедія · переклад: Endiff
+- [Кобилички: Обіцянка БНВ](https://anitube.in.ua/3793-kobilichki-obcyanka-bnv.html) · ? · 3/3 · complete · Буденність, Спорт · переклад: AniSky
+- [Кобилички: Сіндерела Ґрей](https://anitube.in.ua/5280-kobilichki-snderela-rey.html) · ? · 13/13 · complete · Драма, Сейнен, Спорт · переклад: Джек Ріден, Optimist
+- [Кобилички: Сіндерела Ґрей (частина 2)](https://anitube.in.ua/5517-kobilichki-snderela-rey-chastina-2.html) · ? · 10/10 · complete · Драма, Сейнен, Спорт · переклад: Optimist
+- [Ковбой Бібоп](https://anitube.in.ua/3106-kovb.html) · ? · 26/26 · complete · Бойовик, Драма, Комедія, Надприродне, Пригоди, Фантастика · переклад: michaelpmr, Arch_Enemy, Surgeon, UaMax, snvlpkinq
+- [Ковбой Бібоп: Двері до раю](https://anitube.in.ua/2133-kovboy-bbop-dver-do-rayu.html) · ? · 1/1 · complete · Бойовик, Драма, Фантастика · переклад: Houkiboshi, snvlpkinq
+- [Ковчег Ⅸ, Дев'ятий ковчег](https://anitube.in.ua/2044-kovcheg-h.html) · ? · 1/1 · complete · Бойовик, Пригоди, Постапокаліптика · переклад: Chewey
+- [Код Ґіас: Воскресіння Лелуша](https://anitube.in.ua/5652-kod-as-voskresnnya-lelusha.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Джек Ріден
+- [Код Ґіас: Повстання Лелуша 2:ОСОБЛИВЕ ВИДАННЯ Зеро Реквієм](https://anitube.in.ua/5801-kod-as-povstannya-lelusha-2osoblive-vidannya-zero-rekvyem.html) · ? · 1/1 · complete · Бойовик, Війна, Меха · переклад: Джек Ріден
+- [Код Ґіас: Повстання Лелуша ОСОБЛИВЕ ВИДАННЯ Темне Повстання](https://anitube.in.ua/5711-kod-as-povstannya-lelusha-osoblive-vidannya-temne-povstannya.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Школа · переклад: Джек Ріден
+- [Код Ґіас: Повстання Лелуша. Фільм 1 - Сходження](https://anitube.in.ua/3757-kod-gas-povstannya-lelusha-flm-1-shodzhennya.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Фантастика, Школа · переклад: Crupt
+- [Код Ґіас: Повстання Лелуша. Фільм 2 - Бунт](https://anitube.in.ua/3858-kod-gas-povstannya-lelusha-flm-2-bunt.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Фантастика, Школа · переклад: Crupt
+- [Код Ґіас: Повстання Лелуша. Фільм 3 - Слава](https://anitube.in.ua/5772-kod-as-povstannya-lelusha-flm-3-slava.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Фантастика, Школа · переклад: Джек Ріден
+- [Код Ґіасс: Вигнанець Акіто](https://anitube.in.ua/5723-kod-gass-vignanec-akto.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Фантастика · переклад: Джек Ріден
+- [Код Ґіасс: Вигнанець Акіто 2 - Розділення Виверни](https://anitube.in.ua/5724-kod-gass-vignanec-akto-2-rozdlennya-viverni.html) · ? · 1/1 · complete · Бойовик, Війна, Меха · переклад: Джек Ріден
+- [Код Ґіасс: Вигнанець Акіто 3 - Падіння Світла](https://anitube.in.ua/5725-kod-gass-vignanec-akto-3-padnnya-svtla.html) · ? · 1/1 · complete · Бойовик, Війна, Меха · переклад: Джек Ріден
+- [Код Ґіасс: Вигнанець Акіто 4 - Спогади про ненависть](https://anitube.in.ua/6060-kod-ass-vignanec-akto-4-spogadi-pro-nenavist.html) · ? · 1/1 · complete · Війна, Меха · переклад: Джек Ріден
+- [Код Ґіасс: Вигнанець Акіто 5 - Моєму Коханому](https://anitube.in.ua/6061-kod-ass-vignanec-akto-5-moyemu-kohanomu.html) · ? · 1/1 · complete · Війна, Меха · переклад: Джек Ріден
+- [Код Ґіасс: Визволення Рози](https://anitube.in.ua/4806-kod-ass-vizvolennya-rozi.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Ейдж
+- [Код Ґіасс: Повстання Лелуша / Бунтівний Лелуш (1 сезон)](https://anitube.in.ua/1901-kod-ass-povstannya-lelusha-buntvniy-lelush-1-sezon.html) · ? · 25/25 · complete · Драма, Меха, Пригоди, Фантастика · переклад: MadGuy
+- [Код Ґіасс:Повстання Лелуша, Наннелі В Країні Чудес](https://anitube.in.ua/5248-kod-asspovstannya-lelusha-nannel-v-krayin-chudes.html) · ? · 1/1 · complete · Комедія, Пародія, Фентезі · переклад: Джек Ріден
+- [Код Ґіасc: Повстання Лелуша 2 (2 сезон)](https://anitube.in.ua/3148-kod-asc-povstannya-lelusha-2-2-sezon.html) · ? · 25/25 · complete · Бойовик, Війна, Драма, Меха, Надприродне · переклад: MadGuy
+- [Код Квалідеї](https://anitube.in.ua/5039-kod-kvaldeyi.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Legat
+- [Код Люгера 1951](https://anitube.in.ua/3070-kod-lyugera-1951.html) · ? · 1/1 · complete · Бойовик, Фантастика, Шьонен · переклад: VOLCUA
+- [Код Усвідомлення - Принцеса Буття](https://anitube.in.ua/3217-kod-usvdomlennya-princesa-buttya.html) · ? · 12/12 · complete · Війна, Романтика, Фентезі · переклад: Akoman UA
+- [Код: Руйнівник](https://anitube.in.ua/74-kod-ruynvnik.html) · ? · 13/13 · complete · Драма, Містика, Пригоди · переклад: MetalFreak
+- [Кожній тобі, яку я кохав](https://anitube.in.ua/4323-kozhny-tob-yaku-ya-kohav.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Нотіка, Jebb
+- [Козоріг](https://anitube.in.ua/3138-kozorg.html) · ? · 1/1 · complete · Комедія, Надприродне, Пригоди, Фентезі, Шьонен · переклад: Spectator
+- [Коколорс](https://anitube.in.ua/4024-kokolors.html) · ? · 1/1 · complete · Буденність, Драма, Фантастика · переклад: Шtrudeльоk
+- [Кокон: Історія літніх дівчат](https://anitube.in.ua/5304-kokon-storya-ltnh-dvchat.html) · ? · 1/1 · complete · Джьосей, Драма, Історія · переклад: Okashi, Optimist
+- [Кокпіт](https://anitube.in.ua/2474-kokpt.html) · ? · 3/3 · complete · Драма, Історія · переклад: Minori, Sten
+- [Колекція Джюнджі Іто](https://anitube.in.ua/3369-kolekcya-dzhyundzh-to.html) · ? · 12/12 · complete · Детектив, Драма, Жахи, Комедія, Надприродне, Психологія, Триллер, Школа · переклад: спільнота SubAutumn
+- [Коли Аюму зробить свій крок?](https://anitube.in.ua/4028-koli-ayumu-zrobit-svy-krok.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Petrichor, Archenok, MonAx, FelicityRW
+- [Коли надприродні битви стали буденністю](https://anitube.in.ua/4801-koli-nadprirodn-bitvi-stali-budennstyu.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Surgeon
+- [Коли плачуть чайки](https://anitube.in.ua/5776-koli-plachut-chayki.html) · ? · 26/26 · complete · Детектив, Жахи, Надприродне, Психологія · переклад: Simona
+- [Коли прийде час, я стану тобою](https://anitube.in.ua/3325-koli-priyde-chas-ya-stanu-toboyu.html) · ? · 13/13 · complete · Шьоджьо-аї, Школа · переклад: Вояка Schweik, BenjiSG, Mira
+- [Коли я переродився слизом (2 сезон , 1 частина)](https://anitube.in.ua/3731-koli-ya-pererodivsya-slizom-2-sezon-1-chastina.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Simona, nonheas, lazy_mlyn4ik, DeT
+- [Коли я переродився слизом (3 сезон)](https://anitube.in.ua/4712-koli-ya-pererodivsya-slizom-3-sezon.html) · ? · 24/24 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі, Шьонен · переклад: nonheas, DeT, lazy_mlyn4ik, Surgeon, Andr, Jetix
+- [Коли я переродився слизом (4 сезон)](https://anitube.in.ua/5820-koli-ya-pererodivsya-slizom-4-sezon.html) · ? · 24/24 · complete · Ісекай, Комедія, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Пательня, Andr
+- [Коли я переродився слизом (ОВА)](https://anitube.in.ua/3542-koli-ya-pererodivsya-slizom-ova.html) · ? · 5/5 · complete · Ісекай, Фентезі, Шьонен · переклад: Simona
+- [Коли я переродився слизом (сезон 2, частина 2)](https://anitube.in.ua/3820-koli-ya-pererodivsya-slizom-sezon-2-chastina-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Simona, nonheas, lazy_mlyn4ik, DeT
+- [Коли я переродився слизом / Про моє переродження в слиз](https://anitube.in.ua/3276-sluz.html) · ? · 25/25 · complete · Ісекай, Фентезі, Шьонен · переклад: Simona, K0wbassa, DeT, nonheas, Zero Two, Akumo33
+- [Коли я переродився слизом: Щоденник слизу](https://anitube.in.ua/3774-koli-ya-pererodivsya-slizom-schodennik-slizu.html) · ? · 12/12 · complete · Буденність, Ісекай, Комедія, Фентезі, Шьонен · переклад: Simona
+- [Коли я прокинувся, то став красунею](https://anitube.in.ua/6194-koli-ya-prokinuvsya-to-stav-krasuneyu.html) · ? · 15/15 · complete · Еччі, Комедія, Романтика · переклад: Переклади Владислава
+- [Колишній герой вигнанець живе як хоче](https://anitube.in.ua/4764-kolishny-geroy-vignanec-zhive-yak-hoche.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Джек Ріден
+- [Колишній наречений сестри закохується в знедолену леді](https://anitube.in.ua/5391-kolishny-narecheniy-sestri-zakohuyetsya-v-znedolenu-led.html) · ? · 12/12 · complete · Джьосей, Комедія, Романтика · переклад: TiBrick, Рей Рей, bills_spirit
+- [Колорфул Стейдж! Фільм: Міку, Яка Втратила Голос](https://anitube.in.ua/5695-flm-mku-yaka-vtratila-golos.html) · ? · 1/1 · complete · Музичний · переклад: Пекарня Сааї♡ Бандорі Українською, Maslinka
+- [Кольори всередині](https://anitube.in.ua/5473-kolori-vseredin.html) · ? · 1/1 · complete · Буденність, Драма, Музичний · переклад: Ейдж
+- [Команда зоряного корабля](https://anitube.in.ua/3987-komanda-zoryanogo-korablya.html) · ? · 13/13 · complete · Війна, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Команда мрії](https://anitube.in.ua/3623-komanda-mryi.html) · ? · 50/50 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: vlods, Fanat22012
+- [Комедія](https://anitube.in.ua/1774-komedya.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Gwean
+- [Комета Люцифер](https://anitube.in.ua/2256-kometa-lyucifer.html) · ? · 12/12 · complete · Меха, Пригоди, Фантастика · переклад: Surgeon
+- [Комітет зізнань в коханні](https://anitube.in.ua/4330-komtet-zznan-v-kohann.html) · ? · 1/1 · complete · Романтика, Школа · переклад: FireRover, UraNeor
+- [Комітет зізнань в коханні: Цей Момент Коли Ти Закохуєшся](https://anitube.in.ua/4941-komtet-zznan-v-kohann-cey-moment-koli-ti-zakohuyeshsya.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Школа · переклад: BenjiSG
+- [Комічна психосоматика](https://anitube.in.ua/3296-komchna-psihosomatika.html) · ? · 20/20 · complete · Комедія, Сейнен · переклад: banka_tushonky, Maslinka
+- [Коморі-сан, не може відмовити!](https://anitube.in.ua/2722-komor-san-ne-mozhe-vdmoviti.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: VOLCUA
+- [Компанія Санти](https://anitube.in.ua/3511-kompanya-santi.html) · ? · 1/1 · complete · Фентезі · переклад: Току, Furunze, 37ий, taero
+- [Конан - хлопчик з майбутнього](https://anitube.in.ua/5332-konan-hlopchik-z-maybutnogo.html) · ? · 26/26 · complete · Драма, Пригоди, Фантастика · переклад: Endiff, Surgeon
+- [Консьєржка з магазину Хокьоку](https://anitube.in.ua/5109-konsyerzhka-z-magazinu-hokoku.html) · ? · 1/1 · complete · Буденність, Фентезі · переклад: Ейдж
+- [Контратака поліціянтки](https://anitube.in.ua/3907-kontrataka-polcyantki.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Surgeon, mari_mark
+- [Концерт Нобунаґи](https://anitube.in.ua/2446-koncert-nobunai.html) · ? · 10/10 · complete · Історія, Пригоди · переклад: error
+- [Конюшина](https://anitube.in.ua/3158-konyushina.html) · ? · 1/1 · complete · Драма, Музичний, Надприродне, Фентезі, Шьоджьо · переклад: DEMO
+- [Копняк демониці](https://anitube.in.ua/5245-kopnyak-demonic.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Ingvar
+- [Коппеліон](https://anitube.in.ua/1880-koppelon.html) · ? · 13/13 · complete · Бойовик, Пригоди, Постапокаліптика, Фантастика · переклад: MetalFreak
+- [Кордон Шангрі-Ла (1 сезон)](https://anitube.in.ua/4481-kordon-shangr-la.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Liben, Sherond, Sodori
+- [Кордон Шангрі-Ла (2 сезон)](https://anitube.in.ua/5026-kordon-shangr-la-2-sezon.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Panguus, Gor, Містер Рулет, Morys
+- [Кордони світу діґімонів (4 сезон) / Кордони світу дігімонів  (4 сезон)](https://anitube.in.ua/1736-kordoni-svtu-dgmonv.html) · ? · 50/50 · complete · Комедія, Пригоди, Фентезі · переклад: —
+- [Кордони світу Діґімонів: Відродження Стародавнього Діґімона!!!](https://anitube.in.ua/5798-kordoni-svtu-dmonv-vdrodzhennya-starodavnogo-dmona.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Фентезі · переклад: Doctor Os'
+- [Королева демонів і Герой](https://anitube.in.ua/1732-koroleva-demonv-geroy.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: Gedet
+- [Королева Демонів прагне своєї смерті](https://anitube.in.ua/6183-koroleva-demonv-pragne-svoyeyi-smert.html) · ? · 10/10 · complete · Романтика, Фентезі · переклад: Переклади Владислава
+- [Королева зі скальпелем](https://anitube.in.ua/4609-koroleva-z-skalpelem.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Лісовий Вітер, KatMaster
+- [Королівства руїн](https://anitube.in.ua/4487-kor.html) · ? · 12/12 · complete · Бойовик, Драма, Фентезі, Шьонен · переклад: Тунець, Шtrudeльоk, lazy_mlyn4ik, RED-sel1g, nonheas, Anzya, Fura
+- [Королівство (1 сезон)](https://anitube.in.ua/2621-korolvstvo.html) · ? · 38/38 · complete · Бойовик, Війна, Історія, Пригоди, Шьонен · переклад: error, Gedet
+- [Королівство (2 сезон)](https://anitube.in.ua/3733-korolvstvo-2-sezon.html) · ? · 39/39 · complete · Бойовик, Війна, Історія, Сейнен · переклад: error
+- [Королівство (3 сезон)](https://anitube.in.ua/3807-korolvstvo-sezon-3.html) · ? · 26/26 · complete · Бойовик, Війна, Історія, Сейнен · переклад: error
+- [Королівство (4 сезон)](https://anitube.in.ua/5098-korolvstvo-4.html) · ? · 26/26 · complete · Бойовик, Війна, Історія · переклад: error
+- [Королівство (5 сезон)](https://anitube.in.ua/4631-korolvstvo-5.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Пригоди, Шьонен · переклад: Gedet
+- [Королівство (6 сезон)](https://anitube.in.ua/5538-korolvstvo-6-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Сейнен · переклад: Hajime, Gedet, Fanat22012
+- [Королівство Золота і Королівство Води](https://anitube.in.ua/5366-korolvstvo-zolota-korolvstvo-vodi.html) · ? · 1/1 · complete · Джьосей, Романтика, Фентезі · переклад: li_st
+- [Королівство Чоппера     на острові Дивних тварин](https://anitube.in.ua/4783-korolvstvo-choppera-na-ostrov-divnih-tvarin.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Lee Lai
+- [Королівські космічні сили – крила Онеамісу](https://anitube.in.ua/2312-korolvsk-kosmchn-sili-krila-onneamzu.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Валеріель
+- [Король Кільця (1 сезон)](https://anitube.in.ua/4605-korol-klcya.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Романтика, Фентезі · переклад: Liben, KatMaster
+- [Король Оленів](https://anitube.in.ua/5867-korol-olenv.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Lea
+- [Король печери: граф Монте-Крісто](https://anitube.in.ua/4019-korol-pecheri-graf-monte-krsto.html) · ? · 24/24 · complete · Детектив, Драма, Надприродне, Триллер, Фантастика · переклад: Joer
+- [Король свиней](https://anitube.in.ua/5462-korol-sviney.html) · ? · 1/1 · complete · Драма, Психологія, Триллер · переклад: феномен
+- [Король Тернів](https://anitube.in.ua/1958-korol-ternv.html) · ? · 1/1 · complete · Надприродне, Триллер · переклад: MadGuy
+- [Король Шаман](https://anitube.in.ua/3764-korol-sha.html) · ? · 52/52 · complete · Бойовик, Комедія, Надприродне, Пригоди, Шьонен · переклад: Хоттабич, Shermahn
+- [Король шаманів / Король-шаман](https://anitube.in.ua/1966-korol-shamanv.html) · ? · 64/64 · complete · Містика, Пригоди, Фентезі, Шьонен · переклад: —
+- [Король шаманів: Квіти](https://anitube.in.ua/4615-korol-shamanv-kvti.html) · ? · 13/13 · complete · Комедія, Надприродне, Пригоди, Шьонен · переклад: Ingvar
+- [Короткий метр](https://anitube.in.ua/2097-korotkiy-metr.html) · ? · 5/5 · complete · Драма, Історія, Містика · переклад: bills_spirit, Тунець
+- [Космічна мандрівниця Кітті](https://anitube.in.ua/4210-kosmchna-mandrvnicya-ktt.html) · ? · 1/1 · complete · Фантастика · переклад: TrIgeR
+- [Космічна принцеса Каґуя!](https://anitube.in.ua/5685-kosmchna-princesa-kauya.html) · ? · 1/1 · complete · Бойовик, Містика, Надприродне, Фантастика · переклад: Lea
+- [Космічний лінкор Ямато 2199](https://anitube.in.ua/3381-kosmchniy-lnkor-yamato-2199.html) · ? · 26/26 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Romix, Червона Дзюбка, PriFak, creator
+- [Космічний лінкор Ямато 2199: Зоряний ковчег](https://anitube.in.ua/4217-kosmchniy-lnkor-yamato-2199-zoryaniy-kovcheg.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Romix
+- [Космічний Патруль Лулуко](https://anitube.in.ua/5321-kosmchniy-patrul-luluko.html) · ? · 13/13 · complete · Бойовик, Комедія, Пригоди · переклад: S S
+- [Космічний пірат капітан Харлок](https://anitube.in.ua/3161-kosmchniy-prat-kaptan.html) · ? · 42/42 · complete · Драма, Пригоди, Фантастика · переклад: Наталія Дев'ятко
+- [Космічний пірат капітан Харлок](https://anitube.in.ua/1987-kosmchniy-prat-kaptan.html) · ? · 1/1 · complete · Бойовик, Драма, Фентезі · переклад: Наталія Дев’ятко
+- [Космічні брати](https://anitube.in.ua/2221-kosmchn-brati.html) · ? · 99/99 · complete · Буденність, Фантастика · переклад: Surgeon
+- [Космо Денді](https://anitube.in.ua/1922-kosmo-dend.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика · переклад: Gedet, Джмелинка
+- [Космо Денді (2 сезон)](https://anitube.in.ua/5573-kosmo-dend-2-sezon.html) · ? · 13/13 · complete · Комедія, Фантастика · переклад: Gedet
+- [Космозона: Жар-Птиця 2772](https://anitube.in.ua/5250-kosmozona-zhar-pticya-2772.html) · ? · 1/1 · complete · Драма, Пригоди, Романтика, Фантастика, Фентезі · переклад: Джек Ріден
+- [Косуке та Рікімару: Конпейський дракон](https://anitube.in.ua/2188-kosuke-ta-rkmaru-konpeyskiy-drakon.html) · ? · 1/1 · complete · Бойове мистецтво, Пригоди · переклад: Fujisaki
+- [Котаро, що живе сам](https://anitube.in.ua/5755-kotaro-scho-zhive-sam.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: —
+- [Котоура](https://anitube.in.ua/3504-ko.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Школа · переклад: Yarturia
+- [Котячий рай](https://anitube.in.ua/3526-neko-ne-para.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Surgeon
+- [Котячий суп ОВА](https://anitube.in.ua/1719-kotyachiy-sup-ova.html) · ? · 1/1 · complete · Деменція, Комедія, Психологія · переклад: Surgeon
+- [Котячі історії](https://anitube.in.ua/4215-kotyach-storyi.html) · ? · 50/50 · complete · Буденність, Комедія · переклад: DiStPi
+- [Котячі примхи](https://anitube.in.ua/2275-kotyach-primhi.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: MadGuy
+- [Кохає чи не кохає](https://anitube.in.ua/3828-kohaye-chi-ne-kohaye.html) · ? · 1/1 · complete · Драма, Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Кохай мене, ну серйозно!](https://anitube.in.ua/2380-kohay-mene-nu-seryozno.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Романтика, Школа · переклад: Gwird
+- [Кохання близнючок: Альтернативна історія](https://anitube.in.ua/6145-kohannya-bliznyuchok-alternativna-storya.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Endiff
+- [Кохання між близнятами не поділити](https://anitube.in.ua/4866-kohannya-mzh-bliznyatami-ne-podliti.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: AI
+- [Кохання на кінчиках пальців](https://anitube.in.ua/4596-kohannya-na-knchikah-palcv.html) · ? · 12/12 · complete · Романтика · переклад: Тунець, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Jebb
+- [Кохання на кінчиках пальців. Маленькі історії](https://anitube.in.ua/4674-kohannya-na-knchikah-palcv-malenk-storyi.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Jebb
+- [Кохання наче відчуття після дощу](https://anitube.in.ua/3083-kohannya-nache-vdchuttya-pslya-doschu.html) · ? · 12/12 · complete · Буденність, Романтика · переклад: Surgeon, Simona
+- [Кохання після поневолення світу!](https://anitube.in.ua/3950-kohannya-pslya-ponevolennya-svtu.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Fanat22012
+- [Кохання та брехня](https://anitube.in.ua/5460-kohannya-ta-brehnya.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: DeUli UA, Subbaka
+- [Кохання та брехня (OVA)](https://anitube.in.ua/5468-kohannya-ta-brehnya-ova.html) · ? · 1/1 · complete · Драма, Романтика, Школа · переклад: DeUli UA
+- [Кохання тирана](https://anitube.in.ua/4922-kohannya-tirana.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Романтика, Школа · переклад: Пельмень, Vennich
+- [Кохання, вибори та шоколад](https://anitube.in.ua/5742-kohannya-vibori-ta-shokolad.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Рей Рей
+- [Коханці на 4 тижні](https://anitube.in.ua/6055-kohanc-na-4-tizhn.html) · ? · 10/10 · complete · Шьонен-аї · переклад: AliJin
+- [Кошик фруктів](https://anitube.in.ua/4533-koshik-fruktv.html) · ? · 26/26 · complete · Драма, Надприродне, Романтика, Школа · переклад: Hinata, InvisibleElf
+- [Кошик фруктів (2019) (1 сезон)](https://anitube.in.ua/3371-koshik-fruktv.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Романтика, Фентезі, Шьоджьо · переклад: bills_spirit, Bonico
+- [Кошик фруктів (Сезон 2)](https://anitube.in.ua/3119-koshik-fruktv-sezon-2.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Надприродне, Романтика, Шьоджьо · переклад: bills_spirit
+- [Кошик фруктів. Прелюдія](https://anitube.in.ua/4224-koshik-fruktv-prelyudya.html) · ? · 1/1 · complete · Драма, Романтика · переклад: bills_spirit
+- [Кошик фруктів. Фінал (3 сезон)](https://anitube.in.ua/3779-koshik-fruktv-fnal.html) · ? · 13/13 · complete · Буденність, Драма, Комедія, Надприродне, Романтика, Шьоджьо · переклад: bills_spirit
+- [Коштовності Рурі](https://anitube.in.ua/5412-koshtovnost-rur.html) · ? · 13/13 · complete · Буденність, Сейнен · переклад: Файний леґінь
+- [Країна чудес смертників](https://anitube.in.ua/2235-krayina-chudes-smertnikv.html) · ? · 12/12 · complete · Бойовик, Жахи, Шьонен · переклад: Surgeon
+- [Край самоцвітів](https://anitube.in.ua/3302-kray-samocvtv.html) · ? · 12/12 · complete · Драма, Пригоди, Сейнен, Фантастика, Фентезі · переклад: Вояка Schweik, Ovdiyko, Суан, Повість сучасних літ, Saturn Union
+- [Крамничка солодощів (1 сезон)](https://anitube.in.ua/2357-kramnichka-solodoschv-dagashi-kashi.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Surgeon
+- [Крамничка солодощів (2 сезон)](https://anitube.in.ua/3088-kramnichka-solodoschv-2-dagashi-kashi-2.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен · переклад: Surgeon
+- [Краплі спогадів](https://anitube.in.ua/2954-krapl-spogadv.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Gedet
+- [Красуня з нової школи виявилася моєю подругою дитинства, яку я колись вважав хлопцем](https://anitube.in.ua/5971-krasunya-z-novoyi-shkoli-viyavilasya-moyeyu-podrugoyu-ditinstva-yaku-ya-kolis-vvazhav-hlopcem.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Aliceinhunterlnd
+- [Красуня-воїн Сейлор Мун Космос. Фільм](https://anitube.in.ua/6203-krasunya-voyin.html) · ? · 2/2 · complete · Махо-шьоджьо, Романтика, Шьоджьо · переклад: —
+- [Красуня-воїн Сейлор Мун Кришталева](https://anitube.in.ua/1997-krasunya-voyin-seylor-mun-krishtaleva.html) · ? · 39/39 · complete · Махо-шьоджьо, Пригоди · переклад: bills_spirit
+- [Кривавий Марс](https://anitube.in.ua/3772-krivaviy-mars.html) · ? · 13/13 · complete · Бойовик, Війна, Історія, Надприродне · переклад: Mina
+- [Кривавий Марс: Щоденний звіт нульового коду](https://anitube.in.ua/5688-krivaviy-mars-schodenniy-zvt-nulovogo-kodu.html) · ? · 5/5 · complete · Комедія, Надприродне · переклад: Syniawa
+- [Кривавий Шкет](https://anitube.in.ua/1814-krivaviy-shket.html) · ? · 10/10 · complete · Комедія, Пригоди · переклад: MadGuy, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊
+- [Крижаний хлопець та його крута дівчина-колега](https://anitube.in.ua/4161-krizhaniy-hlopec-ta-yogo-kruta-dvchina-kolega.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Suit0n, Хоттабич, a_madeus
+- [Крижані стіни](https://anitube.in.ua/5863-krizhan-stni.html) · ? · 14/14 · complete · Романтика, Школа · переклад: Ейдж
+- [Криза серед драконів! / Надокучливий Дракон!](https://anitube.in.ua/19-kriza-sered-drakonv.html) · ? · 12/12 · complete · Комедія, Містика, Пригоди · переклад: PhilosophUA
+- [Крила порятунку](https://anitube.in.ua/3892-krila-poryatunku.html) · ? · 12/12 · complete · Війна, Драма · переклад: Furunze
+- [Кришталеві небеса минулого](https://anitube.in.ua/3554-krishtalev-nebesa-minulogo.html) · ? · 1/1 · complete · Буденність, Драма, Романтика, Школа · переклад: Hoshi
+- [Крізь сльози я прикидаюсь кішкою](https://anitube.in.ua/3629-krz-slozi-ya-prikidayus-kshkoyu.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Вояка Schweik, Schreibikus
+- [Кров Трійці](https://anitube.in.ua/2262-krov-tryci.html) · ? · 24/24 · complete · Драма, Містика, Пригоди · переклад: terrorist_cat
+- [Кров-С](https://anitube.in.ua/1744-krov-s.html) · ? · 12/12 · complete · Драма, Містика, Пригоди · переклад: Iriya
+- [Кров-С: Останній темний](https://anitube.in.ua/1854-krov-s-ostanny-temniy.html) · ? · 1/1 · complete · Драма, Містика, Пригоди · переклад: Ralf
+- [Кров: Останній Вампір](https://anitube.in.ua/2033-krov-ostanny-vampr.html) · ? · 1/1 · complete · Жахи, Надприродне · переклад: mogusam
+- [Кров+](https://anitube.in.ua/57-krov.html) · ? · 50/50 · complete · Драма, Жахи, Містика, Пригоди · переклад: —
+- [Крутий вчитель Онідзука](https://anitube.in.ua/1844-krutiy-vchitel-ondzuka.html) · ? · 43/43 · complete · Драма, Комедія, Школа · переклад: —
+- [Крутий учитель Онідзука: Роки юності](https://anitube.in.ua/4538-krutiy-uchitel-ondzuka-roki-yunost.html) · ? · 5/5 · complete · Бойовик, Комедія, Школа · переклад: Rise
+- [КсамД: Втрачені спогади](https://anitube.in.ua/4043-ksamd-vtrachen-spogadi.html) · ? · 26/26 · complete · Бойовик, Війна, Пригоди, Фантастика · переклад: Meri_Li
+- [Куди ти прямуєш, «Поїзде судного дня»?](https://anitube.in.ua/4708-kudi-ti-pryamuyesh-poyizde-sudnogo-dnya.html) · ? · 12/12 · complete · Буденність, Пригоди · переклад: K0wbassa
+- [Кулак Північної Зорі](https://anitube.in.ua/2620-kulak-pvnchnoyi-zor.html) · ? · 1/1 · complete · Бойове мистецтво, Пригоди · переклад: Віталій Данмер
+- [Кулінарні поєдинки Соми (1 сезон),](https://anitube.in.ua/3191-kulnarn-poyedinki-somi.html) · ? · 24/24 · complete · Еччі, Школа, Шьонен · переклад: ZюK, StarGalaxyOnly, BeardBear, Хоттабич
+- [Кулінарні поєдинки Соми: Друга страва (Сезон 2)](https://anitube.in.ua/4552-kulnarn-poyedinki-somi-druga-strava.html) · ? · 13/13 · complete · Еччі, Школа, Шьонен · переклад: StarGalaxyOnly, BeardBear
+- [Кулінарні поєдинки Соми: П'ята страва](https://anitube.in.ua/5491-kulnarn-poyedinki-somi-pyata-strava.html) · ? · 13/13 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Кулінарні поєдинки Соми: Третя страва](https://anitube.in.ua/5105-kulnarn-poyedinki-somi-tretya-strava.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster, StarGalaxyOnly
+- [Кулінарні поєдинки Соми: Третя страва - Частина 2](https://anitube.in.ua/5192-kulnarn-poyedinki-somi-tretya-strava-chastina-2.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Кулінарні поєдинки Соми: Четверта страва](https://anitube.in.ua/5224-kulnarn-poyedinki-somi-chetverta-strava.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Кульбаба](https://anitube.in.ua/5894-kulbaba.html) · ? · 7/7 · complete · Комедія · переклад: Горілка з Перцем, Tenebris
+- [Культурний обмін з дівчиною, з ігрового центру](https://anitube.in.ua/5409-kulturniy-obmn-z-dvchinoyu-z-grovogo-centru.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Optimist
+- [Куля та куля](https://anitube.in.ua/5434-kulya-ta-kulya.html) · ? · 12/12 · complete · Надприродне, Пригоди, Фантастика · переклад: Ейдж, 37ий
+- [Куренай](https://anitube.in.ua/5202-kurenay.html) · ? · 12/12 · complete · Бойове мистецтво, Драма, Комедія · переклад: Endiff, Ingvar
+- [Куренай (ОВА)](https://anitube.in.ua/5214-kurenay-ova.html) · ? · 2/2 · complete · Бойове мистецтво, Комедія · переклад: Endiff
+- [Куродзука](https://anitube.in.ua/2084-kuro.html) · ? · 12/12 · complete · Жахи, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Куроїва Медака не піддається моїм чарам](https://anitube.in.ua/5148-moyim.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Bgagia, Рулет
+- [Куромі та створення Аніме](https://anitube.in.ua/1827-kurom-ta-stvorennya-anme.html) · ? · 2/2 · complete · Драма, Комедія, Пародія · переклад: MadGuy
+- [Курчатко ОВА](https://anitube.in.ua/68-kurchatko-ova.html) · ? · 1/1 · complete · Комедія, Романтика, Школа · переклад: MetalFreak
+- [Лабіринт Ґрісайї ОВА](https://anitube.in.ua/2147-labrint-rsayyi-ova.html) · ? · 1/1 · complete · Драма, Еччі · переклад: sei
+- [Лабіринт сновидінь](https://anitube.in.ua/2779-labrint-snovidn.html) · ? · 1/1 · complete · Жахи, Надприродне, Пригоди, Фантастика, Фентезі · переклад: Oni
+- [Лабіринтові рейди найсильнішого танка. З групи героя вигнали танк з рідкісною навичкою опору 9999](https://anitube.in.ua/4646-labrintov-reydi-naysilnshogo-tanka-z-grupi-geroya-vignali-tank-z-rdksnoyu-navichkoyu-oporu-9999.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Morys, Akoman UA
+- [Лазар](https://anitube.in.ua/5277-lllasar.html) · ? · 13/13 · complete · Детектив, Надприродне · переклад: феномен, Trickster, Irinniada, Наївний, Dementor, Vaitov, Furunze
+- [Лазурний стрілець: Ґанвольт](https://anitube.in.ua/3343-lazurniy-strlec-ganvolt.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: VOLCUA
+- [Лазуровий шлях](https://anitube.in.ua/3525-lazuroviy-shlyah.html) · ? · 12/12 · complete · Бойовик, Війна, Історія · переклад: спільнота SubAutumn
+- [Лазуровий шлях: Малий, вперед!](https://anitube.in.ua/6039-lazuroviy-shlyah-maliy-vpered.html) · ? · 12/12 · complete · Війна, Комедія, Фантастика · переклад: Ryanha Son
+- [Лампа дідуся](https://anitube.in.ua/2623-lampa-ddusya.html) · ? · 1/1 · complete · Драма, Історія · переклад: Sashi Chak
+- [Ласкаво просимо до класу еліти (1 сезон)](https://anitube.in.ua/3657-laskavo-prosimo-do-klasu-elti-1-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Психологія, Школа · переклад: AniSky, Crupt
+- [Ласкаво просимо до класу еліти (3 сезон)](https://anitube.in.ua/4585-laskavo-prosimo-do-klasu-elti-sezon-2.html) · ? · 13/13 · complete · Драма, Психологія, Триллер, Школа · переклад: ДрійкоДрійко, Crupt
+- [Ласкаво просимо до класу еліти (4 сезон)](https://anitube.in.ua/5813-laskavo-prosimo-do-klasu-elti-4-sezon.html) · ? · 16/16 · complete · Буденність, Драма, Психологія, Школа · переклад: Lea, Sinko
+- [Ласкаво просимо до класу еліти (Сезон 2)](https://anitube.in.ua/4015-laskavo-prosimo-do-klasu-elti-sezon-2.html) · ? · 13/13 · complete · Драма, Психологія, Школа · переклад: Дрійко_Дрійко, DeT, Crupt
+- [Ласкаво просимо до Японії, пані Ельфійко!](https://anitube.in.ua/5171-laskavo-prosimo-do-yaponyi-pan-elfyko.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Ейдж, taero, Anzya, Рей Рей, Okashi, tagil
+- [Ласкаво просимо до N.H.K.!](https://anitube.in.ua/2136-laskavo-prosimo-do-n-h-k.html) · ? · 24/24 · complete · Буденність, Драма, Комедія · переклад: Houkiboshi, kabyre
+- [Ласкаво просимо на Космічне шоу](https://anitube.in.ua/4253-laskavo-prosimo-na-kosmchne-shou.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Masterok
+- [Ласкаво просимо на паркет](https://anitube.in.ua/2981-laskavo-prosimo-na-parket.html) · ? · 24/24 · complete · Драма, Комедія, Романтика, Спорт, Школа, Шьонен · переклад: bills_spirit
+- [Ласт Екзаїл / Останній вигнанець](https://anitube.in.ua/3544-last-ekzayil.html) · ? · 26/26 · complete · Бойовик, Пригоди, Фантастика · переклад: Наталія Дев'ятко
+- [Левіафан](https://anitube.in.ua/5443-levafan.html) · ? · 12/12 · complete · Війна, Меха · переклад: John Doe
+- [Легенда маджяну Акаґі: геній, що зійшов у пітьму](https://anitube.in.ua/5693-legenda-madzhyanu-aka-geny-scho-zyshov-u-ptmu.html) · ? · 26/26 · complete · Психологія, Сейнен, Триллер · переклад: Бокайроку
+- [Легенда про ангела](https://anitube.in.ua/4679-legenda-pro-angela.html) · ? · 2/2 · complete · Бойовик, Комедія, Школа · переклад: NS4CH
+- [Легенда про Білосніжку](https://anitube.in.ua/3223-legenda-pro-blosnzhku.html) · ? · 52/52 · complete · Пригоди, Романтика, Фентезі · переклад: —
+- [Легенда про віртуальну ютуберку як я стала вірусною, забувши вимкнути стрім](https://anitube.in.ua/4944-legenda-pro-vrtualnu-yutuberku-yak-ya-stala-vrusnoyu-zabuvshi-vimknuti-strm.html) · ? · 12/12 · complete · Комедія · переклад: Джек Ріден, Ейдж
+- [Легенда про Вісім Псів Сходу](https://anitube.in.ua/1720-hakkenden-vsm-psv-shodu.html) · ? · 26/26 · complete · Містика, Пригоди · переклад: MadGuy
+- [Легенда про героїв галактики (Сезон 1+2)](https://anitube.in.ua/3155-legenda-pro-geroyiv-galaktiki.html) · ? · 24/24 · complete · Драма, Пригоди, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики (Сезон 3)](https://anitube.in.ua/3955-legenda-pro-geroyiv-galaktiki-sezon-3.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики (сезон 4)](https://anitube.in.ua/4085-legenda-pro-geroyiv-galaktiki-sezon-4.html) · ? · 12/12 · complete · Війна, Драма, Фантастика · переклад: Maslinka
+- [Легенда про героїв галактики. Я завоюю море зірок](https://anitube.in.ua/3011-legenda-pro-geroyiv-galaktiki-ya-zavoyuyu-more-zrok.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Maslinka
+- [Легенда про героїв: Сліди холодної сталі - Північна війна](https://anitube.in.ua/4173-legenda-pro-geroyiv-sldi-holodnoyi-stal-pvnchna-vyna.html) · ? · 12/12 · complete · Бойовик, Війна, Фентезі · переклад: Plyuh
+- [Легенда про Ґранкрест](https://anitube.in.ua/3081-legenda-pro-grankrest.html) · ? · 24/24 · complete · Пригоди, Фентезі · переклад: Akoman UA, Akumo33
+- [Легенда про Зорро](https://anitube.in.ua/3457-legenda-pro-zorro.html) · ? · 52/52 · complete · Історія, Пригоди, Шьонен · переклад: —
+- [Легенда про Койдзумі](https://anitube.in.ua/3142-legenda-pro-koydzum.html) · ? · 1/1 · complete · Комедія, Пародія, Спорт · переклад: MadGuy
+- [Легенда про легендарних героїв](https://anitube.in.ua/2648-legenda-pro-legendarnih-geroyiv.html) · ? · 24/24 · complete · Драма, Комедія, Пригоди, Фентезі · переклад: bills_spirit, Lea
+- [Легенда про Місячну принцесу](https://anitube.in.ua/2119-legenda-pro-msyachnu-princesu.html) · ? · 12/12 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Легенда про Хея](https://anitube.in.ua/1769-legenda-pro-heya.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: Суан
+- [Легенда про Хея 2](https://anitube.in.ua/6148-legenda-pro-heya-2.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: Джек Ріден
+- [Легенда про чотири з половиною татамі](https://anitube.in.ua/3532-legenda-pro-chotiri-z-polovinoyu-tatam.html) · ? · 11/11 · complete · Детектив, Комедія, Психологія, Романтика · переклад: Серафікус, Furunze, DLGGSUB
+- [Легенда Про Шлях до Безсмертя](https://anitube.in.ua/5183-legenda-pro-shlyah-do-bezsmertya.html) · ? · 21/21 · complete · Бойовик, Війна, Історія, Пригоди, Фентезі · переклад: Raffaelle
+- [Легендарний герой помер!](https://anitube.in.ua/4275-legendarniy-geroy-pomer.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Пародія, Фентезі · переклад: K0wbassa
+- [Легенди Зестірії: Перетин](https://anitube.in.ua/2518-legendi-zestryi-peretin.html) · ? · 26/26 · complete · Надприродне, Пригоди, Фентезі · переклад: bills_spirit, Nik_Fear
+- [Легка музика! Фільм!!!](https://anitube.in.ua/1675-legka-muzika-flm.html) · ? · 1/1 · complete · Комедія, Музичний, Школа · переклад: Gedet, Shein
+- [Леза Хранителів](https://anitube.in.ua/5673-leza-hranitelv.html) · ? · 15/15 · complete · Бойовик, Історія · переклад: Dreamer, KoTaaania
+- [Лейтенант Зло та дівчинка-чарівниця, дійсно вороги?](https://anitube.in.ua/4848-leytenant-zlo-ta-dvchinka-charvnicya-dysno-vorogi.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Шьонен · переклад: Enlee, Legat, Panguus
+- [Лекції пана Чюдзенджі про мононоке: Він розкриє будь-яку таємницю](https://anitube.in.ua/5299-lekc-pana-chyudzendzh-pro-mononoke-vn-rozkriye-bud-yaku-tayemnicyu.html) · ? · 12/12 · complete · Буденність, Історія, Містика, Надприродне, Сейнен, Фентезі, Школа · переклад: Irinniada
+- [Летюча трапеція](https://anitube.in.ua/3938-letyucha-trapecya.html) · ? · 11/11 · complete · Драма, Комедія, Психологія · переклад: Mina
+- [Летючий корабель-привид](https://anitube.in.ua/4460-letyuchiy-korabel-privid.html) · ? · 1/1 · complete · Драма, Меха, Пригоди, Фантастика · переклад: K0wbassa
+- [Лисичка, що пов’язує долі](https://anitube.in.ua/6201-lisichka-scho-povyazuye-dol.html) · ? · 13/13 · complete · Історія, Комедія, Надприродне, Романтика · переклад: Переклади Владислава
+- [Лисичка, що пов’язує долі (2 сезон)](https://anitube.in.ua/6229-lisichka-scho-povyazuye-dol-2-sezon.html) · ? · 14/14 · complete · Історія, Комедія, Надприродне, Романтика · переклад: Переклади Владислава
+- [Лист до Момо](https://anitube.in.ua/1947-list-do-momo.html) · ? · 1/1 · complete · Драма, Містика · переклад: Sensetivity, The_P6
+- [Лист із країни собак](https://anitube.in.ua/3162-list-z-krayini-sobak.html) · ? · 1/1 · complete · Драма, Шьоджьо · переклад: Gwean
+- [Лихе Місто / Місто чудовиськ](https://anitube.in.ua/3968-lihe-msto.html) · ? · 1/1 · complete · Бойовик, Драма, Жахи, Пригоди · переклад: MadGuy
+- [Лиходій Бін](https://anitube.in.ua/4022-lihody-bn.html) · ? · 1/1 · complete · Бойовик, Комедія · переклад: Морейн
+- [Лиходійка 99 рівня Я можу бути Прихованим Босом але я не Володарка Демонів](https://anitube.in.ua/4625-lihodyka-99-rvnya.html) · ? · 12/12 · complete · Ісекай, Фентезі, Школа · переклад: Любисток, Ейдж
+- [Лиходійка, яку до нестями кохає принц сусідньої країни](https://anitube.in.ua/5655-krayini.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьоджьо · переклад: Sinko, Optimist
+- [Лицар-вампір](https://anitube.in.ua/1833-licar-vampr.html) · ? · 13/13 · complete · Драма, Містика, Романтика, Шьоджьо · переклад: AngelBagel
+- [Лицар-скелет починає пригоди в новому світі (1 сезон)](https://anitube.in.ua/3958-licar-skelet-pochinaye-prigodi-v-novomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Stayler
+- [Лицар-скелет починає пригоди в новому світі 2](https://anitube.in.ua/5945-licar-skelet-pochinaye-prigodi-v-novomu-svt-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Lea, Stayler
+- [Лицарі Ґуларту: темрява, що прокинулася від сну](https://anitube.in.ua/2432-licar-ulartu-temryava.html) · ? · 1/1 · complete · Драма, Комедія, Містика, Шьоджьо · переклад: Darius
+- [Лицарі Сідонії (1 сезон)](https://anitube.in.ua/2309-licar-sdonyi-1-sezon.html) · ? · 12/12 · complete · Драма, Меха, Пригоди, Фантастика · переклад: Gwean
+- [Лицарі Сідонії (2 сезон) / Лицарі Сідонії. Битва за дев'яту планету](https://anitube.in.ua/2524-licar-sdonyi-bitva-za-devyatu-planetu.html) · ? · 12/12 · complete · Драма, Меха, Фантастика · переклад: Gwean
+- [Лицарі Сідонії: Кохання, сплетене в зірках](https://anitube.in.ua/4524-licar-sdonyi-kohannya-spletene-v-zrkah.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Maslinka
+- [Лицарі та Магія](https://anitube.in.ua/4877-licar-ta-magya.html) · ? · 13/13 · complete · Бойовик, Меха, Фентезі, Школа · переклад: Taran
+- [Лід](https://anitube.in.ua/5220-ld.html) · ? · 3/3 · complete · Бойовик, Війна, Фантастика · переклад: Джек Ріден
+- [Ліза та Блакитна Пташка](https://anitube.in.ua/3323-lza-ta-blakitna-ptashka.html) · ? · 1/1 · complete · Драма, Музичний, Школа · переклад: Furunze, Mari_Sabel, Мilisento, Серафікус
+- [Лікар для монстродівчат](https://anitube.in.ua/3692-lkar-dlya-monstrodvchat.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: Surgeon
+- [Лікоріс Рекоіл](https://anitube.in.ua/4007-lkors-rekol.html) · ? · 13/13 · complete · Бойовик, Буденність, Детектив, Пригоди, Фантастика · переклад: K0wbassa, Shmyha
+- [Лікоріс Рекоіл: Друзі Викрадачі Часу](https://anitube.in.ua/5329-lkors-rekol-druz-vikradach-chasu.html) · ? · 6/6 · complete · Буденність · переклад: K0wbassa, Fanat22012
+- [Лінія дияволів](https://anitube.in.ua/4291-lnya-diyavolv.html) · ? · 12/12 · complete · Бойовик, Драма, Надприродне, Романтика · переклад: Hoffer
+- [Лінія Зіткнення](https://anitube.in.ua/4002-lnya-ztknennya.html) · ? · 13/13 · complete · Бойовик, Меха, Фантастика · переклад: Ейдж
+- [Лінія Зіткнення (2 частина)](https://anitube.in.ua/5588-lnya-ztknennya-2-chastina.html) · ? · 12/12 · complete · Бойовик, Меха, Фантастика · переклад: Ейдж
+- [Лінія Зіткнення: Ультрасталева Демонічна Броня](https://anitube.in.ua/4792-lnya-ztknennya-ultrastaleva-demonchna-bronya.html) · ? · 6/6 · complete · Бойовик, Меха, Фантастика · переклад: Ейдж
+- [Ліс Мійорі](https://anitube.in.ua/3934-ls-myor.html) · ? · 1/1 · complete · Буденність, Драма, Фентезі · переклад: Шtrudeльоk
+- [Ліс, де мерехтять світлячки / До лісу світлячків](https://anitube.in.ua/38-hotarubi.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Шьоджьо · переклад: Houkiboshi, BadMoroz, Ukrainskiygul
+- [Лісовий Рояль](https://anitube.in.ua/1950-lsoviy-royal.html) · ? · 1/1 · complete · Драма, Музичний, Пригоди, Школа · переклад: bills_spirit
+- [Лісовий рояль (ТБ)](https://anitube.in.ua/3165-lsoviy-royal-tb.html) · ? · 24/24 · complete · Драма, Комедія, Музичний, Пригоди, Школа · переклад: bills_spirit
+- [Літературне дівча / Буквоїжка (фільм)](https://anitube.in.ua/3026-lteraturne-dvcha-flm-bukvoyizhka-flm-gekijouban-bungaku-shoujo.html) · ? · 1/1 · complete · Драма, Містика, Романтика, Школа · переклад: Sirko 4etver, Ейдж
+- [Літературне дівча, Буквоїжка](https://anitube.in.ua/2937-bungaku-shoujo-ova-1.html) · ? · 1/1 · complete · Комедія, Містика, Школа · переклад: Sirko 4etver
+- [Літературне дівча: Спогади](https://anitube.in.ua/3317-lteraturne-dvcha-spogadi.html) · ? · 3/3 · complete · Драма, Романтика, Школа · переклад: Sirko 4etver
+- [Літературні генії Бродячі Пси (1 сезон)](https://anitube.in.ua/2409-lteraturn-genyi-brodyach-psi-1-sezon.html) · ? · 12/12 · complete · Детектив, Комедія, Пригоди · переклад: sei
+- [Літературні генії Бродячі Пси (2 сезон)](https://anitube.in.ua/3096-lteraturn-genyi-brodyach-psi-2-sezon.html) · ? · 12/12 · complete · Містика, Надприродне, Пригоди · переклад: Surgeon
+- [Літературні генії Бродячі Пси (4 сезон)](https://anitube.in.ua/4162-lteraturn-genyi-brodyach-psi-4-sezon.html) · ? · 13/13 · complete · Бойовик, Детектив, Надприродне · переклад: Surgeon
+- [Літературні генії Бродячі Пси (сезон 3)](https://anitube.in.ua/3385-lteraturn-genyi-brodyach-psi-3-sezon.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне, Сейнен · переклад: Surgeon
+- [Літературні генії Бродячі Пси (Сезон 5)](https://anitube.in.ua/4411-lteraturn-genyi-brodyach-psi-sezon-5.html) · ? · 11/11 · complete · Бойовик, Детектив, Надприродне · переклад: Surgeon
+- [Літературні генії Бродячі Пси. Мертве Яблуко](https://anitube.in.ua/3304-lteraturn-genyi-brodyach-psi-mertve-yabluko.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія · переклад: Арія, Серафікус, Mary Sabel
+- [Літнє Кафе та його Богині (1 сезон)](https://anitube.in.ua/4288-ltnye-kafe-ta-yogo-bogin.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Subs4UA4Fun
+- [Літнє кафе та його богині (2 сезон)](https://anitube.in.ua/4829-ltnye-kafe-ta-yogo-bogin-2.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Surgeon
+- [Літні Дні з Ку](https://anitube.in.ua/4731-ltn-dn-z-ku.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Endiff
+- [Літні кишеньки](https://anitube.in.ua/5290-ltn-kishenki.html) · ? · 26/26 · complete · Буденність · переклад: Optimist, Джек Ріден
+- [Літній привид](https://anitube.in.ua/3970-ltny-privid.html) · ? · 1/1 · complete · Драма, Надприродне · переклад: TrIgeR, ukrainskiygul, Tanaroshu
+- [Літня пора / Відгомін літньої пори](https://anitube.in.ua/3957-ltnya-pora-.html) · ? · 25/25 · complete · Детектив, Надприродне, Шьонен · переклад: Maslinka, mari_mark, Хоттабич
+- [Літо, коли помер Хікару](https://anitube.in.ua/5394-lto-koli-pomer-hkaru.html) · ? · 12/12 · complete · Жахи, Містика · переклад: John Doe, Andr, Zmiona, Gedet, Горілка з Перцем, Kiru, Kuromi, Lyolik, Mark Chernenko, Veila, Veltty, Ashim Nikoros, Marí, Ryanha Son, Tristana Izoldivna, Розкажи мені Серімко
+- [Літопис війни Лодосса](https://anitube.in.ua/4327-ltopis-vyni-lodossa-1.html) · ? · 13/13 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: Yeskind
+- [Літопис Війни Лодосса: Хроніки Героїчного Лицаря](https://anitube.in.ua/6010-ltopis-vyni-lodossa-hronki-geroyichnogo-licarya.html) · ? · 27/27 · complete · Бойовик, Драма, Пригоди, Романтика, Фентезі · переклад: Endiff
+- [Лови на духів](https://anitube.in.ua/5793-lovi-na-duhv.html) · ? · 22/22 · complete · Детектив, Надприродне, Психологія, Триллер · переклад: Endiff
+- [Лоґ Горайзон (2 сезон)](https://anitube.in.ua/5550-lo-gorayzon-2-sezon.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster, Dr.Bryan
+- [Лоґ Горайзон: Розпад Круглого Столу (Сезон 3)](https://anitube.in.ua/3899-log-gorayzon-rozpad-kruglogo-stolu-sezon-3.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Лоґ Горизонт / Лоґ Горайзон](https://anitube.in.ua/3262-log-gorizont.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фентезі · переклад: Eredelka, Дідько, Akumo33
+- [Лорд та собака](https://anitube.in.ua/5702-lord-ta-sobaka.html) · ? · 24/24 · complete · Історія, Комедія · переклад: Schalenabilka, Kit Anomaliya
+- [Лука](https://anitube.in.ua/5717-luka.html) · ? · 1/1 · complete · Надприродне · переклад: Maslinka
+- [Лукізм](https://anitube.in.ua/5750-lukzm.html) · ? · 8/8 · complete · Бойовик, Драма, Надприродне · переклад: —
+- [Любий брате](https://anitube.in.ua/5198-lyubiy-brate.html) · ? · 39/39 · complete · Драма, Психологія, Школа · переклад: Бджілка
+- [Любий у Франксі / Милий у Франксі](https://anitube.in.ua/3116-lyubiy-u-franks.html) · ? · 24/24 · complete · Еччі, Меха, Надприродне, Фантастика · переклад: Arry Darg, Areyssword, Stayler
+- [Любий, я вдома](https://anitube.in.ua/4738-lyubiy-ya-vdoma.html) · ? · 12/12 · complete · Буденність, Романтика, Шьонен-аї · переклад: Slobozhanec, Lee Lai
+- [Любі серцю](https://anitube.in.ua/2417-lyub-sercyu.html) · ? · 10/10 · complete · Буденність, Комедія, Шьонен-аї · переклад: bills_spirit, curu
+- [Любі серцю (2 сезон)](https://anitube.in.ua/2736-super-lovers-2-lyub-sercyu-tb-2.html) · ? · 10/10 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Любов епохи Мейджі](https://anitube.in.ua/5206-lyubov-epohi-meydzh.html) · ? · 12/12 · complete · Джьосей, Історія, Надприродне, Романтика · переклад: Kabyre
+- [Любов наживо! Проект: Шкільний ідол (1 сезон)](https://anitube.in.ua/2562-lyubov-nazhivo-proekt-shklniy-dol.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Surgeon
+- [Любов наживо! Проект: Шкільний ідол (сезон 2)](https://anitube.in.ua/2957-lyubov-nazhivo-proekt-shklniy-dol-sezon-2.html) · ? · 13/13 · complete · Буденність, Музичний, Школа · переклад: Surgeon
+- [Любов наживо! Фільм Шкільних Айдолів](https://anitube.in.ua/6218-lyubov-nazhivo-flm-shklnih-aydolv.html) · ? · 1/1 · complete · Буденність, Музичний, Школа · переклад: Пекарня Сааї♡ Бандорі Українською
+- [Любов як коктейль / П'яна дружина](https://anitube.in.ua/3018-lyubov-yak-kokteyl-osake-wa-fuufu-ni-natte-kara.html) · ? · 14/14 · complete · Буденність, Комедія, Романтика · переклад: Elfes, bills_spirit, Shiki m&d
+- [Любовна пісня пілотові](https://anitube.in.ua/5455-lyubovna-psnya-plotov.html) · ? · 13/13 · complete · Драма, Пригоди, Романтика · переклад: Endiff
+- [Любовна сцена!!](https://anitube.in.ua/2691-lyubovna-scena.html) · ? · 10/10 · complete · Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Любовний щоденник Отоме Надешіко](https://anitube.in.ua/3134-lyubovniy-schodennik-otome-nadeshko.html) · ? · 1/1 · complete · Історія, Шьоджьо · переклад: Gwean
+- [Любовні історії Тачібанакану](https://anitube.in.ua/3184-lyubovniy-trikutnik-brehn.html) · ? · 12/12 · complete · Еччі, Комедія, Шьоджьо-аї · переклад: Furunze
+- [Любовні невдачі](https://anitube.in.ua/4113-lyubovn-nevdach.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Stayler
+- [Люди Ікс](https://anitube.in.ua/2107-lyudi-ks.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: —
+- [Люди підземелля](https://anitube.in.ua/4846-lyudi-pdzemellya.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Bicolino34
+- [Люди-вовки](https://anitube.in.ua/2294-lyudi-vovki.html) · ? · 1/1 · complete · Драма, Психологія, Романтика · переклад: Mihato
+- [Людина-бензопила](https://anitube.in.ua/4110-lyudina-benzopila.html) · ? · 12/12 · complete · Бойовик, Пригоди, Шьонен · переклад: Maslinka, dlggsub, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Furunze, Awesomo, Анастасія Філіппова, Togarashi, ChikiDUB
+- [Людина-бензопила: Резе Арка.](https://anitube.in.ua/5593-lyudina-benzopila-reze-arka.html) · ? · 1/1 · complete · Бойовик, Фентезі, Шьонен · переклад: —
+- [Людина-диявол: Походження](https://anitube.in.ua/1712-lyudina-diyavol-pohodzhennya.html) · ? · 1/1 · complete · Жахи, Надприродне, Фантастика · переклад: Surgeon
+- [Людина-диявол: Сирена](https://anitube.in.ua/1750-lyudina-diyavol-sirena-devilman-the-siren.html) · ? · 1/1 · complete · Жахи, Надприродне, Фантастика · переклад: MetalFreak
+- [Людина-терор](https://anitube.in.ua/5689-lyudina-teror.html) · ? · 8/8 · complete · Надприродне, Пригоди · переклад: Stayler
+- [Люпен ІІІ: Замок Каліостро](https://anitube.in.ua/3992-lyupen-zamok-kalostro.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Snuryus, Kuromi, Ashim Nikoros
+- [Люпен ІІІ: Острів асасинів](https://anitube.in.ua/5465-lyupen-ostrv-asasinv.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен Третій: Брехня Фуджіко Міне](https://anitube.in.ua/4940-lyupen-trety-brehnya-fudzhko-mne.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди · переклад: JestAK
+- [Люпен Третій: Бризки крові Ґоемона Ішікави](https://anitube.in.ua/4785-lyupen-trety-brizki-krov-oemona-shkavi.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди · переклад: JestAK, Lee Lai
+- [Люпен Третій: Могильна плита Джіґена Дайсуке](https://anitube.in.ua/5270-lyupen-trety-mogilna-plita-dzhena-daysuke.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди · переклад: Azagzal, Raddy
+- [Люпен III: Бай-Бай Статуя Свободи](https://anitube.in.ua/5577-lyupen-iii-bay-bay-statuya-svobodi.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Живий або мертвий](https://anitube.in.ua/5453-lyupen-iii-zhiviy-abo-mertviy.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Жінка на ім'я Фуджіко Міне](https://anitube.in.ua/4956-lyupen-iii-zhnka-na-mya-fudzhko-mne.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Змова Фуми](https://anitube.in.ua/5489-lyupen-iii-zmova-fumi.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Легенда про золото Бабилону](https://anitube.in.ua/5488-lyupen-iii-legenda-pro-zoloto-babilonu.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Перший](https://anitube.in.ua/5490-lyupen-iii-pershiy.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Пілотний фільм](https://anitube.in.ua/5737-lyupen-iii-plotniy-flm.html) · ? · 1/1 · complete · Бойовик, Комедія · переклад: pl1_pasha, Ryanha Son
+- [Люпен III: Таємниця Мамо](https://anitube.in.ua/5487-lyupen-iii-tayemnicya-mamo.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Пригоди · переклад: Ryanha Son
+- [Люпен III: Таємниця Сутінкових Близнюків](https://anitube.in.ua/5348-lyupen-iii-tayemnicya-sutnkovih-bliznyukv.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Шьонен · переклад: Ryanha Son
+- [Люпен: Початок](https://anitube.in.ua/4544-lyupen-pochatok.html) · ? · 6/6 · complete · Бойовик, Комедія · переклад: sand_witch
+- [Лють Багамута - Незаймана Душа](https://anitube.in.ua/2837-lyut-bahamuta-nezaymana-dusha.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: CognitiviCH, Areyssword
+- [Лють Багамута: Початок](https://anitube.in.ua/2961-lyut-bagamuta-pochatok.html) · ? · 12/12 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: Areyssword
+- [Лялечка](https://anitube.in.ua/1926-lyalechka.html) · ? · 12/12 · complete · Драма, Жахи, Містика · переклад: MadGuy
+- [Лялька Меліс](https://anitube.in.ua/5350-lyalka-mals.html) · ? · 2/2 · complete · Жахи, Психологія, Фантастика · переклад: Аневризма Мозку
+- [Ляльки на передовій](https://anitube.in.ua/4920-lyalki-na-peredovy.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фантастика · переклад: S S
+- [Маг Води](https://anitube.in.ua/5384-mag-vodi.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія · переклад: Optimist
+- [Маг Кунон Невидющий що бачить](https://anitube.in.ua/5617-mag-kunon-nevidyuschiy-scho-bachit.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Morys
+- [Маг на повну ставку (1 сезон)](https://anitube.in.ua/4414-mag-na-povnu-stavku.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Тенно з тонкором
+- [Маг на повну ставку (2 сезон)](https://anitube.in.ua/4532-mag-na-povnu-stavku-2.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Тенно з тонкором
+- [Маг на повну ставку (4 сезон)](https://anitube.in.ua/6131-mag-na-povnu-stavku-4-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Akula
+- [Маг на повну ставку (5 сезон)](https://anitube.in.ua/6137-mag-na-povnu-stavku-5-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Джек Ріден
+- [Маг на повну ставку, 3 сезон](https://anitube.in.ua/5997-mag-na-povnu-stavku-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Akula
+- [Маг на повну ставку, 7 сезон](https://anitube.in.ua/5990-mag-na-povnu-stavku-7-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі, Школа · переклад: Akula
+- [Маг на повну ставку: Загадкове доручення](https://anitube.in.ua/6216-mag-na-povnu-stavku-zagadkove-doruchennya.html) · ? · 6/6 · complete · Бойовик, Фентезі, Школа · переклад: Джек Ріден
+- [Маг-читер в іншому світі](https://anitube.in.ua/3428-mag-chiter-v-nshomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: error
+- [Маг, що повернувся, — особливий](https://anitube.in.ua/4507-mag-scho-povernuvsya-osobliviy.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: MonAx, Gor, KatMaster
+- [Магістрати комах](https://anitube.in.ua/5701-magstrati-komah.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Еччі, Історія, Фентезі, Шьонен · переклад: Endiff
+- [Магістрати комах (ОВА)](https://anitube.in.ua/5911-magstrati-komah-ova.html) · ? · 3/3 · complete · Бойове мистецтво, Бойовик, Еччі, Історія, Фентезі, Шьонен · переклад: Endiff
+- [Магічна академія Атараксія](https://anitube.in.ua/4884-magchna-akademya-ataraksya.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Фантастика, Фентезі, Школа · переклад: Zaromir, Nik_Fear
+- [Магічна академія Берил і Сапфір (4 сезон)](https://anitube.in.ua/6164-magchna-akademya-beril-sapfr-4-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Фентезі, Шьонен-аї · переклад: Джек Ріден
+- [Магічна академія Берил і Сапфір (5 сезон)](https://anitube.in.ua/6168-magchna-akademya-beril-sapfr-5-sezon.html) · ? · 12/12 · complete · Драма, Фентезі · переклад: Джек Ріден
+- [Магічна битва (1 сезон)](https://anitube.in.ua/3659-magchna-bitva-1-sezon.html) · ? · 24/24 · complete · Бойовик, Жахи, Надприродне, Школа, Шьонен · переклад: Simona, Spiral Team, Demesik, KingGalant, IvanUlit, Suit0n, Серафікус
+- [Магічна Битва (2 сезон)](https://anitube.in.ua/4384-magchna-bitva-2-sezon.html) · ? · 23/23 · complete · Бойовик, Фентезі, Школа, Шьонен · переклад: Серафікус, Spiral Team, Suit0n, TATAKAE, Michae, Mefune, KingGalant, Delta, Momo, Sherond
+- [Магічна битва (3 сезон)](https://anitube.in.ua/5626-magchna-bitva-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа, Шьонен · переклад: Пательня, KingGalant, Vikkocchka, Spiral Team, Trash
+- [Магічна Битва: 0](https://anitube.in.ua/4088-magchna-bitva-0.html) · ? · 1/1 · complete · Бойовик, Надприродне, Шьонен · переклад: Lillavka, Ukrainskiygul, dlggsub, Хоттабич, Spiral Team
+- [Магічна дівчина: Магічні руйнатори](https://anitube.in.ua/4282-magchna-dvchina-magchn-ruynatori.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Ейдж
+- [Магічна революція переродженої принцеси та геніальної панянки](https://anitube.in.ua/4196-magchna-revolyucya-pererodzhenoyi-princesi-ta-genalnoyi-panyanki.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Хоттабич
+- [Магічні війни](https://anitube.in.ua/2029-magchn-vyni.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Салтаріан
+- [Магічні нотатки: Чарівниця Мадока Магіка](https://anitube.in.ua/3533-magchn-notatki-charvnicya-madoka-magka.html) · ? · 13/13 · complete · Драма, Психологія, Триллер · переклад: Maslinka
+- [Магічно-торговельний квартал Абенобаші](https://anitube.in.ua/4449-magchno-torgovelniy-kvartal-abenobash.html) · ? · 13/13 · complete · Еччі, Ісекай, Комедія, Пародія, Фентезі · переклад: Hoffer
+- [Магія Стелли](https://anitube.in.ua/2612-magya-stelli.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: K0wbassa
+- [Маґі: Королівство Магії (2 сезон)](https://anitube.in.ua/1885-mamagi-korolvstvo-magyi.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі · переклад: bills_spirit
+- [Маґі: Лабіринт магії (1 сезон)](https://anitube.in.ua/1969-labrint-magyi.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, KatMaster
+- [Маґі: Пригоди Сіндбада](https://anitube.in.ua/2376-ma-prigodi-sndbada-ova.html) · ? · 5/5 · complete · Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Маєток тіней (1 сезон)](https://anitube.in.ua/3785-mayetok-tney-1-sezon.html) · ? · 13/13 · complete · Буденність, Надприродне, Сейнен · переклад: Суан, Kimimyra
+- [Маєток тіней (2 сезон)](https://anitube.in.ua/4025-mayetok-tney-2-sezon.html) · ? · 12/12 · complete · Буденність, Надприродне · переклад: Суан, Adam99
+- [Майстер демонічного клинка з академії Екскалібур](https://anitube.in.ua/4543-mayster-demonchnogo-klinka-z-akademyi-ekskalbur.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Тanaroshu
+- [Майстер демонічного культу (1 сезон)](https://anitube.in.ua/3387-mayster-demonchnogo-kultu.html) · ? · 15/15 · complete · Бойовик, Детектив, Історія, Комедія, Надприродне, Пригоди · переклад: error, Maxx Light, MaxSolo
+- [Майстер демонічного культу (2 сезон)](https://anitube.in.ua/3478-mayster-demonchnogo-kultu-2.html) · ? · 8/8 · complete · Бойовик, Детектив, Історія, Комедія, Надприродне · переклад: error
+- [Майстер демонічного культу (3 сезон)](https://anitube.in.ua/3881-mayster-demonchnogo-kultu-3.html) · ? · 12/12 · complete · Бойовик, Драма, Історія, Надприродне · переклад: error, Rainy984
+- [Майстер демонічного культу чібі](https://anitube.in.ua/3643-mayster-demonchnogo-kultu-chb.html) · ? · 30/30 · complete · Історія, Комедія, Надприродне · переклад: error
+- [Майстер на всі руки Сайто в іншому світі](https://anitube.in.ua/4184-mayster-na-vs-ruki-sayto-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Suit0n, Yudgi, Prorok, Зореліт
+- [Майстер на всі руки, вигнаний з групи героїв](https://anitube.in.ua/5599-mayster-na-vs-ruki-vignaniy-z-grupi-geroyiv.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Пательня
+- [Майстер Рейв](https://anitube.in.ua/5903-mayster-reyv.html) · ? · 51/51 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі, Шьонен · переклад: Джек Ріден
+- [Майстерня Ески та Лоґі: Алхіміки Сутінкового неба](https://anitube.in.ua/2393-maysternya-eski.html) · ? · 12/12 · complete · Драма, Романтика · переклад: Maxx Light
+- [Майстри дуелей: Загублені - Кристал спогадів](https://anitube.in.ua/6041-maystri-dueley-zagublen-kristal-spogadv.html) · ? · 4/4 · complete · Бойовик, Надприродне, Фантастика · переклад: Імператор кроликів
+- [Майстри дуелей: Загублені - Нічний жнець](https://anitube.in.ua/6067-maystri-dueley-zagublen-nchniy-zhnec.html) · ? · 4/4 · complete · Бойовик, Надприродне, Фантастика · переклад: Імператор кроликів
+- [Макен-Кі!](https://anitube.in.ua/5401-maken-k.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Еччі, Школа, Шьонен · переклад: Dementor, Vaitov
+- [Макен-Кі! Спешл](https://anitube.in.ua/6155-n-k-speshl.html) · ? · 6/6 · complete · Еччі, Спорт, Шьонен · переклад: Dementor
+- [Макіавеалізм озброєних дівчат](https://anitube.in.ua/4320-makavealzm-ozbroyenih-dvchat.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Школа, Шьонен · переклад: Stayler
+- [Макрос Плюс](https://anitube.in.ua/1707-makros-plyus.html) · ? · 4/4 · complete · Пригоди, Триллер, Фентезі · переклад: —
+- [Макросс - Чи пам'ятаєш ти кохання?](https://anitube.in.ua/2956-makross-chi-pamyatayesh-ti-kohannya.html) · ? · 1/1 · complete · Меха, Пригоди, Романтика, Фантастика · переклад: Oni
+- [Макросс 7](https://anitube.in.ua/4949-mak-7.html) · ? · 49/49 · complete · Бойовик, Війна, Драма, Комедія, Меха, Музичний, Пригоди, Романтика, Фантастика · переклад: Ейдж
+- [Макросс 7: Галактика Кличе Мене](https://anitube.in.ua/5679-makross-7-galaktika-kliche-mene.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Меха, Музичний, Пригоди, Фантастика, Шьонен · переклад: —
+- [Макросс Зеро](https://anitube.in.ua/2039-makro.html) · ? · 5/5 · complete · Драма, Меха, Пригоди, Фантастика · переклад: Marco Polo
+- [Макросс Фронтір](https://anitube.in.ua/4654-makross-frontr.html) · ? · 25/25 · complete · Бойовик, Війна, Меха, Музичний, Романтика, Фантастика · переклад: Тунець, Ryanha Son
+- [Макросс II: Знову Закохані](https://anitube.in.ua/4812-makross-ii-znovu-zakohan.html) · ? · 6/6 · complete · Війна, Меха, Пригоди, Фантастика, Шьонен · переклад: Ейдж
+- [Маленький зоопарк Сюзі](https://anitube.in.ua/4429-malenkiy-zoopark-syuz.html) · ? · 25/25 · complete · Для дітей · переклад: Малятко ТБ
+- [Маленький Немо: Пригоди в країні сну](https://anitube.in.ua/5762-malenkiy-nemo-prigodi-v-krayin-snu.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Tanaroshu
+- [Маленькі Відчайдухи](https://anitube.in.ua/6028-malenk-vdchayduhi.html) · ? · 26/26 · complete · Драма, Комедія, Школа · переклад: CoolVi, UaAniSub
+- [Мамо, вибач](https://anitube.in.ua/5116-mamo-vibach.html) · ? · 18/18 · complete · Драма, Надприродне · переклад: Maxx Light, CoolVi
+- [Манаріянські друзі](https://anitube.in.ua/3584-manaryansk-druz.html) · ? · 10/10 · complete · Надприродне, Фентезі · переклад: Areyssword
+- [Манґа та дівчата!](https://anitube.in.ua/4129-manga-ta-dvchata.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Hoffer
+- [Манґака та його асистентки](https://anitube.in.ua/2427-manaka-ta-yogo-asistentki.html) · ? · 12/12 · complete · Еччі, Комедія · переклад: Lina, Romko
+- [Мандрівний замок](https://anitube.in.ua/1-mandrvniy-zamok.html) · ? · 1/1 · complete · Війна, Драма, Пригоди, Романтика, Фантастика · переклад: —
+- [Мандрівники](https://anitube.in.ua/3003-mandrvniki-planeti-.html) · ? · 26/26 · complete · Драма, Романтика, Фантастика, Шьонен · переклад: EvGaS
+- [Мандрівниця з Полум'я](https://anitube.in.ua/2101-mandrvnicya-z-polumya.html) · ? · 1/1 · complete · Фантастика, Фентезі · переклад: Smoke
+- [МАНІЯК: Японські історії жахів Джюнджі Іто](https://anitube.in.ua/5690-manyak-yaponsk-storyi-zhahv-dzhyundzh-to.html) · ? · 12/12 · complete · Жахи, Надприродне · переклад: DniproFilm
+- [Манускрипт ніндзя: Нова глава](https://anitube.in.ua/50-manuskript-nndzya-nova-glava.html) · ? · 13/13 · complete · Бойове мистецтво, Жахи, Надприродне, Пригоди, Шьонен · переклад: —
+- [Мао](https://anitube.in.ua/5824-mmm.html) · ? · 26/26 · complete · Надприродне, Шьонен · переклад: Iceblood, Va'al
+- [МАПС](https://anitube.in.ua/3430-ma.html) · ? · 4/4 · complete · Бойовик, Комедія, Пригоди, Фантастика, Шьонен · переклад: Kohinsan
+- [Маргінальна служба / Рубіжна служба](https://anitube.in.ua/4302-margnalna-sluzhba.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Sherond, Eredelka, Клаптик
+- [Марево Ескафлону](https://anitube.in.ua/5028-marevo-eskaflonu.html) · ? · 26/26 · complete · Меха, Пригоди, Психологія, Романтика, Фентезі · переклад: Panguus
+- [Масивні любовні труднощі](https://anitube.in.ua/5531-masivn-lyubovn-trudnosch.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Optimist
+- [Маска Данші: це не повинно призвести до кохання](https://anitube.in.ua/6054-maska-dansh-ce-ne-povinno-prizvesti-do-kohannya.html) · ? · 1/1 · complete · Шьонен-аї, Школа · переклад: Джек Ріден
+- [Мачуха та зведені сестри, які не цькують мене](https://anitube.in.ua/5986-machuha-ta-zveden-sestri-yak-ne-ckuyut-mene.html) · ? · 12/12 · complete · Історія, Комедія · переклад: Річка, K0wbassa
+- [Машл 2: Претендентський Іспит на Божественного Провидця (2 сезон)](https://anitube.in.ua/4595-mash-2-pretendentskiy-spit-na-bozhestvennogo-providcya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пародія, Фентезі, Школа, Шьонен · переклад: Ейдж, Andr, Сноу
+- [Машл: магія і м'язи (1 сезон)](https://anitube.in.ua/4279-mash-magya-myazi.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Пародія, Шьонен · переклад: Ейдж, BeardBear, Yeskind, Andr, Сноу, Folld
+- [Маючи горезвісним клас підтримки Оратор, очолюю найсильніший клан світу](https://anitube.in.ua/4966-mayuchi-gorezvsnim-klas-pdtrimki-orator-ocholyuyu-naysilnshiy-klan-svtu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Morys, KatMaster, Gor, Den_Proffix
+- [Мегазона 23](https://anitube.in.ua/3713-mega-23.html) · ? · 4/4 · complete · Бойовик, Детектив, Меха, Музичний, Романтика, Фантастика · переклад: Суан
+- [Меґалобокс](https://anitube.in.ua/3189-mehaloboks.html) · ? · 13/13 · complete · Бойовик, Буденність, Драма, Спорт, Фантастика, Шьонен · переклад: HeavyUA, Furunze, Gunner, ION, Серафікус, Mari Sabel, Romix, Eugen, Reytar, Electric kettle
+- [Меґалобокс (2 сезон)](https://anitube.in.ua/3798-megaloboks-2.html) · ? · 13/13 · complete · Бойовик, Драма, Спорт, Фантастика · переклад: Areyssword
+- [Мед і конюшина](https://anitube.in.ua/2237-med-konyushina-tv-1.html) · ? · 24/24 · complete · Буденність, Джьосей, Драма, Комедія, Романтика · переклад: Iceblood
+- [Мед і конюшина (2 сезон)](https://anitube.in.ua/5199-med-konyushina-2.html) · ? · 12/12 · complete · Джьосей, Драма, Романтика · переклад: Iceblood
+- [Медалістка (1 сезон)](https://anitube.in.ua/5140-medalstka.html) · ? · 13/13 · complete · Драма, Спорт · переклад: Ейдж, Імператор кроликів
+- [Медалістка (2 сезон)](https://anitube.in.ua/5686-medalstka-2-sezon.html) · ? · 9/9 · complete · Драма, Сейнен, Спорт · переклад: Lea, mirra_shadow
+- [Медлакс](https://anitube.in.ua/3301-medlaks.html) · ? · 26/26 · complete · Війна, Детектив, Драма, Містика, Надприродне, Шьонен · переклад: opa79
+- [Медово-лимонна содова](https://anitube.in.ua/5162-medovo-limonna-sodova.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Shiman, Рей Рей, Legat
+- [Медуза не може плавати вночі](https://anitube.in.ua/4735-meduza-ne-mozhe-plavati-vnoch.html) · ? · 12/12 · complete · Драма · переклад: Michae, JohnnyFranke
+- [Межа пустоти: Сад грішників. Епілог](https://anitube.in.ua/1940-mezha-pustoti-sad-grshnikv-eplog.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka
+- [Межа пустоти: Сад грішників. Фільм другий. Вбивствознавство. Частина перша](https://anitube.in.ua/2153-mezha-pustoti-sad-grshnikv-flm-drugiy-vbivstvoznavstvo-chastina-persha.html) · ? · 1/1 · complete · Бойовик, Містика, Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, Patlati, akiyama23
+- [Межа пустоти: Сад грішників. Фільм п'ятий - Спіраль Парадоксу](https://anitube.in.ua/1902-mezha-pustoti-sad-grshnikv-flm-pyatiy.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм сьомий - Вбивствознавство](https://anitube.in.ua/1927-mezha-pustoti-sad-grshnikv-flm-somiy-vbivstvoznavstvo.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм третій - Біль, що залишився](https://anitube.in.ua/1931-mezha-pustoti-sad-grshnikv-flm-trety-bl-scho-zalishivsya.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, Patlati Продакшнз, akiyama23
+- [Межа пустоти: Сад грішників. Фільм четвертий - Храм пустоти](https://anitube.in.ua/2124-mezha-pustoti-sad-grshnikv-flm-chetvertiy-hram-pustoti.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Сад грішників. Фільм шостий - Нотатки Забуття](https://anitube.in.ua/1912-mezha-pustoti-sad-grshnikv-flm-shostiy-notatki-zabuttya.html) · ? · 1/1 · complete · Надприродне, Романтика, Триллер · переклад: Gwean, Maslinka, akiyama23
+- [Межа пустоти: Фільм перший - З висоти польоту птахи](https://anitube.in.ua/52-mezha-pustoti-sad-grshnikv-z-visoti-polotu-ptahi.html) · ? · 1/1 · complete · Жахи, Містика, Триллер · переклад: Patlati, Gwean, Maslinka, akiyama23, AniKoe
+- [Межа пустоти. Благословення майбутнього](https://anitube.in.ua/2151-mezha-pustoti-blagoslovennya-maybutnogo.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka
+- [Межа пустоти. Благословення майбутнього (додаткова глава)](https://anitube.in.ua/2152-mezha-pustoti-blagoslovennya-maybutnogo-dodatkova-glava.html) · ? · 1/1 · complete · Жахи, Містика, Фентезі · переклад: Gwean, Maslinka
+- [Мекард](https://anitube.in.ua/3410-mekard.html) · ? · 52/52 · complete · Для дітей, Меха, Пригоди · переклад: —
+- [Меланхолія Харухі Судзумії](https://anitube.in.ua/2387-melanholya-haruh-sudzumyi.html) · ? · 28/28 · complete · Комедія, Фантастика, Шьонен · переклад: Malnormalulo
+- [Мелодія Акі](https://anitube.in.ua/2428-melodya-ak.html) · ? · 1/1 · complete · Буденність, Музичний, Школа · переклад: Морейн
+- [Мемуари Ванітаса (1 cезон)](https://anitube.in.ua/3815-memuari-vantasa.html) · ? · 12/12 · complete · Історія, Надприродне, Фентезі, Шьонен · переклад: Maslinka, Valeri J.A.
+- [Мемуари Ванітаса (частина 2)](https://anitube.in.ua/3917-memuari-vantasa-2.html) · ? · 12/12 · complete · Історія, Надприродне, Шьонен · переклад: Fanat22012
+- [Мене вдруге викликали в  інший світ](https://anitube.in.ua/4290-mene-vdruge-viklikali-v-nshiy-svt.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: K0wbassa
+- [Мені за тридцять вже минало, аж раптом з армії прогнали](https://anitube.in.ua/4213-men-za-tridcyat-vzhe-minalo-azh-raptom-z-armyi-prognali.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Subs4UA4Fun, Soooofis
+- [Мені не подобається біль, тому качатиму тільки захист (1 сезон)](https://anitube.in.ua/3536-men-ne-podobayetsya-bl-tomu-kachatimu-tlki-zahist.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі · переклад: K0wbassa
+- [Мені не подобається біль, тому качатиму тільки захист. (2 сезон)](https://anitube.in.ua/4197-men-ne-podobayetsya-bl-tomu-kachatimu-tlki-zahist-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі · переклад: K0wbassa
+- [Мені, який тебе кохав](https://anitube.in.ua/4319-men-yakiy-tebe-kohav.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Нотіка, Jebb
+- [Мердок Скрембл](https://anitube.in.ua/4227-merdok.html) · ? · 3/3 · complete · Бойовик, Психологія, Фантастика · переклад: Maslinka
+- [Мері та відьомська квітка](https://anitube.in.ua/3197-mer-ta-vdomska-kvtka.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: MadGuy
+- [Мертве Листя](https://anitube.in.ua/45-mertve-listya.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі · переклад: —
+- [Мертвий Акаунт](https://anitube.in.ua/5640-mertviy-akaunt.html) · ? · 12/12 · complete · Бойовик, Надприродне, Шьонен · переклад: Zmiona, Nik_Fear, unnvl
+- [Мертвий-мертвий демон руйнування](https://anitube.in.ua/4796-mertviy-mertviy-demon-ruynuvannya.html) · ? · 17/17 · complete · Драма, Фантастика, Школа · переклад: Okashi, Irinniada
+- [Мертвяцька Вечірка: Замордовані Душі](https://anitube.in.ua/2003-mertvyacka-vechrka-zamordovan-dush.html) · ? · 4/4 · complete · Драма, Жахи, Школа · переклад: halalaleya
+- [Месник](https://anitube.in.ua/4198-mesnik.html) · ? · 12/12 · complete · Детектив, Історія · переклад: Bicolino34
+- [Металева Оболонка МАДОКС-01](https://anitube.in.ua/5237-metaleva-obolonka-madoks-01.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Джек Ріден
+- [Металева Руж](https://anitube.in.ua/4607-metaleva-ruzh.html) · ? · 13/13 · complete · Бойовик, Драма, Фантастика · переклад: Ейдж, JohnnyFranke, Lakisterio
+- [Метрополіс](https://anitube.in.ua/2425-metropols.html) · ? · 1/1 · complete · Драма, Пригоди, Романтика, Фантастика · переклад: EvGaS, Kimimyra
+- [Метушня духів](https://anitube.in.ua/5595-metushnya-duhv.html) · ? · 13/13 · complete · Драма, Історія, Містика, Надприродне · переклад: Endiff
+- [Метушня!](https://anitube.in.ua/2332-metushnya.html) · ? · 13/13 · complete · Бойовик, Містика, Шьонен · переклад: Houkiboshi, Fusion
+- [Механічна Марі](https://anitube.in.ua/5515-mehanchna-mar.html) · ? · 12/12 · complete · Комедія, Романтика, Шьоджьо · переклад: Пательня
+- [Механічна планета / Завідна Планета](https://anitube.in.ua/4649-mehanchna-planeta.html) · ? · 12/12 · complete · Фантастика, Фентезі · переклад: Ейдж
+- [Механічні руки](https://anitube.in.ua/4984-mehanchn-ruki.html) · ? · 12/12 · complete · Бойовик, Меха, Фантастика · переклад: Kotyavr
+- [Механічні руки](https://anitube.in.ua/4420-mehanchn-ruki.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: li_st
+- [Мецо-форте](https://anitube.in.ua/4100-meco-forte.html) · ? · 2/2 · complete · Бойовик, Комедія, Фантастика · переклад: Нотіка
+- [Меч Короля - Остання Фантазія XV](https://anitube.in.ua/2632-mech-korolya-ostannya-fantazya-xv.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Фантастика, Фентезі · переклад: —
+- [Меч Чужинця](https://anitube.in.ua/10-mech-chuzhincya.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Пригоди · переклад: Patlati, Houkiboshi, Romp
+- [Ми досі не знаємо імені квіточки, яку бачили того дня](https://anitube.in.ua/2267-mi-dos-ne-znayemo-men-kvtochki-yaku-bachili-togo-dnya.html) · ? · 11/11 · complete · Буденність, Драма · переклад: Gedet, Mormor
+- [Ми з тобою — повні протилежності](https://anitube.in.ua/5647-mi-z-toboyu-povn-protilezhnost.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: 37ий
+- [Ми з тобою повні протилежності (2 сезон)](https://anitube.in.ua/5953-mi-z-toboyu-povn-protilezhnost-2-sezon.html) · ? · 13/13 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Va'al, 37ий
+- [Милий Дім Чі / Чі. Життя однієї киці](https://anitube.in.ua/3507-miliy-dm-ch.html) · ? · 104/104 · complete · Буденність, Для дітей, Комедія · переклад: Oleksii
+- [Милий слиз Пуніру (1 сезон)](https://anitube.in.ua/4999-miliy-sliz-punru.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж, Імператор кроликів
+- [Миля місячного світла: Вільний зліт](https://anitube.in.ua/4897-milya-msyachnogo-svtla-vlniy-zlt.html) · ? · 12/12 · complete · Драма, Пригоди, Фантастика · переклад: Olanaki
+- [Миля місячного світла: Приземлення](https://anitube.in.ua/4945-milya-msyachnogo-svtla-prizemlennya.html) · ? · 14/14 · complete · Драма, Пригоди, Фантастика · переклад: Olanaki
+- [Миротворець Куроґане](https://anitube.in.ua/5369-mirotvorec-kuroane.html) · ? · 24/24 · complete · Бойовик, Історія, Комедія, Шьонен · переклад: Endiff
+- [Мисливець і мисливець: Примарний вигнанець](https://anitube.in.ua/4318-mislivec-mislivec-primarniy-vignanec.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Simona
+- [Мисливець на вампірів Ді](https://anitube.in.ua/5187-mislivec-na-vamprv-d.html) · ? · 1/1 · complete · Бойовик, Жахи, Надприродне, Фантастика · переклад: Legat, Altron320
+- [Мисливець на вампірів Ді: Жага крові](https://anitube.in.ua/2967-mislivec-na-vamprv-d-zhaga-krov.html) · ? · 1/1 · complete · Бойовик, Драма, Жахи, Містика, Романтика, Фентезі · переклад: Madgrind, Aishin, Жмишенко, Матя, Gelikon
+- [Мисливець на відьму](https://anitube.in.ua/3356-mislivec-na-vdmu.html) · ? · 26/26 · complete · Детектив, Драма, Містика, Пригоди · переклад: opa79
+- [Мисливець на вогонь](https://anitube.in.ua/4203-mislivec-na-vogon.html) · ? · 10/10 · complete · Фентезі · переклад: Нотіка
+- [Мисливець на вогонь (2 сезон)](https://anitube.in.ua/4651-mislivec-na-vogon.html) · ? · 10/10 · complete · Фентезі · переклад: Нотіка
+- [Мисливець на демонів](https://anitube.in.ua/4988-mislivec-na-demonv.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Історія, Пригоди, Фентезі · переклад: Raffaelle
+- [Мисливець на демонів 2](https://anitube.in.ua/5120-mislivec-na-demonv-2.html) · ? · 36/36 · complete · Бойовик, Пригоди, Фентезі · переклад: Raffaelle
+- [Мисливець на демонів: Володіння Доннін](https://anitube.in.ua/5112-mislivec-na-demonv-volodnnya-donnn.html) · ? · 4/4 · complete · Бойовик, Пригоди, Фентезі · переклад: Raffaelle
+- [Мисливець х Мисливець](https://anitube.in.ua/3443-mislivec-h-mislivec-2011.html) · ? · 148/148 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Серафікус, HeavyUA, Surgeon
+- [Мисливець x Мисливець (1999)](https://anitube.in.ua/4600-mislivec-x-mislivec.html) · ? · 62/62 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Горобчик
+- [Мисливець x Мисливець (OVA)](https://anitube.in.ua/6015-mislivec-x-mislivec-ova.html) · ? · 8/8 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Горобчик
+- [Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі](https://anitube.in.ua/4331-mistectvo-mecha-onlayn-progresya-skerco-glibokoyi-noch.html) · ? · 1/1 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Ейдж
+- [Мистецтво Меча Онлайн: Альтернативний Гарматний Шторм 2](https://anitube.in.ua/5080-mistectvo-mecha-onlayn-alternativniy-garmatniy-shtorm-2.html) · ? · 12/12 · complete · Бойовик, Війна · переклад: Kalem, nova
+- [Мистецтво Меча Онлайн: Непроханий метелик](https://anitube.in.ua/6083-mistectvo-mecha-onlayn-neprohaniy-metelik.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фантастика, Фентезі · переклад: Йой субтитри!
+- [Мистецтво меча онлайн: Прогресія - Арія беззоряної ночі](https://anitube.in.ua/4278-mistectvo-mecha-onlayn-progresya-arya-bezzoryanoyi-noch.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Karna
+- [Миттєва Лілія](https://anitube.in.ua/5131-mittyeva-llya.html) · ? · 14/14 · complete · Бойовик, Постапокаліптика, Фантастика · переклад: Ейдж
+- [Мить за миттю](https://anitube.in.ua/3079-mit-za-mittyu.html) · ? · 12/12 · complete · Драма, Містика, Психологія · переклад: Simona
+- [Міґі і Далі](https://anitube.in.ua/4478-m-dal.html) · ? · 13/13 · complete · Комедія, Містика · переклад: onedezz
+- [Мідорі](https://anitube.in.ua/5049-mdor.html) · ? · 1/1 · complete · Драма, Жахи, Історія · переклад: Джек Ріден
+- [Міжвидові Оглядачі / Міжвидові Рецензенти](https://anitube.in.ua/3541-mzhvidov-oglyadach.html) · ? · 12/12 · complete · Еротика, Еччі, Комедія, Фентезі · переклад: K0wbassa, Norman, Aky, БоРоДаЧ
+- [Міжсезоння та сезон монстрів](https://anitube.in.ua/4837-mzhsezonnya-ta-sezon-monstrv.html) · ? · 14/14 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy, Ейдж
+- [Мізантроп навчає напівлюдей](https://anitube.in.ua/5660-mzantrop-navchaye-napvlyudey.html) · ? · 13/13 · complete · Драма, Надприродне, Школа · переклад: mogi
+- [Мій братик вже не братик!](https://anitube.in.ua/4171-my-bratik-vzhe-ne-bratik.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Zero
+- [Мій власний герой](https://anitube.in.ua/4885-my-vlasniy-geroy.html) · ? · 12/12 · complete · Драма, Шьонен-аї, Школа · переклад: Ryanha Son
+- [Мій господар не має хвоста](https://anitube.in.ua/4108-my-gospodar-ne-maye-hvosta.html) · ? · 13/13 · complete · Історія, Надприродне · переклад: Stayler
+- [Мій демон](https://anitube.in.ua/4766-my-demon.html) · ? · 13/13 · complete · Надприродне, Пригоди, Фентезі · переклад: Raffaelle, Kiru, Lyolik
+- [Мій дивакуватий друг](https://anitube.in.ua/4270-my-divakuvatiy-drug.html) · ? · 13/13 · complete · Комедія, Школа, Шьонен · переклад: Stayler
+- [Мій домашній герой](https://anitube.in.ua/4262-my-domashny-geroy.html) · ? · 12/12 · complete · Драма, Триллер · переклад: Ейдж, Luthien
+- [Мій миленький тиран](https://anitube.in.ua/4549-my-milenkiy-tiran.html) · ? · 25/25 · complete · Джьосей, Комедія, Романтика, Школа · переклад: Ryanha Son, CrashDub
+- [Мій новий шеф дурник](https://anitube.in.ua/4501-my-noviy-shef-durnik.html) · ? · 12/12 · complete · Комедія · переклад: Maxx Light
+- [Мій семпай дратує](https://anitube.in.ua/3870-my-sempay-dratuye.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Surgeon, VOLCUA
+- [Мій Семпай Перевдягається](https://anitube.in.ua/4825-my-sempay-perevdyagayetsya.html) · ? · 12/12 · complete · Романтика, Школа · переклад: K0wbassa, Slobozhanec
+- [Мій Семпай Перевдягається: Сонце після дощу](https://anitube.in.ua/5594-my-sempay-perevdyagayetsya-sonce-pslya-doschu.html) · ? · 1/1 · complete · Драма, Романтика, Школа · переклад: K0wbassa
+- [Мій статус вбивці явно перевершує статус героя](https://anitube.in.ua/5522-geroya.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Morys, sodori
+- [Мій сусід Секі-кун](https://anitube.in.ua/2050-my-susd-sek-kun.html) · ? · 21/21 · complete · Комедія, Школа · переклад: Smu, Yamaha373
+- [Мій сусід Тоторо](https://anitube.in.ua/1674-my-susd-to.html) · ? · 1/1 · complete · Драма, Казка, Комедія, Пригоди · переклад: —
+- [Мій улюблений робот](https://anitube.in.ua/3129-my-ulyubleniy-robot.html) · ? · 3/3 · complete · Еччі, Комедія, Фантастика · переклад: Джек Ріден
+- [Мій щасливий шлюб (1 сезон)](https://anitube.in.ua/4381-my-schasliviy-shlyub-1-sezon.html) · ? · 12/12 · complete · Історія, Романтика, Фентезі · переклад: JohnnyFranke, AngelBagel, Luthien
+- [Мій щасливий Шлюб (2 сезон)](https://anitube.in.ua/5194-my-schasliviy-shlyub-2-sezon.html) · ? · 13/13 · complete · Драма, Історія, Романтика, Фентезі · переклад: Christopher, Luthien, John Doe
+- [Міні-дракон](https://anitube.in.ua/4423-mn-drakon.html) · ? · 13/13 · complete · Буденність, Комедія, Фентезі · переклад: Kimimyra
+- [Мірай з майбутнього](https://anitube.in.ua/3925-mray-z-maybutnogo.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: Вояка Schweik
+- [Міс Монохром](https://anitube.in.ua/2466-ms-monohrom.html) · ? · 13/13 · complete · Комедія, Музичний · переклад: K0wbassa
+- [Місія сім'ї Йодзакура (1 сезон)](https://anitube.in.ua/4755-msya-smyi-yodzakura-1-sezon.html) · ? · 27/27 · complete · Бойовик, Комедія, Романтика, Шьонен · переклад: Tanaroshu, Ейдж
+- [Міст: Мої маленькі друзі](https://anitube.in.ua/5479-mst-moyi-malenk-druz.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: Luthien
+- [Містика, дівчата і таємничі зникнення](https://anitube.in.ua/4745-mstika-dvchata-tayemnich-zniknennya.html) · ? · 12/12 · complete · Детектив, Надприродне · переклад: li_st, Bodi4ka, Enlee
+- [Містична бібліотека Данталіан](https://anitube.in.ua/1730-mstichna-bbloteka-dantalan.html) · ? · 12/12 · complete · Історія, Містика, Надприродне, Пригоди · переклад: Русалка
+- [Місто Демонів: Шінджюку](https://anitube.in.ua/2721-msto-demonv-shndzhyuku.html) · ? · 1/1 · complete · Жахи, Надприродне, Пригоди, Романтика, Шьонен · переклад: Kohinsan
+- [Місто протоколів](https://anitube.in.ua/5324-msto-protokolv.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Luthien, Maslinka
+- [Місто, де мене немає](https://anitube.in.ua/2335-msto-de-mene-nemaye.html) · ? · 12/12 · complete · Детектив, Містика, Надприродне, Шьонен · переклад: Gedet, Delta
+- [Місце, що далі за всесвіт](https://anitube.in.ua/3093-msce-scho-dal-za-vsesvt.html) · ? · 13/13 · complete · Пригоди · переклад: HeavyUA, Obnimaschechka, Furunze, Vadym_Vadym, Kpoxa, ION
+- [Міський мисливець](https://anitube.in.ua/4155-mskiy-mislivec.html) · ? · 51/51 · complete · Бойовик, Детектив, Комедія, Шьонен · переклад: Vik888
+- [Міський мисливець - Приватні детективи з Шінджюку](https://anitube.in.ua/5751-mskiy-mislivec-privatn-detektivi-z-shndzhyuku.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Шьонен · переклад: 17-ка
+- [Міський мисливець. 357 Маґнум](https://anitube.in.ua/4661-mskiy-mislivec-357-magnum.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Шьонен · переклад: Ashim Nikoros
+- [Місяць, Лайка та Носферату](https://anitube.in.ua/3880-msyac-layka-ta-nosferatu.html) · ? · 12/12 · complete · Фантастика · переклад: Di-Vers
+- [Мішки та зброя / Сакуґан](https://anitube.in.ua/3873-mshki-ta-zbroya.html) · ? · 12/12 · complete · Меха, Фантастика · переклад: Di-Vers
+- [Міюкі-чян у Країні Чудес  / Міюкі-чян у Задзеркаллі](https://anitube.in.ua/3314-myuk-chyan-u-krayin-chudes.html) · ? · 1/1 · complete · Еччі, Комедія, Фентезі, Шьоджьо-аї · переклад: K0wbassa
+- [Моб-Вар'ят 100 (1 сезон)](https://anitube.in.ua/2519-mob-varyat-100.html) · ? · 12/12 · complete · Бойовик, Комедія, Містика · переклад: Жмишенко, Матя, Gelikon, Mad_Company
+- [Моб-Вар'ят 100 (2 сезон)](https://anitube.in.ua/3327-mob-varyat-100-sezon-2.html) · ? · 13/13 · complete · Бойовик, Комедія, Надприродне · переклад: Simona
+- [Моб-Вар'ят 100 (3 сезон)](https://anitube.in.ua/4097-mob-varyat-100-3-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне · переклад: Surgeon
+- [Мобільна броня Ґандам 00 (1 сезон)](https://anitube.in.ua/4156-moblna-bronya-andam-00-1-sezon.html) · ? · 25/25 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Морейн, JohnnyFranke
+- [Мобільна броня Ґандам 00 (сезон 2)](https://anitube.in.ua/4811-moblna-bronya-andam-00-sezon-2.html) · ? · 25/25 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: JohnnyFranke, Legat
+- [Мобільна броня Ґандам 0080: Кишенькова війна](https://anitube.in.ua/4063-moblna-bronya-andam-0080-kishenkova-vyna.html) · ? · 6/6 · complete · Війна, Драма, Меха, Фантастика · переклад: Mina
+- [Мобільна броня Ґандам: 8й взвод](https://anitube.in.ua/4064-moblna-bronya-gandam-8y-vzvod.html) · ? · 12/12 · complete · Війна, Драма, Меха, Пригоди, Романтика, Фантастика · переклад: JohnnyFranke
+- [Мобільна броня Ґандам: Відьма з Меркурію](https://anitube.in.ua/4093-moblna-bronya-gandam-vdma-z-merkuryu.html) · ? · 12/12 · complete · Меха, Фантастика · переклад: li_st
+- [Мобільна броня Ґандам: Відьма з Меркурію. Пролог](https://anitube.in.ua/4055-moblna-bronya-gandam-vdma-z-merkuryu-prolog.html) · ? · 1/1 · complete · Меха, Фантастика · переклад: li_st
+- [Мобільна броня Ґандам: Відьма з Меркурія (сезон 2)](https://anitube.in.ua/4299-moblna-bronya-gandam-vdma-z-merkurya-sezon-2.html) · ? · 12/12 · complete · Меха · переклад: li_st
+- [Мобільна броня Ґандам: Доля покоління](https://anitube.in.ua/3875-moblna-bronya-gandam-dolya-pokolnnya.html) · ? · 50/50 · complete · Бойовик, Війна, Драма, Меха, Романтика, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам: Залізнокровні сироти](https://anitube.in.ua/5354-moblna-bronya-andam-zalznokrovn-siroti.html) · ? · 25/25 · complete · Бойовик, Драма, Меха, Фантастика · переклад: Legat
+- [Мобільна броня Ґандам: Зета](https://anitube.in.ua/4059-moblna-bronya-andam-zeta.html) · ? · 50/50 · complete · Війна, Драма, Меха, Романтика, Фантастика · переклад: Gwean, Maslinka
+- [Мобільна броня Ґандам: Покоління](https://anitube.in.ua/4562-moblna-bronya-gandam-pokolnnya.html) · ? · 48/48 · complete · Бойовик, Війна, Драма, Меха, Романтика, Фантастика · переклад: Maslinka, MadGuy
+- [Мобільна броня Ґандам: Реквієм за помстою](https://anitube.in.ua/5632-moblna-bronya-andam-rekvyem-za-pomstoyu.html) · ? · 6/6 · complete · Бойовик, Меха, Фантастика · переклад: —
+- [Мобільна броня Ґандам: Свобода покоління](https://anitube.in.ua/4891-moblna-bronya-andam-svoboda-pokolnnya.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам: Спалах Гетевея - Чари Цирцеї (Фільм 2)](https://anitube.in.ua/6045-moblna-bronya-andam-spalah-geteveya-chari-circeyi-flm-2.html) · ? · 1/1 · complete · Війна, Драма, Меха, Фантастика · переклад: Plus Ultra
+- [Мобільна броня Ґандам: GQuuuuuuX](https://anitube.in.ua/5302-moblna-bronya-andam-gquuuuuux.html) · ? · 12/12 · complete · Меха, Фантастика · переклад: Legat
+- [Мобільна броня Ґандам. Грозовий Сектор. Бандитська квітка](https://anitube.in.ua/4078-moblna-bronya-gandam-grozoviy-sektor-banditska-kvtka.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Вояка Schweik
+- [Мобільна броня Ґандам. Грозовий Сектор. Грудневе небо](https://anitube.in.ua/3897-moblna-bronya-gandam-grozoviy-sektor-grudneve-nebo.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Вояка Schweik
+- [Мобільна броня Ґандам. Острів Доана Кукуруза](https://anitube.in.ua/4047-moblna-bronya-gandam-ostrv-doana-kukuruza.html) · ? · 1/1 · complete · Бойовик, Драма, Меха, Пригоди, Фантастика, Шьонен · переклад: OleksiiK
+- [Мобільна броня Ґандам. Покоління К.Е.73: Зоряний мрійник](https://anitube.in.ua/4121-moblna-bronya-gandam-pokolnnya-k-e-73-zoryaniy-mrynik.html) · ? · 1/1 · complete · Війна, Меха, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам. Початок](https://anitube.in.ua/2443-moblna-bronya-gandam-pochatok.html) · ? · 6/6 · complete · Драма, Меха, Фантастика · переклад: Maslinka
+- [Мобільна броня Ґандам. Спалах Гетевея](https://anitube.in.ua/3901-moblna-bronya-andam-spalah-geteveya.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: невідомо
+- [Мобільний воїн Ґандам Фільм 2: Солдати Смутку](https://anitube.in.ua/3888-moblniy-voyin-gandam-flm-2-soldati-smutku.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: OleksiiK
+- [Мобільний воїн Ґандам Фільм 3 : Зіткнення у космосі](https://anitube.in.ua/3904-moblniy-voyin-andam-flm-3-ztknennya-u-kosmos.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Пригоди, Фантастика · переклад: OleksiiK
+- [Мобільний воїн Ґандам: Фільм 1](https://anitube.in.ua/3749-moblniy-voyin-gandam-flm-1.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Пригоди, Фантастика · переклад: OleksiiK
+- [Мова води](https://anitube.in.ua/3107-mova-vodi.html) · ? · 1/1 · complete · Драма, Надприродне, Психологія · переклад: U_Ku_Shu
+- [Мовчазна відьма](https://anitube.in.ua/5385-movchazna-vdma.html) · ? · 13/13 · complete · Буденність, Фентезі · переклад: Surgeon, Hajime, Jebb, Горілка з Перцем
+- [Могила світлячків](https://anitube.in.ua/2441-mogila-svtlyachkv.html) · ? · 1/1 · complete · Драма, Історія · переклад: Мінус-один
+- [Могутня Берді](https://anitube.in.ua/2899-mogutnya-bord.html) · ? · 4/4 · complete · Комедія, Пригоди, Фантастика · переклад: madgrind
+- [Могутня Берді (ОВА-2)](https://anitube.in.ua/2885-tetsuwan-birdy-decode-ova-2.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика · переклад: Sirko 4etver
+- [Моє безглузде переродження](https://anitube.in.ua/5852-bezg.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Stayler
+- [Моє життя в ролі мікрофону для ASMR](https://anitube.in.ua/4943-moye-zhittya-v-rol-mkrofonu-dlya-asmr.html) · ? · 12/12 · complete · Буденність, Ісекай · переклад: Olanaki, Zero Seven
+- [Моє переродження в меч / Переродження мечем](https://anitube.in.ua/4084-moye-pererodzhennya-v-mech-pererodzhennya-mechem.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Andr, Plyuh, FelicityRW, Johnny Chi
+- [Може, я й нікудишня лиходійка, але... Легенда про обмін тілами метелика та щура в Дівочому палаці](https://anitube.in.ua/5993-mozhe-ya-y-nkudishnya-lihodyka-ale-legenda-pro-obmn-tlami-metelika-ta-schura-v-dvochomu-palac.html) · ? · 11/11 · complete · Романтика, Фентезі · переклад: Sinko
+- [Можливо, найвеличніший алхімік усіх часів](https://anitube.in.ua/5130-mozhlivo-nayvelichnshiy-alhmk-ush-chasv.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, Рей Рей
+- [Мої сусіди Ямада](https://anitube.in.ua/3298-my-neighbors-the-yamadas.html) · ? · 1/1 · complete · Буденність, Комедія · переклад: Areyssword
+- [Молоді Мазохісти!](https://anitube.in.ua/35-molod-mazohsti.html) · ? · 12/12 · complete · Еччі, Комедія, Школа · переклад: Sensetivity
+- [Молодість Блек Джека](https://anitube.in.ua/2258-molodst-blek-dzheka.html) · ? · 12/12 · complete · Буденність, Драма · переклад: sei
+- [Молодо-зелено](https://anitube.in.ua/4413-molodo-zeleno.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Нотіка
+- [Молодша Сестра — Все, Що Тобі Потрібно](https://anitube.in.ua/4317-molodsha-sestra-vse-scho-tob-potrbno.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: АніМрія
+- [Молодша сестра мого друга — просто біда для мене!](https://anitube.in.ua/5518-molodsha-sestra-mogo-druga-prosto-bda-dlya-mene.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Рулет, Zmiona
+- [Момо: Маленька богиня смерті](https://anitube.in.ua/1798-momo-malenka-boginya-smert.html) · ? · 6/6 · complete · Драма, Містика · переклад: MadGuy
+- [Момокурі](https://anitube.in.ua/4657-momokur.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Ryanha Son
+- [Монкарт](https://anitube.in.ua/3292-mon.html) · ? · 52/52 · complete · Пригоди, Фантастика · переклад: —
+- [Моно](https://anitube.in.ua/5310-mono.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: K0wbassa, Файний леґінь, Джек Ріден
+- [Монолог Маомао](https://anitube.in.ua/4555-mon.html) · ? · 24/24 · complete · Детектив, Історія · переклад: Luthien, Maslinka
+- [Монолог Маомао 2](https://anitube.in.ua/5186-monolog-maomao-2.html) · ? · 24/24 · complete · Історія, Комедія, Містика · переклад: Luthien, Maslinka
+- [Монолог травниці (1 сезон)](https://anitube.in.ua/4523-monolog-travnic-1-sezon.html) · ? · 24/24 · complete · Детектив, Драма, Історія · переклад: Maslinka, Luthien, Furunze, Slobozhanec, MariEpic, Мері, Чара, Наві, AngelBagel, Idzanami
+- [Монолог травниці (2 сезон)](https://anitube.in.ua/5172-monolog-travnic-2-sezon.html) · ? · 24/24 · complete · Драма, Історія, Містика · переклад: Maslinka, Surgeon, Luthien, AngelBagel
+- [Мононоке](https://anitube.in.ua/4168-mon.html) · ? · 12/12 · complete · Детектив, Жахи, Історія, Надприродне, Психологія, Фентезі · переклад: Mirra, Maslinka
+- [Мононоке: Каракаса](https://anitube.in.ua/5082-mononoke-karakasa.html) · ? · 1/1 · complete · Детектив, Жахи, Історія, Надприродне, Психологія · переклад: Noijii, Hordi, JohnDoe
+- [Мононоке. Частина 2: Хінезумі](https://anitube.in.ua/5467-mononoke-chastina-2-hnezum.html) · ? · 1/1 · complete · Бойовик, Містика, Надприродне · переклад: John Doe
+- [Монстр](https://anitube.in.ua/2099-monstr.html) · ? · 74/74 · complete · Детектив, Драма, Сейнен, Триллер · переклад: Мінус-один, KingGalant
+- [Монстр який сидить поруч](https://anitube.in.ua/2036-monstr-yakiy-sidit-poruch.html) · ? · 13/13 · complete · Комедія, Романтика, Шьоджьо, Школа · переклад: Rolli, Mefune, Michae, Awesomo
+- [Монстри: 103 Милосердя Прокляття Дракона](https://anitube.in.ua/4666-monstri-103-miloserdya-proklyattya-drakona.html) · ? · 1/1 · complete · Фентезі, Шьонен · переклад: Nazel, akainu19
+- [Монсуно](https://anitube.in.ua/3891-mon.html) · ? · 26/26 · complete · Бойовик, Пригоди · переклад: QTV
+- [Моріта небалакуча (1 сезон)](https://anitube.in.ua/4923-morta-nebalakucha.html) · ? · 13/13 · complete · Буденність, Комедія, Школа · переклад: Raddy
+- [Моріта небалакуча (2 сезон)](https://anitube.in.ua/5212-morta-nebalakucha-2-sezon.html) · ? · 13/13 · complete · Буденність, Комедія, Школа · переклад: TheThinkingOne
+- [Морський кіт](https://anitube.in.ua/5554-morskiy-kt.html) · ? · 1/1 · complete · Драма, Для дітей · переклад: Altron320
+- [Морфонізація](https://anitube.in.ua/4208-morfonzacya.html) · ? · 2/2 · complete · Музичний · переклад: Повість сучасних літ
+- [Морячки](https://anitube.in.ua/3002-moryachki.html) · ? · 12/12 · complete · Бойовик, Війна, Пародія, Пригоди, Фантастика, Школа · переклад: EvGaS
+- [Моторошний Кітаро](https://anitube.in.ua/4656-motoroshniy-ktaro.html) · ? · 97/97 · complete · Жахи, Комедія, Надприродне, Шьонен · переклад: Endiff
+- [Моя академія героїв (1 сезон), Моя геройська академія (1 сезон)](https://anitube.in.ua/2412-moya-akademya-geroyiv-1-sezon.html) · ? · 13/13 · complete · Комедія, Пригоди, Шьонен · переклад: MadGuy, Di-Vers, Surgeon
+- [Моя академія героїв (2 сезон) / Моя геройська академія (2 сезон)](https://anitube.in.ua/3198-moya-akademya-geroyiv-2-sezon-moya-geroyska-akademya-2-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Моя академія героїв (3 сезон), Моя геройська академія (3 сезон)](https://anitube.in.ua/3159-moya-akademya-geroyiv-sezon-3.html) · ? · 25/25 · complete · Комедія, Пригоди, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Моя академія героїв (4 сезон) / Моя геройська академія (4 сезон)](https://anitube.in.ua/3487-moya-akademya-geroyiv-4-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, Simona
+- [Моя академія героїв (5 сезон) / Моя геройська академія (5 сезон)](https://anitube.in.ua/3760-moya-akademya-geroyiv-5-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Simona, hikaru
+- [Моя академія героїв (6 сезон) / Моя геройська академія (6 сезон)](https://anitube.in.ua/4092-moya-akademya-geroyiv-6-sezon-moya-geroyska-akademya-6-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon
+- [Моя академія героїв (7 сезон) / Моя геройська академія (7 сезон)](https://anitube.in.ua/4777-moya-akademya-geroyiv-7-sezon-moya-geroyska-akademya-7-sezon.html) · ? · 21/21 · complete · Бойовик, Школа, Шьонен · переклад: Surgeon
+- [Моя академія героїв (8 сезон)](https://anitube.in.ua/5506-moya-akademya-geroyiv-8-sezon.html) · ? · 12/12 · complete · Комедія, Пригоди, Школа · переклад: Surgeon, Va'al, BeOk
+- [Моя академія героїв: Вігіланти / Моя академія героїв: Нелегали (1 сезон)](https://anitube.in.ua/5296-moya-akademya-geroyiv-vglanti-moya-akademya-geroyiv-nelegali.html) · ? · 13/13 · complete · Шьонен · переклад: Серафікус, hikaru
+- [Моя академія героїв: Двоє героїв / Моя Геройська Академія: Два Герої](https://anitube.in.ua/3514-moya-akademya-geroyiv-dvoye-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: K0wbassa, Simona
+- [Моя академія героїв: Місія світових героїв](https://anitube.in.ua/4256-moya-akademya-geroyiv-msya-svtovih-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: Surgeon
+- [Моя академія героїв: Сходження героїв](https://anitube.in.ua/3883-moya-akademya-geroyiv-shodzhennya-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: Simona
+- [Моя академія героїв: Ти наступний](https://anitube.in.ua/5355-moya-akademya-geroyiv-ti-nastupniy.html) · ? · 1/1 · complete · Бойовик, Школа, Шьонен · переклад: Morys
+- [Моя Богиня : У кожного є крила](https://anitube.in.ua/2634-moya-boginya.html) · ? · 22/22 · complete · Комедія, Романтика, Фентезі · переклад: Rolli, Leleka
+- [Моя богиня! (1 сезон)](https://anitube.in.ua/2123-my-goddess-tv1.html) · ? · 24/24 · complete · Комедія, Романтика, Фентезі · переклад: Rolli
+- [Моя геройська академія: Віґіланти (2 сезон)](https://anitube.in.ua/5615-moya-geroyska-akademya-vlanti-sezon-2.html) · ? · 13/13 · complete · Бойовик, Пригоди, Шьонен · переклад: Va'al, Серафікус, hikaru
+- [Моя гірко-солодка дівчинка-оні](https://anitube.in.ua/5129-moya-grko-solodka-dvchinka-on.html) · ? · 1/1 · complete · Надприродне, Пригоди, Романтика · переклад: Luthien
+- [Моя дівчина невинна, але справжня розпусниця](https://anitube.in.ua/3027-moya-dvchina-nevinna-ale-spravzhnya-rozpusnicya.html) · ? · 10/10 · complete · Комедія, Романтика, Школа · переклад: Jeka
+- [Моя донька покинула дім та повернулася авантюристом S-рангу](https://anitube.in.ua/4917-moya-donka-pokinula-dm-ta-povernulasya-avantyuristom-s-rangu.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Trypwer, Arier-sub, Mazoku, Рей Рей
+- [Моя дружина стала молодшокласницею](https://anitube.in.ua/4997-moya-druzhina-stala-molodshoklasniceyu.html) · ? · 12/12 · complete · Драма, Комедія, Романтика · переклад: Ейдж, NS4CH, AngelBagel, Ryanha Son
+- [Моя зведена сестра – моя колишня](https://anitube.in.ua/4032-moya-zvedena-sestra-moya-kolishnya.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: dlggsub
+- [Моя здібність миттєвої смерті настільки сильна, що ніхто в іншому світі не має шансу проти мене!](https://anitube.in.ua/4676-moya-zdbnst-mittyevoyi-smert-nastlki-silna-scho-nhto-v-nshomu-svt-ne-maye-shansu-proti-mene.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: HypnoHarvest, Lustric
+- [Моя Історія Кохання з Ямадою 999 рівня](https://anitube.in.ua/4261-storya.html) · ? · 13/13 · complete · Романтика · переклад: K0wbassa, Subs4UA4Fun, Lionzz, Mist
+- [Моя кохана — відьма](https://anitube.in.ua/5880-moya-kohana-vdma.html) · ? · 1/1 · complete · Еччі, Комедія, Романтика · переклад: Altron320
+- [Моя крихітна наставниця](https://anitube.in.ua/4366-moya-krihtna-nastavnicya.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Versailles, Bicolino34
+- [Моя молодша сестра сама не своя](https://anitube.in.ua/5897-moya-molodsha-sestra-sama-ne-svoya.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Моя наречена Русалка](https://anitube.in.ua/5377-moya-narechena-rusalka.html) · ? · 26/26 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: K0wbassa, Endiff, Maxx Light
+- [Моя наречена Русалка ОВА](https://anitube.in.ua/5464-moya-narechena-rusalka-ova.html) · ? · 2/2 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: Endiff, K0wbassa
+- [Моя незграбна наставниця](https://anitube.in.ua/5512-moya-nezgrabna-nastavnicya.html) · ? · 12/12 · complete · Комедія, Романтика, Сейнен · переклад: Optimist, Sinko
+- [Моя однокласниця шантажує мене, щоб я став її хлопцем](https://anitube.in.ua/5041-moya-odnoklasnicya-shantazhuye-mene-schob-ya-stav-yiyi-hlopcem.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Legat, Noijii
+- [Моя перша Ґяру](https://anitube.in.ua/2966-moya-persha-gyaru.html) · ? · 10/10 · complete · Еччі, Комедія, Романтика, Школа, Шьонен · переклад: Jeka
+- [Моя покірна диявольська сестричка (1 сезон)](https://anitube.in.ua/2091-moya-pokrna-diyavolska-sestrichka-1-sezon.html) · ? · 12/12 · complete · Еччі, Пригоди, Романтика, Фантастика · переклад: Surgeon
+- [Моя покірна диявольська сестричка: ВИБУХ (2 сезон)](https://anitube.in.ua/2269-moya-pokrna-diyavolska-sestrichka-vibuh-2-sezon.html) · ? · 10/10 · complete · Еччі, Фентезі · переклад: Gwird
+- [Моя романтична комедія не зовсім те, на що я очікував (1 сезон) + OVA](https://anitube.in.ua/2088-moya-romantichna-komedya-ne-zovsm-te-na-scho-ya-ochkuvav.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Cheska, Gamma
+- [Моя романтична комедія не зовсім те, на що я очікував. Фінал (3 сезон)](https://anitube.in.ua/3614-moya-romantichna-komedya-ne-zovsm-te-na-scho-ya-ochkuvav-fnal-3-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Романтика, Школа · переклад: Вояка Schweik, Feeja, Mira
+- [Моя сусідка - вампірка](https://anitube.in.ua/3991-moya-susdka-vamprka.html) · ? · 12/12 · complete · Буденність, Комедія, Надприродне · переклад: бурштин, Va'al
+- [Моя унікальна здібність робить мене OP навіть на 1-му рівні](https://anitube.in.ua/4393-moya-unkalna-zdbnst-robit-mene-op-navt-na-1-mu-rvn.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Stayler
+- [Мояшімон: Історія про мікроби (1 сезон)](https://anitube.in.ua/5452-moyashmon-storya-pro-mkrobi.html) · ? · 11/11 · complete · Комедія, Надприродне, Школа · переклад: Endiff
+- [Мрії Андроїда](https://anitube.in.ua/2950-mryi-androyida.html) · ? · 1/1 · complete · Драма, Казка, Пригоди, Фентезі · переклад: EvGaS
+- [Мрійливий хлопець - реаліст](https://anitube.in.ua/4383-mryliviy-hlopec-realst.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Ейдж
+- [Мрія балакуна-привида](https://anitube.in.ua/5188-mrya-balakuna-privida.html) · ? · 4/4 · complete · Драма, Еччі, Жахи, Комедія, Надприродне · переклад: DeT
+- [Музичка](https://anitube.in.ua/3832-muzichka.html) · ? · 1/1 · complete · Буденність, Музичний · переклад: TrIgeR, Vasyl
+- [Музичний стратег Конгмінг](https://anitube.in.ua/3960-muzichniy-strateg-kongmng.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: Stayler, Homuyakiren
+- [Мумі-тролі на Рів'єрі](https://anitube.in.ua/5802-mum-trol-na-rvyer.html) · ? · 1/1 · complete · Комедія, Пригоди · переклад: Luthien
+- [Мушіші](https://anitube.in.ua/1911-mushsh.html) · ? · 26/26 · complete · Драма, Містика, Пригоди · переклад: Мінус-один
+- [Мушіші. Наступна глава](https://anitube.in.ua/1960-mushsh-nastupna-glava.html) · ? · 24/24 · complete · Драма, Містика, Пригоди · переклад: Мінус-один
+- [Мушіші. Тінь, що поглинає сонце](https://anitube.in.ua/1923-mushsh-tn-scho-poglinaye-sonce.html) · ? · 1/1 · complete · Буденність, Історія, Надприродне, Пригоди, Фентезі · переклад: Мінус-один
+- [МФ Ґост (1 сезон)](https://anitube.in.ua/4530-mf-ost-1-sezon.html) · ? · 12/12 · complete · Драма, Пригоди, Спорт · переклад: Дядько Ґрей, KingGalant
+- [МФ Ґост (2 сезон)](https://anitube.in.ua/5005-mf-ost-2-sezon.html) · ? · 12/12 · complete · Сейнен, Спорт · переклад: Дядько Ґрей
+- [МФ Ґост (3 сезон)](https://anitube.in.ua/5608-mf-ost-3-sezon.html) · ? · 13/13 · complete · Драма, Спорт · переклад: Дядько Ґрей, Andrulik_original
+- [На бій проти титанів (ОВА-1)](https://anitube.in.ua/1917-na-by-proti-titanv-ova.html) · ? · 3/3 · complete · Бойовик, Драма, Фантастика, Шьонен · переклад: MetalFreak
+- [На вечірці знайомств були лише хлопці](https://anitube.in.ua/4987-na-vechrc-znayomstv-buli-lishe-hlopc.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Ейдж, Modeo
+- [На вулиці щастя](https://anitube.in.ua/3636-na-vulic-schastya.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Суан
+- [На залізничному переїзді](https://anitube.in.ua/4808-na-zalznichnomu-pereyizd.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Ryanha Son
+- [На старт!](https://anitube.in.ua/2542-na-start.html) · ? · 1/1 · complete · Драма, Музичний, Фантастика · переклад: DEMO
+- [Навіть із синдромом чюнібьо я хочу кохання! (2 сезон)](https://anitube.in.ua/4090-navt-z-sindromom-chyunbo-ya-hochu-kohannya-2-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Романтика, Школа · переклад: Andr
+- [Навіть із синдромом чюнібьо я хочу кохання! Фільм](https://anitube.in.ua/4154-navt-z-sindromom-chyunbo-ya-hochu-kohannya-flm.html) · ? · 1/1 · complete · Комедія · переклад: Andr
+- [Навіть Копія здатна закохатися](https://anitube.in.ua/5850-navt-kopya-zdatna-zakohatisya.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика, Школа · переклад: KatMaster, Від Вуйка
+- [Навіть медицина, безсильна для мого брата](https://anitube.in.ua/3248-navt-medicina-bezsilna-dlya-mogo-brata.html) · ? · 12/12 · complete · Комедія, Школа · переклад: VOLCUA
+- [Навіть попри нікчемний клас «Оцінювач», насправді я найсильніший](https://anitube.in.ua/5170-navt-popri-nkchemniy-klas-ocnyuvach-naspravd-ya-naysilnshiy.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Davoust, Рулет, Stayler
+- [Над Веселкою: Історія Принцеси Діани](https://anitube.in.ua/5579-nad-veselkoyu-storya-princesi-dani.html) · ? · 1/1 · complete · Історія · переклад: Джек Ріден
+- [Надміру турботливе хвостате Божество](https://anitube.in.ua/3374-nadmru-turbotlive-hvostate-bozhestvo.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика · переклад: Вояка Schweik
+- [Наднебесся](https://anitube.in.ua/4418-nadnebessya.html) · ? · 1/1 · complete · Драма, Фентезі · переклад: Tymkolt
+- [Надто закохана темна ельфійка переслідує мене аж з Іншого Світу](https://anitube.in.ua/5283-nadto-zakohana-temna-elfyka-pereslduye-mene-azh-z-nshogo-svtu.html) · ? · 12/12 · complete · Еротика, Комедія, Фентезі · переклад: K0wbassa, Ейдж, Рулет
+- [Найближча далека зірка](https://anitube.in.ua/3986-nayblizhcha-daleka-zrka.html) · ? · 1/1 · complete · Драма, Музичний · переклад: TrIgeR
+- [Найвеличніший Володар Демонів переродився у типового невдаху](https://anitube.in.ua/3969-nayvelichnshiy-volodar-demonv-pererodivsya-u-tipovogo-nevdahu.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Равлик
+- [Найкраще у світі перше кохання (1 сезон)](https://anitube.in.ua/1989-naykrasche-u-svt-pershe-kohannya-1-sezon.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання (2 сезон)](https://anitube.in.ua/2849-naykrasche-u-svt-pershe-kohannya-2-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання ОВА](https://anitube.in.ua/2808-naykrasche-u-svt-pershe-kohannya-ova.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання: Випадок Йокодзави Такафумі](https://anitube.in.ua/2796-naykrasche-u-svt-pershe-kohannya-vipadok-yokodzavi-takafum.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкраще у світі перше кохання. Освідчення](https://anitube.in.ua/3622-naykrasche-u-svt-pershe-kohannya-osvdchennya.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Найкращий у світі вбивця перероджується в іншому світі як аристократ](https://anitube.in.ua/3865-naykraschiy-u-svt-vbivcya-pererodzhuyetsya-v-nshomu-svt-yak-aristokrat.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Surgeon
+- [Найнебезпечніший Ґейст](https://anitube.in.ua/3146-naynebezpechnshiy-eyst.html) · ? · 2/2 · complete · Меха, Фантастика · переклад: Gwean
+- [Найсильніший в історії учень Кенічі](https://anitube.in.ua/4916-naysilnshiy-v-storyi-uchen-kench.html) · ? · 50/50 · complete · Бойове мистецтво, Бойовик, Комедія, Школа, Шьонен · переклад: Endiff
+- [Найсильніший в історії учень Кенічі ОВА](https://anitube.in.ua/5118-naysilnshiy-v-storyi-uchen-kench-ova.html) · ? · 11/11 · complete · Бойове мистецтво, Бойовик, Комедія, Школа, Шьонен · переклад: Endiff
+- [Найсильніший в історії учень Кенічі СПЕШЛ](https://anitube.in.ua/5119-naysilnshiy-v-storyi-uchen-kench-speshl.html) · ? · 4/4 · complete · Бойове мистецтво, Бойовик, Комедія, Школа, Шьонен · переклад: Мамай
+- [Найсильніший мудрець непридатної емблеми](https://anitube.in.ua/3914-naysilnshiy-mudrec-nepridatnoyi-emblemi.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: AniSky, Рулет
+- [Найсильніший у світі ар’єргард: Новачок-дослідник у Країні Лабіринтів](https://anitube.in.ua/5969-naysilnshiy-u-svt-aryergard-novachok-dosldnik-u-krayin-labrintv.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Рей Рей
+- [Найсильнішим магом в армії Повелителя демонів була... людина!](https://anitube.in.ua/4815-naysilnshim-magom-v-armyi-povelitelya-demonv-bula-lyudina.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Shiman, John Smith
+- [Найслабша приборкувачка вирушила в подорож збирання сміття](https://anitube.in.ua/4643-nayslabsha-priborkuvachka-virushila-v-podorozh-zbirannya-smttya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: NS4CH
+- [Наказ, який змінив світ](https://anitube.in.ua/2424-nakaz-yakiy-zmniv-svt-big-order.html) · ? · 10/10 · complete · Бойовик, Драма, Пригоди · переклад: Mad_Company
+- [Наказ, який змінив світ (ОВА)](https://anitube.in.ua/2359-nakaz-yakiy-zmniv-svt-big-order.html) · ? · 1/1 · complete · Бойовик, Містика · переклад: Mad_Company
+- [Наляканий учитель у школі йокаїв!](https://anitube.in.ua/5012-nalyakaniy-uchitel-u-shkol-yokayiv.html) · ? · 24/24 · complete · Комедія, Фентезі, Школа, Шьонен · переклад: феномен, Jebb, Наївний
+- [Нам не до навчання!](https://anitube.in.ua/4219-nam-ne-do-navchannya.html) · ? · 13/13 · complete · Комедія, Романтика, Школа, Шьонен · переклад: bodi4ka
+- [Нам не до навчання! (2 сезон)](https://anitube.in.ua/4332-nam-ne-do-navchannya-2.html) · ? · 13/13 · complete · Комедія, Романтика, Школа, Шьонен · переклад: bodi4ka
+- [Намалюй це - і помри!](https://anitube.in.ua/5941-namalyuy-ce-pomri.html) · ? · 12/12 · complete · Комедія, Шьонен · переклад: MrCrashFox, Anifloppa
+- [Намбака](https://anitube.in.ua/4098-namba.html) · ? · 13/13 · complete · Бойовик, Драма, Комедія · переклад: HvatxD
+- [Намбака (2 сезон)](https://anitube.in.ua/4464-nan-2.html) · ? · 12/12 · complete · Бойовик, Драма, Комедія · переклад: HvatxD
+- [Нана](https://anitube.in.ua/2646-naaaanaaaa.html) · ? · 47/47 · complete · Буденність, Джьосей, Драма, Комедія, Музичний, Романтика · переклад: Houkiboshi, Ірина Волосова, Ангеліна Цмикайло
+- [Нана і Каору](https://anitube.in.ua/2254-nana-kaoru.html) · ? · 1/1 · complete · Еччі, Романтика · переклад: Nillix
+- [Напівдракон](https://anitube.in.ua/3117-napvdrakon.html) · ? · 2/2 · complete · Комедія, Пригоди, Фентезі · переклад: Akoman UA
+- [Напівзламана музична скринька](https://anitube.in.ua/1985-napvzlamana-muzichna-skrinka.html) · ? · 1/1 · complete · Драма, Музичний, Фентезі · переклад: Chewey, Вояка Schweik
+- [Напівкровна принцеса демонів](https://anitube.in.ua/3666-napvkrovna-princesa-demonv.html) · ? · 24/24 · complete · Бойовик, Історія, Комедія, Надприродне, Пригоди, Фентезі · переклад: bills_spirit
+- [Напівкровна принцеса демонів 2](https://anitube.in.ua/3864-napvkrovna-princesa-demonv-2.html) · ? · 24/24 · complete · Історія, Комедія, Надприродне, Пригоди, Фентезі · переклад: bills_spirit
+- [Наренаре Вболіваємо за тебе!](https://anitube.in.ua/4871-narenare-vbolvayemo-za-tebe.html) · ? · 12/12 · complete · Буденність, Спорт · переклад: Джек Ріден
+- [Наречена монстр](https://anitube.in.ua/3266-narecheniy-dlya-nelyud-sana.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: hyperAnon, Lil_Che
+- [Наречена Оні](https://anitube.in.ua/5946-narechena-on.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Lea
+- [Наречена Титана](https://anitube.in.ua/5574-narechena-titana.html) · ? · 9/9 · complete · Еротика, Фентезі, Шьонен-аї · переклад: mirra_shadow
+- [Наречена чаклуна (1 сезон)](https://anitube.in.ua/3016-narechena-chakluna-1.html) · ? · 24/24 · complete · Буденність, Романтика, Фентезі, Шьонен · переклад: Gwean, Maslinka
+- [Наречена чаклуна (ОВА)](https://anitube.in.ua/2580-narechena-chakluna-mahou-tsukai-no-yome.html) · ? · 3/3 · complete · Буденність, Романтика, Фентезі, Шьонен · переклад: Gwean, Maslinka, Akirka
+- [Наречена чаклуна (сезон 2, частина 1)](https://anitube.in.ua/4277-narechena-chakluna-2.html) · ? · 12/12 · complete · Драма, Романтика, Фентезі, Шьонен · переклад: JohnnyFranke, Хоттабич
+- [Наречена чаклуна (сезон 2, частина 2)](https://anitube.in.ua/4477-narechena-chakluna-sezon-2-chastina-2.html) · ? · 12/12 · complete · Драма, Романтика, Фентезі, Шьонен · переклад: JohnnyFranke, Хоттабич
+- [Наречена чаклуна: Хлопець із Заходу і лицар блакитного шторму](https://anitube.in.ua/3860-narechena-chakluna-hlopec-z-zahodu-licar-blakitnogo-shtormu.html) · ? · 3/3 · complete · Буденність, Фентезі · переклад: Maslinka
+- [Наруто](https://anitube.in.ua/1816-nar-1-season-1.html) · ? · 220/220 · complete · Бойове мистецтво, Комедія, Шьонен · переклад: —
+- [Наруто 8: Кривава в'язниця](https://anitube.in.ua/3413-krivava-vyaznicya.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Детектив, Пригоди, Шьонен · переклад: —
+- [Наруто Ураганні хроніки Фільм 1](https://anitube.in.ua/4669-uragann-hronki-flm-1.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: 37ий
+- [Наруто Ураганні Хроніки Фільм 2: Зв'язки](https://anitube.in.ua/4868-uragann-hronki-flm-2-zvyazki.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Kalem, Naziknik
+- [Наруто Ураганні Хроніки Фільм 3: Спадкоємці Волі Вогню](https://anitube.in.ua/3469-3-spadkoyemc-vol-vognyu.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Комедія, Шьонен · переклад: GaaRaGod, 37ий
+- [Наруто Фільм 1 - Сутичка ніндзя у Країні Снігу](https://anitube.in.ua/3535-naruto-flm-1-sutichka-nndzya-u-krayin-sngu.html) · ? · 1/1 · complete · Драма, Історія, Комедія, Надприродне, Пригоди, Шьонен · переклад: Rainy984, fanat22012, AniSky, Vinesmoker, Леґеон
+- [Наруто Фільм 2 - Легенда про камінь Ґелелю](https://anitube.in.ua/3644-naruto-flm-2-legenda-pro-kamn-gelelyu.html) · ? · 1/1 · complete · Драма, Комедія, Надприродне, Пригоди, Фентезі, Шьонен · переклад: Suit0n, Milisento
+- [Наруто Фільм 3 - Захисники острова півмісяця](https://anitube.in.ua/4000-zahisniki-ostrova-pvmsyacya.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: HvatxD
+- [Наруто: Битва з яєчнею](https://anitube.in.ua/6157-bitva-z-yayechneyu.html) · ? · 1/1 · complete · Комедія, Фентезі, Шьонен · переклад: Hinata
+- [Наруто: Джин і три бажання](https://anitube.in.ua/6156-dzhin-tri-bazhannya.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Комедія, Фентезі, Шьонен · переклад: Віто
+- [Наруто: Змагання Джонінів проти Генінів](https://anitube.in.ua/5876-zmagannya-dzhonnv-proti-gennv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: Віто
+- [Наруто: Знайти червону чотирилисту конюшину](https://anitube.in.ua/4336-naruto-znayti-chervonu-chotirilistu-konyushinu.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Робітник
+- [Наруто: Місія захисту селища прихованого в водоспаді](https://anitube.in.ua/5367-naruto-msya-zahistu-selischa-prihovanogo-v-vodospad.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Пригоди, Фентезі, Шьонен · переклад: Віто
+- [Наруто: Наруто проти Конохамару](https://anitube.in.ua/4554-konohamaru.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Пригоди, Шьонен · переклад: Hinata
+- [Наруто: Ураганні хроніки](https://anitube.in.ua/14-nar-2-season.html) · ? · 500/500 · complete · Бойове мистецтво, Комедія, Шьонен · переклад: Surgeon, Mitsuruki, Ейдж
+- [Наруто: Ураганні хроніки – Загублена Башта](https://anitube.in.ua/2022-uragann-hronki-zagublena-bashta.html) · ? · 1/1 · complete · Бойове мистецтво, Комедія, Шьонен · переклад: —
+- [Наруто. Шлях ніндзя (фільм дев'ятий)](https://anitube.in.ua/3124-shlyah-nndzya-flm-devyatiy.html) · ? · 1/1 · complete · Бойове мистецтво, Пригоди, Фентезі, Шьонен · переклад: —
+- [Насу: Літо в Андалусії](https://anitube.in.ua/2299-nasu-lto-v-andalusyi.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: MadGuy
+- [Насу: Перелітний птах із валізою](https://anitube.in.ua/2372-nasu-pereltniy-ptah-z-valzoyu.html) · ? · 1/1 · complete · Драма, Спорт, Шьонен · переклад: MadGuy
+- [Наука закохалася і я доведу це! (1 сезон)](https://anitube.in.ua/3855-nauka-zakohalasya-ya-dovedu-ce.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Bodya500icq
+- [Наука закохалася і я доведу це! (Сезон 2)](https://anitube.in.ua/3947-nauka-zakohalasya-ya-dovedu-ce-sezon-2.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Bodya500icq
+- [Наусіка з долини вітрів](https://anitube.in.ua/2005-nauska-z-dolini-vtrv.html) · ? · 1/1 · complete · Драма, Пригоди, Постапокаліптика, Фантастика, Фентезі · переклад: Leben
+- [Наш дощовий протокол](https://anitube.in.ua/4518-nash-doschoviy-protokol.html) · ? · 12/12 · complete · Бойовик · переклад: Лісовий вітер
+- [Наше](https://anitube.in.ua/5059-nashe.html) · ? · 24/24 · complete · Драма, Меха, Психологія, Фантастика · переклад: Akane
+- [Наше З Тобою Кохання Витримає Все](https://anitube.in.ua/5553-nashe-z-toboyu-kohannya-vitrimaye-vse.html) · ? · 12/12 · complete · Надприродне, Романтика, Фентезі, Школа · переклад: Файний леґінь
+- [Наше кохання завжди було на відстані 10 сантиметрів](https://anitube.in.ua/3389-nashe-kohannya-zavzhdi-bulo-na-vdstan-10-santimetrv.html) · ? · 6/6 · complete · Драма, Комедія, Романтика, Школа · переклад: AniSky, Fanat22012, Raddy
+- [Наше останнє поле битви та початок нового світу (2 сезон)](https://anitube.in.ua/4852-nashe-ostannye-pole-bitvi-ta-pochatok-novogo-svtu-2-sezon.html) · ? · 12/12 · complete · Бойовик, Війна, Романтика, Фентезі · переклад: Surgeon, Тенно з тонкором, Lil_Che
+- [Наші робочі будні завжди усміхнені](https://anitube.in.ua/5541-nash-roboch-budn-zavzhdi-usmhnen.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Anifloppa
+- [Нащадки пітьми](https://anitube.in.ua/1714-naschadki-pitmi.html) · ? · 13/13 · complete · Жахи, Комедія, Містика, Шьонен-аї · переклад: TomasFan
+- [Не думай, що така, як ти, зможе перемогти Демона. Мене вигнали з загону героїв, тож залиште мене в спокої](https://anitube.in.ua/5657-sche-odna-dovga-nazva.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика, Шьоджьо-аї · переклад: Morys, K0wbassa
+- [Не знущайся з мене, Наґаторо! (1 сезон)](https://anitube.in.ua/3781-ne-znuschaysya-z-mene-naatoro.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Fanat22012
+- [Не знущайся з мене, Наґаторо! Повторний удар! (2 сезон)](https://anitube.in.ua/4179-ne-znuschaysya-z-mene-naatoro-povtorniy-udar-sezon-2.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Fanat22012
+- [Не їж сиру печінку, бо перетворишся на свинку](https://anitube.in.ua/4494-ne-yizh-siru-pechnku-bo-peretvorishsya-na-svinku.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: K0wbassa
+- [Не може моя сестра бути такою милою](https://anitube.in.ua/3-ne-mozhe-moya-sestra-buti-takoyu-miloyu.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Rise
+- [Не самотнє життя](https://anitube.in.ua/4324-ne-samotnye-zhittya.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: mlyn4ik
+- [Небажано немертвий шукач пригод](https://anitube.in.ua/4592-nebazhano-nemertviy-shukach-prigod.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Небеса дракона](https://anitube.in.ua/3121-primarniy-svt-bezmezhzhya-barv-ova-musaigen-no-phantom-world-ova.html) · ? · 1/1 · complete · Бойовик, Меха, Пригоди, Фентезі · переклад: Areyssword
+- [Небесне вторгнення](https://anitube.in.ua/3752-nebesne-vtorgnennya.html) · ? · 12/12 · complete · Бойовик, Детектив, Жахи · переклад: Surgeon
+- [Небесний замок Лапута](https://anitube.in.ua/1692-nebesniy-zamok-laputa.html) · ? · 1/1 · complete · Пригоди, Романтика, Фантастика, Фентезі · переклад: —
+- [Небесні вовки: Мисливець Сіріус](https://anitube.in.ua/3750-sirius.html) · ? · 12/12 · complete · Бойовик, Історія, Надприродне · переклад: Jenna-chan, b612inhab, KatMaster
+- [Небесні записи / Записник Бога](https://anitube.in.ua/9-nebesn-zapisi-zapisnik-boga.html) · ? · 12/12 · complete · Детектив, Драма · переклад: Gedet, Rain
+- [Небесні тихоходи](https://anitube.in.ua/2242-nebesn-tihohodi.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Вампір із шафи
+- [Небо](https://anitube.in.ua/2388-nebo.html) · ? · 13/13 · complete · Драма, Містика, Романтика · переклад: Gwean, Maslinka
+- [Небо і Земля](https://anitube.in.ua/5114-nebo-zemlya.html) · ? · 24/24 · complete · Бойове мистецтво, Бойовик, Еччі, Комедія, Школа, Шьонен · переклад: Endiff
+- [Небо і земля: Бій без правил](https://anitube.in.ua/3639-nebo-zemlya-by-bez-pravil.html) · ? · 2/2 · complete · Бойове мистецтво, Драма, Надприродне, Пригоди, Романтика, Шьонен · переклад: Maslinka
+- [Невдале вміння: «знавець фруктів» — Як став безсмертним, ївши смертефрукти](https://anitube.in.ua/5124-nevdale-vmnnya-znavec-fruktv-yak-stav-bezsmertnim-yivshi-smertefrukti.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, KatMaster
+- [Невдаха](https://anitube.in.ua/2530-nevdaha.html) · ? · 1/1 · complete · Триллер, Фантастика · переклад: Gwean
+- [Неверленд. Омріяна нами, країна вічного дитинства (1 сезон)](https://anitube.in.ua/3328-neverlend.html) · ? · 12/12 · complete · Жахи, Містика, Фентезі, Шьонен · переклад: HeavyUA, Mari Sabel, Серафікус, Electric Kettle, Romix, Milisento, Kimimyra
+- [Невже добрих до отаку ґяру не існує!?](https://anitube.in.ua/5855-nevzhe-dobrih-do-otaku-yaru-ne-snuye.html) · ? · 12/12 · complete · Комедія, Романтика, Сейнен, Школа · переклад: Banshee, Рулет
+- [Невже через кохання я не можу встояти?](https://anitube.in.ua/5357-nevzhe-cherez-kohannya-ya-ne-mozhu-vstoyati.html) · ? · 1/1 · complete · Шьонен-аї, Школа · переклад: SonDra, Імператор кроликів
+- [Невже шукати дівчину в підземеллі - неправильно?](https://anitube.in.ua/2137-hba-shukati-dvchinu-v-pdzemell-nepravilno-danmachi.html) · ? · 13/13 · complete · Фентезі, Шьонен · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (4 сезон, частина 1)](https://anitube.in.ua/4037-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-4-sezon.html) · ? · 11/11 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (4 сезон, частина 2)](https://anitube.in.ua/4165-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-4-sezon-chastina-1.html) · ? · 11/11 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (5 сезон)](https://anitube.in.ua/4973-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-5-sezon.html) · ? · 15/15 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Morys
+- [Невже шукати дівчину в підземеллі - неправильно? (Сезон 3)](https://anitube.in.ua/3665-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-sezon-3.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьонен · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? 2](https://anitube.in.ua/3429-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? Стріла Оріона](https://anitube.in.ua/3447-danmachi-orion-no-ya.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі неправильно? Ораторія мечів](https://anitube.in.ua/2860-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Невидимець і звичайна дівчина: Ці двоє скоро стануть парою](https://anitube.in.ua/5634-nevidimec-zvichayna-dvchina-c-dvoye-skoro-stanut-paroyu.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: mogi, Waldamy, Sinko
+- [Невизнаний в академії Короля Демонів (1 сезон)](https://anitube.in.ua/2103-neviznaniy-v-akademyi-korolya-demonv.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі, Школа · переклад: Simona
+- [Невизнаний в академії Короля Демонів (2 сезон)](https://anitube.in.ua/4180-neviznaniy-v-akademyi-korolya-demonv-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі, Школа · переклад: 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Єнотик, Surgeon
+- [Невизнаний в академії короля демонів (2 сезон) частина 2](https://anitube.in.ua/4778-neviznaniy-v-akademyi-korolya-demonv-2-sezon-chastina-2.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Єнотик, Morys, Legat
+- [Невинний погляд](https://anitube.in.ua/2985-nevinniy-poglyad-is-pure.html) · ? · 6/6 · complete · Драма, Еччі, Комедія, Романтика, Школа · переклад: Yamaha373
+- [Невиразна Кашівада та Експресивний Ота](https://anitube.in.ua/5570-nevirazna-kashvada-ta-ekspresivniy-ota.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Рулет
+- [Невловимий самурай](https://anitube.in.ua/4862-nevlovimiy-samuray.html) · ? · 12/12 · complete · Історія, Комедія, Пригоди, Шьонен · переклад: Maslinka, Erl
+- [Невловимий самурай (2 сезон)](https://anitube.in.ua/6006-nevlovimiy-samuray-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Історія, Комедія, Пригоди, Шьонен · переклад: Akula, Stayler, Erl
+- [Негативно-позитивний рибалка](https://anitube.in.ua/4976-negativno-pozitivniy-ribalka.html) · ? · 12/12 · complete · Буденність, Спорт · переклад: 37ий, Файний леґінь, Ейдж, Antahato
+- [Негідники не мріють про дівчинку з рюкзаком](https://anitube.in.ua/4870-negdniki-ne-mryut-pro-dvchinku-z-ryukzakom.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: Maslinka
+- [Негідники не мріють про Санта Клауса](https://anitube.in.ua/5399-negdniki-ne-mryut-pro-santa-klausa.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика, Школа · переклад: Va'al, Maslinka
+- [Негідники не мріють про сестру на прогулянці](https://anitube.in.ua/4628-negdniki-ne-mryut-pro-sestru-na-progulyanc.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: Maslinka, Shiman
+- [Негідники не мріють про шляхетних дівчат](https://anitube.in.ua/3510-negdniki-ne-mryut-pro-shlyahetnih-dvchat.html) · ? · 1/1 · complete · Комедія, Романтика, Школа · переклад: K0wbassa
+- [Негідники не мріють про шляхетних кроличок](https://anitube.in.ua/3280-negdniki-ne-mryut-pro-shlyahetnih-krolichok.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Furunze, HeavyUA, YourDaddy, Romix, Ovdiyko, NXXYGEN, Vova_SS, Silskyy_poc, Helldiaboli, Dorriko, taero, Рей Рей
+- [Неділя без Бога](https://anitube.in.ua/1806-nedlya-bez-boga.html) · ? · 13/13 · complete · Містика, Фентезі · переклад: Ralf
+- [Недо_сьома Нія](https://anitube.in.ua/2965-nedo-soma-nya.html) · ? · 13/13 · complete · Буденність, Комедія, Надприродне · переклад: Mikola_sat
+- [Недолугий вартовий порядку та дівчина з надто короткою спідницею](https://anitube.in.ua/5858-nedolugiy-vartoviy-poryadku-ta-dvchina-z-nadto-korotkoyu-spdniceyu.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Akula
+- [Незбагненна Ахарен (1 сезон)](https://anitube.in.ua/3941-nezbagnenna.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: Plyuh, Морейн
+- [Незбагненна Ахарен (2 сезон)](https://anitube.in.ua/5289-nezbagnenna-aharen-2.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Рей Рей, JohnnyFranke
+- [Незворушний Рохан Кішібе](https://anitube.in.ua/3620-nezvorushniy-rohan-kshbe.html) · ? · 4/4 · complete · Бойовик, Детектив, Надприродне, Шьонен · переклад: Червона Дзюбка, Romix, Sidney
+- [Нездоланні](https://anitube.in.ua/3087-nezdolann.html) · ? · 24/24 · complete · Бойовик, Драма, Романтика, Фантастика · переклад: Aspid
+- [Незламна машинна лялька](https://anitube.in.ua/6022-nezlamna-mashinna-lyalka.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі, Школа · переклад: Endiff
+- [Незнайомець на узбережжі](https://anitube.in.ua/3758-neznayomec-na-uzberezhzh.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї · переклад: bills_spirit, Wadlock
+- [Незриме кохання під безхмарним нічним небом](https://anitube.in.ua/5962-nezrime-kohannya-pd-bezhmarnim-nchnim-nebom.html) · ? · 12/12 · complete · Драма, Романтика · переклад: Sinko, MrCrashFox, Рулет, LionzzSan
+- [Незріла Домовласниця](https://anitube.in.ua/3212-nezrla-domovlasnicya.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Вояка Schweik
+- [Неймовірна дівчина масштабом 1/6](https://anitube.in.ua/4784-neymovrna-dvchina-masshtabom-1-6.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: Джек Ріден
+- [Неймовірні / Химерні пригоди ДжоДжо – Золотий вітер](https://anitube.in.ua/3272-himern-prigodi-dzhodzho-zolotiy-vter.html) · ? · 39/39 · complete · Бойовик, Пригоди, Шьонен · переклад: HeavyUA, Серафікус, Simona
+- [Неймовірні / Химерні пригоди ДжоДжо: Кам'яний океан](https://anitube.in.ua/3898-neymovrn-himern-prigodi-dzhodzho-kamyaniy-okean.html) · ? · 38/38 · complete · Бойовик, Пригоди, Шьонен · переклад: Bodya500icq, Surgeon
+- [Неймовірні Диво-Дітки: БЕЗ МЕЖ](https://anitube.in.ua/1709-neymovrn-divo-dtki-bez-mezh.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: MadGuy, KatMaster
+- [Неймовірні пригоди ДжоДжо (1 сезон)](https://anitube.in.ua/3157-neymovrn-prigodi-dzhodzho-1-sezon.html) · ? · 26/26 · complete · Бойовик, Надприродне, Пригоди, Шьонен · переклад: Burry Studio, Romix, Галицька Лолі, creator, Червона Дзюбка, 2bigHanz, Sidney, MiShadow, Cosmic Seal, Simona
+- [Неймовірні пригоди ДжоДжо ОВА](https://anitube.in.ua/4056-neymovrn-prigodi-dzhodzho-ova.html) · ? · 6/6 · complete · Драма, Жахи, Надприродне, Пригоди, Фентезі, Шьонен · переклад: Altron320
+- [Неймовірні пригоди ДжоДжо: Незламний Діамант](https://anitube.in.ua/3686-neymovrn-prigodi-dzhodzho-nezlamniy-damant.html) · ? · 39/39 · complete · Бойовик, Драма, Комедія, Надприродне, Пригоди, Шьонен · переклад: draw_ia, Suit0n, Anasta, Simona, Bodya500icq
+- [Неймовірні пригоди ДжоДжо: Пригода ОВА](https://anitube.in.ua/4057-neymovrn-prigodi-dzhodzho-prigoda-ova.html) · ? · 7/7 · complete · Драма, Жахи, Надприродне, Пригоди, Фентезі, Шьонен · переклад: Altron320
+- [Неймовірні пригоди ДжоДжо: Хрестоносці зоряного пилу](https://anitube.in.ua/2983-neymovrn-prigodi-dzhodzho-hrestonosc-zoryanogo-pilu.html) · ? · 24/24 · complete · Бойовик, Драма, Надприродне, Пригоди, Шьонен · переклад: Bodya500icq, Simona
+- [Неймовірні пригоди ДжоДжо: Хрестоносці зоряного пилу (2 сезон)](https://anitube.in.ua/3642-neymovrn-prigodi-dzhodzho-hrestonosc-zoryanogo-pilu-2-sezon.html) · ? · 24/24 · complete · Бойовик, Драма, Надприродне, Пригоди, Шьонен · переклад: Cosmic Seal, MiShadow, Bodya500icq, Simona
+- [Некорай Екстра](https://anitube.in.ua/5583-nekekstra.html) · ? · 1/1 · complete · Комедія, Романтика · переклад: Zero Seven
+- [Нелюд (1 сезон)](https://anitube.in.ua/2356-nelyud.html) · ? · 13/13 · complete · Жахи, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Нелюд (2 сезон)](https://anitube.in.ua/2606-nelyud-2.html) · ? · 13/13 · complete · Бойовик, Жахи, Пригоди, Фантастика · переклад: MadGuy
+- [Немертвий і Невдача](https://anitube.in.ua/4484-nemertviy-nevdacha.html) · ? · 24/24 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Maslinka, BeardBear, Sherond
+- [Немертвий і Невдача: Арка Зими](https://anitube.in.ua/5597-nemertviy-nevdacha-arka-zimi.html) · ? · 1/1 · complete · Бойовик, Комедія, Фантастика, Шьонен · переклад: Plus Ultra, Didko Studio
+- [Неосяжна блакить (1 сезон)](https://anitube.in.ua/3322-neosyazhna-blakit.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Андрій_Лев, Lia, Lawwwyy, lillavaka, ukrainskiygul, Johnyy Chi, Surgeon, Andr
+- [Неосяжна Блакить (2 сезон)](https://anitube.in.ua/5411-neosyazhna-blakit-2.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Optimist, Andr, Масік, Libero, Surgeon
+- [Неосяжна блакить / Безбережна блакить / Ґранд Блу (3 сезон)](https://anitube.in.ua/5966-neosyazhna-blakit-bezberezhna-blakit-rand-blu-3-sezon.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Suit0n, Akula, Dmexo, Surgeon
+- [Непереможна принадниця](https://anitube.in.ua/6159-neperemozhna-prinadnicya.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Комедія, Пародія, Шьонен · переклад: Endiff
+- [Непорочна Марія](https://anitube.in.ua/3335-neporochna-marya.html) · ? · 12/12 · complete · Комедія, Махо-шьоджьо, Романтика, Сейнен, Фентезі · переклад: Simona
+- [Непристойно пристойний світ](https://anitube.in.ua/2198-nepristoyno-pristoyniy-svt.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: sei, Akula
+- [Непритомний герой та принцеси вбивці](https://anitube.in.ua/5395-nepritomniy-geroy-ta-princesi-vbivc.html) · ? · 12/12 · complete · Бойовик, Комедія, Фентезі, Шьонен · переклад: Optimist, Рулет
+- [Непутящий учень школи магії (1 сезон)](https://anitube.in.ua/1961-neputyaschiy-uchen-shkoli-magyi-1-sezon.html) · ? · 26/26 · complete · Містика, Романтика, Фентезі, Школа · переклад: MetalFreak, феномен
+- [Непутящий учень школи магії (3 сезон)](https://anitube.in.ua/4729-neputyaschiy-uchen-shkoli-magyi-sezon-3.html) · ? · 13/13 · complete · Бойовик, Романтика, Фантастика, Фентезі, Школа · переклад: Akoman UA
+- [Непутящий учень школи магії: Арка візитера (сезон 2)](https://anitube.in.ua/3664-neputyaschiy-uchen-shkoli-magyi-arka-vzitera-sezon-2.html) · ? · 13/13 · complete · Бойовик, Надприродне, Романтика, Фантастика, Школа · переклад: Surgeon
+- [Непутящий учень школи магії: Дівчина, що Викликає Зорі](https://anitube.in.ua/3261-neputyaschiy-uchen-shkoli-magyi-dvchina-scho-viklikaye-zor.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Akoman UA
+- [Непутящий учень школи магії: Спогади.](https://anitube.in.ua/3920-neputyaschiy-uchen-shkoli-magyi-spogadi.html) · ? · 1/1 · complete · Надприродне, Фантастика · переклад: Akoman UA, Nik_Fear
+- [Нескінченний Дендрограм](https://anitube.in.ua/3540-nesknchenniy-dendrogram.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: MadAI
+- [Нестерпні прибульці (1 сезон)](https://anitube.in.ua/4118-nesterpn-pribulc.html) · ? · 23/23 · complete · Комедія, Романтика, Фантастика, Шьонен · переклад: Fanat22012
+- [Нестерпні прибульці (Сезон 2)](https://anitube.in.ua/4612-nesterpn-pribulc-sezon-2.html) · ? · 23/23 · complete · Комедія, Романтика, Фантастика, Шьонен · переклад: Maslinka
+- [Нестримна подорож](https://anitube.in.ua/4970-nestrimna-podorozh.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Рей Рей
+- [Неуважна свята не може стримати силу](https://anitube.in.ua/5930-neuvazhna-svyata-ne-mozhe-strimati-silu.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Річка, MrCrashFox
+- [Нехай він мій Брат, але це не має значення, поки ми Кохаємо Одне Одного!](https://anitube.in.ua/5704-nehay-vn-my-brat-ale-ce-ne-maye-znachennya-poki-mi-kohayemo-odne-odnogo.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: BenjiSG
+- [Нечисть](https://anitube.in.ua/2002-nechist.html) · ? · 22/22 · complete · Готика, Драма, Жахи, Містика · переклад: Gwean, Maslinka
+- [Нещастя кохання (1 сезон)](https://anitube.in.ua/4875-neschastya-kohannya.html) · ? · 26/26 · complete · Еччі, Комедія, Романтика, Фантастика, Школа, Шьонен · переклад: Misofast, SilentFanat, Ейдж, K0wbassa
+- [Низькорівневий персонаж Томозакі (1 сезон)](https://anitube.in.ua/3737-nizkorvneviy-personazh-tomozak.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Shermahn
+- [Низькорівневий персонаж Томозакі (2 сезон)](https://anitube.in.ua/4611-nizkorvneviy-personazh-tomozak-2.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: Shermahn
+- [Ні гри, ні життя. Спецвипуски!](https://anitube.in.ua/6084-n-gri-n-zhittya-specvipuski.html) · ? · 6/6 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Йой субтитри!
+- [Ніер: Автомата Вер.1.1a (1 сезон, 1 частина)](https://anitube.in.ua/4174-ner-avtomata-ver11a-1-sezon-1-chastina.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Серафікус, MadGuy, Anarant
+- [Ніер: Автомата Вер.1.1a (1 сезон, 2 частина)](https://anitube.in.ua/4832-ner-avtomata-ver11a-1-sezon-2-chastina.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: MadGuy, Surgeon, Серафікус
+- [Нізащо у світі я не стану твоєю коханою! Лише...](https://anitube.in.ua/5414-nzascho-u-svt-ya-ne-stanu-tvoyeyu-kohanoyu-lishe.html) · ? · 17/17 · complete · Комедія, Школа · переклад: Ейдж, SonDra, Marí, Lumen
+- [Нікуко з рибальського містечка](https://anitube.in.ua/4058-nkuko-z-ribalskogo-mstechka.html) · ? · 1/1 · complete · Драма · переклад: Вояка Schweik
+- [Ніна з країни зорепаду](https://anitube.in.ua/5004-nna-z-krayini-zorepadu.html) · ? · 12/12 · complete · Джьосей, Романтика, Фентезі · переклад: Davoust
+- [Нінджя Камуї](https://anitube.in.ua/4652-nndzhya-kamuyi.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Michae, Legat
+- [Нінджя під прикриттям](https://anitube.in.ua/4479-nndzhya-pd-prikrittyam.html) · ? · 12/12 · complete · Бойовик · переклад: onedezz, Suit0n, Білі Джин
+- [Нінджя проти Ґокудо](https://anitube.in.ua/5528-nndzhya-proti-okudo.html) · ? · 12/12 · complete · Бойовик · переклад: Наївний
+- [Нінджя Р'юкенден](https://anitube.in.ua/5445-nndzhya-ryukenden.html) · ? · 1/1 · complete · Бойовик, Надприродне, Триллер, Фантастика · переклад: Datatsuki
+- [Нінджя та вбивця живуть разом](https://anitube.in.ua/5308-nndzhya-ta-vbivcya-zhivut-razom.html) · ? · 12/12 · complete · Комедія, Шьонен · переклад: Fettire
+- [Ніч Дурнів](https://anitube.in.ua/6221-nch-durnv.html) · ? · 12/12 · complete · Драма, Сейнен, Фантастика · переклад: Ейдж, John Doe
+- [Ніч за трикутним вікном](https://anitube.in.ua/3879-nch-za-trikutnim-vknom.html) · ? · 12/12 · complete · Детектив, Драма, Надприродне, Шьонен-аї · переклад: bills_spirit, MattGuy
+- [Ніч закоротка, гуляй дівчино](https://anitube.in.ua/4603-nch-zakorotka-gulyay-dvchino.html) · ? · 1/1 · complete · Комедія, Романтика · переклад: Hoffer
+- [Ніч на галактичній залізниці](https://anitube.in.ua/3466-nch-na-galaktichny-zalznic.html) · ? · 1/1 · complete · Детектив, Драма, Для дітей, Історія, Фентезі · переклад: Outtaspace
+- [Нічний світ](https://anitube.in.ua/4038-nchniy-svt.html) · ? · 3/3 · complete · Фентезі · переклад: Monya
+- [Нічні воїни: Мисливці на вампірів](https://anitube.in.ua/1780-nchn-voyini-mislivc-na-vamprv.html) · ? · 4/4 · complete · Драма, Жахи, Пригоди, Фентезі · переклад: —
+- [Но-Рін](https://anitube.in.ua/6034-no-rn.html) · ? · 12/12 · complete · Еччі, Комедія, Пародія, Романтика, Школа · переклад: Переклади Владислава
+- [Ноблес (Сезон 1)](https://anitube.in.ua/3670-no.html) · ? · 13/13 · complete · Бойовик, Надприродне, Школа · переклад: bills_spirit
+- [Ноблес: початок руйнування](https://anitube.in.ua/2448-nobles-pochatok-ruynuvannya.html) · ? · 1/1 · complete · Жахи, Надприродне, Фентезі · переклад: bills_spirit
+- [Ноблес. Пробудження](https://anitube.in.ua/3254-nobles-probudzhennya.html) · ? · 1/1 · complete · Бойовик, Надприродне, Школа · переклад: bills_spirit
+- [Нобунаґан](https://anitube.in.ua/4689-nobunaan.html) · ? · 13/13 · complete · Бойовик, Фантастика · переклад: Endiff
+- [Нова Брама](https://anitube.in.ua/4762-nova-brama.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Yana Pavelko, Тенно з тонкором
+- [Нова гра: Прокачана юність Хайбари](https://anitube.in.ua/5832-nova-gra-prokachana-yunst-haybari.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Banshee
+- [Нова Гра!](https://anitube.in.ua/2507-nova-gra.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: K0wbassa
+- [Нова Гра!! (2 сезон)](https://anitube.in.ua/2947-nova-gra-2-sezon.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: K0wbassa
+- [Нова ера – Євангеліон](https://anitube.in.ua/47-nova-era-yevangelon.html) · ? · 26/26 · complete · Деменція, Драма, Пригоди, Фантастика · переклад: Surgeon
+- [Нове втілення богині: Токійське одкровення](https://anitube.in.ua/2132-nove-vtlennya-bogin-tokyske-odkrovennya.html) · ? · 1/1 · complete · Бойовик, Жахи, Ісекай, Фентезі · переклад: XFX
+- [Нове життя блискучого цілителя в тіні](https://anitube.in.ua/5265-nove-zhittya-bliskuchogo-clitelya-v-tn.html) · ? · 12/12 · complete · Фентезі · переклад: Morys, Рей Рей
+- [Новий Домініон: Танкова поліція](https://anitube.in.ua/4255-noviy-domnon-tankova-polcya.html) · ? · 6/6 · complete · Комедія, Меха, Фантастика, Шьонен · переклад: Хоттабич
+- [Нові останні історії](https://anitube.in.ua/3362-nov-ostann-storyi.html) · ? · 6/6 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy
+- [Нові римські лазні](https://anitube.in.ua/5752-nov-rimsk-lazn.html) · ? · 11/11 · complete · Історія, Комедія · переклад: —
+- [Новоявлений шукач пригод натренований до смерті найсильнішою групою, стає непереможним](https://anitube.in.ua/4821-novoyavleniy-shukach-prigod-natrenovaniy-do-smert-naysilnshoyu-grupoyu-staye-neperemozhnim.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Gor
+- [Нодаме Кантабіле](https://anitube.in.ua/1949-nodame-kantable.html) · ? · 23/23 · complete · Буденність, Джьосей, Комедія, Романтика, Шьоджьо · переклад: Houkiboshi
+- [Нодаме Контабіле: Паризька глава](https://anitube.in.ua/3122-nodame-kontable-parizka-glava.html) · ? · 11/11 · complete · Буденність, Джьосей, Комедія, Музичний, Романтика · переклад: Houkiboshi
+- [Ножний браслет і синє море](https://anitube.in.ua/5325-nozhniy-braslet-sinye-more.html) · ? · 1/1 · complete · Фентезі · переклад: Luthien
+- [Нозакі і його шьоджьо-манґа](https://anitube.in.ua/2473-nozak-yogo-shodzho-manga.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: sovenya
+- [Нотатки про мою наречену, самопроголошену лиходійку](https://anitube.in.ua/5827-notatki-pro-moyu-narechenu-samoprogoloshenu-lihodyku.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: Va'al
+- [Нотатки про подорож до Йокогами за покупками](https://anitube.in.ua/2192-notatki-pro-podorozh-do-yokogami-za-pokupkami.html) · ? · 4/4 · complete · Буденність, Фантастика · переклад: Thrary
+- [Нотатки Хінако](https://anitube.in.ua/6033-notatki-hnako.html) · ? · 12/12 · complete · Буденність, Музичний · переклад: Переклади Владислава, NS4CH
+- [Нуар](https://anitube.in.ua/3205-n.html) · ? · 26/26 · complete · Бойовик, Детектив, Драма · переклад: opa79
+- [Нукіташі Анімація](https://anitube.in.ua/5438-nuktash-anmacya.html) · ? · 11/11 · complete · Еротика, Школа · переклад: Ейдж, lazy_mlyn4ik
+- [Нулл і Пета](https://anitube.in.ua/3646-null-peta.html) · ? · 12/12 · complete · Комедія, Фантастика · переклад: Мінарі
+- [Нульовий Едем (1 сезон)](https://anitube.in.ua/3789-nuloviy-edem.html) · ? · 25/25 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Kiriago
+- [Нульовий Едем (2 сезон)](https://anitube.in.ua/4272-nuloviy-edem-2-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Fanat22012
+- [Нумо грати!](https://anitube.in.ua/5534-numo-grati.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Zmiona, Nani
+- [Нумо чвакнемось](https://anitube.in.ua/4230-numo-chvaknemos.html) · ? · 16/16 · complete · Еччі, Комедія, Школа · переклад: Rise
+- [Нянпір](https://anitube.in.ua/1928-nyanpr.html) · ? · 12/12 · complete · Комедія, Пародія · переклад: Ню
+- [Няуч живих котів](https://anitube.in.ua/5422-nyauch-zhivih-kotv.html) · ? · 12/12 · complete · Бойовик, Жахи, Надприродне, Шьонен · переклад: Zmiona, InvisibleElf
+- [Обан: Зоряні Гонки](https://anitube.in.ua/4715-oban-zoryan-gonki.html) · ? · 26/26 · complete · Меха, Пригоди, Фантастика, Шьонен · переклад: K0wbassa
+- [Обганяй!](https://anitube.in.ua/4589-obganyay.html) · ? · 12/12 · complete · Драма, Спорт · переклад: Tanaroshu
+- [Обертаний пінгвобарабан](https://anitube.in.ua/1963-obertaniy-pngvobaraban.html) · ? · 24/24 · complete · Буденність, Драма, Комедія, Пригоди · переклад: Мінус-один
+- [Обіцяний Неверленд (Сезон 2)](https://anitube.in.ua/3714-obcyaniy-neverlend-sezon-2.html) · ? · 11/11 · complete · Детектив, Жахи, Психологія, Триллер, Фантастика, Шьонен · переклад: Серафікус, Romix, HeavyUA, Арія
+- [Обіцянка чарівника](https://anitube.in.ua/5146-obcyanka-charvnika.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Ейдж, Джек Ріден
+- [Обставини у моїй ванній](https://anitube.in.ua/2402-obstavini-u-moyiy-vanny.html) · ? · 13/13 · complete · Джьосей, Комедія, Фентезі · переклад: bills_spirit
+- [Ода Кориця Нобунаґа](https://anitube.in.ua/3539-oda-koricya-nobunaga.html) · ? · 12/12 · complete · Буденність, Історія, Комедія, Сейнен · переклад: MadAI
+- [Один танець](https://anitube.in.ua/5527-odin-tanec.html) · ? · 12/12 · complete · Сейнен, Спорт · переклад: Maslinka, Пательня, Marí
+- [Один: Сезон сяйва](https://anitube.in.ua/4252-odin-sezon-syayva.html) · ? · 4/4 · complete · Драма, Надприродне · переклад: Dr.Chriss, Джек Ріден
+- [Одинадцять блискавок. Атака найсильнішої армії Людожер](https://anitube.in.ua/4321-odinadcyat-bliskavok-ataka-naysilnshoyi-armyi-lyudozher.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: UraNeor, FireRover
+- [Одна із них моя сестра!](https://anitube.in.ua/1973-odna-z-nih-moya-sestra.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Chewey
+- [Одна кімната](https://anitube.in.ua/2812-odna-kmnata.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: SunSub, VOLCUA
+- [Одна морока з тією цілителькою](https://anitube.in.ua/3952-odna-moroka-z-tyeyu-clitelkoyu.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Plyuh
+- [Одного дня я стала Принцесою](https://anitube.in.ua/5500-odnogo-dnya-ya-stala-princesoyu.html) · ? · 16/16 · complete · Драма, Фентезі · переклад: Legat, Va'al, NightyStar
+- [Одного разу](https://anitube.in.ua/3567-odnogo-razu.html) · ? · 4/4 · complete · Буденність, Комедія · переклад: KAKtUs-74
+- [Однокімнатка героя та лорд-демона 1 рівня](https://anitube.in.ua/4400-odnokmnatka-geroya-ta-lord-demona-1-rvnya.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: CatAlex
+- [Однокласники](https://anitube.in.ua/2690-odnoklasniki.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї, Школа · переклад: bills_spirit
+- [Одягни їх, Такаміне](https://anitube.in.ua/5262-odyagni-yih-takamne.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon, Optimist
+- [Озброєні бібліотекарі](https://anitube.in.ua/5361-ozbroyen-bblotekar.html) · ? · 27/27 · complete · Бойовик, Фентезі · переклад: Файний леґінь
+- [Озброєні школярі: Баскет-Армія](https://anitube.in.ua/64-ozbroyen-shkolyar-basket-armya.html) · ? · 5/5 · complete · Бойовик, Драма, Пригоди, Школа · переклад: Onizuka, AnaivE, Akshuved
+- [Озирнись](https://anitube.in.ua/5061-ozirnis.html) · ? · 1/1 · complete · Драма, Шьонен · переклад: Ейдж, феномен, Файний леґінь, Серафікус, Good_Zik, Della
+- [Озума](https://anitube.in.ua/3706-ozu.html) · ? · 6/6 · complete · Бойовик, Пригоди, Фантастика · переклад: Suit0n
+- [Окамі та семеро компаньйонів](https://anitube.in.ua/5365-okam-ta-semero-kompanyonv.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика · переклад: Ейдж
+- [Око♥кішки](https://anitube.in.ua/5563-okokshki.html) · ? · 12/12 · complete · Бойовик, Комедія, Містика, Пригоди · переклад: Maxx Light
+- [Окультна академія](https://anitube.in.ua/3260-okultna-akademya.html) · ? · 13/13 · complete · Детектив, Комедія, Фантастика, Школа · переклад: Вояка Schweik, Yamaha373
+- [Окультна дев'ятка](https://anitube.in.ua/2610-okultna-devyatka.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: MadGuy
+- [Оленятко Нокотан, я тебе з'їм! / Моя подруга-оленичка Нокотан](https://anitube.in.ua/4831-olenyatko-nokotan-ya-tebe-zyim-moya-podruga-olenichka-nokotan.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: AlmostB, nemui, Okashi, Ingvar, Горілка з перцем, Чара, Noijii, Hordi
+- [Оніґірі](https://anitube.in.ua/2614-ongr.html) · ? · 13/13 · complete · Комедія, Пародія · переклад: error
+- [Онікірімару](https://anitube.in.ua/2253-onkrmaru.html) · ? · 4/4 · complete · Жахи, Містика · переклад: Kohinsan
+- [Онімуша: Воїн оні](https://anitube.in.ua/4547-onmusha-voyin-on.html) · ? · 8/8 · complete · Бойовик, Історія · переклад: Альбіна Саженюк
+- [Оніхей](https://anitube.in.ua/2723-onhey.html) · ? · 13/13 · complete · Історія, Пригоди · переклад: Пан_Олександр, Sashi Chak
+- [Оновлений світ: Початок/Завантаження/Кінець](https://anitube.in.ua/1756-onovleniy-svt-pochatok-zavantazhennya-knec.html) · ? · 1/1 · complete · Фантастика · переклад: Helga Victim
+- [Онтама!](https://anitube.in.ua/1777-ontuta.html) · ? · 5/5 · complete · Драма, Комедія, Пригоди, Фантастика · переклад: MadGuy
+- [Онук мудреця](https://anitube.in.ua/3377-onuk-mudrecya.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: K0wbassa, Darina Foxx, Cartoofan, Sіmіrenko, Soooofis
+- [Онук Нураріхьона (1 сезон)](https://anitube.in.ua/2008-onuk-nurarhona-1-sezon.html) · ? · 24/24 · complete · Містика, Пригоди · переклад: Gwean, Maslinka
+- [Онук Нураріхьона. Тисячорічна столиця духів (2 сезон)](https://anitube.in.ua/2170-onuk-nurarhona-tisyachorchna-stolicya-duhv.html) · ? · 24/24 · complete · Містика, Пригоди · переклад: Gwean, Maslinka
+- [Оой! Тонбо](https://anitube.in.ua/4931-ooy-tonbo.html) · ? · 13/13 · complete · Драма, Спорт · переклад: Raffaelle
+- [Операція «Юкіказе»](https://anitube.in.ua/3627-operacya-yukkaze.html) · ? · 5/5 · complete · Бойовик, Війна, Драма, Психологія, Фантастика · переклад: 2Hot2Die
+- [Опівнічна мелодія серця](https://anitube.in.ua/5648-opvnchna-melodya-sercya.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Optimist
+- [Опівнічний удар](https://anitube.in.ua/4898-opvnchniy-udar.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: JohnnyFranke, KatMaster
+- [Опір крові (1 сезон)](https://anitube.in.ua/1876-opr-krov.html) · ? · 24/24 · complete · Жахи, Містика, Пригоди, Фентезі · переклад: bills_spirit
+- [Опір крові ІІІ](https://anitube.in.ua/3399-opr-krov.html) · ? · 10/10 · complete · Бойовик, Еччі, Надприродне, Фентезі · переклад: SHEVA777
+- [Опір крові II](https://anitube.in.ua/3350-opr-krov-ii.html) · ? · 8/8 · complete · Бойовик, Еччі, Надприродне, Фентезі · переклад: SHEVA777
+- [Оповідь Акане](https://anitube.in.ua/5829-opovd-akane.html) · ? · 12/12 · complete · Драма, Шьонен · переклад: K0wbassa, Тора, Gedet
+- [Опора](https://anitube.in.ua/4134-opora.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика · переклад: Hoffer
+- [Орбіта: Про рух Землі](https://anitube.in.ua/4993-orbta-pro-ruh-zeml.html) · ? · 25/25 · complete · Драма, Історія, Сейнен · переклад: li_st, AngelBagel
+- [Орган геноциду](https://anitube.in.ua/3063-organ-genocidu.html) · ? · 1/1 · complete · Війна, Надприродне, Психологія · переклад: MadGuy
+- [Орґусс 02](https://anitube.in.ua/4060-orgus-02.html) · ? · 6/6 · complete · Бойовик, Меха, Пригоди, Романтика, Фантастика · переклад: li_st
+- [Оселя Зла - Вендетта](https://anitube.in.ua/2927-oselya-zla-vendetta.html) · ? · 1/1 · complete · Бойовик, Жахи, Постапокаліптика · переклад: AdrianZP
+- [Оселя зла: Нескінченна темрява](https://anitube.in.ua/5712-oselya-zla-nesknchenna-temryava.html) · ? · 4/4 · complete · Бойовик, Жахи, Фантастика · переклад: В одне рило, DniproFilm
+- [Оселя похмурого володаря Мононокеану (1 сезон)](https://anitube.in.ua/3348-oselya-pohmurogo-volodarya-mononokeanu.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: —
+- [Оселя похмурого володаря Мононокеану (2 сезон)](https://anitube.in.ua/3407-oselya-pohmurogo-volodarya-mononokeanu-2.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: —
+- [Оскільки я лиходійка, я приборкаю фінального боса](https://anitube.in.ua/4086-osklki-ya-lihodyka-ya-priborkayu-fnalnogo-bosa.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Darina Foxx, Anzya
+- [Останнє поле битви між тобою та мною, або Свята війна створення світу (1 сезон)](https://anitube.in.ua/3961-svyata-vyna-stvorennya-svtu.html) · ? · 12/12 · complete · Бойовик, Війна, Романтика, Фентезі · переклад: Юльця, Surgeon
+- [Останні історії (1 сезон)](https://anitube.in.ua/2270-ostann-storyi-1-sezon.html) · ? · 13/13 · complete · Комедія, Містика · переклад: MadGuy
+- [Останні історії (2 сезон)](https://anitube.in.ua/2974-ostann-storyi-sezon-2.html) · ? · 7/7 · complete · Комедія, Надприродне · переклад: MadGuy
+- [Останній Вигнанець: Сріблясті Крила Фам](https://anitube.in.ua/66-ostanny-vignanec-srblyast-krila-fam.html) · ? · 21/21 · complete · Пригоди, Фентезі · переклад: AnaBanana, BadMoroz
+- [Останній викликач](https://anitube.in.ua/4325-ostanny-viklikach.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Фентезі · переклад: Olanaki, Jercy
+- [Останній Серафим (2 сезон)](https://anitube.in.ua/2557-ostanny-serafim-2-sezon.html) · ? · 12/12 · complete · Бойовик, Містика, Пригоди · переклад: Mukoro
+- [Останній: Наруто фільм](https://anitube.in.ua/3049-ostanny-flm.html) · ? · 1/1 · complete · Бойовик, Надприродне, Романтика, Шьонен · переклад: bills_spirit, Saturn Union
+- [Остання династія: Ґувей Наньтін](https://anitube.in.ua/5523-ostannya-dinastya-uvey-nantn.html) · ? · 16/16 · complete · Бойовик, Жахи, Комедія, Містика, Надприродне · переклад: Su Mingxue, Wang Lan, BenjiSG
+- [Остання Фантазія](https://anitube.in.ua/2173-ostannya-fantazya.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: —
+- [Остання фантазія 7: Діти пришестя](https://anitube.in.ua/2174-ostannya-fantazya-7-dti-prishestya.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Dreamer
+- [Остання Фантазія VII: Останній Наказ](https://anitube.in.ua/5674-ostannya-fantazya-vii-ostanny-nakaz.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Фантастика, Фентезі · переклад: Dreamer, FanDubSheep
+- [Остання фантазія: Непереможні](https://anitube.in.ua/5101-ostannya-fantazya-neperemozhn.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Legat
+- [Острів](https://anitube.in.ua/4447-ostrv.html) · ? · 12/12 · complete · Драма, Фантастика · переклад: KvGzzF, Джек Ріден, K0wbassa
+- [Острів велетенських комах](https://anitube.in.ua/3715-ostrv-veletenskih-komah.html) · ? · 1/1 · complete · Еротика, Жахи, Пригоди · переклад: Morilon
+- [Острів Джованні](https://anitube.in.ua/2453-ostrv-dzhovann.html) · ? · 1/1 · complete · Драма, Історія · переклад: bills_spirit
+- [Острів забуття - Харука та чарівне дзеркало](https://anitube.in.ua/2892-ostrv-zabuttya-haruka-ta-charvne-dzerkalo-hottarakenoshimaharukatomahonokagami.html) · ? · 1/1 · complete · Для дітей, Пригоди, Фентезі · переклад: —
+- [Ось так! Макіно!](https://anitube.in.ua/5284-os-tak-makno.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фантастика, Школа · переклад: Morys, Play
+- [Ось чому я не можу зробити ЦЕ](https://anitube.in.ua/4588-os-chomu-ya-ne-mozhu-zrobiti-ce.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Романтика · переклад: Stayler
+- [Отруйний шлюб / Шлюбний токсин](https://anitube.in.ua/5845-otruyniy-shlyub-shlyubniy-toksin.html) · ? · 13/13 · complete · Бойовик, Шьонен · переклад: Morys, Sinko, AngelBagel, Veila, Maslinka
+- [Офісний Планктон Оззі](https://anitube.in.ua/2949-ofsniy-plankton-ozz.html) · ? · 13/13 · complete · Комедія, Музичний, Пародія, Пригоди, Фантастика · переклад: EvGaS
+- [Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба](https://anitube.in.ua/5623-ofsnik-v-sekayi-spravi-nshogo-svtu-zalezhat-vd-korporativnogo-raba.html) · ? · 12/12 · complete · Ісекай, Фентезі, Шьонен-аї · переклад: Ейдж, taero
+- [П.А.П: Прочитай або Помри](https://anitube.in.ua/6149-pap-prochitay-abo-pomri.html) · ? · 26/26 · complete · Драма, Комедія, Надприродне, Пригоди, Фантастика · переклад: Endiff
+- [П.А.П: Прочитай або Помри](https://anitube.in.ua/2902-p-a-p-prochitay-abo-pomri.html) · ? · 3/3 · complete · Пригоди, Фантастика · переклад: Анастасія Пилиповець
+- [П'ять наречених](https://anitube.in.ua/3954-pyat-narechenih.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Bodya500icq
+- [П'ять наречених (Сезон 2)](https://anitube.in.ua/3983-pyat-narechenih-sezon-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Bodya500icq
+- [П'ять наречених Спешл](https://anitube.in.ua/4531-pyat-narechenih-speshl.html) · ? · 2/2 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Andr
+- [П'ять наречених Фільм](https://anitube.in.ua/4160-pyat-narechenih-flm.html) · ? · 1/1 · complete · Комедія, Романтика, Школа, Шьонен · переклад: dlggsub, Bodya500icq, FelicityRW
+- [П’ять наречених-близнят Медовий місяць](https://anitube.in.ua/5159-pyat-narechenih-bliznyat-medoviy-msyac.html) · ? · 2/2 · complete · Комедія, Романтика, Школа · переклад: Zero Seven
+- [Павучок](https://anitube.in.ua/1776-pavuchok.html) · ? · 1/1 · complete · Комедія, Надприродне · переклад: Rika, Nilixx, Kimimyra
+- [Паладин з далекого краю](https://anitube.in.ua/3868-paladun.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Maslinka, KatMaster
+- [Паладин з далекого краю: Король іржавих гір](https://anitube.in.ua/4495-paladin-z-dalekogo-krayu-korol-rzhavih-gr.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Нотіка
+- [Палка ніч із монахом](https://anitube.in.ua/3036-palka-nch-z-monahom.html) · ? · 12/12 · complete · Драма, Романтика · переклад: Surgeon
+- [Палкі бажання негідників](https://anitube.in.ua/2711-palk-bazhannya-negdnikv.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Gwean, Maslinka
+- [Пан покоївка в гуртожитку богинь](https://anitube.in.ua/4617-pan-pokoyivka-v-gurtozhitku-bogin.html) · ? · 10/10 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Нотіка
+- [Пані Дара з епохи Рейва](https://anitube.in.ua/5942-pan-dara-z-epohi-reyva.html) · ? · 13/13 · complete · Комедія, Надприродне, Фентезі · переклад: Aliceinhunterlnd
+- [Пані Каґуя – Перший поцілунок ніколи не закінчується](https://anitube.in.ua/4260-pan-kauya-pershiy-poclunok-nkoli-ne-zaknchuyetsya.html) · ? · 4/4 · complete · Драма, Комедія, Романтика, Школа · переклад: dlggsub, Azagzal, TheThinkingOne, Raddy
+- [Пані Каґуя бажає освідчення: Сходи до дорослого життя](https://anitube.in.ua/5643-pan-kauya-bazhaye-osvdchennya-shodi-do-doroslogo-zhittya.html) · ? · 2/2 · complete · Комедія, Романтика, Школа · переклад: DLGGSUB
+- [Пані Канан до біса наївна](https://anitube.in.ua/5830-pan-kanan-do-bsa-nayivna.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Optimist
+- [Пані Кубо не дає мені бути невидимим](https://anitube.in.ua/4205-pan-kubo-ne-daye-men-buti-nevidimim.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Joer, Versailles
+- [Пані Куроїцу з відділу розробки монстрів](https://anitube.in.ua/5474-pan-kuroyicu-z-vddlu-rozrobki-monstrv.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Va'al
+- [Пані Хой-Хой, вбий комах одним ударом!!](https://anitube.in.ua/4951-pan-hoy-hoy-vbiy-komah-odnim-udarom.html) · ? · 1/1 · complete · Буденність, Комедія, Фантастика · переклад: Сноу
+- [Пані, благословенна богом горили, улюблениця лицарського ордену](https://anitube.in.ua/5286-mavp.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Ari
+- [Панночку-двійницю врятувала любов холодного та нещадного Крижаного принца](https://anitube.in.ua/5976-pannochku-dvynicyu-vryatuvala-lyubov-holodnogo-ta-neschadnogo-krizhanogo-princa.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Ейдж
+- [Панування семи магічних мечів](https://anitube.in.ua/4398-panuvannya-semi-charvnih-mechv.html) · ? · 15/15 · complete · Бойовик, Фентезі, Школа · переклад: RED-sel1g, mlyn4ik
+- [Панчлайн](https://anitube.in.ua/5204-panchlayn.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Фантастика · переклад: K0wbassa
+- [Панянки проти дворецьких](https://anitube.in.ua/5719-panyanki-proti-dvoreckih.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: K0wbassa
+- [Паприка](https://anitube.in.ua/1689-paprika.html) · ? · 1/1 · complete · Деменція, Жахи, Містика, Психологія, Триллер, Фантастика, Фентезі · переклад: —
+- [Пара Зозуль (1 сезон)](https://anitube.in.ua/3989-para-zozul-1-sezon.html) · ? · 24/24 · complete · Комедія, Романтика, Шьонен · переклад: sorochan.orest, Pozcar, Lil_Che
+- [Пара зозуль (2 сезон)](https://anitube.in.ua/5417-para-zozul-2-sezon.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Ryanha Son
+- [Парад Смерті / Смертельний бiльярд](https://anitube.in.ua/2094-parad-smert-smertelniy-bilyard.html) · ? · 12/12 · complete · Драма, Містика · переклад: sei, Demesik, Lioss, Awesomo, Valeri.Ja, Жмишенко, Матя, Бідося
+- [Парад Смерті, Смертельний бiльярд](https://anitube.in.ua/1764-smertelnyy-bilyard.html) · ? · 1/1 · complete · Драма, Містика, Психологія, Триллер · переклад: Емілі, Rolli
+- [Паразит](https://anitube.in.ua/2062-parazit.html) · ? · 24/24 · complete · Жахи, Пригоди, Фантастика · переклад: MadGuy, Вiдьма
+- [Парк західної брами Ікебукуро](https://anitube.in.ua/3668-park-zahdnoyi-brami-kebukuro.html) · ? · 12/12 · complete · Детектив, Драма, Романтика · переклад: Maslinka, Simona
+- [Пастка брехні](https://anitube.in.ua/2964-pastka-brehn.html) · ? · 12/12 · complete · Буденність, Драма, Еччі, Шьоджьо-аї · переклад: VOLCUA
+- [Патема догори дриґом](https://anitube.in.ua/1984-patema-dogori-drigom.html) · ? · 1/1 · complete · Антиутопія, Фентезі, Шьонен · переклад: Gedet
+- [Патема догори дриґом - початок нового дня](https://anitube.in.ua/93-patema-dogori-driom.html) · ? · 4/4 · complete · Антиутопія, Пригоди, Фантастика · переклад: Gedet
+- [Патлейбор](https://anitube.in.ua/5470-patleybor.html) · ? · 1/1 · complete · Війна, Драма, Меха · переклад: OlesSteve
+- [Патлейбор 2](https://anitube.in.ua/5721-patleybor-2.html) · ? · 1/1 · complete · Війна, Детектив, Драма, Меха, Фантастика · переклад: OlesSteve
+- [Патріот Моріарті](https://anitube.in.ua/3673-patrot-morart.html) · ? · 11/11 · complete · Детектив, Історія, Психологія, Шьонен · переклад: Simona
+- [Патріот Моріарті (Частина 2)](https://anitube.in.ua/3762-patrot-morart-chastina-2.html) · ? · 13/13 · complete · Детектив, Історія, Психологія, Шьонен · переклад: Anatoly136UA
+- [Патруль часу Бона](https://anitube.in.ua/4903-patrul-chasu-bona.html) · ? · 12/12 · complete · Бойовик, Пригоди · переклад: John Doe
+- [Патруль часу Бона (2 сезон)](https://anitube.in.ua/6220-patrul-chasu-bona-2-sezon.html) · ? · 12/12 · complete · Історія, Пригоди, Фантастика · переклад: —
+- [Певний магічний Індекс (1 сезон)](https://anitube.in.ua/2120-pevniy-magchniy-ndeks-1-sezon.html) · ? · 24/24 · complete · Комедія, Містика, Пригоди, Фантастика · переклад: MadGuy, Серафікус
+- [Певний магічний Індекс (2 сезон)](https://anitube.in.ua/3851-pevniy-magchniy-ndeks-2-sezon.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Серафікус, Mina
+- [Певний магічний Індекс (3 сезон)](https://anitube.in.ua/4069-pevniy-magchniy-ndeks-3-sezon.html) · ? · 26/26 · complete · Бойовик, Фантастика · переклад: Серафікус
+- [Певний магічний Індекс Фільм: Диво Ендіміона](https://anitube.in.ua/4053-pevniy-magchniy-ndeks-flm-divo-endmona.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Серафікус
+- [Певний науковий Акселератор](https://anitube.in.ua/3431-pevniy-naukoviy-akselerator.html) · ? · 12/12 · complete · Комедія, Містика, Пригоди, Фантастика · переклад: MadGuy, Серафікус
+- [Певний Науковий Рейкотрон (1 сезон)](https://anitube.in.ua/3517-pevniy-naukoviy-reykotron.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Серафікус, Romix
+- [Певний науковий Рейкотрон (2 сезон)](https://anitube.in.ua/3933-pevniy-naukoviy-reykotron-2.html) · ? · 24/24 · complete · Бойовик, Фантастика · переклад: Серафікус
+- [Пекельна дівчинка](https://anitube.in.ua/2051-pekelna-dvchinka.html) · ? · 26/26 · complete · Детектив, Жахи, Містика · переклад: Surgeon, sei
+- [Пекельний вчитель Нубе](https://anitube.in.ua/5386-pekelniy-vchitel-nube.html) · ? · 26/26 · complete · Жахи, Комедія, Надприродне, Школа · переклад: Ейдж
+- [Пекельний коп](https://anitube.in.ua/5343-pekelniy-kop.html) · ? · 13/13 · complete · Бойовик, Комедія · переклад: S S, Iceblood
+- [Пекельний рай (2 сезон)](https://anitube.in.ua/5644-pekelniy-ray-2-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Пригоди, Фентезі, Шьонен · переклад: Ейдж, Irinniada, NightyStar, Helldiabola, Anzya, taero, Серафікус, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, FelicityRW, Богдан
+- [Пекло Данте: Анімаційна Епопея](https://anitube.in.ua/3333-peklo-dante-anmacyna-epopeya.html) · ? · 1/1 · complete · Бойовик, Жахи, Фентезі · переклад: aimtoknow, Kiru
+- [Пеклорай / Пекельний рай (1 сезон)](https://anitube.in.ua/4259-pekloray-pekelniy-ray-1-sezon.html) · ? · 13/13 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Серафікус, FelicityRW, DeT, Sherond, Ібонітова Палка, Joer, Богдан
+- [Пелюстки Реінкарнації](https://anitube.in.ua/5814-pelyustki-renkarnacyi.html) · ? · 13/13 · complete · Бойовик, Містика, Надприродне · переклад: K0wbassa, f3nrir
+- [Первородний гріх Такопі](https://anitube.in.ua/5374-pervorodniy-grh-takop.html) · ? · 6/6 · complete · Драма, Надприродне, Фантастика · переклад: Okashi, Yeskind
+- [Передісторія нашого кохання](https://anitube.in.ua/4045-peredstorya-nashogo-kohannya.html) · ? · 10/10 · complete · Буденність, Романтика · переклад: Evol'a, Kitsune studio
+- [Перезапис](https://anitube.in.ua/2502-perezapis.html) · ? · 13/13 · complete · Бойовик, Комедія, Пригоди, Романтика · переклад: error
+- [Перезапис 2: Місяць і Земля](https://anitube.in.ua/2719-perezapis2.html) · ? · 11/11 · complete · Бойовик, Комедія, Надприродне, Пригоди, Романтика, Фентезі, Школа · переклад: MadGuy
+- [Перезапуск нашого життя](https://anitube.in.ua/3843-perezapusk-nashogo-zhittya.html) · ? · 12/12 · complete · Буденність, Драма, Романтика · переклад: Joer
+- [Перезапуск Сакуради](https://anitube.in.ua/3289-perezapusk-sakuradi.html) · ? · 24/24 · complete · Детектив, Школа · переклад: Maslinka
+- [Перекури за супермаркетом](https://anitube.in.ua/5908-perekuri-za-supermarketom.html) · ? · 12/12 · complete · Романтика, Сейнен · переклад: Ейдж, Folga, Михайлістви, AtomicSubs, Mira
+- [Перемикач](https://anitube.in.ua/1887-peremikach.html) · ? · 2/2 · complete · Детектив, Пригоди · переклад: MadGuy
+- [Перемогти Пірата Ґандзака!](https://anitube.in.ua/4663-peremogti-prata-gandzaka.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: KingGalant
+- [Перероджена донькою легендарного героя та королеви духів](https://anitube.in.ua/5520-pererodzhena-donkoyu-legendarnogo-geroya-ta-korolevi-duhv.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Optimist
+- [Перероджений мудрецем в іншому світі](https://anitube.in.ua/4008-pererodzheniy-mudrecem-v-nshomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Bovi4
+- [Переродження аристократа: Народжений благословенним, тож здобуду абсолютну силу](https://anitube.in.ua/5616-pererodzhennya-aristokrata-narodzheniy-blagoslovennim-tozh-zdobudu-absolyutnu-silu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Пательня
+- [Переродження в майстриню меча з короля героя / Переродження Короля Героя у Майстриню Меча](https://anitube.in.ua/4191-pererodzhennya-v-maystrinyu-mecha-z-korolya-geroya.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: K0wbassa, Stayler
+- [Переродження найсильнішого екзорциста в іншому світі](https://anitube.in.ua/4212-pererodzhennya-naysilnshogo-ekzorcista-v-nshomu-svt.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Subs4UA4Fun
+- [Переродження у аристократа з унікальною навичкою оцінки (1 сезон)](https://anitube.in.ua/4740-pererodzhennya-u-aristokrata-z-unkalnoyu-navichkoyu-ocnki.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, HypnoHarvest, Surgeon
+- [Переродження у аристократа з унікальною навичкою оцінки (Сезон 2)](https://anitube.in.ua/5022-pererodzhennya-u-aristokrata-z-unkalnoyu-navichkoyu-ocnki-sezon-2.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, Surgeon
+- [Переродження: Життя з нуля в іншому світі - Перервочка](https://anitube.in.ua/2581-pererodzhennya.html) · ? · 11/11 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon
+- [Переродження: Життя з нуля в іншому світі (4 сезон)](https://anitube.in.ua/5848-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-4-sezon.html) · ? · 19/19 · complete · Драма, Ісекай, Психологія, Триллер, Фантастика, Фентезі · переклад: Va'al, Andr, Surgeon, JohnnyFranke
+- [Переродження: Життя з нуля в іншому світі (сезон 2, частина 2)](https://anitube.in.ua/3719-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-sezon-2-chastina-2.html) · ? · 12/12 · complete · Драма, Ісекай, Психологія, Триллер, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Переродження: Життя з нуля в іншому світі (сезон 2)](https://anitube.in.ua/3610-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-sezon-2.html) · ? · 13/13 · complete · Драма, Ісекай, Психологія, Триллер, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Переродження: Життя з нуля в іншому світі / Re: Життя в іншому світі з нуля](https://anitube.in.ua/2405-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-re-zhittya-v-nshomu-svt-z-nulya.html) · ? · 25/25 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Mad_Company, Surgeon, Raiden, Kowalski, Каштун, Olanaki
+- [Переродження: Життя з нуля в іншому світі 3](https://anitube.in.ua/4968-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-3.html) · ? · 16/16 · complete · Драма, Психологія, Триллер, Фентезі · переклад: Surgeon, Furunze, Raiden, Kowalski, JohnnyFranke, shog, Folld, fantasma, Delta
+- [Переродження: Життя з нуля в іншому світі ОВА](https://anitube.in.ua/3411-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-snzhn-spogadi.html) · ? · 2/2 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Переродження: Монстр](https://anitube.in.ua/4713-pererodzhennya-monstr.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Shiman Lina, Kalem, Fames
+- [Перехрестя](https://anitube.in.ua/2073-perehrestya.html) · ? · 1/1 · complete · Буденність, Шьонен · переклад: bills_spirit
+- [Перехрестя Такано](https://anitube.in.ua/4041-perehrestya.html) · ? · 1/1 · complete · Буденність · переклад: Monya
+- [Персиковий хлопчик з іншого берега](https://anitube.in.ua/4521-persikoviy-hlopchik-z-nshogo-berega.html) · ? · 12/12 · complete · Пригоди, Фентезі, Шьонен · переклад: potato
+- [Персона 3](https://anitube.in.ua/4772-per-3.html) · ? · 4/4 · complete · Бойовик, Надприродне, Фентезі · переклад: Surgeon
+- [Персона 4](https://anitube.in.ua/4337-pers-4.html) · ? · 25/25 · complete · Бойовик, Детектив, Надприродне, Пригоди, Фантастика, Школа · переклад: 久奈
+- [Персона 5](https://anitube.in.ua/3219-persoona-5.html) · ? · 26/26 · complete · Бойовик, Фентезі · переклад: yamaha373, Gurgenchik
+- [Персона 5: Порушники](https://anitube.in.ua/3215-persona-5-porushniki.html) · ? · 1/1 · complete · Надприродне, Пригоди, Фентезі · переклад: yamaha373
+- [Персона: душа трійці](https://anitube.in.ua/2249-persona-dusha-tryc.html) · ? · 26/26 · complete · Драма, Містика, Пригоди · переклад: Kohinsan
+- [Перший крок (1 сезон)](https://anitube.in.ua/4026-pershiy-krok.html) · ? · 75/75 · complete · Драма, Комедія, Спорт, Шьонен · переклад: Kagawa, Adam99, Malim0n, Ryanha Son
+- [Перший орден](https://anitube.in.ua/5558-pershiy-orden.html) · ? · 16/16 · complete · Бойовик, Пригоди, Фантастика, Фентезі · переклад: Stayler
+- [Перший Слем Данк](https://anitube.in.ua/4714-pershiy-slem-dank.html) · ? · 1/1 · complete · Спорт, Школа, Шьонен · переклад: Білі Джин
+- [Перший штрих](https://anitube.in.ua/5874-pershiy-shtrih.html) · ? · 1/1 · complete · Драма · переклад: Каорі
+- [Пес і я: Таємна служба](https://anitube.in.ua/3071-inu-x-boku.html) · ? · 12/12 · complete · Комедія, Містика, Романтика · переклад: VOLCUA
+- [Пес та ножиці](https://anitube.in.ua/4480-pes-ta-nozhic.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Sinko
+- [Песик-Грибочок](https://anitube.in.ua/4971-pesik-gribochok.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Фентезі · переклад: Ейдж, CoolVI
+- [Пил Мебіуса](https://anitube.in.ua/5988-pil-mebusa.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Aliceinhunterlnd, AleKSalo
+- [Під мостом над Аракавою (1 сезон)](https://anitube.in.ua/4424-pd-mostom-nad-arakavoyu.html) · ? · 13/13 · complete · Комедія, Романтика · переклад: li_st
+- [Під мостом над Аракавою (Сезон 2)](https://anitube.in.ua/4540-pd-mostom-nad-arakavoyu-sezon-2.html) · ? · 13/13 · complete · Комедія, Романтика · переклад: li_st
+- [ПІД-Винищувач](https://anitube.in.ua/3060-pd-vinischuvach.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фантастика · переклад: EvGaS
+- [Підкорення іншого світу самітником](https://anitube.in.ua/4957-pdkorennya-nshogo-svtu-samtnikom.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Джек Ріден, Stayler, Kotyavr
+- [Піймай свою хвилю](https://anitube.in.ua/3551-pymay-svoyu-hvilyu.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Фентезі · переклад: AniSky, Току, Серафікус, Furunze
+- [Піклування про талановиту дівчину: У елітній школі,  повній недосяжних красунь, мені випало таємно доглядати за першою панянкою (з нульовими побутовими навичками)](https://anitube.in.ua/5949-pkluvannya-pro-talanovitu-dvchinu-u-eltny-shkol-povny-nedosyazhnih-krasun-men-vipalo-tayemno-doglyadati-za-pershoyu-panyankoyu-z-nulovimi-pobutovimi-navichkami.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Lea
+- [Пікнік у Потойбіччі](https://anitube.in.ua/3711-pknk-u-potoybchch.html) · ? · 12/12 · complete · Детектив, Ісекай, Пригоди, Фантастика, Фентезі, Шьоджьо-аї · переклад: Suit0n, Surgeon
+- [Пінг-понг](https://anitube.in.ua/3195-ping-pong.html) · ? · 11/11 · complete · Драма, Психологія, Сейнен, Спорт · переклад: Джойс
+- [Пірати «Чорної Лагуни» (1 сезон)](https://anitube.in.ua/1826-prati-chornoyi-laguni-pershiy-sezon.html) · ? · 12/12 · complete · Драма, Пригоди, Шьонен · переклад: —
+- [Пірати «Чорної Лагуни» (2 сезон)](https://anitube.in.ua/2011-prati-chornoyi-laguni-2-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Пригоди, Шьонен · переклад: —
+- [Післязавтра](https://anitube.in.ua/5315-pslyazavtra.html) · ? · 12/12 · complete · Драма, Надприродне · переклад: Endiff
+- [Післяобідній урок](https://anitube.in.ua/5733-pslyaobdny-urok.html) · ? · 1/1 · complete · Комедія, Школа · переклад: —
+- [Пісня серця](https://anitube.in.ua/2988-psnya-sercya.html) · ? · 1/1 · complete · Драма, Романтика, Школа · переклад: Морейн
+- [Пісочний Годинник Літа](https://anitube.in.ua/5075-psochniy-godinnik-lta.html) · ? · 2/2 · complete · Драма, Романтика, Фантастика · переклад: Джек Ріден
+- [Пітер Ґрілл та час філософа (1 сезон)](https://anitube.in.ua/4287-pter-grll-ta-chas-flosofa.html) · ? · 12/12 · complete · Еччі, Комедія, Фентезі · переклад: Kagawa, lazy_mlyn4ik
+- [Пітьма всередині мене (2 сезон)](https://anitube.in.ua/4627-ptma-vseredin-mene-2.html) · ? · 13/13 · complete · Комедія, Романтика, Школа, Шьонен · переклад: MonAx
+- [Пітьма всередині мене / Небезпека в серці (1 сезон)](https://anitube.in.ua/4267-ptma-vseredin-mene-nebezpeka-v-serc.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: loriano, MonAx
+- [Піщана Країна](https://anitube.in.ua/4730-pschana-krayina.html) · ? · 13/13 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: Endiff, Raffaelle
+- [Планетарій. Зоряна людина](https://anitube.in.ua/2854-planetary.html) · ? · 1/1 · complete · Пригоди, Постапокаліптика, Романтика, Фантастика · переклад: Twidunbr, Maslinka
+- [Планетарій. Мрія маленької зірки](https://anitube.in.ua/2511-planetary.html) · ? · 5/5 · complete · Драма, Пригоди, Постапокаліптика, Романтика, Фантастика · переклад: Twidunbr
+- [Планетарій. Снігова куля](https://anitube.in.ua/3833-planetary.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Maslinka
+- [Пластикова сестричка](https://anitube.in.ua/3249-plastikova-sestrichka.html) · ? · 1/1 · complete · Комедія, Сейнен, Школа · переклад: Вояка Schweik
+- [Пластикові спогади](https://anitube.in.ua/2127-plastikov-spogadi.html) · ? · 13/13 · complete · Пригоди, Романтика · переклад: sei
+- [Платинова межа](https://anitube.in.ua/3874-platinova-mezha.html) · ? · 24/24 · complete · Драма, Надприродне, Психологія, Шьонен · переклад: Kiriago, Draakull
+- [Плач ягняти](https://anitube.in.ua/1934-plach-yagnyati.html) · ? · 4/4 · complete · Драма, Жахи, Сейнен · переклад: Kohinsan
+- [Плин часу ~ СТАНЦІЯ ТОКІО](https://anitube.in.ua/2069-plin-chasu-stancya-toko.html) · ? · 1/1 · complete · Буденність · переклад: bills_spirit
+- [Плід Ґрісайї (1 сезон)](https://anitube.in.ua/2043-pld-grsayyi-1-sezon.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: Surgeon
+- [Плід Еволюції: Не встиг я озирнутись, як моє життя змінилось (1 сезон)](https://anitube.in.ua/4660-pld-evolyucyi-ne-vstig-ya-ozirnutis-yak-moye-zhittya-zmnilos.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Романтика, Фентезі · переклад: Корчмар Лелека
+- [Плід Еволюції: Не встиг я озирнутись, як моє життя змінилось (2 сезон)](https://anitube.in.ua/4972-pld-evolyucyi-2-ne-vstig-ya-ozirnutis-yak-moye-zhittya-zmnilos.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Єнотик
+- [Плутон](https://anitube.in.ua/4572-on.html) · ? · 8/8 · complete · Бойовик, Детектив, Меха, Психологія, Триллер, Фантастика · переклад: John Doe
+- [По той бік скла](https://anitube.in.ua/2558-po-toy-bk-skla.html) · ? · 13/13 · complete · Буденність, Драма, Надприродне, Романтика · переклад: bills_spirit
+- [Побачення з життям - Суд Маюрі](https://anitube.in.ua/5333-pobachennya-z-zhittyam-sud-mayur.html) · ? · 1/1 · complete · Бойовик, Романтика, Фантастика · переклад: Legat
+- [Побачення з життям (1 сезон)](https://anitube.in.ua/3222-pobachennya-z-zhittyam.html) · ? · 12/12 · complete · Еччі, Комедія, Меха, Надприродне, Романтика, Школа · переклад: Aspid, Lakincho
+- [Побачення з життям (2 сезон)](https://anitube.in.ua/3320-pobachennya-z-zhittyam-2.html) · ? · 10/10 · complete · Комедія, Меха, Романтика, Фантастика, Школа · переклад: Aspid, Irinniada
+- [Побачення з життям (3 сезон)](https://anitube.in.ua/3332-pobachennya-z-zhittyam-3.html) · ? · 12/12 · complete · Комедія, Меха, Романтика, Фантастика, Школа · переклад: Aspid, Irinniada
+- [Побачення з життям (4 сезон)](https://anitube.in.ua/4114-pobachennya-z-zhittyam-tv-4.html) · ? · 12/12 · complete · Комедія, Меха, Романтика, Фантастика, Школа · переклад: спільнота SubAutumn, Legat, Irinniada
+- [Побачення з життям (ОВА-2)](https://anitube.in.ua/2901-pobachennya-z-zhittyam-ova-2.html) · ? · 1/1 · complete · Буденність, Романтика · переклад: Aspid
+- [Побачення з Життям 5](https://anitube.in.ua/4753-pobachennya-z-zhittyam-5.html) · ? · 12/12 · complete · Бойовик, Меха, Романтика, Фантастика, Школа · переклад: Legat, Irinniada
+- [Побачення з кулею: Частина 1 - Куля або смерть](https://anitube.in.ua/4673-pobachennya-z-kuleyu-chastina-1-kulya-abo-smert.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Legat, Irinniada
+- [Побачення з кулею: Частина 2 - Кошмар або королева](https://anitube.in.ua/4145-pobachennya-z-kuleyu-chastina-2-koshmar-abo-koroleva.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Juraj, Legat, Irinniada
+- [Побачення та Побачення OVA](https://anitube.in.ua/4977-pobachennya-ta-pobachennya-ova.html) · ? · 1/1 · complete · Романтика, Фантастика, Школа · переклад: Legat
+- [Побачимося завтра на фудкорті!](https://anitube.in.ua/5440-pobachimosya-zavtra-na-fudkort.html) · ? · 6/6 · complete · Буденність · переклад: Файний леґінь
+- [Повелитель (1 сезон)](https://anitube.in.ua/2308-volodar-1-sezon.html) · ? · 13/13 · complete · Ісекай, Пригоди, Фентезі · переклад: Deus, Kiri, Surgeon
+- [Повелитель (Сезон 2)](https://anitube.in.ua/3365-volodar-2-sezon.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Пригоди, Фентезі · переклад: Oleksii, Enelira, Surgeon, Вояка Schweik
+- [Повелитель (Сезон 3)](https://anitube.in.ua/3463-volodar-3.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі · переклад: Aspid, Surgeon
+- [Повелитель (Сезон 4)](https://anitube.in.ua/4010-volodar.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі · переклад: Surgeon, Aspid
+- [Повелитель звірів, вигнаний з паті героя, зустрів дівчину-кицьку з сильнішої раси](https://anitube.in.ua/4094-povelitel-zvrv-vignaniy-z-pat-geroya-zustrv-dvchinu-kicku-z-silnshoyi-rasi.html) · ? · 13/13 · complete · Бойовик, Комедія, Фентезі · переклад: Хоттабич
+- [Повелитель стріл та Діва Війни](https://anitube.in.ua/3050-povelitel-strl-ta-dva-vyni.html) · ? · 13/13 · complete · Еччі, Пригоди, Романтика, Фентезі · переклад: Akoman UA
+- [Повелитель темряви 2099](https://anitube.in.ua/5024-povelitel-temryavi-2099.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Ейдж, Andr, Surgeon, Maslinka
+- [Повелитель: Священне Королівство](https://anitube.in.ua/5251-povelitel-svyaschenne-korolvstvo.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Panguus, Aspid, Surgeon
+- [Повернення в часі великого мудреця Рідла](https://anitube.in.ua/5816-povernennya-v-chas-velikogo-mudrecya-rdla.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Va'al, Мірія Драгос
+- [Повернення Мояшімону (2 сезон)](https://anitube.in.ua/5589-povernennya-moyashmonu.html) · ? · 11/11 · complete · Комедія, Надприродне, Школа · переклад: Endiff
+- [Повернути твій голос](https://anitube.in.ua/3263-povernuti-tvy-golos.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Odeyalov, Furunze, Bellow Heaty, Obnimashechka
+- [Повзучий Хаос! Ньяруко](https://anitube.in.ua/3346-povzuchiy-haos-nyaruko.html) · ? · 27/27 · complete · Комедія, Пародія, Фантастика · переклад: Akoman UA
+- [Повільна петля](https://anitube.in.ua/3974-povlna-petlya.html) · ? · 12/12 · complete · Буденність, Спорт · переклад: TrIgeR
+- [Повість Зестірії: пришестя Пастиря](https://anitube.in.ua/2399-povst-zestryi-prishestya-pastirya.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: bills_spirit
+- [Повість про Ґенджі](https://anitube.in.ua/3624-povst-pro-endzh.html) · ? · 1/1 · complete · Бойовик, Драма, Історія, Комедія, Пародія, Романтика, Фантастика · переклад: error
+- [Повість про Джюбея, ніндзя вітру](https://anitube.in.ua/3066-manuskript-nndzya.html) · ? · 1/1 · complete · Бойовик, Жахи, Історія, Надприродне, Пригоди, Романтика, Фентезі, Шьонен · переклад: michaelpmr
+- [Повість про дім Тайра](https://anitube.in.ua/5066-povst-pro-dm-tayra.html) · ? · 11/11 · complete · Драма, Історія · переклад: Luthien
+- [Повість про Кінець Світу (1 частина)](https://anitube.in.ua/3810-povst-pro-knec-svtu-1-chastina.html) · ? · 12/12 · complete · Бойовик, Драма, Надприродне, Сейнен · переклад: Suit0n
+- [Повість про Кінець Світу (2 частина)](https://anitube.in.ua/4218-povst-pro-knec-svtu.html) · ? · 15/15 · complete · Бойовик, Драма, Надприродне · переклад: DniproFilm
+- [Повість про Кінець Світу (3 частина)](https://anitube.in.ua/5591-povst-pro-knec-svtu-3-chastina.html) · ? · 15/15 · complete · Бойовик, Драма, Сейнен, Фентезі · переклад: DniproFilm
+- [Повість про сім міст: Арктичний фронт](https://anitube.in.ua/3046-povst-pro-sm-mst-arktichniy-front.html) · ? · 2/2 · complete · Драма, Пригоди, Фантастика · переклад: baksik
+- [Повітряні Дракони](https://anitube.in.ua/3548-povtryan-drakoni.html) · ? · 12/12 · complete · Пригоди, Сейнен, Фентезі · переклад: спільнота SubAutumn, Fanat22012
+- [Повсякденне життя 29-річного одинака-авантюриста](https://anitube.in.ua/5631-povsyakdenne.html) · ? · 12/12 · complete · Пригоди, Фентезі, Шьонен · переклад: TiBrick
+- [Повсякденне життя агентів](https://anitube.in.ua/4006-povsyakdenne-zhittya-agentv.html) · ? · 18/18 · complete · Буденність, Комедія · переклад: Maxx Light
+- [Повсякденне життя Безсмертного Короля](https://anitube.in.ua/4151-korolya.html) · ? · 15/15 · complete · Буденність, Комедія, Пригоди, Фентезі, Школа · переклад: Пан Свічка
+- [Повсякденне життя Безсмертного Короля (3 сезон)](https://anitube.in.ua/4856-povsyakdenne-zhittya-bezsmertnogo-korolya-3-cezon.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі, Школа · переклад: Пан Свічка
+- [Повсякденне життя безсмертного короля (Сезон 2)](https://anitube.in.ua/4341-povsyakdenne-zhittya-bezsmertnogo-korolya-sezon-2.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі, Школа · переклад: Пан Свічка
+- [Повсякденне життя старшокласників](https://anitube.in.ua/2817-povsyakdenne-zhittya-starshoklasnikv.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Назюнчік, Shiratori
+- [Повтор цілителя](https://anitube.in.ua/3740-povtor-clitelya.html) · ? · 12/12 · complete · Еротика, Фентезі · переклад: Surgeon, MadMax
+- [Погана дівчинка](https://anitube.in.ua/5402-pogana-dvchinka.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Optimist
+- [Поганий соратник для групи героя обрав спокійне життя в селі](https://anitube.in.ua/3866-poganiy-soratnik-dlya-grupi-geroya-obrav-spokyne-zhittya-v-sel.html) · ? · 13/13 · complete · Буденність, Пригоди, Фентезі · переклад: Simona
+- [Поганий соратник для групи героя обрав спокійне життя в селі (2 сезон)](https://anitube.in.ua/4601-poganiy-soratnik-dlya-grupi-geroya-obrav-spokyne-zhittya-v-sel-2.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Bodi4ka, Лісовий Вітер
+- [Погані дівчата Рокудо](https://anitube.in.ua/4285-pogan-dvchata-rokudo.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Сноу
+- [Поглинач богів](https://anitube.in.ua/2207-poglinach-bogv.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фантастика · переклад: Gwird
+- [Подайте м'ясо монстра, міледі!](https://anitube.in.ua/5502-monstra.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Zmiona, KatMaster
+- [Подвійний Джей](https://anitube.in.ua/2526-podvyniy-dzhey.html) · ? · 11/11 · complete · Буденність, Комедія · переклад: Mister_WHAT_
+- [Подорож Елейни / Мандрівна Відьма: Подорож Елайни](https://anitube.in.ua/3660-podorozh-eleyni.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Maslinka, K0wbassa
+- [Подорож іншим світом: виховання дітей під час пригод](https://anitube.in.ua/4858-podorozh-nshim-svtom-vihovannya-dtey-pd-chas-prigod.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Lex
+- [Подорож Кіно. Чарівний світ (1 сезон)](https://anitube.in.ua/1823-podorozh-kno-charvniy-svt.html) · ? · 13/13 · complete · Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ (2 сезон)](https://anitube.in.ua/3010-kino-no-tabi-tv-2.html) · ? · 12/12 · complete · Антиутопія, Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ. Фільм другий - Країна хвороби. Для тебе](https://anitube.in.ua/1948-podorozh-kno-charvniy-svt-flm-drugiy-krayina-hvorobi-dlya-tebe.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: Maslinka
+- [Подорож Кіно. Чарівний світ. Фільм перший - Життя триває](https://anitube.in.ua/1941-podorozh-kno-charvniy-svt-flm-pershiy-zhittya-trivaye.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: Maslinka
+- [Подорож кохання](https://anitube.in.ua/1875-podorozh-kohannya-koitabi.html) · ? · 6/6 · complete · Буденність, Романтика · переклад: Deity
+- [Подружився з другою за популярністю дівчиною в класі](https://anitube.in.ua/5844-podruzhivsya-z-drugoyu-za-populyarnstyu-dvchinoyu-v-klas.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Lea, kri
+- [Пожежник Дайґо. Помаранчевий рятувальник](https://anitube.in.ua/4469-pozhezhnik-daygo-pomarancheviy-ryatuvalnik.html) · ? · 23/23 · complete · Бойовик, Драма, Шьонен · переклад: Kit Anomaliya, Schalenabilka
+- [Пожирач вогню: Пожежники в лахмітті](https://anitube.in.ua/5645-pozhirach-vognyu-pozhezhniki-v-lahmtt.html) · ? · 12/12 · complete · Історія · переклад: Iceblood
+- [Пожирач душ](https://anitube.in.ua/91-pozhirach-dush.html) · ? · 51/51 · complete · Комедія, Пригоди, Фентезі · переклад: —
+- [Пожирач зірок (1 сезон)](https://anitube.in.ua/4132-pozhirach-zrok.html) · ? · 26/26 · complete · Бойовик, Пригоди, Фентезі · переклад: Хоттабич
+- [Пожирач зірок (2 сезон)](https://anitube.in.ua/4560-pozhirach-zrok-2-sezon.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Пригоди, Фантастика, Фентезі · переклад: Хоттабич
+- [Пожирач зірок (3 сезон)](https://anitube.in.ua/4799-pozhirach-zrok-3-sezon.html) · ? · 33/33 · complete · Бойове мистецтво, Бойовик, Пригоди, Фантастика, Фентезі · переклад: Файний леґінь
+- [Пожирач зірок: Кривавий Континент](https://anitube.in.ua/5912-pozhirach-zrok-krivaviy-kontinent.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Пригоди, Фантастика, Фентезі · переклад: Файний леґінь
+- [Пожирачі духів: Витоки](https://anitube.in.ua/1919-pozhirach-duhv-vitoki.html) · ? · 12/12 · complete · Драма, Містика, Пригоди, Триллер · переклад: MetalFreak
+- [Поза межами часу](https://anitube.in.ua/5672-poza-mezhami-chasu.html) · ? · 26/26 · complete · Бойовик, Історія, Пригоди, Фентезі · переклад: Dreamer
+- [Поза очі](https://anitube.in.ua/3061-poza-och.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди · переклад: EvGaS
+- [Позашкільний Ханако (1 сезон)](https://anitube.in.ua/4519-pozashklniy-hanako.html) · ? · 4/4 · complete · Комедія, Надприродне, Пародія, Школа · переклад: Tanaroshu
+- [Позашкільний Ханако. Частина 2](https://anitube.in.ua/5029-pozashklniy-hanako-chastina-2.html) · ? · 4/4 · complete · Комедія, Надприродне, Пародія, Школа · переклад: Tanaroshu
+- [Позивний "Ангел"](https://anitube.in.ua/5457-pozivniy-angel.html) · ? · 6/6 · complete · Бойовик, Фантастика · переклад: Восьминіжок
+- [Позичайка Аріетті / Арієтті з країни ліліпутів](https://anitube.in.ua/79-pozichayka-ariett.html) · ? · 1/1 · complete · Казка, Пригоди · переклад: —
+- [Покемон (фільм 1): М'юдва завдає удар у відповідь](https://anitube.in.ua/3173-mewtwo.html) · ? · 1/1 · complete · Бойовик, Драма, Для дітей, Комедія, Пригоди · переклад: Dr.Bryan
+- [Покемон (Фільм 5): Герої Латіос і Латіас](https://anitube.in.ua/3174-mizu-no-miyako.html) · ? · 1/1 · complete · Драма, Для дітей, Комедія, Пригоди, Фантастика · переклад: —
+- [Покемон (фільм): Джирачі - виконувач бажань](https://anitube.in.ua/3367-flm-dzhirach-vikonuvach-bazhan.html) · ? · 1/1 · complete · Драма, Для дітей, Комедія, Пригоди, Фентезі · переклад: —
+- [Покемон назавжди (фільм 4): Селебі - голос лісу](https://anitube.in.ua/2839-nazavzhdi-flm-4-seleb-golos-lsu.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі · переклад: —
+- [Покемон: Історія кожного з нас](https://anitube.in.ua/5878-storya-kozhnogo-z-nas.html) · ? · 1/1 · complete · Бойовик, Комедія, Кодомо, Пригоди, Фантастика, Фентезі · переклад: Con_Artist
+- [Покемон: Легенда грому](https://anitube.in.ua/3170-legenda-gromu.html) · ? · 3/3 · complete · Бойовик, Для дітей, Комедія, Пригоди, Фентезі · переклад: ZюK
+- [Покемон: М'юту повертається](https://anitube.in.ua/3543-myutu-povertayetsya.html) · ? · 1/1 · complete · Бойовик, Драма, Для дітей, Комедія, Пригоди, Фентезі · переклад: ZюK
+- [Покемон: Помаранчева Ліга (2 сезон)](https://anitube.in.ua/3599-pokemon-pomarancheva-lga-2-sezon.html) · ? · 36/36 · complete · Комедія, Кодомо, Фентезі · переклад: —
+- [Покемон: Чемпіони Ліги Джото (4 сезон)](https://anitube.in.ua/3600-pokemon-chemponi-lgi-dzhoto-4-sezon.html) · ? · 52/52 · complete · Комедія, Кодомо, Надприродне, Фентезі · переклад: —
+- [Покемон: Я обираю тебе!](https://anitube.in.ua/3277-kimi.html) · ? · 1/1 · complete · Бойовик, Для дітей, Комедія, Пригоди · переклад: Aspid
+- [Покемони Фільм 3: Повелитель Вежі Невідомих - Ентей](https://anitube.in.ua/6166-vezh-nevdomih.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Кодомо, Пригоди, Фентезі · переклад: Джек Ріден
+- [Покемони: Дика пригода братів Пічу](https://anitube.in.ua/6178-dika-prigoda-bratv.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: —
+- [Покемони: Драґоніт та листоноша](https://anitube.in.ua/5225-pokemoni-draont-ta-listonosha.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: 37ий
+- [Покемони: Зимові канікули Пікачу (2001)](https://anitube.in.ua/6165-zimov-kankuli-2001.html) · ? · 3/3 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Джек Ріден
+- [Покемони: Літні канікули Пікачу](https://anitube.in.ua/6163-ltn-kankuli-pkachu.html) · ? · 1/1 · complete · Комедія, Кодомо, Фентезі · переклад: Імператор Кроликів
+- [Покемони: Пікачу та Пічу](https://anitube.in.ua/6161-pokemon-pichu-to-pikachu.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Рулет
+- [Покемони: Поява Луґії](https://anitube.in.ua/6171-poyava.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Рулет
+- [Покемони: Рятувальна подорож Пікачу](https://anitube.in.ua/6182-pokemon-pikachu-tankentai.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Джек Ріден
+- [Покемони: Схованки Пікачу](https://anitube.in.ua/6177-shovanki.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Джек Ріден
+- [Покемони: Табір Пікачу](https://anitube.in.ua/6179-tabr.html) · ? · 1/1 · complete · Комедія, Кодомо, Пригоди, Фентезі · переклад: Джек Ріден
+- [Покинуте кроленя](https://anitube.in.ua/30-pokinute-krolenya.html) · ? · 11/11 · complete · Буденність, Джьосей, Драма, Комедія · переклад: Houkiboshi
+- [Поклик ночі (1 сезон)](https://anitube.in.ua/4017-poklik-noch.html) · ? · 13/13 · complete · Надприродне, Романтика, Шьонен · переклад: Maslinka, Tako, Юльця, Aspid, Mefune
+- [Поклик ночі (2 сезон)](https://anitube.in.ua/5387-poklik-noch-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Шьонен · переклад: Irinniada, Maslinka, Aspid, Luthien, SupGen
+- [Покоївка, що лише їсть](https://anitube.in.ua/5808-pokoyivka-scho-lishe-yist.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Lea
+- [Покоління Хаосу: Пролог](https://anitube.in.ua/5249-pokolnnya-haosu-prolog.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Джек Ріден
+- [Поліана](https://anitube.in.ua/2986-polana.html) · ? · 51/51 · complete · Буденність, Драма, Для дітей, Пригоди · переклад: bills_spirit
+- [Політ відьми](https://anitube.in.ua/2422-polt-vdmi.html) · ? · 12/12 · complete · Буденність, Комедія, Шьоджьо · переклад: Пан_Олександр, Sashi Chak
+- [Поліфоніка](https://anitube.in.ua/3391-polfonka.html) · ? · 12/12 · complete · Буденність, Музичний, Романтика, Фентезі · переклад: Akoman UA
+- [Поліфоніка Crimson S](https://anitube.in.ua/3493-polfonka.html) · ? · 12/12 · complete · Драма, Музичний, Романтика, Фентезі, Школа · переклад: Akoman UA
+- [Поліцейське ремесло](https://anitube.in.ua/3424-polceyske-remeslo.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Серафікус
+- [Полум’яний лабіринт](https://anitube.in.ua/1688-polumyaniy-labrint.html) · ? · 1/1 · complete · Еччі, Комедія, Пригоди · переклад: —
+- [Полум'яні вогнеборці (1 сезон)](https://anitube.in.ua/3426-polumyan-vogneborc-1-sezon.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Вояка Schweik, Surgeon
+- [Полум'яні вогнеборці (2 сезон)](https://anitube.in.ua/3608-polumyan-vogneborc-2-sezon.html) · ? · 24/24 · complete · Бойовик, Надприродне, Шьонен · переклад: Вояка Schweik, Хоттабич
+- [Полум'яні вогнеборці (3 сезон)](https://anitube.in.ua/5269-polumyan-vogneborc-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Ейдж, феномен, Файний леґінь, Furunze, Gor, Surgeon
+- [Полум'яні вогнеборці (Сезон 3, частина 2)](https://anitube.in.ua/5635-polumyan-vogneborc-sezon-3-chastina-2.html) · ? · 13/13 · complete · Пригоди, Фантастика, Фентезі, Шьонен · переклад: феномен, Ейдж, Surgeon, Файний леґінь, Furunze, f3nrir
+- [Полювання](https://anitube.in.ua/5735-polyuvannya.html) · ? · 1/1 · complete · Пригоди · переклад: —
+- [Полювання короля демонів на свою дружину](https://anitube.in.ua/4139-polyuvannya-korolya-demonv-na-svoyu-druzhinu.html) · ? · 13/13 · complete · Бойове мистецтво, Бойовик, Драма, Комедія, Романтика, Фентезі · переклад: Kitsune studio, Golden_Sun
+- [Полювання на привидів](https://anitube.in.ua/5196-polyuvannya-na-prividv.html) · ? · 25/25 · complete · Детектив, Жахи, Надприродне · переклад: Надія, Anzya
+- [Помаранч](https://anitube.in.ua/2495-pomaranch.html) · ? · 13/13 · complete · Буденність, Драма, Фантастика, Шьоджьо, Школа · переклад: Simona
+- [Помпо: Кіноман](https://anitube.in.ua/4140-pompo-knoman.html) · ? · 1/1 · complete · Драма, Комедія · переклад: Hoffer, AniKoe
+- [Помпоко: Боротьба єнотів в епоху Хейсей](https://anitube.in.ua/2973-puppumko.html) · ? · 1/1 · complete · Драма, Комедія, Надприродне, Пригоди · переклад: Gedet, Емілі
+- [Помста Масамуне](https://anitube.in.ua/2759-pomsta-masame.html) · ? · 13/13 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Kisske
+- [Помста Масамуне (2 сезон)](https://anitube.in.ua/4436-pomsta-masamune-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Марі, Рулет, Єнотик
+- [Пон Но Мічі](https://anitube.in.ua/5309-pon-no-mch.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: Trickster
+- [Поневіряння мага Орфена](https://anitube.in.ua/3522-ponevryannya-maga-orfena.html) · ? · 13/13 · complete · Бойовик, Детектив, Шьонен · переклад: Simona
+- [Поневіряння мага Орфена (3 сезон)](https://anitube.in.ua/4774-ponevryannya-maga-orfena-3-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon
+- [Поневіряння мага Орфена: Розділ про Кімлак (2 сезон)](https://anitube.in.ua/4456-rozdl-pro-kmlak.html) · ? · 11/11 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon
+- [Поньо на кручі](https://anitube.in.ua/2802-pono-na-kruch.html) · ? · 1/1 · complete · Казка, Пригоди · переклад: ino, TobiRa
+- [ПОП ЕПІК ТІМА](https://anitube.in.ua/3111-pop-team-epic.html) · ? · 12/12 · complete · Деменція, Комедія, Пародія · переклад: Kallaider
+- [Попелюшка](https://anitube.in.ua/4795-popelyushka.html) · ? · 26/26 · complete · Для дітей, Пригоди, Романтика, Фентезі · переклад: —
+- [Породження](https://anitube.in.ua/5236-porodzhennya.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика · переклад: Джек Ріден
+- [Портрет крихітки Козетти](https://anitube.in.ua/1991-portret-krihtki-kozetti.html) · ? · 3/3 · complete · Драма, Жахи, Містика, Романтика · переклад: Houkiboshi
+- [Поруч з тобою](https://anitube.in.ua/5326-poruch-z-toboyu.html) · ? · 1/1 · complete · Музичний, Фентезі · переклад: Luthien
+- [Посібник принца-генія з виводу країни з боргів](https://anitube.in.ua/3915-posbnik-princa-genya-z-vivodu-krayini-z-borgv.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, k_gesake
+- [Посланці пір року](https://anitube.in.ua/5806-poslanc-pr-roku.html) · ? · 14/14 · complete · Драма, Романтика, Фентезі · переклад: Crupt, Maslinka, AngelBagel, Gedet, Gubr
+- [Постапокаліптична мандрівка](https://anitube.in.ua/5508-postapokalptichna-mandrvka.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: феномен, Anasteysha, Va'al
+- [Постапокаліптична шьоджьо-мандрівка, Постапокаліптичне шьоджьо-походження](https://anitube.in.ua/3024-ostannya-dvocha-podorozh.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: VOLCUA, Aloe
+- [Постарайся, Докі](https://anitube.in.ua/3854-postaraysya-dok.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon
+- [Постарайся! Накамуро!!](https://anitube.in.ua/5826-postaraysya-nakamuro.html) · ? · 13/13 · complete · Романтика, Шьонен-аї, Школа · переклад: Шаїр, Zmiona
+- [Потрійний страйк!](https://anitube.in.ua/6125-potryniy-strayk.html) · ? · 12/12 · complete · Історія, Спорт, Фантастика · переклад: Endiff
+- [Поцілуй його, а не мене!](https://anitube.in.ua/3842-pocluy-yogo-a-ne-mene.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Joer, KatMaster
+- [Поцілуй мене](https://anitube.in.ua/3754-pocluy-mene.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Sowa
+- [Поцілунок сестер](https://anitube.in.ua/1929-poclunok-sester.html) · ? · 12/12 · complete · Буденність, Еччі, Комедія, Школа · переклад: Ralf
+- [Поцілунок сестер ОВА](https://anitube.in.ua/2037-poclunok-sester-ova.html) · ? · 11/11 · complete · Буденність, Еччі, Комедія, Школа · переклад: Surgeon, Gwird
+- [Початок занепаду: Нульовий епізод](https://anitube.in.ua/4392-pochatok-zanepadu-nuloviy-epzod.html) · ? · 1/1 · complete · Драма, Меха, Фантастика · переклад: Maslinka
+- [Почесна учениця школи магії](https://anitube.in.ua/3837-pochesna-uchenicya-shkoli-magyi.html) · ? · 13/13 · complete · Бойовик, Фантастика, Фентезі · переклад: Kiriago, Akoman UA
+- [Пошепки заспіваю тобі про кохання](https://anitube.in.ua/4752-poshepki-zaspvayu-tob-pro-kohannya.html) · ? · 12/12 · complete · Школа · переклад: Kotliarka, Білі Джин
+- [Пошесна Компанія](https://anitube.in.ua/5232-poshesna-kompanya.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Endiff
+- [Пощадіть мене Величний Пане (2 сезон)](https://anitube.in.ua/4621-poschadt-mene-velichniy-pane-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Luft
+- [Пощадіть мене Величний Пане (3 сезон)](https://anitube.in.ua/6113-poschadt-mene-velichniy-pane-3-sezon.html) · ? · 16/16 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Luft, Banshee
+- [Прагнення до вершини 2! Diebuster](https://anitube.in.ua/4076-pragnennya-do-vershini-2-diebuster.html) · ? · 6/6 · complete · Бойовик, Драма, Комедія, Меха, Фантастика · переклад: Mikola_sat
+- [Прагнення до вершини! Gunbuster](https://anitube.in.ua/2628-pragnennya-do-vershini-gunbuster.html) · ? · 6/6 · complete · Драма, Меха, Пригоди, Фантастика · переклад: Mikola_sat
+- [Президент студради — покоївка!](https://anitube.in.ua/2018-prezident-studradi-pokoyivka.html) · ? · 26/26 · complete · Комедія, Романтика, Шьоджьо, Школа · переклад: Chewey, Cartoofan, Soooofis, Veila, AniPanda
+- [Прибулець 9](https://anitube.in.ua/4790-pribulec-9.html) · ? · 4/4 · complete · Жахи, Психологія, Фантастика, Школа · переклад: Jima Lostintime
+- [Прибулець Муму](https://anitube.in.ua/5311-pribulec-mumu.html) · ? · 24/24 · complete · Комедія, Сейнен, Фантастика · переклад: InvisibleElf
+- [Приваблива дівчина](https://anitube.in.ua/3979-privabliva-dvchina.html) · ? · 1/1 · complete · Романтика · переклад: Iceblood
+- [Приватні детективи Футо](https://anitube.in.ua/4071-privatn-detektivi-futo.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Надприродне · переклад: Yeskind, Нотіка
+- [Привид в латах / Привид у броні](https://anitube.in.ua/1980-privid-v-latah.html) · ? · 1/1 · complete · Меха, Психологія, Фантастика · переклад: Семченко Д. В., Марина Падалко
+- [Привид в латах 2. Невинність](https://anitube.in.ua/2876-privid-v-latah-2-nevinnst.html) · ? · 1/1 · complete · Драма, Кіберпанк, Фантастика · переклад: Семченко Д. В.
+- [Привид в латах: Синдром самітника (1 сезон)](https://anitube.in.ua/1974-privid-v-latah-sindrom-samtnika-tv-1.html) · ? · 26/26 · complete · Кіберпанк, Меха, Пригоди, Фантастика · переклад: —
+- [Привид в латах: Синдром самітника (2 сезон)](https://anitube.in.ua/2105-privid-v-latah-sindrom-samtnika-2-sezon.html) · ? · 26/26 · complete · Кіберпанк, Пригоди, Фантастика · переклад: —
+- [Привіт Золота Мозаїка](https://anitube.in.ua/5037-privt-zolota-mozayika.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Джек Ріден
+- [Привіт, світе](https://anitube.in.ua/1874-privt-svte.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Maslinka
+- [Привіт, сестричко](https://anitube.in.ua/3102-privt-sestrichko.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: VOLCUA
+- [Пригоди аристократа в іншому світі](https://anitube.in.ua/4266-prigodi-aristokrata-v-nshomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Романтика, Фентезі · переклад: Сноу
+- [Пригоди діґімонів](https://anitube.in.ua/2378-prigodi-dmonv.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика · переклад: Sensetivity
+- [Пригоди Діґімонів - Поза межами -](https://anitube.in.ua/5435-prigodi-dmonv-poza-mezhami-.html) · ? · 1/1 · complete · Бойовик, Ісекай, Пригоди · переклад: Yeskind
+- [Пригоди Діґімонів Три](https://anitube.in.ua/2851-prigodi-dgmonv-tri.html) · ? · 26/26 · complete · Драма, Пригоди, Фантастика · переклад: Sensetivity
+- [Пригоди Діґімонів: Наша воєнна гра](https://anitube.in.ua/3553-digm.html) · ? · 1/1 · complete · Для дітей, Комедія, Пригоди, Фантастика · переклад: Sensetivity
+- [Пригоди діґімонів: Остання еволюція](https://anitube.in.ua/3746-digmoni.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Пригоди · переклад: screenmy, AniPanda
+- [Пригоди збирача в іншому світі](https://anitube.in.ua/5509-prigodi-zbiracha-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Va'al
+- [Пригоди Сіннаморола](https://anitube.in.ua/5454-prigodi-snnamorola.html) · ? · 1/1 · complete · Фентезі · переклад: Нотіка
+- [Придворний маг, який зосереджувався на магії підтримки, прагне стати найсильнішим після вигнання](https://anitube.in.ua/5526-pridvorniy-mag-yakiy-zoseredzhuvavsya-na-magyi-pdtrimki-pragne-stati-naysilnshim-pslya-vignannya.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Trickster, Wadlock
+- [Приємно познайомитись, Бог (1 сезон)](https://anitube.in.ua/1938-priyemno-poznayomitis-bog-1-sezon.html) · ? · 13/13 · complete · Комедія, Містика, Романтика, Шьоджьо · переклад: bills_spirit, Nik_Fear
+- [Приємно познайомитись, Бог (2 сезон)](https://anitube.in.ua/2089-priyemno-poznayomitis-bog-2-sezon.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьоджьо · переклад: bills_spirit, Surgeon
+- [Приємно познайомитись, Бог: Розділ про минуле](https://anitube.in.ua/3048-priyemno-poznayomitis-bog-ova-kamisama-hajimemashita-ova.html) · ? · 5/5 · complete · Комедія, Надприродне, Романтика, Шьоджьо · переклад: Surgeon, Simona
+- [Призма кохання](https://anitube.in.ua/5662-prizma-kohannya.html) · ? · 20/20 · complete · Драма, Історія · переклад: John Doe
+- [Прикрась прощальний ранок квітами надії](https://anitube.in.ua/3396-prikras-proschalniy-ranok-kvtami-nadyi.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: невідомо, Gor
+- [Прикрощі замкненої в собі принцеси вампірів](https://anitube.in.ua/4520-prikrosch-zamknenoyi-v-sob-princesi-vamprv.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Лісовий Вітер
+- [Прима-лялька](https://anitube.in.ua/4070-prima-lyalka.html) · ? · 12/12 · complete · Буденність, Фантастика · переклад: Surgeon
+- [Примарний Концерт: Втрачені Пісні](https://anitube.in.ua/5882-primarniy-koncert-vtrachen-psn.html) · ? · 12/12 · complete · Бойовик, Музичний, Надприродне, Фантастика · переклад: Рулет, Aliceinhunterlnd
+- [Примарний світ безмежжя барв](https://anitube.in.ua/2341-primarniy-svt-bezmezhzhya-barv.html) · ? · 13/13 · complete · Містика, Фантастика, Шьонен · переклад: Gedet, Такаші
+- [Примхи помаранчевої вулиці](https://anitube.in.ua/4194-primhi-pomaranchevoyi-vulic.html) · ? · 48/48 · complete · Буденність, Драма, Комедія, Романтика, Школа, Шьонен · переклад: Ryanha Son, veronika_dandelion, KiKeyzee
+- [Принц Страйду](https://anitube.in.ua/2345-princ-straydu.html) · ? · 12/12 · complete · Спорт, Школа · переклад: Бананонімус
+- [Принц-аякаші з дому Момочі](https://anitube.in.ua/4918-princ-ayakash-z-domu-momoch.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Sinko
+- [Принц-збоченець і мовчазна кішка](https://anitube.in.ua/2465-princ-zbochenec-movchazna-kshka.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Морейн
+- [Принцеса Арета](https://anitube.in.ua/3557-princesa-areta.html) · ? · 1/1 · complete · Фентезі · переклад: Areyssword
+- [Принцеса вампір Мію](https://anitube.in.ua/2206-princesa-vampr-myu.html) · ? · 4/4 · complete · Драма, Жахи, Фентезі · переклад: Kohinsan
+- [Принцеса головна](https://anitube.in.ua/2942-princesa-golovna-.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Arry Darg, Stayler
+- [Принцеса Маріонеток](https://anitube.in.ua/5590-princesa-maronetok.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Жахи, Історія, Комедія, Надприродне, Фентезі, Шьонен · переклад: NS4CH
+- [Принцеса Медуза](https://anitube.in.ua/2210-princesa-meduza.html) · ? · 11/11 · complete · Джьосей, Драма, Комедія, Романтика · переклад: Chaki
+- [Принцеса Мононоке](https://anitube.in.ua/63-princesa-m.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Мінус-один
+- [Принцеса Монстрів](https://anitube.in.ua/4489-princesa-monstrv.html) · ? · 25/25 · complete · Бойовик, Жахи, Комедія, Надприродне, Шьонен · переклад: Akoman UA
+- [Принцеса піратів Фена](https://anitube.in.ua/3845-princesa-pratv-fena.html) · ? · 12/12 · complete · Бойовик, Пригоди · переклад: Maslinka
+- [Принцеса Труп: Червона (1 сезон)](https://anitube.in.ua/3305-princesa-trup-chervona.html) · ? · 13/13 · complete · Бойове мистецтво, Бойовик, Жахи, Містика, Фентезі · переклад: Akoman UA
+- [Принцеса Труп: Чорна (2 сезон)](https://anitube.in.ua/3345-princesa-trup-chorna.html) · ? · 12/12 · complete · Бойовик, Жахи · переклад: Akoman UA
+- [Принцеса Тютю](https://anitube.in.ua/2910-princesa-tyutyu.html) · ? · 26/26 · complete · Казка, Комедія, Романтика, Фентезі · переклад: Gwean, Maslinka
+- [Принцеса-лицарка — наречена вождя варварів](https://anitube.in.ua/5849-princesa-licarka-narechena-vozhdya-varvarv.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Шьонен · переклад: Lea, Surgeon
+- [Принцеса-шаманка](https://anitube.in.ua/6057-princesa-shamanka.html) · ? · 6/6 · complete · Бойовик, Романтика, Фентезі · переклад: Endiff
+- [Принцесо, час для тортур (1 сезон)](https://anitube.in.ua/4602-princeso-chas-dlya-tortur-1-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі, Шьонен · переклад: K0wbassa, Suit0n, Jenna-chan
+- [Принцесо, час для тортур (2 сезон)](https://anitube.in.ua/5658-princeso-chas-dlya-tortur-2-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі, Шьонен · переклад: Ейдж, K0wbassa
+- [Прискорений світ](https://anitube.in.ua/3243-priskoreniy-svt.html) · ? · 24/24 · complete · Бойовик, Романтика, Фантастика, Школа · переклад: Mukoro
+- [Пристойний заклад](https://anitube.in.ua/5747-pristoyniy-zaklad.html) · ? · 1/1 · complete · Жахи, Надприродне, Фентезі · переклад: —
+- [Прихисток](https://anitube.in.ua/2616-prihistok.html) · ? · 1/1 · complete · Музичний, Постапокаліптика · переклад: Maslinka, ihabi
+- [Прихисток заблукалих](https://anitube.in.ua/2404-prihistok-zablukalih.html) · ? · 12/12 · complete · Детектив, Драма, Пригоди · переклад: Gwean, Maslinka
+- [Прихисток янгола](https://anitube.in.ua/1995-prihistok-yangola-angel-sanctuary.html) · ? · 3/3 · complete · Шьоджьо · переклад: Kohinsan
+- [Приховане підземелля, в яке можу увійти лише я](https://anitube.in.ua/4910-prihovane-pdzemellya-v-yake-mozhu-uvyti-lishe-ya.html) · ? · 12/12 · complete · Бойовик, Еччі, Пригоди, Фентезі · переклад: Morys, Luft
+- [Приховані речі](https://anitube.in.ua/3568-prihovan-rech.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka
+- [Пришелепкувата Подружка](https://anitube.in.ua/86-elektromagntna-podruzhka.html) · ? · 2/2 · complete · Детектив, Драма, Триллер, Школа · переклад: MadGuy, Furunze
+- [Пріоритет диво-яйця](https://anitube.in.ua/3730-proritet-divo-yaycya.html) · ? · 13/13 · complete · Драма, Психологія, Фентезі · переклад: Maslinka, Saturn Union, Бджілка
+- [Про моє переродження в слиз: Зв'язок Червоного Лотоса](https://anitube.in.ua/4463-pro-moye-pererodzhennya-v-sliz-zvyazok-chervonogo-lotosa.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: DeT, nonheas, Shiman
+- [Про моє переродження в слиз: зв'язок Червоного Лотоса: Сльози блакитного моря](https://anitube.in.ua/6078-pro-moye-pererodzhennya-v-sliz-zvyazok-chervonogo-lotosa-slozi-blakitnogo-morya.html) · ? · 1/1 · complete · Бойовик, Ісекай, Комедія, Фентезі, Шьонен · переклад: Йой субтитри!
+- [Про моє переродження в слиз: Королівство Колеус](https://anitube.in.ua/4545-koli-ya-pererodivsya-slizom-korolvstvo-koleus.html) · ? · 3/3 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: lazy_mlyn4ik, taero, tagil, nonheas, DeT, Surgeon
+- [Про моє переродження у Сьомого принца (1 сезон)](https://anitube.in.ua/4716-pro-moye-pererodzhennya-u-somogo-princa.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, DeT, RED-sel1g
+- [Про моє переродження у сьомого принца (2 сезон)](https://anitube.in.ua/5420-pro-moye-pererodzhennya-u-somogo-princa-2-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys
+- [Проблемні діти приходять з іншого світу, чи не так?](https://anitube.in.ua/5032-problemn-dti-prihodyat-z-nshogo-svtu-chi-ne-tak.html) · ? · 10/10 · complete · Бойовик, Комедія, Фентезі · переклад: Brook
+- [Провалений мудрець підкорює академію після другого переродження: хроніки мага S-рангу з читами](https://anitube.in.ua/5924-provaleniy-mudrec-pdkoryuye-akademyu-pslya-drugogo-pererodzhennya-hronki-maga-s-rangu-z-chitami.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Va'al
+- [Провокаторка Такаґі (1 сезон)](https://anitube.in.ua/3133-provokatorka-takag.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Simona
+- [Провокаторка Такаґі (2 сезон)](https://anitube.in.ua/3425-provokatorka-takag-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Simona
+- [Провокаторка Такаґі (3 сезон)](https://anitube.in.ua/3909-provokatorka-takag-3.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Провокаторка Такаґі: Фільм](https://anitube.in.ua/4348-provokatorka-takag-flm.html) · ? · 1/1 · complete · Школа, Шьонен · переклад: Surgeon
+- [Прогресивна панянка Фільм 1: Беніо, 17-річна квітка](https://anitube.in.ua/3678-progresivna-panyanka-flm-1-beno-17-rchna-kvtka.html) · ? · 1/1 · complete · Історія, Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Прогресивна панянка Фільм 2: Великий роман токійської квітки](https://anitube.in.ua/3684-progresivna-panyanka-flm-2-velikiy-roman-tokyskoyi-kvtki.html) · ? · 1/1 · complete · Історія, Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Прогулянка в гори (1 сезон)](https://anitube.in.ua/3273-progulyanka-v-gori-1-sezon.html) · ? · 13/13 · complete · Комедія, Пригоди · переклад: Furunze, ION, Суспільне Культура
+- [Прогулянка в гори (2 сезон)](https://anitube.in.ua/4919-progulyanka-v-gori-2-sezon.html) · ? · 24/24 · complete · Буденність, Пригоди · переклад: Суспільне Культура
+- [Продавець що сміється](https://anitube.in.ua/5253-prodavec-scho-smyetsya.html) · ? · 12/12 · complete · Драма, Комедія · переклад: Джек Ріден
+- [Проект К](https://anitube.in.ua/72-k.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: Gedet
+- [Проект К: Зниклі Королі](https://anitube.in.ua/2190-proekt-k-znikl-korol.html) · ? · 1/1 · complete · Бойовик, Надприродне · переклад: Gedet
+- [Проєкт біла кішка: Нульова хроніка](https://anitube.in.ua/3592-proyekt-bla-kshka-nulova-hronka.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: спільнота SubAutumn
+- [Проєкт Виховання Дівчат-Чарівниць](https://anitube.in.ua/5992-proyekt-vihovannya-dvchat-charvnic.html) · ? · 12/12 · complete · Бойовик, Махо-шьоджьо, Сейнен, Фантастика · переклад: K0wbassa
+- [Проєкт Ей-ко](https://anitube.in.ua/4809-proyekt-ey-ko.html) · ? · 1/1 · complete · Бойовик, Комедія, Меха, Пригоди, Фантастика · переклад: Haruki
+- [Проєкт Ей-ко 2: Історія фінансової групи "Дайтокуджі"](https://anitube.in.ua/4810-proyekt-ey-ko-2-storya-fnansovoyi-grupi-daytokudzh.html) · ? · 1/1 · complete · Бойовик, Комедія, Меха, Фантастика · переклад: Haruki
+- [Проєкт Ей-ко 3: Рапсодія Попелюшки](https://anitube.in.ua/4818-proyekt-ey-ko-3-rapsodya-popelyushki.html) · ? · 1/1 · complete · Бойовик, Комедія, Меха, Фантастика · переклад: Haruki
+- [Проєкт Ей-ко: Фінал](https://anitube.in.ua/5240-proyekt-ey-ko-fnal.html) · ? · 1/1 · complete · Меха, Фантастика · переклад: Ryanha Son
+- [Пройдисвіти](https://anitube.in.ua/2579-proydisvti.html) · ? · 14/14 · complete · Бойовик, Ісекай, Історія, Комедія, Фентезі · переклад: Simona, Dementor, Vaitov
+- [Прокачуючи свої фермерські навички я, якимсь чином, став сильнішим](https://anitube.in.ua/4629-prokachuyuchi-svoyi-fermersk-navichki-ya-yakims-chinom-stav-silnshim.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Vitosub
+- [Прокидайтесь, дівчата! Відблиски Юності](https://anitube.in.ua/4958-prokidaytes-dvchata-vdbliski-yunost.html) · ? · 1/1 · complete · Драма, Музичний · переклад: Shein
+- [Прокидайтеся, дівчата!](https://anitube.in.ua/4939-prokidaytesya-dvchata.html) · ? · 12/12 · complete · Драма, Музичний · переклад: Shein
+- [Прокидайтеся, дівчата! (2 сезон)](https://anitube.in.ua/4980-prokidaytesya-dvchata-2-sezon.html) · ? · 12/12 · complete · Драма, Музичний · переклад: Shein
+- [Прокидайтеся, дівчата! Піднімаючись з дна](https://anitube.in.ua/5036-prokidaytesya-dvchata-pdnmayuchis-z-dna.html) · ? · 1/1 · complete · Драма, Музичний · переклад: Shein
+- [Прокидайтеся, дівчата! Сім айдолів!](https://anitube.in.ua/4937-prokidaytesya-dvchata-sm-aydolv.html) · ? · 1/1 · complete · Драма, Музичний · переклад: Shein
+- [Прокляття](https://anitube.in.ua/4893-proklyattya.html) · ? · 2/2 · complete · Бойовик, Меха, Спорт · переклад: NS4CH
+- [Промари](https://anitube.in.ua/4054-promari.html) · ? · 1/1 · complete · Бойовик, Меха, Фантастика · переклад: Maslinka, Luiza585, Luthien
+- [Просто так!](https://anitube.in.ua/3021-prosto-tak-alya-utochka.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Areyssword
+- [Прошу, врятуй мою землю](https://anitube.in.ua/2531-proshu-vryatuy-moyu-zemlyu.html) · ? · 6/6 · complete · Драма, Романтика, Фантастика, Шьоджьо · переклад: MadGuy
+- [Прощавай, Відчай-сенсей](https://anitube.in.ua/2955-proschavay-vdchay-sensey.html) · ? · 12/12 · complete · Комедія, Пародія, Школа · переклад: Мінус-один
+- [Прощавай, Донґліс!](https://anitube.in.ua/5254-proschavay-donls.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: li_st
+- [Прощавай, Земле (1 сезон)](https://anitube.in.ua/4864-proschavay-zemle.html) · ? · 10/10 · complete · Бойовик, Пригоди, Фентезі · переклад: Morys, fictionaddict
+- [Прощавай, Земле (2 сезон)](https://anitube.in.ua/5281-proschavay-zemle-2-sezon.html) · ? · 10/10 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster, Morys
+- [Прощавай, Ларо](https://anitube.in.ua/5960-proschavay-laro.html) · ? · 12/12 · complete · Ісекай, Романтика, Фентезі · переклад: MrCrashFox, феномен, Okashi
+- [Прощавай, мій любимий Крамер](https://anitube.in.ua/4767-proschavay-my-lyubimiy-kramer.html) · ? · 13/13 · complete · Драма, Спорт, Шьонен · переклад: pl1_pasha
+- [Прощавай, мій любимий Крамер: Перший дотик](https://anitube.in.ua/4981-proschavay-my-lyubimiy-kramer-pershiy-dotik.html) · ? · 1/1 · complete · Романтика, Спорт, Школа, Шьонен · переклад: pl1_pasha
+- [Псевдогарем](https://anitube.in.ua/4830-psevdogarem.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Рулет, CoolVi, Rain, ENXICHI, 37ий
+- [Пси: Безхатні, що виють у темряві](https://anitube.in.ua/3903-psi-bezhatn-scho-viyut-u-temryav.html) · ? · 4/4 · complete · Бойовик · переклад: OniOdd, ThrashCub
+- [Психопаспорт (1 сезон)](https://anitube.in.ua/1873-psihopasport.html) · ? · 11/11 · complete · Антиутопія, Кіберпанк, Триллер, Фантастика · переклад: Onizuka, Gwean, MadGuy
+- [Психопаспорт (2 сезон)](https://anitube.in.ua/2059-psihopasport-2.html) · ? · 11/11 · complete · Антиутопія, Кіберпанк, Триллер, Фантастика · переклад: MadGuy
+- [Психопаспорт (3 сезон)](https://anitube.in.ua/3492-psihopasport-3-sezon.html) · ? · 8/8 · complete · Бойовик, Психологія, Фантастика · переклад: MadGuy
+- [Психопаспорт: Провидіння](https://anitube.in.ua/4782-psihopasport-providnnya.html) · ? · 1/1 · complete · Бойовик, Детектив, Психологія, Триллер, Фантастика · переклад: DLGGSUB
+- [Психопаспорт. Грішники системи](https://anitube.in.ua/3479-psihopasport-grshniki-sistemi.html) · ? · 3/3 · complete · Бойовик, Психологія, Фантастика · переклад: MadGuy
+- [Психопаспорт. Фільм](https://anitube.in.ua/2224-psihopasport-flm.html) · ? · 1/1 · complete · Антиутопія, Триллер, Фантастика · переклад: MadGuy
+- [Пташина пісня](https://anitube.in.ua/1757-ptashina-psnya.html) · ? · 1/1 · complete · Драма, Містика, Романтика · переклад: Maslinka
+- [Пуні Пуні Поемі](https://anitube.in.ua/3647-pun-pun-poem.html) · ? · 2/2 · complete · Комедія, Фантастика, Шьонен · переклад: Шлякбитраф
+- [Пуніру — мила слаймка (2 сезон)](https://anitube.in.ua/5400-punru-mila-slaymka-2-sezon.html) · ? · 12/12 · complete · Буденність, Комедія, Фантастика, Школа · переклад: Ейдж
+- [Пупіпо](https://anitube.in.ua/4742-puppo.html) · ? · 15/15 · complete · Буденність, Комедія, Надприродне, Школа · переклад: Endiff
+- [Пустельна ескадрилья Котобукі](https://anitube.in.ua/3337-pustelna-eskadrilya-kotobuk.html) · ? · 12/12 · complete · Бойовик, Війна, Пригоди · переклад: Furunze, Вояка Schweik
+- [Пустельний панк](https://anitube.in.ua/3585-pustelniy-pank.html) · ? · 24/24 · complete · Бойовик, Еччі, Комедія, Надприродне, Пригоди, Шьонен · переклад: Endiff
+- [Раб спеціального призначення (1 сезон)](https://anitube.in.ua/4591-rab-specalnogo-priznachennya-1-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі, Шьонен · переклад: Furunze
+- [Раб спеціального призначення (2 сезон)](https://anitube.in.ua/5627-rab-specalnogo-priznachennya-2-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі · переклад: Ейдж, BeOk, Surgeon
+- [Раґна Крімзон](https://anitube.in.ua/4467-hhhana-krmzon.html) · ? · 24/24 · complete · Бойовик, Фентезі, Шьонен · переклад: Surgeon, nonheas, Anzya, tagil, Tanaroshu
+- [Радіант (1 сезон)](https://anitube.in.ua/4013-radyant.html) · ? · 21/21 · complete · Бойовик, Пригоди, Фентезі · переклад: Зореліт, K0wbassa
+- [Радіант (2 сезон)](https://anitube.in.ua/4797-radant-2.html) · ? · 21/21 · complete · Бойовик, Пригоди, Фентезі · переклад: K0wbassa
+- [Радіосигнал до дивачки](https://anitube.in.ua/4361-radosignal-do-divachki.html) · ? · 12/12 · complete · Буденність, Комедія, Фантастика · переклад: Yudgi
+- [Раеліана: Наречена герцога за контрактом](https://anitube.in.ua/4298-raelana-narechena-gercoga-za-kontraktom.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: AngelBagel, Akoman UA, MariEpic, І день і ночі
+- [Рай Ґрісайї](https://anitube.in.ua/2145-ray-rsayi.html) · ? · 10/10 · complete · Драма, Романтика, Школа · переклад: sei
+- [Райдужні дні](https://anitube.in.ua/2647-rayduzhn-dn.html) · ? · 24/24 · complete · Буденність, Комедія, Романтика · переклад: Lina, Romko, Рулет, ReverseDi
+- [Райський поцілунок](https://anitube.in.ua/2993-rayskiy-poclunok.html) · ? · 12/12 · complete · Буденність, Джьосей, Драма, Комедія, Романтика · переклад: Mirra, Houkiboshi, Dmexo
+- [Райські гарячі джерела](https://anitube.in.ua/4886-raysk-garyach-dzherela.html) · ? · 12/12 · complete · Еччі, Фентезі · переклад: JestAK
+- [РаКсефон](https://anitube.in.ua/1953-raks.html) · ? · 26/26 · complete · Драма, Меха, Шьонен · переклад: Мінус-один
+- [Раксефон: Сукупна Суголосність](https://anitube.in.ua/2199-raksefon-sukupna-sugolosnst.html) · ? · 1/1 · complete · Драма, Романтика, Фантастика · переклад: SamOdin
+- [Рамен від Рудого Кота](https://anitube.in.ua/4851-ramen-vd-rudogo-kota.html) · ? · 12/12 · complete · Комедія, Шьонен · переклад: Kit Anomaliya, Schalenabilka
+- [Рамуне: Лікар загадкових недуг](https://anitube.in.ua/5371-ramune-lkar-zagadkovih-nedug.html) · ? · 12/12 · complete · Детектив, Надприродне, Психологія, Шьонен · переклад: hikaru
+- [Ранма 1-2](https://anitube.in.ua/4991-ran-.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Комедія, Містика, Пригоди, Романтика · переклад: Ейдж, Hoffer, John Doe, Surgeon
+- [Ранма 1-2 (2 сезон)](https://anitube.in.ua/5510-r-1-2-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Комедія, Романтика · переклад: Ейдж, John Doe, Surgeon, Hoffer
+- [Рапсодія про довгі мандри по іншому світу](https://anitube.in.ua/3090-rapsodya-pro-dovg-mandri-po-nshomu-svtu.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: yamaha373
+- [РГ Веда](https://anitube.in.ua/5106-rg-veda.html) · ? · 2/2 · complete · Драма, Пригоди, Фентезі · переклад: Джек Ріден
+- [Ре-Кан!](https://anitube.in.ua/5113-r-a.html) · ? · 13/13 · complete · Комедія, Надприродне, Школа · переклад: K0wbassa
+- [Ре-Мейн](https://anitube.in.ua/4680-re-meyn.html) · ? · 12/12 · complete · Драма, Спорт, Школа · переклад: MadMax
+- [Реальна дівчина](https://anitube.in.ua/5854-realna-dvchina.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Iceblood
+- [Революціонерка Утена](https://anitube.in.ua/4232-revolyuconerka-utena.html) · ? · 39/39 · complete · Детектив, Драма, Комедія, Психологія, Фентезі · переклад: li_st, Бджілка
+- [Революціонерка Утена (Фільм)](https://anitube.in.ua/4926-revolyuconerka-utena-flm.html) · ? · 1/1 · complete · Драма, Фентезі, Школа · переклад: Бджілка, li_st
+- [Режим Пекло: Хардкорний геймер домінує в іншому світі зі сміттєвим балансом](https://anitube.in.ua/5666-rezhim-peklo-hardkorniy-geymer-domnuye-v-nshomu-svt-z-smttyevim-balansom.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Davoust
+- [Режим Пекло: Хардкорний геймер домінує в іншому світі зі сміттєвим балансом 2](https://anitube.in.ua/5939-rezhim-peklo-hardkorniy-geymer-domnuye-v-nshomu-svt-z-smttyevim-balansom-2.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Ейдж
+- [Реінкарнація безробітного 2: В інший світ на повному серйозі (2 сезон, 1 частина)](https://anitube.in.ua/4371-renkarnacya-bezrobtnogo-2-v-nshiy-svt-na-povnomu-seryoz-2-sezon-1-chastina.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Фентезі · переклад: Surgeon, Серафікус, Хоттабич, Sherond, IvanUlit, Ukrainskiygul
+- [Реінкарнація безробітного 2: В інший світ на повному серйозі (2 сезон, 2 частина)](https://anitube.in.ua/4734-renkarnacya-bezrobtnogo-2-v-nshiy-svt-na-povnomu-seryoz-2-sezon-2-chastina.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Файний леґінь, Twidunbr
+- [Реінкарнація безробітного: В інший світ на повному серйозі](https://anitube.in.ua/3725-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz.html) · ? · 11/11 · complete · Драма, Ісекай, Фентезі · переклад: Simona, Хоттабич, lillavka, Серафікус, Demesik, mogi
+- [Реінкарнація безробітного: В інший світ на повному серйозі (Частина 2)](https://anitube.in.ua/3863-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz-chastina-2.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Фентезі · переклад: Surgeon, Хоттабич, Серафікус
+- [Реінкарнація безробітного: В інший світ на повному серйозі 3 сезон](https://anitube.in.ua/5944-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz-3-sezon.html) · ? · 14/14 · complete · Драма, Еччі, Ісекай, Пригоди, Фентезі · переклад: Va'al, Surgeon
+- [Рейтинг короля](https://anitube.in.ua/3889-reyting-korolya.html) · ? · 23/23 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Рейтинг короля: Скарби хоробрості](https://anitube.in.ua/4303-reyting-korolya-skarbi-horobrost.html) · ? · 10/10 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Реквієм з мороку](https://anitube.in.ua/5788-rekvyem-z-moroku.html) · ? · 13/13 · complete · Детектив, Жахи, Історія, Надприродне, Психологія, Фентезі · переклад: Iceblood, Джек Ріден
+- [Реквієм по Фантому](https://anitube.in.ua/1828-fantom-rekvyem.html) · ? · 26/26 · complete · Драма, Пригоди · переклад: Maslinka, MadGuy
+- [Рекомендації для чудового життя онлайн](https://anitube.in.ua/3068-rekomendacyi-dlya-chudovogo-zhittya-onlayn.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: K0wbassa
+- [Рекомендації Івамото](https://anitube.in.ua/6005-rekomendacyi-vamoto.html) · ? · 12/12 · complete · Війна, Історія, Надприродне, Сейнен · переклад: Endiff
+- [Ресторанчик з іншого світу](https://anitube.in.ua/2941-restoranchik-z-nshogo-svtu.html) · ? · 12/12 · complete · Комедія, Містика, Фентезі · переклад: Wildfire
+- [Рецепт щастя](https://anitube.in.ua/3977-recept-schastya.html) · ? · 12/12 · complete · Буденність · переклад: Tako
+- [Рибка-бананка](https://anitube.in.ua/3342-ribka-bananka.html) · ? · 24/24 · complete · Бойовик, Драма, Пригоди, Шьоджьо · переклад: bills_spirit
+- [Ринок Тамако](https://anitube.in.ua/1706-rinok-tama.html) · ? · 12/12 · complete · Буденність, Комедія, Пригоди, Романтика · переклад: Gedet
+- [Рис руйнації маленької богині](https://anitube.in.ua/4844-ris-ruynacyi-malenkoyi-bogin.html) · ? · 13/13 · complete · Пригоди, Фантастика · переклад: NS4CH
+- [Рис руйнації маленької богині: Щоденник рисівницва Кокорови](https://anitube.in.ua/5705-ris-ruynacyi-malenkoyi-bogin-schodennik-risvnicva-kokorovi.html) · ? · 2/2 · complete · Пригоди, Фантастика · переклад: NS4CH
+- [Ріж Рубай](https://anitube.in.ua/1932-rzh-rubay.html) · ? · 24/24 · complete · Еччі, Комедія, Пригоди, Фентезі · переклад: Deus
+- [Різнобарв'я](https://anitube.in.ua/1970-rznobarvya.html) · ? · 1/1 · complete · Буденність, Драма, Фантастика · переклад: Gwean, Maslinka
+- [Рік і Морті: Аніме](https://anitube.in.ua/4915-rk-mort-anme.html) · ? · 10/10 · complete · Комедія, Пародія, Пригоди, Фантастика · переклад: Anoxer
+- [Рілайф](https://anitube.in.ua/2492-rlayf.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Simona, Kitsune studio
+- [Рілайф - Фінальний розділ](https://anitube.in.ua/3180-rlayf-fnalniy-rozdl.html) · ? · 4/4 · complete · Буденність, Комедія · переклад: Simona, Kitsune studio
+- [Рілаккума та Каору-сан](https://anitube.in.ua/3497-rlakkuma-ta-kaoru-san.html) · ? · 13/13 · complete · Буденність, Для дітей, Комедія · переклад: Току, Furunze
+- [Рінкай!](https://anitube.in.ua/4749-rnkay.html) · ? · 12/12 · complete · Спорт · переклад: Ейдж
+- [Робін — мисливиця на відьом](https://anitube.in.ua/3179-robn-mislivicya-na-vdom.html) · ? · 26/26 · complete · Драма, Містика, Надприродне · переклад: Wildfire
+- [Робін Гуд](https://anitube.in.ua/2239-robn-gud.html) · ? · 52/52 · complete · Пригоди, Романтика, Фентезі · переклад: —
+- [РобіХачі](https://anitube.in.ua/5458-robhach.html) · ? · 12/12 · complete · Комедія, Пригоди, Фантастика · переклад: Flayzer
+- [Робот на дорозі](https://anitube.in.ua/2888-robot-na-doroz-robot-on-the-road.html) · ? · 1/1 · complete · Комедія, Фантастика · переклад: Sensetivity
+- [Робота для голосу](https://anitube.in.ua/1802-robota-dlya-golosu.html) · ? · 2/2 · complete · Еччі, Комедія · переклад: Sensetivity
+- [Робота клітин (1 сезон)](https://anitube.in.ua/3242-robota-kltin.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: K0wbassa
+- [Робота Клітин: Код «Чорний»](https://anitube.in.ua/3720-robota-kltin-kod-chorniy.html) · ? · 13/13 · complete · Бойовик, Пригоди, Сейнен · переклад: Maslinka, K0wbassa
+- [Робота клітин!! (Сезон 2)](https://anitube.in.ua/3718-robota-kltin-sezon-2.html) · ? · 8/8 · complete · Комедія, Шьонен · переклад: Maslinka
+- [Робота!!](https://anitube.in.ua/2187-robot.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Mao, Marianna, Tesu, tagil, lazy_mlyn4ik, DeT
+- [Роботи для Рюо Буде Вдосталь!](https://anitube.in.ua/4814-roboti-dlya-ryuo-bude-vdostal.html) · ? · 12/12 · complete · Комедія · переклад: Джек Ріден
+- [Родом з Абіса (1 сезон)](https://anitube.in.ua/3214-rodom-z-absa-1-sezon.html) · ? · 13/13 · complete · Драма, Містика, Надприродне, Пригоди, Фентезі · переклад: Areyssword, Fura, Mell MS
+- [Родом з Абіса: Мандрівні сутінки](https://anitube.in.ua/6227-rodom-z-absa-mandrvn-sutnki.html) · ? · 1/1 · complete · Готика, Драма, Містика, Пригоди, Фантастика, Фентезі · переклад: Va'al
+- [Родом з Абіса: Світанок глибинної душі](https://anitube.in.ua/3703-rodom-z-absa-svtanok-glibinnoyi-dush.html) · ? · 1/1 · complete · Детектив, Драма, Пригоди, Фантастика, Фентезі · переклад: Areyssword, Simona, Mell MS
+- [Родом з Абіса: Світанок мандрівки](https://anitube.in.ua/6025-rodom-z-absa-svtanok-mandrvki.html) · ? · 1/1 · complete · Готика, Драма, Містика, Пригоди, Фантастика, Фентезі · переклад: Va'al, TheThinkingOne, Raddy
+- [Родом з Абіса. Золоте місто палаючого сонця (2 сезон)](https://anitube.in.ua/4016-rodom-z-absa-zolote-msto-palayuchogo-soncya-2-sezon.html) · ? · 12/12 · complete · Детектив, Драма, Пригоди, Фантастика, Фентезі · переклад: Surgeon, Areyssword, Fura
+- [Роза пустелі: Сніговий апокаліпсис](https://anitube.in.ua/5492-roza-pustel-sngoviy-apokalpsis.html) · ? · 1/1 · complete · Бойовик · переклад: Altron320
+- [Розарій + вампір (1 сезон)](https://anitube.in.ua/34-rozary-vampr.html) · ? · 13/13 · complete · Еччі, Комедія, Містика, Романтика · переклад: MetalFreak
+- [Розарій + вампір Цьом2 (2 сезон)](https://anitube.in.ua/70-rozary-vampr-com2.html) · ? · 13/13 · complete · Еччі, Комедія, Містика, Романтика, Школа · переклад: MetalFreak
+- [Роззброєння (1 сезон)](https://anitube.in.ua/3476-rozzbroyennya.html) · ? · 12/12 · complete · Бойовик, Сейнен, Фантастика · переклад: Simona
+- [Роззброєння (2 сезон)](https://anitube.in.ua/3612-rozzbroyennya-2.html) · ? · 12/12 · complete · Бойовик, Драма, Сейнен, Фантастика · переклад: Simona
+- [Розкажи-но Галю!](https://anitube.in.ua/2631-rozkazhi-no-galyu.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: EvGaS, Uta
+- [Розквіт](https://anitube.in.ua/3145-rozkvt.html) · ? · 1/1 · complete · Драма, Історія, Музичний, Психологія · переклад: AckiyBolt
+- [Розквіт взірцевої діви](https://anitube.in.ua/5684-rozkvt-vzrcevoyi-dvi.html) · ? · 25/25 · complete · Комедія, Шьоджьо · переклад: NS4CH
+- [Розквітає квітка серед руїн](https://anitube.in.ua/5158-rozkvtaye-kvtka-sered-ruyin.html) · ? · 12/12 · complete · Драма, Школа · переклад: Ейдж, Homuyakiren
+- [Розкішний парк Амаґі](https://anitube.in.ua/4229-rozkshniy-park-amag.html) · ? · 13/13 · complete · Драма, Комедія, Фентезі · переклад: Shermahn
+- [Розлючена панночка присягнула помститися: Я розтрощу батьківщину силою магічної книги](https://anitube.in.ua/5970-rozlyuchena-pannochka-prisyagnula-pomstitisya-ya-roztroschu-batkvschinu-siloyu-magchnoyi-knigi.html) · ? · 12/12 · complete · Драма, Фентезі · переклад: Banshee
+- [Розповідь про кита, що закохався в субмарину](https://anitube.in.ua/5765-rozpovd-pro-kita-scho-zakohavsya-v-submarinu.html) · ? · 1/1 · complete · Драма, Для дітей, Історія · переклад: Altron320
+- [Розпусний райончик / Ув'язнений у хтивому житловому комплексі](https://anitube.in.ua/5843-rozpusniy-rayonchik-uvyazneniy-u-htivomu-zhitlovomu-kompleks.html) · ? · 12/12 · complete · Еротика, Комедія, Надприродне · переклад: Banshee, 37ий
+- [Рок — це заняття для леді](https://anitube.in.ua/5266-rok-ce-zanyattya-dlya-led.html) · ? · 13/13 · complete · Музичний, Школа · переклад: Ейдж, K0wbassa, Sinko, Gubr, Сокирка
+- [Рок Шоу!!](https://anitube.in.ua/4493-rok-shou.html) · ? · 12/12 · complete · Комедія, Музичний, Фентезі · переклад: Jeremy5225, Горілка з Перцем
+- [Романтична комедія, де подруга дитинства нізащо не програє](https://anitube.in.ua/3803-romantichna-komedya-de-podruga-ditinstva-nzascho-ne-prograye.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Surgeon
+- [Романтичної комедії між друзями дитинства не буває](https://anitube.in.ua/5618-romantichnoyi-komedyi-mzh-druzyami-ditinstva-ne-buvaye.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Сноу, MadMax
+- [Ромео та Джульєта](https://anitube.in.ua/3149-romeo-ta-dzhulyeta-.html) · ? · 24/24 · complete · Драма, Історія, Романтика, Фентезі · переклад: AniSky
+- [Росомаха](https://anitube.in.ua/5349-rosomaha.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Драма · переклад: Yeskind
+- [РПГ на всі часи (1 сезон)](https://anitube.in.ua/1760-rpg-na-vs-chasi.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: MadGuy
+- [РПГ на всі часи (2 сезон)](https://anitube.in.ua/1820-rpg-na-vs-chasi-2.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика · переклад: MadGuy
+- [Рубаки](https://anitube.in.ua/2682-rubaki.html) · ? · 26/26 · complete · Комедія, Пригоди, Фентезі · переклад: EvGaS
+- [Рудоволоса Білосніжка](https://anitube.in.ua/2450-rudovolosa-blosnzhka.html) · ? · 24/24 · complete · Пригоди, Фентезі, Шьоджьо · переклад: bills_spirit
+- [Руйнівник Джо](https://anitube.in.ua/4642-ruynvnik-dzho.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фантастика · переклад: R. Neve
+- [Руйнівник Небесних Сфер](https://anitube.in.ua/4526-ruynvnik-nebesnih-sfer.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Пригоди, Романтика · переклад: BTTHUA
+- [Руйнівник Небесних Сфер (2 сезон)](https://anitube.in.ua/4527-ruynvnik-nebesnih-sfer-2nd-season.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Історія, Пригоди, Романтика, Фентезі · переклад: BTTHUA, Raffaelle
+- [Руйнівник небесних сфер (4 сезон)](https://anitube.in.ua/5469-ruynvnik-nebesnih-sfer-4-sezon.html) · ? · 24/24 · complete · Бойове мистецтво, Бойовик, Надприродне, Пригоди, Романтика, Фентезі · переклад: Raffaelle
+- [Руйнівник небесних сфер (5 сезон)](https://anitube.in.ua/5564-ruynvnik-nebesnih-sfer-5-sezon.html) · ? · 209/209 · complete · Бойове мистецтво, Бойовик, Пригоди, Фентезі · переклад: Raffaelle
+- [Руйнівник Небесних Сфер 3](https://anitube.in.ua/5191-ruynvnik-nebesnih-sfer-3.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Надприродне, Пригоди, Романтика, Фентезі · переклад: Raffaelle
+- [Руйнівник небесних сфер Трирічна угода](https://anitube.in.ua/5533-ruynvnik-nebesnih-sfer-trirchna-ugoda.html) · ? · 13/13 · complete · Бойове мистецтво, Бойовик, Фентезі · переклад: Raffaelle
+- [Руки геть від Клубу Анімації!](https://anitube.in.ua/3519-ruki-get-vd-klubu-anmacyi.html) · ? · 12/12 · complete · Комедія, Пригоди, Сейнен, Школа · переклад: K0wbassa
+- [Руки геть Котесаші!](https://anitube.in.ua/5519-ruki-get-kotesash.html) · ? · 12/12 · complete · Еччі, Спорт · переклад: Zmiona
+- [Русалонька – принцеса підводного королівства](https://anitube.in.ua/3313-rusalonka-princesa-pdvodnogo-korolvstva.html) · ? · 1/1 · complete · Романтика, Фентезі, Шьоджьо · переклад: Олеся Левицька
+- [Сага про Вінланд (1 сезон)](https://anitube.in.ua/3421-saga-pro-vnland.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Akoman UA, Pix, Surgeon, LiltingLingo
+- [Сага про Вінланд (сезон 2)](https://anitube.in.ua/4183-saga-pro-vnland-sezon-2.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Maslinka, Хоттабич, Surgeon
+- [Сага про Гортензію](https://anitube.in.ua/4699-saga-pro-gortenzyu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster
+- [Сага про обручки (2 сезон)](https://anitube.in.ua/5580-saga-pro-obruchki-2.html) · ? · 13/13 · complete · Бойовик, Еччі, Ісекай, Романтика, Сейнен, Фентезі · переклад: KatMaster
+- [Сад Богів Кусунокі](https://anitube.in.ua/5836-sad-bogv-kusunok.html) · ? · 12/12 · complete · Буденність, Надприродне, Фентезі · переклад: Рулет, Banshee
+- [Сад слів](https://anitube.in.ua/1817-sad-clv.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Gedet, Sensetivity
+- [Сад спогадів](https://anitube.in.ua/5461-sad-spogadv.html) · ? · 1/1 · complete · Буденність, Драма, Романтика · переклад: Надія, Anzya
+- [Садистська суміш](https://anitube.in.ua/3056-sadistska-sumsh.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Саке Вакако](https://anitube.in.ua/3033-sake.html) · ? · 12/12 · complete · Буденність, Шьонен · переклад: Sashi Chak
+- [Самітниця-рокер!](https://anitube.in.ua/4112-samtnicya-roker.html) · ? · 12/12 · complete · Буденність, Комедія, Музичний · переклад: Aishin
+- [Самотнє небо](https://anitube.in.ua/2055-samotnye-nebo.html) · ? · 12/12 · complete · Еротика, Романтика, Шьонен · переклад: Surgeon
+- [Самотній замок у дзеркалі](https://anitube.in.ua/4402-samotny-zamok-u-dzerkal.html) · ? · 1/1 · complete · Детектив, Драма, Фентезі · переклад: Ейдж
+- [Самурай епохи Мейджі: 1874](https://anitube.in.ua/5337-samuray-epohi-meydzh-1874.html) · ? · 10/10 · complete · Бойовик, Історія · переклад: Azagzal, Raddy
+- [Самурай Чамплу](https://anitube.in.ua/21-samu.html) · ? · 26/26 · complete · Бойове мистецтво, Історія, Пригоди, Шьонен · переклад: Tanaroshu
+- [Санда](https://anitube.in.ua/5514-svyatiy-mikolay.html) · ? · 12/12 · complete · Бойовик, Містика, Школа · переклад: Furunze
+- [Санкареа](https://anitube.in.ua/24-snka.html) · ? · 12/12 · complete · Еччі, Зомбі, Комедія, Містика, Романтика · переклад: Gedet, MetalFreak
+- [Санкареа ОВА](https://anitube.in.ua/43-sana-ova.html) · ? · 2/2 · complete · Еччі, Жахи, Комедія, Романтика, Фентезі · переклад: MetalFreak
+- [Санні бой](https://anitube.in.ua/3812-sann-boy.html) · ? · 12/12 · complete · Ісекай, Фантастика · переклад: Di-Vers
+- [Сарусубері. Дочка Хокусая](https://anitube.in.ua/2398-sarusuber-dochka-hokusaya.html) · ? · 1/1 · complete · Драма, Історія, Надприродне · переклад: bills_spirit
+- [Сасакі та Міяно](https://anitube.in.ua/3912-sasak-ta-myano.html) · ? · 12/12 · complete · Буденність, Шьонен-аї, Школа · переклад: Surgeon, Anatoly136UA, Luthien
+- [Сасакі та Міяно: Випуск](https://anitube.in.ua/4725-sasak-ta-myano-vipusk.html) · ? · 1/1 · complete · Буденність, Романтика, Шьонен-аї, Школа · переклад: Luthien
+- [Сасакі та Міяно: Маленька пригода, яка сталася до того, як він усвідомив свої почуття](https://anitube.in.ua/4888-sasak-ta-myano-malenka-prigoda-yaka-stalasya-do-togo-yak-vn-usvdomiv-svoyi-pochuttya.html) · ? · 1/1 · complete · Школа · переклад: Luthien
+- [Сасакі та Пі](https://anitube.in.ua/4650-sasak-ta-p.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Legat, NS4CH, Davust, Nika, Legat (https://t.me/Legat_translate)
+- [Сатана на заробітках  (2 сезон, 1 частина)](https://anitube.in.ua/4030-satana-na-zarobtkah-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Фентезі · переклад: MadGuy, Yunko
+- [Сатана на підробітку!! (2 сезон, 2 частина)](https://anitube.in.ua/4410-satana-na-pdrobtku-2-sezon-2-chastina.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: AngelBagel
+- [Свинячий рамен з Хакати](https://anitube.in.ua/5189-svinyachiy-ramen-z-hakati.html) · ? · 12/12 · complete · Бойовик, Детектив · переклад: Azagzal
+- [Світ відомий лиш богу   - 100% Магічна ☆Зірка Канон](https://anitube.in.ua/4690-svt-vdomiy.html) · ? · 1/1 · complete · Музичний, Шьонен · переклад: Legat
+- [Світ відомий лиш богу  ОВА - Чотири дівчини плюс один Ідол](https://anitube.in.ua/4672-svt-vdomiy-lish-bogu-ova-chotiri-dvchini-plyus-odin-dol.html) · ? · 1/1 · complete · Комедія, Музичний, Надприродне, Шьонен · переклад: Legat
+- [Світ відомий лиш Богу (2 сезон)](https://anitube.in.ua/4534-svt-vdomiy-lish-bogu-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Світ врятують авантюристи, які не вірять в людство](https://anitube.in.ua/4169-svt-vryatuyut-avantyuristi-yak-ne-vryat-v-lyudstvo.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Kagawa, Yeskind
+- [Світ танцює](https://anitube.in.ua/5929-svt-tancyuye.html) · ? · 13/13 · complete · Драма, Історія, Музичний, Сейнен · переклад: Maslinka, Ейдж, Trash
+- [Світ Удону Поко](https://anitube.in.ua/3744-svt-udonu-poko.html) · ? · 12/12 · complete · Буденність, Сейнен, Фентезі · переклад: OriginalBacer, Luthien
+- [Світанкова Йона](https://anitube.in.ua/2430-svtankova-yna.html) · ? · 24/24 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: bills_spirit, Marí
+- [Світанкова Пісня Лу](https://anitube.in.ua/3139-svtankova-psnya-lu.html) · ? · 1/1 · complete · Музичний, Пригоди, Фентезі · переклад: Furunze, ION
+- [Світанок Відьми](https://anitube.in.ua/3965-svtanok-vdmi.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Akoman UA
+- [Сворд Арт Онлайн / Мистецтво Меча Онлайн (1 сезон)](https://anitube.in.ua/54-sao.html) · ? · 25/25 · complete · Бойове мистецтво, Пригоди, Романтика, Фентезі · переклад: Gedet, Danyil Vas
+- [Сворд Арт Онлайн / Мистецтво Меча Онлайн (2 сезон)](https://anitube.in.ua/1998-svord-art-onlayn-2-sezon.html) · ? · 24/24 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Gedet, Legat
+- [Сворд Арт Онлайн: Алісізація - Війна за Підсвіт. Частина 1 (2 сезон)](https://anitube.in.ua/3485-svord-art-onlayn-alszacya-vyna-za-pdsvt-chastina-1-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сворд Арт Онлайн: Алісізація - Війна за Підсвіт. Частина 2](https://anitube.in.ua/3615-svord-art-onlayn-alszacya-vyna-za-pdsvt-chastina-2-3-sezon.html) · ? · 11/11 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сворд Арт Онлайн: Алісізація (сезон 3)](https://anitube.in.ua/3269-svord-art-onlayn-alszacya.html) · ? · 24/24 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сворд Арт Онлайн: Ординал Скейл](https://anitube.in.ua/3032-svord-art-onlayn-ordinal-skeyl.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Романтика, Фентезі · переклад: MadGuy
+- [Свята Сесилія та Пастор Лоуренс](https://anitube.in.ua/4407-svyata-sesilya-ta-pastor-lourens.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Шьонен · переклад: Shiman, Yeskind, Tenzo
+- [Святі юнаки](https://anitube.in.ua/1983-svyat-yunaki.html) · ? · 1/1 · complete · Буденність, Комедія · переклад: bills_spirit
+- [Святі юнаки ОВА](https://anitube.in.ua/3800-svyat-yunaki-ova.html) · ? · 2/2 · complete · Буденність, Комедія, Сейнен · переклад: bills_spirit
+- [Свято ляльок / Хінамацурі](https://anitube.in.ua/3190-svyato-lyalok.html) · ? · 12/12 · complete · Буденність, Комедія, Надприродне, Фантастика, Шьонен · переклад: Surgeon
+- [Святу, яку через її досконалість визнали непривабливою та розірвали заручини, продають у сусідню країну](https://anitube.in.ua/5264-svyatu-yaku-cherez-yiyi-doskonalst-viznali-neprivablivoyu-ta-rozrvali-zaruchini-prodayut-u-susdnyu-krayinu.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Optimist
+- [Священна любов](https://anitube.in.ua/1755-svyaschenna-lyubov.html) · ? · 1/1 · complete · Комедія, Романтика · переклад: Kaoru kimi-sama
+- [Священна Сімка](https://anitube.in.ua/5258-svyaschenna-smka.html) · ? · 12/12 · complete · Бойовик, Фантастика, Школа · переклад: Endiff
+- [Сейлор Воїтельки, Перетворіться!](https://anitube.in.ua/4647-seylor-voyitelki-peretvortsya.html) · ? · 1/1 · complete · Драма, Комедія, Махо-шьоджьо, Романтика · переклад: Ashim Nikoros
+- [Сейлор Мун (1 сезон)](https://anitube.in.ua/4152-seylor-mun-1-sezon.html) · ? · 46/46 · complete · Романтика · переклад: Ryanha Son, Бджілка
+- [Сейлор Мун (5 сезон)](https://anitube.in.ua/2064-seylor-mun-5-sezon.html) · ? · 34/34 · complete · Комедія, Пригоди, Фантастика · переклад: —
+- [Сейлор Мун R (2 сезон)](https://anitube.in.ua/4687-seylor-mun-r-2-sezon.html) · ? · 43/43 · complete · Романтика, Фентезі · переклад: Бджілка
+- [Сейлор Мун R: Обіцянка троянди](https://anitube.in.ua/4693-seylor-mun-r-obcyanka-troyandi.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Ashim Nikoros, Kuromi, Veila
+- [Сейлор Мун S (3 сезон)](https://anitube.in.ua/5211-seylor-mun-s-3-sezon.html) · ? · 38/38 · complete · Романтика, Фентезі · переклад: Бджілка
+- [Сейлор Мун S: Коханий принцеси Каґуї](https://anitube.in.ua/4559-seylor-mun-s-kohaniy-princesi-kaguyi.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Романтика, Фентезі · переклад: Ryanha Son, Gelena Tkaczenko
+- [Секірей (1 сезон)](https://anitube.in.ua/5607-sekrey-1-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія · переклад: K0wbassa
+- [Секірей: Чисті заручини  (2 сезон)](https://anitube.in.ua/5860-sekrey-chist-zaruchini-2-sezon.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Надприродне, Романтика, Сейнен · переклад: K0wbassa
+- [Селянин 999 рівня](https://anitube.in.ua/5931-selyanin-999-rvnya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Va'al
+- [Семеро святих](https://anitube.in.ua/3341-semero-svyatih.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Махо-шьоджьо, Надприродне, Романтика, Фентезі, Школа, Шьонен · переклад: SHEVA777
+- [Семиденна війна](https://anitube.in.ua/4067-semidenna-vyna.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія · переклад: Monya
+- [Сен та Чіхіро у полоні духів / Віднесені привидами](https://anitube.in.ua/1819-u-polon-duhv.html) · ? · 1/1 · complete · Драма, Надприродне, Пригоди · переклад: Мінус-один, KingGalant, Vikkocchka, Ory
+- [Сенкорол](https://anitube.in.ua/2431-sen.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: Морейн
+- [Сенкорол. Підключення](https://anitube.in.ua/3549-senkorol-pdklyuchennya.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Areyssword, Aspid
+- [Сервамп](https://anitube.in.ua/2503-serv.html) · ? · 12/12 · complete · Бойовик, Джьосей, Комедія, Містика · переклад: sei
+- [Сервамп: Аліса в саду](https://anitube.in.ua/5472-servamp-alsa-v-sadu.html) · ? · 1/1 · complete · Бойовик, Джьосей, Фентезі · переклад: Надія, Anzya
+- [Серця Пандори](https://anitube.in.ua/2385-sercya-pandori.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі · переклад: Mariposa, Aspid
+- [Сестри-відьми Йойо та Нене](https://anitube.in.ua/2083-sestri-vdmi-yoyo-ta-nene-magical-sisters-yoyo-nene.html) · ? · 1/1 · complete · Для дітей, Махо-шьоджьо, Фантастика · переклад: bills_spirit
+- [Си-Віс Звук героїв](https://anitube.in.ua/5536-si-vs-zvuk-geroyiv.html) · ? · 24/24 · complete · Музичний, Фантастика · переклад: Va'al
+- [Сила святої всеосяжна](https://anitube.in.ua/4339-sila-svyatoyi-vseosyazhna.html) · ? · 12/12 · complete · Буденність, Ісекай, Романтика, Фентезі · переклад: Кручений Панич, Nyavka
+- [Сила святої всеосяжна (Сезон 2)](https://anitube.in.ua/4505-sila-svyatoyi-vseosyazhna-sezon-2.html) · ? · 12/12 · complete · Ісекай, Романтика, Фентезі · переклад: Nyavka
+- [Симфоґір](https://anitube.in.ua/5110-simfor.html) · ? · 13/13 · complete · Бойовик, Музичний, Фантастика · переклад: Legat, Surgeon
+- [Синдуальність: Нуар](https://anitube.in.ua/4438-sindualnst-nuar.html) · ? · 24/24 · complete · Фантастика · переклад: Любисток
+- [Синій екзорцист: За снігом (4 сезон)](https://anitube.in.ua/5025-siny-ekzorcist-za-sngom-4-sezon.html) · ? · 12/12 · complete · Бойовик, Надприродне, Шьонен · переклад: Animesh
+- [Синій екзорцист: Сага блакитної ночі (5 сезон)](https://anitube.in.ua/5197-siny-ekzorcist-saga-blakitnoyi-noch-5-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Надприродне, Школа, Шьонен · переклад: Горілка з Перцем
+- [Синій оркестр (1 сезон)](https://anitube.in.ua/4301-siny-orkestr.html) · ? · 24/24 · complete · Драма, Музичний, Школа · переклад: Надія, Sato
+- [Синя в'язниця (1 сезон)](https://anitube.in.ua/4106-sinya-vyaznicya-1-sezon.html) · ? · 24/24 · complete · Спорт, Шьонен · переклад: Plyuh, Petrichor, Zero, nonheas, ChikiDUB
+- [Синя в'язниця (2 сезон)](https://anitube.in.ua/4996-sinya-vyaznicya-2-sezon.html) · ? · 14/14 · complete · Спорт, Шьонен · переклад: Surgeon, Назар, taero, Рей Рей, nonheas, Brook, Delta, fantasma, Christopher, Niki
+- [Синя вязниця: Епізод Наґі](https://anitube.in.ua/5010-sinya-vyaznicya-epzod-na.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: Delta, Відьма, onedezz
+- [Система власного порятунку для мерзотного лиходія](https://anitube.in.ua/5979-sistema-vlasnogo-poryatunku-dlya-merzotnogo-lihodya.html) · ? · 10/10 · complete · Драма, Ісекай, Історія, Комедія, Фентезі · переклад: Sacrifau
+- [Сільський дядько стає майстром меча](https://anitube.in.ua/5275-slskiy-dyadko-staye-maystrom-mecha.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Morys
+- [Сільський дядько стає майстром меча (2 сезон)](https://anitube.in.ua/5985-slskiy-dyadko-staye-maystrom-mecha-2-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Morys
+- [Сільський лікар](https://anitube.in.ua/2162-slskiy-lkar.html) · ? · 1/1 · complete · Драма · переклад: Олекса Логвиненко
+- [Сім Смертних Гріхів](https://anitube.in.ua/2219-sm-smertnih-grhv.html) · ? · 24/24 · complete · Пригоди, Фентезі, Шьонен · переклад: bills_spirit, KingGalant, Rain, ENXICHI
+- [Сім Смертних Гріхів - Сліди Священної Війни](https://anitube.in.ua/2630-sm-smertnih-grhv-sldi-svyaschennoyi-vyni.html) · ? · 4/4 · complete · Еччі, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів: Прокляття світла](https://anitube.in.ua/5730-sm-smertnih-grhv-proklyattya-svtla.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: СКО
+- [Сім Смертних Гріхів. В'язні небес](https://anitube.in.ua/3358-sm-smertnih-grhv-vyazn-nebes.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Відродження Заповідей](https://anitube.in.ua/3186-sm-smertnih-grhv-vdrodzhennya-zapovdey.html) · ? · 24/24 · complete · Бойовик, Надприродне, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Гнів Богів](https://anitube.in.ua/3496-sm-smertnih-grhv-gnv-bogv.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Образа Единбурга. Частина 1](https://anitube.in.ua/5160-sm-smertnih-grhv-obraza-edinburga-chastina-1.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Образа Единбурга. Частина 2](https://anitube.in.ua/5161-sm-smertnih-grhv-obraza-edinburga-chastina-2.html) · ? · 1/1 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім Смертних Гріхів. Суд Гніву](https://anitube.in.ua/3743-sm-smertnih-grhv-sud-gnvu.html) · ? · 24/24 · complete · Бойовик, Надприродне, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Чотири лицарі Апокаліпсису (1 сезон)](https://anitube.in.ua/4513-sm-smertnih-grhv-chotiri-licar-apokalpsisu.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім смертних гріхів. Чотири лицарі Апокаліпсису (2 сезон)](https://anitube.in.ua/5027-sm-smertnih-grhv-chotiri-licar-apokalpsisu-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: bills_spirit
+- [Сім'я Оомуро: Любі сестри](https://anitube.in.ua/4907-smya-oomuro-lyub-sestri.html) · ? · 1/1 · complete · Комедія, Школа · переклад: Legat, Teenolder
+- [Сім'я шпигуна (2 сезон)](https://anitube.in.ua/4491-smya-shpiguna-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Suit0n, Сноу, Серафікус, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Surgeon
+- [Сім'я шпигуна (сезон 3)](https://anitube.in.ua/5505-smya-shpiguna-sezon-3.html) · ? · 13/13 · complete · Комедія · переклад: Maslinka, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Серафікус, Surgeon
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 1)](https://anitube.in.ua/3948-smya-shpiguna-shpigun-ta-smya-sezon-1-chastina-1.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Simona, Aspid, dlggsub, Серафікус
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 2)](https://anitube.in.ua/4087-smya-shpiguna-2.html) · ? · 13/13 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, dlggsub, Simona, Aspid, Серафікус
+- [Сім'я шпигуна. Код «Білий»](https://anitube.in.ua/4936-anya-flm.html) · ? · 1/1 · complete · Бойовик, Комедія, Шьонен · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Файний леґінь
+- [Сімейка Мінамі](https://anitube.in.ua/4146-smeyka-mnam.html) · ? · 13/13 · complete · Буденність, Комедія, Школа · переклад: Hoffer
+- [Сімейне життя легковажної відьми](https://anitube.in.ua/4485-smeyne-zhittya-legkovazhnoyi-vdmi.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Хоттабич
+- [Сімейні труднощі родини Яґамі](https://anitube.in.ua/3661-smeyn-trudnosch-rodini-yagam.html) · ? · 3/3 · complete · Буденність, Комедія · переклад: Kohinsan
+- [Сімя Оомуро - Фільм 2: Любі Друзі](https://anitube.in.ua/4992-smya-oomuro-flm-2-lyub-druz.html) · ? · 1/1 · complete · Комедія, Школа · переклад: Legat
+- [Сістер Левелінг](https://anitube.in.ua/6154-sster-levelng.html) · ? · 1/1 · complete · Пародія · переклад: Олександр Омецінський
+- [Сісти на поїзд X](https://anitube.in.ua/2283-ssti-na-poyizd-x.html) · ? · 1/1 · complete · Драма, Містика · переклад: Sashi Chak
+- [СІТІ](https://anitube.in.ua/5413-st.html) · ? · 13/13 · complete · Буденність, Комедія, Сейнен · переклад: Gedet, AngelBagel
+- [Скажений бик з 34-го](https://anitube.in.ua/3618-skazheniy-bik-z-34-go.html) · ? · 4/4 · complete · Бойовик, Еротика, Комедія · переклад: Дядько Ґрей
+- [Скажи: «я тебе кохаю»](https://anitube.in.ua/4264-skazhi-ya-tebe-kohayu.html) · ? · 13/13 · complete · Драма, Романтика, Шьоджьо, Школа · переклад: Darina Foxx, AniPanda, K0wbassa, Lea
+- [Сказання про Арслана (1 сезон)](https://anitube.in.ua/2129-skazannya-pro-arslana-1-sezon.html) · ? · 25/25 · complete · Історія, Пригоди, Фентезі · переклад: bills_spirit
+- [Сказання про Арслана. Танок піщаної бурі / Сказання про Арслана [ТБ-2]](https://anitube.in.ua/2516-skazannya-pro-arslana-tanok-pschanoyi-bur.html) · ? · 8/8 · complete · Пригоди, Фентезі · переклад: bills_spirit
+- [Сказання про безодню](https://anitube.in.ua/5914-skazannya-pro-bezodnyu.html) · ? · 26/26 · complete · Драма, Пригоди, Фентезі · переклад: Endiff
+- [Сказання про демонів сакури](https://anitube.in.ua/3580-hakuouki.html) · ? · 12/12 · complete · Бойовик, Джьосей, Драма, Історія, Надприродне · переклад: Simona
+- [Сказання про демонів сакури: Арка блакитної крові (2 сезон)](https://anitube.in.ua/3857-skazannya-pro-demonv-sakuri-arka-blakitnoyi-krov.html) · ? · 10/10 · complete · Бойовик, Джьосей, Драма, Історія, Надприродне · переклад: Simona
+- [Скарлет](https://anitube.in.ua/6228-skarlet.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: —
+- [Скейт: Безкінечність](https://anitube.in.ua/3735-skeyt-bezknechnst.html) · ? · 12/12 · complete · Комедія, Спорт · переклад: Surgeon
+- [Скейт: Нескінченність EXTRA PART](https://anitube.in.ua/5247-skeyt-nesknchennst-extra-part.html) · ? · 1/1 · complete · Комедія, Спорт · переклад: taero, al.komis
+- [Скільки кіло потягнеш ти?](https://anitube.in.ua/3422-sklki-klo-potyagnesh-ti.html) · ? · 12/12 · complete · Еччі, Комедія · переклад: Surgeon
+- [Складне життя другорядного персонажа в отоме-грі](https://anitube.in.ua/3962-u-pastc-simulyatora-pobachen.html) · ? · 12/12 · complete · Ісекай, Романтика, Фентезі, Школа · переклад: PhilosophUA, Bicolino34, Liben
+- [Скляний Океан](https://anitube.in.ua/4104-sklyaniy-okean.html) · ? · 1/1 · complete · Драма, Для дітей, Фентезі · переклад: Kohut
+- [Скринька Морьо](https://anitube.in.ua/5999-skrinka-moro.html) · ? · 13/13 · complete · Детектив, Містика, Надприродне, Психологія · переклад: taero
+- [Скромні герої. Краб, яйце та невидимка](https://anitube.in.ua/3802-skromn-geroyi-krab-yayce-ta-nevidimka.html) · ? · 3/3 · complete · Бойовик, Драма, Пригоди, Фентезі · переклад: VERЛань Group
+- [Слабкий п'яти тисячорічний дракон-вегетаріанець (1 сезон)](https://anitube.in.ua/4050-slabkiy-pyati-tisyachorchniy-drakon-vegetaranec.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Yeskind
+- [Слабкий п'яти тисячорічний дракон-вегетаріанець (2 сезон)](https://anitube.in.ua/5000-slabkiy-pyati-tisyachorchniy-drakon-vegetaranec-2-sezon.html) · ? · 12/12 · complete · Комедія, Пригоди, Фентезі · переклад: Yeskind
+- [Славнозвісний / Прославлений](https://anitube.in.ua/3999-slavnozvsniy.html) · ? · 26/26 · complete · Бойовик, Драма, Фантастика, Фентезі · переклад: Fanat22012
+- [Слідець-трихофіл Інаба / Трихогенний детектив Інаба](https://anitube.in.ua/5317-sldec-trihofl-naba-trihogenniy-detektiv-naba.html) · ? · 12/12 · complete · Детектив, Комедія, Фентезі, Шьонен · переклад: Свічка, Endiff
+- [Слова бурують, як бульбашки в пляшці](https://anitube.in.ua/3836-slova-buruyut-yak-bulbashki-v-plyashc.html) · ? · 1/1 · complete · Драма, Музичний, Романтика · переклад: нетфлікс
+- [Службовці та служба](https://anitube.in.ua/5126-sluzhbovc-ta-sluzhba.html) · ? · 13/13 · complete · Комедія · переклад: Джек Ріден, Sinko
+- [Слухай мене, хвиле!](https://anitube.in.ua/3574-sluhay-mene-hvile.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Сейнен · переклад: спільнота SubAutumn, Вояка Schweik
+- [Слухайтеся Тата!](https://anitube.in.ua/5117-sluhaytesya-tata.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Джек Ріден
+- [Слухачі](https://anitube.in.ua/23-sluhach.html) · ? · 12/12 · complete · Бойовик, Меха, Музичний, Фантастика · переклад: Tasia
+- [Сльози Тіари](https://anitube.in.ua/3972-slozi-tari.html) · ? · 26/26 · complete · Бойовик, Пригоди, Фентезі · переклад: Akoman UA
+- [Смаколик](https://anitube.in.ua/2619-smakolik.html) · ? · 1/1 · complete · Для дітей, Пригоди, Фентезі · переклад: Eredelka
+- [Смаколики з підземелля](https://anitube.in.ua/4593-smakoliki-z-pdzemellya.html) · ? · 24/24 · complete · Комедія, Фентезі · переклад: Серафікус, Erl
+- [Смачна подорож покинутої святої в іншому світі: Прикликала будинок на колесах за допомогою прихованого вміння](https://anitube.in.ua/5968-smachna-podorozh-pokinutoyi-svyatoyi-v-nshomu-svt-priklikala-budinok-na-kolesah-za-dopomogoyu-prihovanogo-vmnnya.html) · ? · 12/12 · complete · Ісекай, Романтика, Фентезі · переклад: Aliceinhunterlnd, K0wbassa
+- [Смертельні ігри заради їжі на столі: 44 - Хмарний пляж](https://anitube.in.ua/6016-smerteln-gri-zaradi-yizh-na-stol-44-hmarniy-plyazh.html) · ? · 1/1 · complete · Бойовик, Триллер · переклад: Okashi, Legat
+- [Смертельні ігри як засіб до існування](https://anitube.in.ua/5624-smerteln-gri-yak-zasb-do-snuvannya.html) · ? · 11/11 · complete · Пригоди · переклад: Stayler, Zmiona, Legat, Okashi
+- [Смута: криваво-сніжна принцеса](https://anitube.in.ua/3763-smuta-krivavo-snzhna-princesa.html) · ? · 12/12 · complete · Бойовик, Історія, Надприродне · переклад: Stayler, Maslinka
+- [Сни зброї / Бойовий ангел Аліта](https://anitube.in.ua/2185-sni-zbroyi-boyoviy-angel-alta.html) · ? · 2/2 · complete · Драма, Пригоди, Фантастика · переклад: Smoke, Altron320
+- [Собачі Дні](https://anitube.in.ua/4444-sobach-dn.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: BlackSpiritXp
+- [Сол Б'янка](https://anitube.in.ua/4075-sol-byanka.html) · ? · 2/2 · complete · Бойовик, Пригоди, Фантастика · переклад: JohnnyFranke
+- [Соло Кемпінґ Для Двох](https://anitube.in.ua/5421-dlya-dvoh.html) · ? · 24/24 · complete · Буденність, Сейнен · переклад: K0wbassa, Рей Рей
+- [Солодке переродження](https://anitube.in.ua/4768-solodke-pererodzhennya.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Vitosub, Akula
+- [Солодкі сині квіти](https://anitube.in.ua/5898-solodk-sin-kvti.html) · ? · 11/11 · complete · Драма, Шьоджьо-аї, Школа · переклад: Maxx Light
+- [Солодкі сліди укусів](https://anitube.in.ua/4254-solodk-sldi-ukusv.html) · ? · 12/12 · complete · Драма, Надприродне, Романтика · переклад: Палочка, Kitsune studio
+- [Солодощі та блискавка](https://anitube.in.ua/2499-solodosch-ta-bliskavka.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Di-Vers
+- [Сомалі та Лісовий Дух](https://anitube.in.ua/3537-somal-ta-lsoviy-duh.html) · ? · 12/12 · complete · Буденність, Пригоди, Фентезі · переклад: so.bad.mp4, Dixyd, Shmyga, vlods
+- [Сон в Замку Демона](https://anitube.in.ua/3675-son-v-zamku-demona.html) · ? · 12/12 · complete · Буденність, Комедія, Надприродне, Фентезі, Шьонен · переклад: спільнота SubAutumn
+- [Соратники намагалися мене вбити, але завдяки дарунку необмеженої ґачі я отримав друзів рівня 9999 і прагну всім помститися](https://anitube.in.ua/5503-soratniki-namagalisya-mene-vbiti-ale-zavdyaki-darunku-neobmezhenoyi-ach-ya-otrimav-druzv-rvnya-9999-pragnu-vsm-pomstitisya.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Morys, Yeskind
+- [Сором'язлива вчителька](https://anitube.in.ua/5864-soromyazliva-vchitelka.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа, Шьонен · переклад: Lea, Ейдж, NaturalDrifter, Alitrix, Chemna, Reymon, Andrekriv
+- [Соромливка / Шай (1 сезон)](https://anitube.in.ua/4535-soromlivka-shay-1-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Шьонен · переклад: Куля, Legat, N2K
+- [Сортування X](https://anitube.in.ua/5572-sortuvannya-x.html) · ? · 10/10 · complete · Бойовик, Еччі, Пригоди, Шьонен · переклад: Arier-sub, Рулет
+- [Спадкоємець диявола 2](https://anitube.in.ua/2226-spadkoyemec-diyavola-2.html) · ? · 13/13 · complete · Ісекай, Містика, Пригоди · переклад: XFX
+- [Спалах мрійників](https://anitube.in.ua/4525-spalah-mrynikv.html) · ? · 11/11 · complete · Комедія, Школа · переклад: sankaku, Vurado
+- [Спалити відьму](https://anitube.in.ua/3667-spaliti-vdmu.html) · ? · 3/3 · complete · Бойовик, Фентезі, Шьонен · переклад: AniSky
+- [Спеціальне ювілейне шоу до 30-річчя «Євангеліону»](https://anitube.in.ua/5782-specalne-yuvleyne-shou-do-30-rchchya-yevangelonu.html) · ? · 1/1 · complete · Меха, Надприродне, Психологія, Фантастика · переклад: Ейдж, Trash, Aoi Baka
+- [Спецклас А](https://anitube.in.ua/2076-specklas-a.html) · ? · 24/24 · complete · Драма, Комедія, Романтика, Шьоджьо · переклад: Koteiko, Lorelin
+- [Спини цей звук! (Втримай цей звук!)](https://anitube.in.ua/3378-spini-cey-zvuk-vtrimay-cey-zvuk.html) · ? · 26/26 · complete · Драма, Музичний, Школа, Шьонен · переклад: bills_spirit
+- [Спів китенят серед пісків](https://anitube.in.ua/3014-spv-kitenyat-sered-pskv.html) · ? · 12/12 · complete · Драма, Містика, Фантастика, Фентезі, Шьоджьо · переклад: MadGuy
+- [Співачки](https://anitube.in.ua/2472-spvachki.html) · ? · 1/1 · complete · Буденність, Комедія, Музичний · переклад: MadGuy
+- [Співочі пташки не літають: Без позолоти](https://anitube.in.ua/5865-spvoch-ptashki-ne-ltayut-bez-pozoloti.html) · ? · 1/1 · complete · Драма, Еротика, Шьонен-аї · переклад: Вітер у полі
+- [Співуча пташка крильцями не тріпоче. Збираються хмари](https://anitube.in.ua/3663-spvoch-ptashki-ne-ltayut-zbirayutsya-hmari.html) · ? · 1/1 · complete · Драма, Еротика, Шьонен-аї · переклад: bills_spirit, Вітер у полі
+- [Спід Ґрафер](https://anitube.in.ua/4374-spd-grafer.html) · ? · 24/24 · complete · Бойовик, Детектив · переклад: Aishin
+- [Спілкування з демі](https://anitube.in.ua/3075-splkuvannya-z-dem.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: Андрій_Лев
+- [Спільнота «Ґатчамен» (1 сезон)](https://anitube.in.ua/4403-splnota-atchamen.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: HypnoHarvest
+- [Спільнота «Ґатчамен»: Інтуїція (2 сезон)](https://anitube.in.ua/4517-splnota-atchamen-ntuyicya.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: HypnoHarvest, Homuyakiren
+- [Спіраль](https://anitube.in.ua/4962-spral.html) · ? · 4/4 · complete · Деменція, Драма, Жахи, Надприродне, Психологія, Романтика, Триллер · переклад: Ейдж, феномен, Furunze, Irinniada, Raddy, Spiral Team, Lifay, Muariya, Anzya, RED-sel1g, taero, Рей Рей, Віто, Тенно з тонкором
+- [Сплітаючи човен зі слів](https://anitube.in.ua/2613-spltayuchi-choven-z-slv.html) · ? · 11/11 · complete · Буденність, Драма, Романтика · переклад: Rosava
+- [Спляча красуня: історія про невідому мене](https://anitube.in.ua/3038-splyacha-krasunya-storya-pro-nevdomu-mene.html) · ? · 1/1 · complete · Драма, Меха · переклад: MadGuy
+- [Спогади](https://anitube.in.ua/2217-spogadi.html) · ? · 1/1 · complete · Драма, Комедія, Фантастика · переклад: Sensetivity
+- [Спогади пінгвіна: Історія щастя](https://anitube.in.ua/5336-spogadi-pngvna-storya-schastya.html) · ? · 1/1 · complete · Війна, Драма · переклад: Altron320
+- [Спогади про Марні](https://anitube.in.ua/2172-spogadi-pro-marn.html) · ? · 1/1 · complete · Містика, Психологія · переклад: bills_spirit
+- [Спогади про одного пілота](https://anitube.in.ua/2444-spogadi-pro-odnogo-plota.html) · ? · 1/1 · complete · Пригоди, Романтика · переклад: Sensetivity
+- [Спостерігаючи за Еленою Евой](https://anitube.in.ua/6175-spostergayuchi-za-elenoyu-evoy.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Переклади Владислава
+- [Спостерігаючи колготи](https://anitube.in.ua/3394-spostergayuchi-kolgoti.html) · ? · 12/12 · complete · Еччі, Школа · переклад: error
+- [Справа Хани та Аліси](https://anitube.in.ua/2541-sprava-hani-ta-alsi.html) · ? · 1/1 · complete · Буденність, Детектив, Джьосей · переклад: error
+- [Справа ювеліра Річарда](https://anitube.in.ua/4432-sprava-yuvelra-rcharda.html) · ? · 12/12 · complete · Детектив, Драма · переклад: plyushkk, Ryanha Son
+- [Справжня Краса](https://anitube.in.ua/4899-spravzhnya-krasa.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Legat, Ryanha Son, Пельмень, Kimimyra
+- [Справжня Легенда Про Броньованих Самураїв](https://anitube.in.ua/5671-spravzhnya-legenda-pro-bronovanih-samurayiv.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: Рулет
+- [Справжня Легенда Про Броньованих Самураїв (2 сезон)](https://anitube.in.ua/6003-spravzhnya-legenda-pro-bronovanih-samurayiv-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Фентезі · переклад: Рулет
+- [Спріґан](https://anitube.in.ua/3091-sprgan.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: Kohinsan
+- [Спуститися у світ смертних](https://anitube.in.ua/5763-spustitisya-u-svt-smertnih.html) · ? · 1/1 · complete · Романтика, Фентезі · переклад: Marí
+- [Срібна ложка (1 сезон)](https://anitube.in.ua/2539-srbna-lozhka-1-sezon.html) · ? · 11/11 · complete · Буденність, Комедія · переклад: Simona
+- [Срібна ложка (2 сезон)](https://anitube.in.ua/3403-srbna-lozhka-2-sezon.html) · ? · 11/11 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Simona
+- [Срібноволосий Аґіто / Витік: Духи минулого](https://anitube.in.ua/3303-srbnovolosiy-agto.html) · ? · 1/1 · complete · Драма, Пригоди, Романтика, Фантастика, Фентезі · переклад: Houkiboshi
+- [Ставши псом моєї коханої](https://anitube.in.ua/4166-stavshi-psom-moyeyi-kohanoyi.html) · ? · 12/12 · complete · Еччі, Комедія · переклад: Surgeon, jeka
+- [Сталева тривога! (1 сезон)](https://anitube.in.ua/1845-staleva-trivoga-1-zezon.html) · ? · 24/24 · complete · Комедія, Меха · переклад: —
+- [Сталева тривога! Нове завдання](https://anitube.in.ua/2014-staleva-trivoga-nove-zavdannya.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика · переклад: —
+- [Сталева тривога? Фумоффу (2 сезон)](https://anitube.in.ua/2013-staleva-trivoga-fumoffu.html) · ? · 12/12 · complete · Комедія, Пригоди, Школа · переклад: —
+- [Сталевий алхімік](https://anitube.in.ua/1852-staleviy-alhmk.html) · ? · 51/51 · complete · Драма, Комедія, Пригоди, Фантастика · переклад: Fanat22012
+- [Сталевий Алхімік: Завойовник Шамбали](https://anitube.in.ua/2216-staleviy-alhmk-zavoyovnik-shamabali.html) · ? · 1/1 · complete · Драма, Історія, Комедія, Фантастика, Шьонен · переклад: sei
+- [Сталевий алхімік: священна зірка Мілоса](https://anitube.in.ua/4314-staleviy-alhmk-svyaschenna-zrka-mlosa.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Комедія, Пригоди, Фентезі, Шьонен · переклад: FireRover
+- [Сталевий алхімік. Братерство](https://anitube.in.ua/48-staleviy-alhmk-braterstvo.html) · ? · 64/64 · complete · Драма, Пригоди, Фентезі, Шьонен · переклад: Margarita
+- [Становлення Героя-звіролюба](https://anitube.in.ua/3486-stanovlennya-geroya-zvrolyuba.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі, Шьонен · переклад: Серафікус, Furunze
+- [Старша карта](https://anitube.in.ua/4235-starsha-karta.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Надія
+- [Старша карта (2 сезон)](https://anitube.in.ua/4619-starsha-karta-2.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: lazy_mlyn4ik, Anzya, RED-sel1g
+- [Старша школа Кромарті](https://anitube.in.ua/5706-starsha-shkola-kromart.html) · ? · 26/26 · complete · Комедія, Пародія, Школа, Шьонен · переклад: DeUli UA
+- [Старша школа мертвих](https://anitube.in.ua/16-starsha-shkola-mertvih.html) · ? · 12/12 · complete · Еччі, Зомбі, Пригоди · переклад: MadGuy, Surgeon, Play
+- [Старша школа DхD](https://anitube.in.ua/5-shkola.html) · ? · 14/14 · complete · Еччі, Комедія, Містика, Пригоди · переклад: Gedet, unnvl
+- [Старша школа DxD (Нове) (2 сезон)](https://anitube.in.ua/3340-starsha-shkola-dxd-nove-2-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Школа · переклад: Серафікус
+- [Старша школа DxD Герой](https://anitube.in.ua/5687-starsha-shkola-dxd-geroy.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Фентезі, Школа · переклад: AtomicSubs
+- [Старша школа DxD. Народження](https://anitube.in.ua/3709-starsha-shkola-dxd-narodzhennya.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Школа · переклад: Вояка Schweik
+- [Старший брат короля](https://anitube.in.ua/6196-starshiy-brat-korolya.html) · ? · 16/16 · complete · Бойове мистецтво, Бойовик, Ісекай, Пригоди, Фентезі · переклад: —
+- [Старшокласниці](https://anitube.in.ua/3074-joshikousei.html) · ? · 12/12 · complete · Буденність, Драма, Еччі, Комедія, Школа · переклад: Maslinka
+- [Створити дівчину](https://anitube.in.ua/5525-stvoriti-dvchinu.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Legat
+- [Стімбой](https://anitube.in.ua/2537-stmboy.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: MadGuy
+- [Сто краєвидів Аваджіми](https://anitube.in.ua/5851-sto-krayevidv-avadzhmi.html) · ? · 12/12 · complete · Драма, Школа · переклад: Maslinka
+- [Столичний Гармидер](https://anitube.in.ua/6146-stolichniy-garmider.html) · ? · 10/10 · complete · Бойовик, Фентезі · переклад: Endiff
+- [Стрічкова героїня](https://anitube.in.ua/6024-strchkova-geroyinya.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Романтика, Фентезі, Шьоджьо · переклад: John Doe, Ейдж
+- [Судзуме зачиняє двері](https://anitube.in.ua/4304-sudzume-zachinyaye-dver.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Tenebris, Maslinka, Хоттабич, UaMax, Shiman
+- [Сумо Хіномару](https://anitube.in.ua/5069-sumo-hnomaru.html) · ? · 24/24 · complete · Спорт, Школа, Шьонен · переклад: Endiff
+- [Супер Каб](https://anitube.in.ua/3797-s-kab.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Suit0n, Lil_Che
+- [Супервимірна фортеця Макросс](https://anitube.in.ua/4675-supervimrna-fortecya-makross.html) · ? · 36/36 · complete · Бойовик, Війна, Меха, Музичний, Романтика, Фантастика · переклад: Ейдж
+- [Суперкнига (сезон 1)](https://anitube.in.ua/3601-superkniga-sezon-1.html) · ? · 26/26 · complete · Для дітей, Історія, Пригоди, Фантастика, Фентезі · переклад: —
+- [Суперкуб](https://anitube.in.ua/5252-superkub.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Raffaelle, Рулет
+- [Суперпоганці](https://anitube.in.ua/5708-superpoganc.html) · ? · 13/13 · complete · Бойовик, Драма, Триллер · переклад: —
+- [Сутінки](https://anitube.in.ua/5074-sutnki.html) · ? · 1/1 · complete · Романтика, Школа · переклад: Ейдж, Tanaroshu
+- [Сутінки за межами кінця світу](https://anitube.in.ua/5495-sutnki-za-mezhami-kncya-svtu.html) · ? · 12/12 · complete · Надприродне, Постапокаліптика, Романтика, Фантастика · переклад: Suit0n, 37ий, Optimist, BeardBear
+- [Сутінки поза увагою](https://anitube.in.ua/4826-sutnki-poza-uvagoyu.html) · ? · 12/12 · complete · Шьонен-аї, Школа · переклад: Enlee, Anzya, taero, lazy_mlyn4ik, Lee Lai
+- [Сутінкова дівчина і Амнезія](https://anitube.in.ua/28-sutnkova-dvchina-amnezya.html) · ? · 13/13 · complete · Містика, Пригоди, Романтика · переклад: Gedet, MetalFreak
+- [Сутінковий готель](https://anitube.in.ua/5133-sutnkoviy-gotel.html) · ? · 12/12 · complete · Містика, Надприродне, Пригоди · переклад: Bodi4ka, 37ий
+- [Сутінковий розум 2041](https://anitube.in.ua/3830-sutnkoviy-rozum-2041.html) · ? · 12/12 · complete · Детектив, Драма, Надприродне, Психологія, Фантастика · переклад: Surgeon
+- [Схід місяця](https://anitube.in.ua/5307-shd-msyacya.html) · ? · 18/18 · complete · Фантастика · переклад: Bgagia, Irinniada, John Doe
+- [Східний Едем](https://anitube.in.ua/1700-shdniy-edem.html) · ? · 11/11 · complete · Комедія, Містика, Пригоди, Романтика · переклад: ihabi
+- [Східний Едем: Втрачений Рай](https://anitube.in.ua/1821-shdniy-edem-vtracheniy-ray.html) · ? · 1/1 · complete · Детектив, Пригоди, Романтика, Триллер · переклад: ihabi
+- [Сходження в тіні (1 сезон)](https://anitube.in.ua/4095-shodzhennya-v-tn.html) · ? · 20/20 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Bovi4, Хоттабич, Надія
+- [Сходження в тіні (2 сезон)](https://anitube.in.ua/4476-shodzhennya-v-tn-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Хоттабич, lazy_mlyn4ik, RED-sel1g, DeT, Surgeon, Furunze
+- [Сходження героя щита (1 сезон)](https://anitube.in.ua/3319-shodzhennya-geroya-schita.html) · ? · 25/25 · complete · Бойовик, Драма, Ісекай, Комедія, Пригоди, Романтика, Сейнен, Фентезі · переклад: Surgeon, Simona, Joer
+- [Сходження героя щита (2 сезон)](https://anitube.in.ua/3943-shodzhennya-geroya-schita.html) · ? · 13/13 · complete · Бойовик, Драма, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Joer
+- [Сходження героя щита (3 сезон)](https://anitube.in.ua/4483-shodzhennya-geroya-schita-3-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Joer, Shiman, Florentia Mysteria
+- [Сходження героя щита (4 сезон)](https://anitube.in.ua/5424-shodzhennya-geroya-schita-4-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon, Optimist
+- [Сходження мерця Смертельна гра](https://anitube.in.ua/4300-shodzhennya-mercya-smertelna-gra.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фентезі · переклад: Зореліт, Bodi4ka, Yeskind, MariEpic
+- [Сходження мерця Смертельна гра (сезон 1, частина 2)](https://anitube.in.ua/4504-shodzhennya-mercya-smertelna-gra-chastina-2.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фентезі · переклад: Bodi4ka
+- [Схоже, найсильніша професія — не Герой чи Мудрець, а нібито Оцінювач?!](https://anitube.in.ua/5807-shozhe-naysilnsha-profesya-ne-geroy-chi-mudrec-a-nbito-ocnyuvach.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Morys
+- [Сьогодні Аска показує](https://anitube.in.ua/3072-sogodn-aska-pokazuye.html) · ? · 20/20 · complete · Еччі, Комедія, Шьонен · переклад: Akoman UA
+- [Сьогодні почалось наше кохання](https://anitube.in.ua/1935-sogodn-pochalos-nashe-kohannya.html) · ? · 2/2 · complete · Романтика, Шьоджьо · переклад: Ню
+- [Сьогодні у класі 5-2](https://anitube.in.ua/5067-sogodn-u-klas-5-2.html) · ? · 4/4 · complete · Еччі, Комедія, Школа · переклад: Olanaki
+- [Сьогоднішнє меню для родини Емія](https://anitube.in.ua/3108-sogodnshnye-menyu-dlya-rodini-emya.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Akoman UA
+- [Сьома петля часу: Лиходійка насолоджується безтурботним життям у шлюбі зі своїм найлютішим ворогом!](https://anitube.in.ua/4623-duzhe-dovga-nazva-php-skazav-nit.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Legat, Lerie
+- [Сяйво вечірнього місяця](https://anitube.in.ua/5654-syayvo-vechrnogo-msyacya.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Пательня, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Veila, Maslinka
+- [Сяйво сердець](https://anitube.in.ua/6139-syayvo-serdec.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Переклади Владислава
+- [Сяйво сліз і вітру](https://anitube.in.ua/6049-syayvo-slz-vtru.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Переклади Владислава
+- [Сяючий стовп](https://anitube.in.ua/4439-syayuchiy-stovp.html) · ? · 12/12 · complete · Драма, Музичний · переклад: Kas
+- [Тавро вітру](https://anitube.in.ua/11-tavro-vtru.html) · ? · 24/24 · complete · Комедія, Містика, Пригоди, Романтика · переклад: Surgeon, MetalFreak
+- [Тада-кун не закохується](https://anitube.in.ua/3185-tada-kun-ne-zakohuyetsya.html) · ? · 13/13 · complete · Буденність, Комедія, Романтика · переклад: Furunze, Написар, Vadym_Vadym, HeavyUA
+- [Таємна боротьба за трон найсильнішого принца-нікчеми](https://anitube.in.ua/5964-tayemna-borotba-za-tron-naysilnshogo-princa-nkchemi.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Va'al
+- [Таємне життя пінгвінів](https://anitube.in.ua/3459-tayemne-zhittya-pngvnv.html) · ? · 1/1 · complete · Фантастика, Фентезі · переклад: Мао, Вояка Schweik
+- [Таємниця Блакитної Води Надії](https://anitube.in.ua/5045-tayemnicya-blakitnoyi-vodi-nadyi.html) · ? · 39/39 · complete · Історія, Комедія, Пригоди, Романтика, Фантастика · переклад: Endiff, Шtrudeльоk
+- [Таємниця народження Моторошного Кітаро](https://anitube.in.ua/5038-tayemnicya-narodzhennya-motoroshnogo-ktaro.html) · ? · 1/1 · complete · Комедія, Надприродне, Шьонен · переклад: Endiff, K0wbassa
+- [Таємнича історія Конохани](https://anitube.in.ua/5682-tayemnicha-storya-konohani.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: NS4CH
+- [Таємнича подружка X](https://anitube.in.ua/3349-tayemnicha-podruzhka-x.html) · ? · 13/13 · complete · Романтика, Сейнен, Школа · переклад: Вояка Schweik
+- [Таємнича Церера](https://anitube.in.ua/4890-tayemnicha-cerera.html) · ? · 24/24 · complete · Драма, Жахи, Надприродне, Пригоди, Психологія, Романтика, Триллер · переклад: Ейдж
+- [Таємничі історії Рампо: Гра Лапласа](https://anitube.in.ua/3742-tayemnich-storyi-rampo-gra-laplasa.html) · ? · 11/11 · complete · Детектив, Містика, Пригоди · переклад: k0wbassa
+- [Тайфун Норуда](https://anitube.in.ua/2311-tayfun.html) · ? · 1/1 · complete · Драма, Надприродне, Фентезі, Школа · переклад: bills_spirit, Surgeon
+- [Так чи інакше, закохаюся (1 сезон)](https://anitube.in.ua/5175-tak-chi-nakshe-zakohayusya.html) · ? · 12/12 · complete · Драма, Романтика, Шьоджьо, Школа · переклад: Optimist
+- [Так чи інакше, закохаюся (2 сезон)](https://anitube.in.ua/5649-tak-chi-nakshe-zakohayusya-2.html) · ? · 12/12 · complete · Драма, Романтика, Шьоджьо · переклад: Optimist
+- [Так, ні, можливо...](https://anitube.in.ua/3940-tak-n-mozhlivo.html) · ? · 1/1 · complete · Драма, Шьонен-аї · переклад: bills_spirit
+- [Такі стосунки не можна назвати коханням](https://anitube.in.ua/3761-tak-stosunki-ne-mozhna-nazvati-kohannyam.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Серафікус
+- [Такт Опус. Доля](https://anitube.in.ua/3872-takt-opus-dolya.html) · ? · 12/12 · complete · Бойовик, Музичний, Фентезі · переклад: Suit0n, Joer
+- [Тамаґава, який хоче стати котом](https://anitube.in.ua/5219-tamaava-yakiy-hoche-stati-kotom.html) · ? · 1/1 · complete · Комедія, Шьонен-аї · переклад: Просто так, Play
+- [Тамоне, який ти зараз?](https://anitube.in.ua/5621-tamone-yakiy-ti-zaraz.html) · ? · 13/13 · complete · Комедія, Романтика, Шьоджьо · переклад: Рулет, Tenebris
+- [Танець клинка](https://anitube.in.ua/3809-tanec-klinka.html) · ? · 6/6 · complete · Бойовик, Еччі, Надприродне, Фентезі, Школа · переклад: VOLCUA
+- [Танець на Узбережжі Вампірів](https://anitube.in.ua/3645-tanec-na-uzberezhzh-vamprv.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Akoman UA
+- [Танці з дияволами](https://anitube.in.ua/2264-tanc-z-diyavolami.html) · ? · 12/12 · complete · Містика, Романтика, Шьоджьо · переклад: Di-Vers
+- [Танцюй, танцюй, танцюристе](https://anitube.in.ua/3963-tancyuy-tancyuy-tancyuriste.html) · ? · 11/11 · complete · Драма, Спорт · переклад: Юльця
+- [Татусі мимоволі](https://anitube.in.ua/4167-tatus-mimovol.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди · переклад: Furunze, Lioss
+- [Тацукі Фуджімото 17-26](https://anitube.in.ua/5571-tacuk-fudzhmoto-17-26.html) · ? · 8/8 · complete · Бойовик, Драма, Комедія, Надприродне, Романтика · переклад: Iceblood, Legat, Maslinka, Серафікус, Andr, Furunze, AngelBagel, Trash
+- [Тваринка](https://anitube.in.ua/3520-tvarinka.html) · ? · 13/13 · complete · Детектив, Надприродне, Психологія, Сейнен · переклад: Maslinka
+- [Твій поцілунок](https://anitube.in.ua/4124-tvy-poclunok.html) · ? · 24/24 · complete · Драма, Романтика, Школа · переклад: Monya
+- [Твоє ім'я](https://anitube.in.ua/2591-tvoye-mya.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: MadGuy, Gedet, Yeskind, Ukrainskiygul, lillavka, Andr
+- [Твої листи](https://anitube.in.ua/5889-tvoyi-listi.html) · ? · 1/1 · complete · Драма, Містика, Пригоди, Школа · переклад: феномен
+- [Творець Магії: Як Створити Магію в Іншому Світі](https://anitube.in.ua/5163-tvorec-magyi-yak-stvoriti-magyu-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Optimist
+- [Твоя квітнева брехня](https://anitube.in.ua/2407-tvoya-kvtneva-brehnya.html) · ? · 22/22 · complete · Драма, Музичний, Романтика, Школа, Шьонен · переклад: bills_spirit, AtomicSubs
+- [Твоя форма](https://anitube.in.ua/5263-tvoya-forma.html) · ? · 13/13 · complete · Детектив, Фантастика · переклад: Maslinka
+- [Театр мороку (1 сезон)](https://anitube.in.ua/3352-teatr-moroku.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: —
+- [Театр Мороку (10 сезон)](https://anitube.in.ua/5242-teatr-moroku-10.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: CoolVi
+- [Театр Мороку (11 сезон)](https://anitube.in.ua/5293-teatr-moroku-11.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: CoolVi
+- [Театр Мороку (12 сезон)](https://anitube.in.ua/5084-teatr-moroku-12.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: CoolVi
+- [Театр Мороку (13 сезон)](https://anitube.in.ua/4905-teatr-moroku-13.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SCSUB
+- [Театр Мороку (14 сезон)](https://anitube.in.ua/5292-teatr-moroku-14.html) · ? · 13/13 · complete · Жахи · переклад: CoolVi
+- [Театр Мороку (15 сезон)](https://anitube.in.ua/5524-teatr-moroku-15.html) · ? · 13/13 · complete · Жахи, Історія · переклад: CoolVi
+- [Театр мороку (2 сезон)](https://anitube.in.ua/3359-teatr-moroku-2.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SamBennett
+- [Театр мороку (3 сезон)](https://anitube.in.ua/3452-teatr-moroku-3.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SamBennett
+- [Театр мороку (4 сезон)](https://anitube.in.ua/3550-teatr-moroku-4.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SamBennett
+- [Театр мороку (5 сезон)](https://anitube.in.ua/3606-teatr-moroku-5.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SamBennett
+- [Театр мороку (7 сезон)](https://anitube.in.ua/3450-teatr-moroku-7.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: спільнота SubAutumn, SCSUB
+- [Театр мороку (8 сезон)](https://anitube.in.ua/3751-teatr-moroku-8.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: спільнота SubAutumn, SCSUB
+- [Театр мороку (9 сезон)](https://anitube.in.ua/3895-teatr-moroku-9.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: спільнота SubAutumn
+- [Театр Мороку 16](https://anitube.in.ua/5884-teatr-moroku-16.html) · ? · 13/13 · complete · Жахи, Надприродне · переклад: CoolVi
+- [Театр Мороку 6](https://anitube.in.ua/5044-teatr-moroku-6.html) · ? · 13/13 · complete · Деменція, Жахи, Надприродне · переклад: SCSUB
+- [Тебе викликають, Азазелю. (1 сезон)](https://anitube.in.ua/5070-tebe-viklikayut-azazelyu.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: w1ron, NS4CH
+- [Тебе викликають, Азазелю. (Сезон 2)](https://anitube.in.ua/5715-tebe-viklikayut-azazelyu-sezon-2.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: NS4CH
+- [Теккен: Кровна помста](https://anitube.in.ua/5569-tekken-krovna-pomsta.html) · ? · 1/1 · complete · Бойове мистецтво, Надприродне, Фантастика · переклад: Metalfreak
+- [Телепат зоряного пилу](https://anitube.in.ua/4508-telepat-zoryanogo-pilu.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Лісовий Вітер, Enlee
+- [Темна історія переродженої лиходійки](https://anitube.in.ua/5530-temna-storya-pererodzhenoyi-lihodyki.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Optimist
+- [Темна сторона Блюзу](https://anitube.in.ua/4697-temna-storona-blyuzu.html) · ? · 1/1 · complete · Детектив, Жахи, Психологія, Фантастика · переклад: R. Neve
+- [Темне зібрання](https://anitube.in.ua/4401-temne-zbrannya.html) · ? · 25/25 · complete · Жахи, Надприродне, Шьонен · переклад: Andr
+- [Темний Бог](https://anitube.in.ua/5093-temniy-bog.html) · ? · 23/23 · complete · Бойове мистецтво, Бойовик · переклад: Endiff
+- [Темний дворецький (1 сезон)](https://anitube.in.ua/1925-temniy-dvoreckiy-1-sezon.html) · ? · 24/24 · complete · Історія, Комедія, Містика · переклад: Surgeon, Ayla, Maxx Light
+- [Темний дворецький (2 сезон)](https://anitube.in.ua/4248-temniy-dvoreckiy-2-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Комедія, Надприродне, Шьонен · переклад: ксюша, CoolVi, Surgeon
+- [Темний дворецький (4 сезон)](https://anitube.in.ua/4754-temniy-dvoreckiy-4-sezon.html) · ? · 11/11 · complete · Бойовик, Детектив, Історія, Фентезі, Шьонен · переклад: Surgeon, CoolVi, MaxSolo
+- [Темний дворецький (Сезон 5)](https://anitube.in.ua/5278-temniy-dvoreckiy-sezon-5.html) · ? · 13/13 · complete · Комедія, Надприродне, Фентезі · переклад: Surgeon, CoolVi, MaxSolo
+- [Темний Дворецький: Книга Атлантики](https://anitube.in.ua/4659-knmg.html) · ? · 1/1 · complete · Бойовик, Детектив, Історія, Фентезі, Шьонен · переклад: MaxSolo, CoolVi
+- [Темний дворецький: Книга цирку (3 сезон)](https://anitube.in.ua/4446-temniy-dvoreckiy-kniga-cirku-3-sezon.html) · ? · 10/10 · complete · Бойовик, Детектив, Історія, Комедія, Надприродне, Шьонен · переклад: воскресіння, ксюша, CoolVi, Surgeon
+- [Темний Місяць Кривавий вівтар](https://anitube.in.ua/5656-temniy-msyac-krivaviy-vvtar.html) · ? · 12/12 · complete · Надприродне, Фентезі, Школа · переклад: Tenebris
+- [Темніше за Чорне - Історія Чорного Контрактора ОВА](https://anitube.in.ua/2009-temnshe-za-chorne-storya-chornogo-kontraktora-ova-darker-than-black-the-black-contractor-gaiden-ova.html) · ? · 4/4 · complete · Драма, Містика, Пригоди, Фантастика · переклад: Deimos, MadGuy
+- [Темніше за Чорне: Близнюки та падаюча зірка](https://anitube.in.ua/4355-temnshe-za-chorne-bliznyuki-ta-padayucha-zrka.html) · ? · 12/12 · complete · Бойовик, Детектив, Фантастика · переклад: MadGuy
+- [Темніше чорного (1 сезон)](https://anitube.in.ua/27-temnshe-chornogo-1-sezon.html) · ? · 25/25 · complete · Драма, Містика, Фентезі · переклад: Marco Polo, Sneik
+- [Теніс](https://anitube.in.ua/3745-tens.html) · ? · 12/12 · complete · Комедія, Спорт, Школа, Шьонен · переклад: Altron320
+- [Тенчі не потрібен!](https://anitube.in.ua/2164-tench-ne-potrben.html) · ? · 6/6 · complete · Еччі, Комедія, Романтика, Фантастика · переклад: Thrary
+- [Тенчі не потрібен! 2](https://anitube.in.ua/2234-tench-ne-potrben-2.html) · ? · 6/6 · complete · Еччі, Комедія, Романтика, Фантастика · переклад: Thrary
+- [Теоґонія](https://anitube.in.ua/5306-teoonya.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ari, Gotter_UA
+- [Тераформування](https://anitube.in.ua/2508-teraformuvannya.html) · ? · 13/13 · complete · Бойовик, Жахи, Фантастика · переклад: Simona
+- [Термінатор: Зеро](https://anitube.in.ua/5664-termnator-zero.html) · ? · 8/8 · complete · Бойовик, Фантастика · переклад: DniproFilm
+- [Тестування в іншому світі / Цей світ занадто недосконалий](https://anitube.in.ua/4836-testuvannya-v-nshomu-svt-cey-svt-zanadto-nedoskonaliy.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Zaromir, Lalily, KatMaster
+- [Техноліз](https://anitube.in.ua/2297-tehnolz.html) · ? · 22/22 · complete · Драма, Кіберпанк, Пригоди, Фантастика · переклад: Віталій Данмер
+- [Ти і я](https://anitube.in.ua/3990-ti-ya.html) · ? · 13/13 · complete · Буденність, Драма, Комедія, Романтика, Школа, Шьонен · переклад: ranisathrys
+- [Тибетський пес](https://anitube.in.ua/2368-tibetskiy-pes.html) · ? · 1/1 · complete · Драма, Казка, Пригоди · переклад: Sashi Chak
+- [Тигр та Кролик](https://anitube.in.ua/5568-tigr-ta-krolik.html) · ? · 25/25 · complete · Бойовик, Детектив, Комедія, Фантастика · переклад: Кручений Панич
+- [Типовий роман в Коулуні](https://anitube.in.ua/5272-tipoviy-roman-v-koulun.html) · ? · 13/13 · complete · Романтика, Сейнен, Фантастика · переклад: AngelBagel, Maslinka, Helldiaboli, Dorriko, RED-selig, taero, nonheas, Рей Рей, Gedet, Твоя Проффесорка
+- [Тисячі осеней](https://anitube.in.ua/6050-tisyach-oseney.html) · ? · 16/16 · complete · Бойове мистецтво, Бойовик, Історія, Фентезі · переклад: Endrip, sanyabes
+- [Титанія](https://anitube.in.ua/2186-ttitanya.html) · ? · 26/26 · complete · Пригоди, Фантастика · переклад: Наталія Дев’ятко
+- [Тихоокеанський рубіж: Темна зона (1 сезон)](https://anitube.in.ua/5709-tihookeanskiy-rubzh-temna-zona-1-sezon.html) · ? · 7/7 · complete · Бойовик, Пригоди, Фантастика · переклад: DniproFilm, В одне рило
+- [Тихоокеанський рубіж: Темна зона (2 сезон)](https://anitube.in.ua/5710-tihookeanskiy-rubzh-temna-zona-2-sezon.html) · ? · 7/7 · complete · Бойовик, Пригоди, Фантастика · переклад: DniproFilm
+- [Ті, що полюють на ельфів.](https://anitube.in.ua/3201-t-scho-polyuyut-na-elfv.html) · ? · 24/24 · complete · Еччі, Комедія, Надприродне, Пригоди, Фентезі · переклад: Akoman UA
+- [Тікай, білий вовче!](https://anitube.in.ua/4451-tkay-bliy-vovche.html) · ? · 1/1 · complete · Драма · переклад: Тунець
+- [Тіко та друзі](https://anitube.in.ua/2246-tko-ta-druz.html) · ? · 39/39 · complete · Буденність, Пригоди · переклад: —
+- [Тільки вперед!](https://anitube.in.ua/69-tlki-vpered.html) · ? · 25/25 · complete · Драма, Комедія, Романтика, Шьоджьо · переклад: Rosava, Aers, MaxSolo, Sacrifau, FireWind, SaltySonya
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (1 сезон)](https://anitube.in.ua/4597-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-1-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Furunze, Shiman, Тенно з тонкором, Bodi4ka, bills_spirit, KingGalant, NikFear
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (2 сезон)](https://anitube.in.ua/5139-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-2-sezon.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Shiman, Тенно з тонкором, Spiral Team, Furunze, NikFear, bills_spirit
+- [Тільки я стаю сильнішим, поїдаючи монстрів](https://anitube.in.ua/5890-tlki-ya-stayu-silnshim-poyidayuchi-monstrv.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Zmiona
+- [Тінь крокодила](https://anitube.in.ua/2447-tn-krokodila.html) · ? · 13/13 · complete · Жахи, Містика, Триллер · переклад: ТвояМамця
+- [Тобі, Безсмертний (1 сезон)](https://anitube.in.ua/3787-tob-bezsmertniy-1-sezon.html) · ? · 20/20 · complete · Драма, Надприродне, Пригоди, Шьонен · переклад: Maslinka, Булочка
+- [Тобі, безсмертний (2 сезон)](https://anitube.in.ua/4123-tob-bezsmertniy-2-sezon.html) · ? · 20/20 · complete · Драма, Надприродне, Пригоди, Шьонен · переклад: Нотіка, Булочка
+- [Тобі, Безсмертний (3 сезон)](https://anitube.in.ua/5507-tob-bezsmertniy-3-sezon.html) · ? · 22/22 · complete · Драма, Надприродне, Пригоди, Шьонен · переклад: Maslinka, Hajime, Gor, Булочка, Lifay
+- [Товариство Сірокрилих](https://anitube.in.ua/1903-tovaristvo-srokrilih.html) · ? · 13/13 · complete · Буденність, Драма, Містика · переклад: Mikkie
+- [Того літа](https://anitube.in.ua/4904-togo-lta.html) · ? · 1/1 · complete · Буденність, Драма, Романтика, Шьоджьо-аї · переклад: Maxx Light
+- [Тоджіма хоче стати Замаскованим Райдером](https://anitube.in.ua/5545-todzhma-hoche-stati-zamaskovanim-rayderom.html) · ? · 24/24 · complete · Бойовик, Комедія, Сейнен · переклад: Hajime, Рулет
+- [Той, хто біжить по лезу: Затемнення 2022](https://anitube.in.ua/3005-toy-hto-bzhit-po-lezu-zatemnennya-2022.html) · ? · 1/1 · complete · Бойовик, Драма, Кіберпанк, Фантастика · переклад: Arch_Enemy, Patlati Продакшнз
+- [Той, хто біжить по лезу: Чорний лотос](https://anitube.in.ua/3893-toy-hto-bzhit-po-lezu-chorniy-lotos.html) · ? · 13/13 · complete · Триллер, Фантастика · переклад: Mina
+- [Той, хто стоїть нижче (1 сезон)](https://anitube.in.ua/5667-toy-hto-stoyit-nizhche-1-sezon.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Той, хто стоїть нижче (2 сезон)](https://anitube.in.ua/5795-toy-hto-stoyit-nizhche-2-sezon.html) · ? · 24/24 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Той, хто стоїть нижче (Сезон 3)](https://anitube.in.ua/6014-toy-hto-stoyit-nizhche-sezon-3.html) · ? · 8/8 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Токійський восьмибальний](https://anitube.in.ua/2092-tokyskiy-vosmibalniy.html) · ? · 11/11 · complete · Драма · переклад: MadGuy
+- [Токійський ґуль: Джек](https://anitube.in.ua/4639-tokyskiy-ul-dzhek.html) · ? · 1/1 · complete · Бойовик, Жахи, Психологія, Фентезі, Школа · переклад: NS4CH
+- [Токійський ґуль: Пінто](https://anitube.in.ua/4638-tokyskiy-ul-pnto.html) · ? · 1/1 · complete · Бойовик, Жахи, Психологія, Фентезі · переклад: NS4CH
+- [Токійський людожер](https://anitube.in.ua/1994-tokyskiy-lyudozher.html) · ? · 12/12 · complete · Драма, Жахи, Містика, Пригоди · переклад: Ralf, taero, Furunze, Diagendevil
+- [Токійський людожер :re (2 сезон)](https://anitube.in.ua/3271-tokyskiy-lyudozher-re-2-sezon.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Жахи, Сейнен · переклад: Surgeon
+- [Токійський людожер √A](https://anitube.in.ua/2093-tokyskiy-lyudozher-a.html) · ? · 12/12 · complete · Драма, Жахи, Містика, Пригоди · переклад: sei
+- [Токійський людожер:re](https://anitube.in.ua/3156-tokyskiy-lyudozherre.html) · ? · 12/12 · complete · Драма, Жахи, Надприродне, Пригоди, Психологія · переклад: Surgeon
+- [Токійський Мармуровий Шоколад](https://anitube.in.ua/1687-tokyskiy-marmuroviy-shokolad.html) · ? · 2/2 · complete · Буденність, Романтика · переклад: Houkibosh
+- [Токійські еспери](https://anitube.in.ua/5879-tokysk-esperi.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фантастика, Шьонен · переклад: Endiff
+- [Токійські месники (1 сезон)](https://anitube.in.ua/3786-tokysk-mesniki.html) · ? · 24/24 · complete · Бойовик, Драма, Школа, Шьонен · переклад: Simona
+- [Токійські месники: Арка різдвяної битви (2 сезон)](https://anitube.in.ua/4189-tokysk-mesniki-arka-rzdvyanoyi-bitvi.html) · ? · 13/13 · complete · Бойовик, Драма, Надприродне, Шьонен · переклад: Surgeon
+- [Токійські месники: Арка Тенджіку (3 сезон)](https://anitube.in.ua/4475-tokysk-mesniki-arka-tendzhku-3-sezon.html) · ? · 13/13 · complete · Бойовик, Драма, Надприродне, Шьонен · переклад: Surgeon, Тенно з тонкором
+- [Токійські хресні](https://anitube.in.ua/1921-tokysk-hresn.html) · ? · 1/1 · complete · Драма, Комедія · переклад: Gedet, Hoshi, Lioss, Yog Sothoth
+- [Томія](https://anitube.in.ua/3885-tomya.html) · ? · 2/2 · complete · Джьосей, Драма, Жахи, Надприродне · переклад: HonoShiYu
+- [Томо — дівчина!](https://anitube.in.ua/4163-tomo-chyan-dvchina.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: dlggsub
+- [Тотто — дівчинка біля вікна](https://anitube.in.ua/5305-totto-dvchinka-blya-vkna.html) · ? · 1/1 · complete · Драма, Історія, Школа · переклад: BenjiSG
+- [Тоуґен Анкі: Легенда про прокляту кров](https://anitube.in.ua/5425-touen-ank-legenda-pro-proklyatu-krov.html) · ? · 24/24 · complete · Бойовик, Фентезі, Шьонен · переклад: Ейдж
+- [Трансформери](https://anitube.in.ua/3717-transformeri.html) · ? · 1/1 · complete · Бойовик, Меха · переклад: —
+- [Трансформери - Генерація 1](https://anitube.in.ua/3707-transformeri-generacya-1.html) · ? · 98/98 · complete · Меха, Пригоди, Фантастика, Шьонен · переклад: —
+- [Трансформери: Зона](https://anitube.in.ua/3894-transformeri-zona.html) · ? · 1/1 · complete · Меха, Фантастика · переклад: —
+- [Трансформери: Мастаки](https://anitube.in.ua/3042-transformeri-mastaki.html) · ? · 35/35 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: Тетяна Герасименко, Олекса Негребецький, Віталій Юрченко
+- [Три нації багряного сонця / Трицарство Японії](https://anitube.in.ua/5831-tri-nacyi-bagryanogo-soncya-tricarstvo-yaponyi.html) · ? · 12/12 · complete · Війна, Драма · переклад: Ейдж, Legat, Crupt
+- [Три сестри Мікадоно на диво прості](https://anitube.in.ua/5423-tri-sestri-mkadono-na-divo-prost.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Trickster, Сноу
+- [Триган - розбірки в пустоші](https://anitube.in.ua/1837-trigan-rozbrki-v-pustosh.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика · переклад: BadMoroz
+- [Триґан: Мрійник (2 сезон)](https://anitube.in.ua/5639-trian-mrynik-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика, Шьонен · переклад: Surgeon, Hajime
+- [Трикутник Аякаші](https://anitube.in.ua/4214-trikutnik-ayakash.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Надприродне, Романтика, Шьонен · переклад: Kraken, Olexa_S4l0, MorysAI, Fro99y, gone4guro
+- [Тріґан / Тріган / Трайган](https://anitube.in.ua/42-t.html) · ? · 26/26 · complete · Драма, Комедія, Пригоди, Фантастика · переклад: Аневризма Мозку
+- [Тріґан Шторм](https://anitube.in.ua/4178-tran-shtorm.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика, Шьонен · переклад: Red-sel1g, Bodi4ka
+- [Трон ельфів](https://anitube.in.ua/3559-tron-elfv.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: —
+- [Троянда Версалю](https://anitube.in.ua/5331-troyanda-versalyu.html) · ? · 1/1 · complete · Війна, Драма, Історія, Романтика · переклад: John Doe
+- [Троянда Версалю](https://anitube.in.ua/2931-troyanda-versalyu.html) · ? · 40/40 · complete · Драма, Історія, Романтика, Шьоджьо · переклад: Анута
+- [Трупи під ногами Сакурако](https://anitube.in.ua/2265-sakurako.html) · ? · 12/12 · complete · Буденність, Детектив, Драма, Містика · переклад: sei
+- [Трусяшка та Панчошка разом з Паском](https://anitube.in.ua/3976-trusyashka-ta-panchoshka-razom-z-paskom.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Maslinka
+- [Трусяшка та Панчошка разом з Паском (сезон 2)](https://anitube.in.ua/5416-trusyashka-ta-panchoshka-razom-z-paskom-sezon-2.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: —
+- [Туалетний хлопчик Ханако](https://anitube.in.ua/3530-tualetniy-hlopchik-hanako.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа, Шьонен · переклад: vlods, Eredelka
+- [Туалетний хлопчик Ханако 2](https://anitube.in.ua/5185-tualetniy-hlopchik-hanako-2.html) · ? · 12/12 · complete · Містика, Надприродне, Школа, Шьонен · переклад: Tanaroshu
+- [Туалетний хлопчик Ханако 2 частина 2](https://anitube.in.ua/5418-tualetniy-hlopchik-hanako-2-chastina-2.html) · ? · 12/12 · complete · Містика, Надприродне, Школа, Шьонен · переклад: Bicolino34
+- [Туди-сюди](https://anitube.in.ua/5363-tudi-syudi.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Ейдж, Endiff
+- [Тунель у літо, прощальний вихід](https://anitube.in.ua/4335-tunel-u-lto-proschalniy-vihd.html) · ? · 1/1 · complete · Детектив, Драма, Фантастика · переклад: Ейдж, Хоттабич
+- [Тюхталія та країни осі: світ у білих барвах](https://anitube.in.ua/2396-tyuhtalya-ta-krayini-os-svt-u-blih-barvah.html) · ? · 1/1 · complete · Історія, Комедія, Пародія · переклад: MadGuy
+- [Тяжке кохання в отаку](https://anitube.in.ua/3172-tyazhke-kohannya-v-otaku.html) · ? · 11/11 · complete · Комедія, Романтика · переклад: Серафікус, Написар, Furunze, Gunner, HeavyUA
+- [Тяжке кохання в отаку ОВА](https://anitube.in.ua/4225-tyazhke-kohannya-v-otaku-ova.html) · ? · 3/3 · complete · Буденність, Романтика · переклад: Yon
+- [У Дивокраї з Алісою: Занурення в Дивокрай / З Алісою в Країні Див: Занурення у Дивокрай](https://anitube.in.ua/5877-u-divokrayi-z-alsoyu-zanurennya-v-divokray-z-alsoyu-v-krayin-div-zanurennya-u-divokray.html) · ? · 1/1 · complete · Фентезі · переклад: Ейдж
+- [У команді героя була гарненька дівчина, тому я зізнався їй у коханні.](https://anitube.in.ua/5620-u-komand-geroya-bula-garnenka-dvchina-tomu-ya-zznavsya-yiy-u-kohann.html) · ? · 13/13 · complete · Ісекай, Пригоди, Романтика, Фентезі · переклад: K0wbassa, Пательня
+- [У Комі проблеми зі спілкуванням (1 сезон)](https://anitube.in.ua/3856-u-kom-problemi-z-splkuvannyam.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka, Gedet, AniSky, Surgeon
+- [У Комі проблеми зі спілкуванням (2 сезон)](https://anitube.in.ua/3945-u-kom-problemi-z-splkuvannyam-2-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Школа, Шьонен · переклад: Maslinka, AniSky, Plyuh
+- [У мене мало друзів](https://anitube.in.ua/1943-u-mene-malo-druzv.html) · ? · 12/12 · complete · Еччі, Комедія, Пародія, Романтика, Школа · переклад: Ralf, Gwird
+- [У мене мало друзів: Продовження](https://anitube.in.ua/2290-u-mene-malo-druzv-prodovzhennya.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Gwird
+- [У моєї дружини немає емоцій](https://anitube.in.ua/4816-u-moyeyi-druzhini-nemaye-emocy.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: li_st, Slobozhanec, Tayara, Ymka
+- [У небі сходить місяць](https://anitube.in.ua/2953-u-neb-shodit-msyac.html) · ? · 6/6 · complete · Драма, Комедія, Романтика · переклад: Di-Vers, Саньок, Рей Рей
+- [У пастці симулятора побачень / Складне життя другорядного персонажа в отоме-грі (2 сезон)](https://anitube.in.ua/5984-u-pastc-simulyatora-pobachen-skladne-zhittya-drugoryadnogo-personazha-v-otome-gr-2-sezon.html) · ? · 12/12 · complete · Ісекай, Меха, Романтика, Фентезі, Школа · переклад: Lea, Surgeon
+- [У пекельному вогні палає смуток](https://anitube.in.ua/3924-u-pekelnomu-vogn-palaye-smutok.html) · ? · 12/12 · complete · Бойовик, Драма, Надприродне · переклад: BambooUA
+- [У повному розквіті для тебе](https://anitube.in.ua/5625-rozkv.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Endiff, Banshee
+- [У повному розквіті для тебе (2 сезон)](https://anitube.in.ua/5932-u-povnomu-rozkvt-dlya-tebe-2-sezon.html) · ? · 13/13 · complete · Романтика, Шьоджьо, Школа · переклад: Endiff, Banshee
+- [У полоні чарівності](https://anitube.in.ua/5926-u-polon-charvnost.html) · ? · 5/5 · complete · Буденність, Школа · переклад: Endiff
+- [У правильному місці](https://anitube.in.ua/2898-u-pravilnomu-msc-right-places.html) · ? · 1/1 · complete · Буденність, Фантастика · переклад: UKS
+- [У Світі Лідейл](https://anitube.in.ua/4349-u-svt-ldeyl.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Trypwer, Taran
+- [У серці куноічі Цубакі](https://anitube.in.ua/3951-u-serc-kunoch-cubak.html) · ? · 13/13 · complete · Комедія, Шьонен · переклад: Simona, Сноу
+- [У той час, вона](https://anitube.in.ua/3285-u-toy-chas-vona.html) · ? · 12/12 · complete · Драма, Романтика · переклад: Romix, NXXYGEN, Vova_ss, silskyy_poc
+- [У хвості](https://anitube.in.ua/2291-u-hvost.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: sei
+- [У цій далечіні](https://anitube.in.ua/3007-u-cy-dalechn.html) · ? · 1/1 · complete · Драма, Історія · переклад: MadGuy
+- [У цій компанії є людина, в яку закоханий](https://anitube.in.ua/5150-u-cy-kompanyi-ye-lyudina-v-yaku-zakohaniy.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Ейдж
+- [У час, коли плачуть цикади (1 сезон)](https://anitube.in.ua/1956-u-chas-koli-plachut-cikadi.html) · ? · 27/27 · complete · Детектив, Деменція, Жахи, Містика, Триллер · переклад: MadGuy
+- [У час, коли плачуть цикади (2 сезон)](https://anitube.in.ua/2138-u-chas-koli-plachut-cikadi-2-sezon.html) · ? · 24/24 · complete · Детектив, Деменція, Жахи, Містика, Триллер · переклад: MadGuy
+- [У час, коли плачуть цикади Карма](https://anitube.in.ua/4496-u-chas-koli-plachut-cikadi-karma.html) · ? · 24/24 · complete · Детектив, Жахи, Надприродне, Психологія · переклад: Phönix
+- [Убивця Акаме!](https://anitube.in.ua/2193-ubivcya-akame.html) · ? · 24/24 · complete · Пригоди, Фентезі · переклад: Gwird, Mefune, Твоя Проффесорка, Yue
+- [Убивця Богів: Царство Богів у світі смертних](https://anitube.in.ua/5980-ubivcya-bogv-carstvo-bogv-u-svt-smertnih.html) · ? · 15/15 · complete · Бойовик, Психологія, Фентезі · переклад: Maxx Light
+- [Убивця гоблінів (1 сезон)](https://anitube.in.ua/3268-ubivcya-goblnv.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Akoman UA, Yeskind
+- [Убивця Гоблінів: Корона Гоблінів](https://anitube.in.ua/3632-ubivcya-goblnv-korona-goblnv.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Akoman UA, Serhii
+- [Убивче кохання](https://anitube.in.ua/3916-ubivche-kohannya.html) · ? · 12/12 · complete · Бойовик, Джьосей, Романтика · переклад: Gwean
+- [Убити Ао](https://anitube.in.ua/5866-ubiti-ao.html) · ? · 12/12 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Banshee, Рулет, Modeo, Nani, Zmiona
+- [Удаване кохання (1 сезон)](https://anitube.in.ua/2168-udavane-kohannya-1-sezon.html) · ? · 20/20 · complete · Буденність, Комедія, Романтика · переклад: Mad_Company
+- [Удаване кохання (2 сезон)](https://anitube.in.ua/3656-udavane-kohannya-2-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Удар монстра Перезавантаження Deadverse](https://anitube.in.ua/5578-udar-monstra-perezavantazhennya-deadverse.html) · ? · 10/10 · complete · Бойовик, Ісекай, Фентезі · переклад: Ейдж
+- [Ударні Відьми (1 сезон)](https://anitube.in.ua/4557-udarn-vdmi.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні Відьми (2 сезон)](https://anitube.in.ua/4561-udarn-vdmi-2.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми (ОВА)](https://anitube.in.ua/3200-udarn-vdmi-ova.html) · ? · 1/1 · complete · Бойовик, Війна, Еччі, Надприродне · переклад: Вояка Schweik
+- [Ударні відьми (Фільм)](https://anitube.in.ua/6215-udarn-vdmi-flm.html) · ? · 1/1 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні Відьми 501-ше крило на зліт!](https://anitube.in.ua/4568-udarn-vdmi-501-she-krilo-na-zlt.html) · ? · 12/12 · complete · Війна, Комедія, Фантастика, Шьонен · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: 501-ше крило на зліт (Фільм)](https://anitube.in.ua/6212-udarn-vdmi-501-she-krilo-na-zlt-flm.html) · ? · 1/1 · complete · Війна, Комедія, Фантастика, Шьонен · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: Операція "Victory Arrow"](https://anitube.in.ua/6214-udarn-vdmi-operacya-victory-arrow.html) · ? · 3/3 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: Шлях на Берлін](https://anitube.in.ua/6213-udarn-vdmi-shlyah-na-berln.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Узакі хоче гуляти (1 сезон)](https://anitube.in.ua/3613-uzak-hoche-gulyati.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Червона Дзюбка, Серафікус
+- [Узакі хоче гуляти! (2 сезон)](https://anitube.in.ua/4091-uzak-hoche-gulyati-2.html) · ? · 13/13 · complete · Буденність, Еччі, Комедія, Романтика · переклад: Серафікус
+- [Уламки часу](https://anitube.in.ua/4044-ulamki-chasu.html) · ? · 1/1 · complete · Буденність, Романтика, Фантастика, Школа · переклад: Вояка Schweik
+- [Улісс. Жанна д'Арк і Лицар-Алхімік](https://anitube.in.ua/3270-ulss-zhanna-dark-licar-alhmk.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Вояка Schweik
+- [Ультрамен (1 сезон)](https://anitube.in.ua/4427-ultr.html) · ? · 13/13 · complete · Бойовик, Фантастика · переклад: Любисток
+- [Ультрамен (2 сезон)](https://anitube.in.ua/4630-ultramen-2.html) · ? · 6/6 · complete · Бойовик, Фантастика · переклад: Любисток
+- [Ультрамен Фінал (3 сезон)](https://anitube.in.ua/4685-ultramen-fnal.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Любисток
+- [Улюбленець принцес!](https://anitube.in.ua/12-ulyublenec-princes.html) · ? · 12/12 · complete · Еччі, Комедія, Пригоди, Романтика · переклад: Tomo, Shiba
+- [Употте!!](https://anitube.in.ua/3444-up.html) · ? · 10/10 · complete · Бойовик, Війна, Комедія, Сейнен · переклад: Дядько Ґрей
+- [Урда, Проект Урда](https://anitube.in.ua/2260-urda.html) · ? · 1/1 · complete · Історія, Містика, Пригоди, Фантастика · переклад: Dr. Atavus
+- [Усмішка з подіуму](https://anitube.in.ua/3527-usmshka-z-podumu.html) · ? · 12/12 · complete · Буденність, Драма, Школа, Шьонен · переклад: Серафікус, Червона Дзюбка, PriFak
+- [Ушіо і Тора](https://anitube.in.ua/4769-usho-tra.html) · ? · 10/10 · complete · Бойовик, Жахи, Шьонен · переклад: Zaromir
+- [Уявне](https://anitube.in.ua/5759-uyavne.html) · ? · 1/1 · complete · Фентезі · переклад: —
+- [Фабрика ілюзій Аліси і Терези](https://anitube.in.ua/4632-fabrika-lyuzy-alsi-terezi.html) · ? · 1/1 · complete · Драма · переклад: John Doe, Tanaroshu
+- [Фам та Ірі: Розкрадачки руїн](https://anitube.in.ua/5341-fam-ta-r-rozkradachki-ruyin.html) · ? · 4/4 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Сноу
+- [Фамільяр невдахи (1 сезон)](https://anitube.in.ua/3109-familiar-of-zero-tv-1.html) · ? · 13/13 · complete · Еччі, Ісекай, Комедія, Романтика, Фентезі · переклад: Surgeon
+- [Фамільяр невдахи: Лицарі Двох Місяців](https://anitube.in.ua/3595-famlyar-nevdahi-licar-dvoh-msyacv.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Комедія, Пригоди, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Фамільяр невдахи: Рондо принцес](https://anitube.in.ua/4883-famlyar-nevdahi-rondo-princes.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Комедія, Пригоди, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Фан-клуб Кіріо](https://anitube.in.ua/5906-fan-klub-kro.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Endiff
+- [Фантазія місячного світла (1 сезон)](https://anitube.in.ua/3822-fantazya-msyachnogo-svtla.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: bills_spirit, Яна Павелко
+- [Фантазія місячного світла (2 сезон)](https://anitube.in.ua/4604-fantazya-msyachnogo-svtla-2.html) · ? · 25/25 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Surgeon, bills_spirit, SuZZuK
+- [Фантазм Йохане: Сонце в дзеркалі](https://anitube.in.ua/4358-fantazm-yohane-sonce-v-dzerkal.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Kraken
+- [Фантастичний світ з перетворенням чоловіка у красуню та…](https://anitube.in.ua/3919-fantastichniy-svt-z-peretvorennyam-cholovka-u-krasunyu-ta.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Shermahn
+- [Фантастичні діти](https://anitube.in.ua/3241-fantastichn-dti.html) · ? · 26/26 · complete · Детектив, Пригоди, Романтика, Фантастика, Фентезі · переклад: Areyssword
+- [Фантом Вбивства: Повстання Зеро](https://anitube.in.ua/2867-fantom-vbivstva-povstannya-zero-phantom-of-the-kill-zeros-rebellion.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: error
+- [Фармагія](https://anitube.in.ua/5174-farmagya.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж
+- [Фарс з убивством упириці](https://anitube.in.ua/4382-fars-z-ubivstvom-upiric.html) · ? · 13/13 · complete · Детектив, Історія, Надприродне · переклад: Нотіка, Діана
+- [Фатальна лють. Легенда про голодного вовка](https://anitube.in.ua/5476-fatalna-lyut-legenda-pro-golodnogo-vovka.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Романтика, Шьонен · переклад: Legat
+- [Феєрверки](https://anitube.in.ua/3213-feyerverki.html) · ? · 1/1 · complete · Пригоди, Романтика, Фантастика · переклад: MadGuy
+- [Фейбл / Байка](https://anitube.in.ua/4727-feybl-bayka.html) · ? · 25/25 · complete · Бойовик, Комедія, Психологія · переклад: феномен, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Cat_Alex
+- [Фермерське життя в іншому світі (1 сезон)](https://anitube.in.ua/4192-fermerske-zhittya-v-nshomu-svt-1-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, KatMaster, VSDS
+- [Фермерське життя в іншому світі (2 сезон)](https://anitube.in.ua/5839-fermerske-zhittya-v-nshomu-svt-2-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, Surgeon, Ейдж
+- [Фільм Ґуррен Лаґанн: Кінець Дитинства](https://anitube.in.ua/5722-flm-urren-laann-knec-ditinstva.html) · ? · 1/1 · complete · Бойовик, Комедія, Меха · переклад: Andrulik_original
+- [Фландрійський пес](https://anitube.in.ua/71-flandryskiy-pes.html) · ? · 1/1 · complete · Драма, Історія · переклад: Gedet
+- [Флейта в портфелі: До](https://anitube.in.ua/3695-fleyta-v-portfel-do.html) · ? · 13/13 · complete · Буденність, Комедія, Сейнен, Школа · переклад: Suit0n
+- [Фліп Флапперс](https://anitube.in.ua/5909-flp-flap.html) · ? · 13/13 · complete · Комедія, Махо-шьоджьо, Пригоди, Фантастика · переклад: Endiff
+- [ФЛКЛ](https://anitube.in.ua/2561-fff.html) · ? · 6/6 · complete · Бойовик, Деменція, Комедія, Меха, Пародія, Фентезі · переклад: Gedet
+- [ФЛКЛ 2](https://anitube.in.ua/3412-ffllkkl-2.html) · ? · 6/6 · complete · Бойовик, Деменція, Комедія, Меха, Пародія, Фантастика · переклад: —
+- [ФЛКЛ: Шуґейз](https://anitube.in.ua/4964-flkl-shueyz.html) · ? · 3/3 · complete · Бойовик, Деменція, Комедія, Меха, Пародія, Фантастика · переклад: Zaromir
+- [Флотська колекція](https://anitube.in.ua/3166-flotska-kolekcya.html) · ? · 12/12 · complete · Бойовик, Буденність, Війна, Надприродне, Школа · переклад: Дядько Ґрей
+- [Флотська колекція Фільм](https://anitube.in.ua/4442-flotska-kolekcya-flm.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Фантастика · переклад: Дядько Ґрей
+- [Флотська колекція. Побачимося в морі](https://anitube.in.ua/4135-flotska-kolekcya-pobachimosya-v-mor.html) · ? · 8/8 · complete · Бойовик, Буденність, Війна, Фантастика, Школа · переклад: Дядько Ґрей
+- [Форма голосу](https://anitube.in.ua/2886-forma-golosu.html) · ? · 1/1 · complete · Драма, Романтика, Шьонен · переклад: MadGuy, Студія "Качур"
+- [Формула смаку](https://anitube.in.ua/5432-formula-smaku.html) · ? · 12/12 · complete · Буденність, Драма, Шьонен · переклад: Zmiona
+- [Фотоательє](https://anitube.in.ua/2514-fotoatelye.html) · ? · 1/1 · complete · Буденність, Драма, Історія · переклад: Sashi Chak
+- [Фрактал](https://anitube.in.ua/3194-fr.html) · ? · 11/11 · complete · Пригоди, Фантастика · переклад: AckiyBolt
+- [Фрірен, що проводжає в останню путь (1 сезон)](https://anitube.in.ua/4465-frren-scho-provodzhaye-v-ostannyu-put-1-sezon.html) · ? · 28/28 · complete · Драма, Пригоди, Фентезі, Шьонен · переклад: li_st, Shermahn, Andr, Bodi4ka, Ейдж, Lira_100barvna
+- [Фрірен, що проводжає в останню путь (2 сезон)](https://anitube.in.ua/5663-frren-scho-provodzhaye-v-ostannyu-put-2-sezon.html) · ? · 10/10 · complete · Драма, Пригоди, Фентезі · переклад: Ейдж, Surgeon, li_st, Luthien, Andr, Lira_100barvna
+- [Фуреру](https://anitube.in.ua/5870-fureru.html) · ? · 1/1 · complete · Драма, Надприродне · переклад: Iceblood
+- [Фуука](https://anitube.in.ua/2793-fka.html) · ? · 12/12 · complete · Драма, Еччі, Музичний, Романтика, Шьонен · переклад: NekoHime
+- [Хазяйновита Ебічу](https://anitube.in.ua/5145-hazyaynovita-ebchu.html) · ? · 24/24 · complete · Еччі, Комедія · переклад: Maxx Light
+- [Хайґакура](https://anitube.in.ua/5015-hayakura.html) · ? · 13/13 · complete · Джьосей, Фентезі · переклад: Дядько Ґрей
+- [Хайді](https://anitube.in.ua/3782-hayd.html) · ? · 52/52 · complete · Буденність, Драма, Для дітей, Історія · переклад: —
+- [Хакумей і Мікочі](https://anitube.in.ua/3085-hakumey-mkoch.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: Wildfire
+- [Хал](https://anitube.in.ua/1937-hal.html) · ? · 1/1 · complete · Романтика, Фантастика, Шьоджьо · переклад: bills_spirit
+- [Хаматора](https://anitube.in.ua/2856-hamatora.html) · ? · 12/12 · complete · Детектив, Містика, Пригоди · переклад: Назюнчик
+- [Ханаан](https://anitube.in.ua/2809-hanaan.html) · ? · 13/13 · complete · Бойовик, Шьонен · переклад: Tsunpai, Yarturia
+- [Хананоі-Кун та хвороба кохання](https://anitube.in.ua/4726-hanano-kun-ta-hvoroba-kohannya.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Legat, Bicolino34
+- [Ханаорі навіть після переродження хоче битися](https://anitube.in.ua/5991-hanaor-navt-pslya-pererodzhennya-hoche-bitisya.html) · ? · 12/12 · complete · Ісекай, Комедія, Романтика, Сейнен, Фентезі · переклад: Akula
+- [Ханда Сей](https://anitube.in.ua/4472-handa-sey.html) · ? · 12/12 · complete · Комедія, Школа, Шьонен · переклад: Nik_Fear, DasiaMyr
+- [Ханебадо!](https://anitube.in.ua/3236-hane.html) · ? · 13/13 · complete · Сейнен, Спорт · переклад: Furunze, Серафікус
+- [Хаос.Розум](https://anitube.in.ua/1878-haos-rozum.html) · ? · 12/12 · complete · Містика, Романтика, Триллер, Фантастика · переклад: Gwean, Maslinka
+- [Хвіст Феї - Жриця Фенікса](https://anitube.in.ua/1855-hvst-feyi-zhricya-fenksa.html) · ? · 2/2 · complete · Комедія, Пригоди, Фантастика · переклад: Deity
+- [Хвіст Феї (2 сезон)](https://anitube.in.ua/1959-hvst-feyi-2-sezon.html) · ? · 102/102 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: Hanavaro, Deity
+- [Хвіст Феї (Сезон 1)](https://anitube.in.ua/1735-hvst-feyi.html) · ? · 175/175 · complete · Комедія, Пригоди, Фентезі · переклад: VOLCUA, Ayla, Maxx Light, MaxSolo, Meks, Марія Гостюхина, Jenia aka Zub, Sild, Nik_Fear
+- [Хвіст Феї Сторічний Квест](https://anitube.in.ua/4838-hvst-feyi-storchniy-kvest.html) · ? · 25/25 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: Yeskind, Aster, Admol
+- [Хвіст Феї: Драконів плач](https://anitube.in.ua/3175-hvst-feyi-drakonv-plach.html) · ? · 1/1 · complete · Комедія, Пригоди, Фентезі · переклад: K0wbassa, AniSky
+- [Хвіст Феї: Фінал (3 сезон)](https://anitube.in.ua/3275-hvst-feyi-fnal-3-sezon.html) · ? · 51/51 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: AniSky
+- [Хеталія: Прекрасний світ](https://anitube.in.ua/1772-hetalya-prekrasniy-svt.html) · ? · 20/20 · complete · Комедія · переклад: Русалка
+- [Хеталія: Світові зірки](https://anitube.in.ua/4222-hetalya-svtov-zrki.html) · ? · 12/12 · complete · Історія, Комедія, Пародія · переклад: Серафікус, Fanat22012
+- [Хибна пам'ять](https://anitube.in.ua/6197-hibna-pamyat.html) · ? · 1/1 · complete · Бойовик, Містика, Надприродне, Психологія · переклад: Red-sel1g
+- [Хибний спосіб використання магії зцілення](https://anitube.in.ua/4618-hibniy-sposb-vikoristannya-magyi-zclennya.html) · ? · 13/13 · complete · Бойовик, Ісекай, Фентезі · переклад: Білі Джин, Cat_Alex, Akula
+- [Хибні міркування (1 сезон)](https://anitube.in.ua/3529-hibn-mrkuvannya-1-sezon.html) · ? · 12/12 · complete · Детектив, Комедія, Надприродне, Романтика, Шьонен · переклад: Simona
+- [Хибні міркування (2 сезон)](https://anitube.in.ua/4181-hibn-mrkuvannya-2-sezon.html) · ? · 12/12 · complete · Детектив, Надприродне, Романтика, Шьонен · переклад: 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊
+- [Хижі ляльки, Ляльки-паразити](https://anitube.in.ua/2982-hizh-lyalki.html) · ? · 3/3 · complete · Пригоди, Фантастика · переклад: hentaihunter
+- [Химерна Банда Старшої Школи (2026)](https://anitube.in.ua/5743-himerna-banda-starshoyi-shkoli-2026.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: Endiff
+- [Хіба я не просила зробити мої Здібності у наступному житті Посередніми?!](https://anitube.in.ua/3501-watashi.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: K0wbassa
+- [Хікару та Ґо](https://anitube.in.ua/4434-hkaru-ta-o.html) · ? · 75/75 · complete · Драма, Комедія, Надприродне, Школа, Шьонен · переклад: Petrodab
+- [Хімоте Хаус](https://anitube.in.ua/3286-hmote-haus.html) · ? · 12/12 · complete · Комедія · переклад: Vitek, Furunze
+- [Хісоне та Масотан](https://anitube.in.ua/3178-hsone-ta-masotan.html) · ? · 12/12 · complete · Війна, Фентезі · переклад: Furunze, Написар, Обнімашка, ION
+- [Хлопчик і Чудовисько](https://anitube.in.ua/2638-hlopchik-chudovisko.html) · ? · 1/1 · complete · Ісекай, Пригоди, Фентезі · переклад: bills_spirit
+- [Хлопчик-покоївка](https://anitube.in.ua/2461-hlopchik-pokoyivka.html) · ? · 12/12 · complete · Буденність, Комедія, Шьоджьо · переклад: Олеся Левицька
+- [Хлопчик, що бачив вітер](https://anitube.in.ua/2324-hlopchik-scho-bachiv-vter.html) · ? · 1/1 · complete · Драма, Пригоди, Фантастика · переклад: bills_spirit
+- [Хлопчики-співунці із Каваґое](https://anitube.in.ua/4512-hlopchiki-spvunc-z-kavagoe.html) · ? · 12/12 · complete · Музичний, Школа · переклад: Білі Джин
+- [Хованки / Гра в хованки](https://anitube.in.ua/2189-hovanki-gra-v-hovanki.html) · ? · 1/1 · complete · Жахи, Надприродне, Психологія · переклад: Dauphin, Luthien
+- [Ходімо в караоке!](https://anitube.in.ua/5447-hodmo-v-karaoke.html) · ? · 5/5 · complete · Буденність, Комедія · переклад: Ейдж
+- [Холоднокровний Хозукі](https://anitube.in.ua/2126-holodnokrovniy-hozuk.html) · ? · 13/13 · complete · Комедія, Фентезі · переклад: Esme
+- [Хорімія](https://anitube.in.ua/3723-hormya.html) · ? · 13/13 · complete · Буденність, Комедія, Романтика · переклад: Maslinka, Aspid, Irinniada
+- [Хорімія. Фрагменти](https://anitube.in.ua/4365-hormya-fragmenti.html) · ? · 13/13 · complete · Романтика, Школа, Шьонен · переклад: Maslinka, Aspid, Ібонітова Палка
+- [Хорімія. Хорі та Міямура](https://anitube.in.ua/3698-hormya-hor-ta-myamura.html) · ? · 6/6 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Aspid
+- [Хоробрі відьми](https://anitube.in.ua/4807-horobr-vdmi.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Хост клуб школи Оран](https://anitube.in.ua/4274-host-klub-shkoli-oran.html) · ? · 26/26 · complete · Комедія, Романтика, Школа · переклад: Горілка з перцем, Андо Камі, JohnnyFranke
+- [Хоторі: я просто хочу щастя](https://anitube.in.ua/2830-hotor-ya-prosto-hochu-schastya.html) · ? · 1/1 · complete · Драма, Фантастика · переклад: Houkiboshi
+- [Хочу завершити гру в кохання](https://anitube.in.ua/5862-hochu-zavershiti-gru-v-kohannya.html) · ? · 12/12 · complete · Комедія, Романтика, Шьоджьо, Школа · переклад: Ейдж, K0wbassa
+- [Храм: ніхто не може жити на самоті](https://anitube.in.ua/4394-hram-nhto-ne-mozhe-zhiti-na-samot.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Slobozhanec, Charm_ua
+- [Хранитель Священного Духу](https://anitube.in.ua/3503-hranitel-svyaschennogo-duhu.html) · ? · 26/26 · complete · Бойовик, Історія, Пригоди, Фентезі · переклад: error, AxelCold
+- [Хрест Анджі. Рондо янгола та дракона](https://anitube.in.ua/2213-hrest-andzh-rondo-yangola-ta-drakona.html) · ? · 25/25 · complete · Еччі, Меха, Пригоди, Фантастика · переклад: Gwean, Maslinka
+- [Хрестовий похід Хроно](https://anitube.in.ua/4859-hrestoviy-pohd-hrono.html) · ? · 24/24 · complete · Бойовик, Історія, Надприродне, Романтика, Шьонен · переклад: li_st
+- [Хромований Реґіос](https://anitube.in.ua/5567-hromovaniy-reos.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фантастика, Фентезі, Школа · переклад: Endiff
+- [Хроніки Акаші, Викладач магії Кретин](https://anitube.in.ua/2826-hronki-akash-vikladach-magyi-kretin.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: K0wbassa
+- [Хроніки Валькірії](https://anitube.in.ua/1860-hronki-valkryi.html) · ? · 26/26 · complete · Драма, Комедія, Пригоди, Романтика · переклад: 2+2, MadGuy
+- [Хроніки Валькірії 3: Незаписані Хроніки](https://anitube.in.ua/2125-hronki-valkryi-3-nezapisan-hronki.html) · ? · 2/2 · complete · Драма, Комедія, Пригоди, Романтика · переклад: Arch_Enemy
+- [Хроніки Ґеда](https://anitube.in.ua/2582-hronki-geda-povst-zemnomorya-gedo-senki.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Snuryus
+- [Хроніки дванадцяти королівств](https://anitube.in.ua/1842-hronki-dvanadcyati-korolvstv.html) · ? · 45/45 · complete · Пригоди, Фентезі · переклад: —
+- [Хроніки духів (2 сезон)](https://anitube.in.ua/5013-hronki-duhv-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: LunarShadow
+- [Хроніки Імперії Тіамун](https://anitube.in.ua/4509-hronki-mperyi-tamun.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Legat
+- [Хроніки Крил](https://anitube.in.ua/3224-hronki-kril.html) · ? · 26/26 · complete · Бойовик, Пригоди, Романтика, Фентезі, Шьонен · переклад: Тоша, Ryanha Son
+- [Хроніки Крил - Принцеса країни пташиної клітки](https://anitube.in.ua/2742-cubusa.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі, Шьонен · переклад: DEMO
+- [Хроніки молодят](https://anitube.in.ua/3794-hronki-molodyat.html) · ? · 4/4 · complete · Буденність, Еротика, Комедія, Романтика, Сейнен · переклад: NXXYGEN
+- [Хроніки непереможного Бахамута](https://anitube.in.ua/2978-hronki-neperemozhnogo-bagamuta-bahamuta.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Меха, Надприродне, Романтика, Фентезі · переклад: SHEVA777, райджин
+- [Хроніки фантастичних істот / Меч демоноборця](https://anitube.in.ua/5256-hronki-fantastichnih-stot-mech-demonoborcya.html) · ? · 24/24 · complete · Історія, Фентезі · переклад: Ейдж, Bicolino34, CrazyShell
+- [ХРОНОС](https://anitube.in.ua/2277-hronos.html) · ? · 1/1 · complete · Містика, Психологія · переклад: —
+- [Хтива Ао не може навчатись](https://anitube.in.ua/3375-htiva-ao-ne-mozhe-navchatis.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Хробак, VOLCUA
+- [Хтивий метелик: Воїн у спідньому](https://anitube.in.ua/3679-htiviy-metelik-voyin-u-spdnomu.html) · ? · 1/1 · complete · Еччі, Пародія, Фантастика · переклад: Maslinka
+- [Хтивий Хвіст Фандабу: зимовий спешл](https://anitube.in.ua/4558-htiviy-hvst-fandabu-zimoviy-speshl.html) · ? · 1/1 · complete · Еччі, Комедія, Пародія, Фентезі, Шьонен · переклад: Ovdiyko, Dark Undine
+- [Хто стоїть позаду](https://anitube.in.ua/4787-hto-stoyit-pozadu.html) · ? · 1/1 · complete · Драма, Історія · переклад: Zaromir
+- [Художній альбом](https://anitube.in.ua/4117-hudozhny-albom.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Морейн
+- [хххГолік: Клітка](https://anitube.in.ua/3982-hhhgolk-kltka.html) · ? · 2/2 · complete · Детектив, Надприродне · переклад: Шtrudeльоk
+- [Хьока](https://anitube.in.ua/2079-hoka.html) · ? · 22/22 · complete · Детектив, Романтика, Школа · переклад: Gedet, Вояка Schweik
+- [Цвітіння жоржин](https://anitube.in.ua/4879-cvtnnya-zhorzhin.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Zaromir, Vennich
+- [Це моє життя](https://anitube.in.ua/3594-its-my-life.html) · ? · 1/1 · complete · Комедія, Фентезі · переклад: Вояка Schweik
+- [Це провина не моя, що не популярна я!](https://anitube.in.ua/1813-ce-provina-ne-moya-scho-ya-ne-populyarna.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: MadGuy
+- [Це що, зомбі?](https://anitube.in.ua/3555-ce-scho-zomb.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Akoman UA
+- [Це що, зомбі? Серед мерців](https://anitube.in.ua/3935-ce-scho-zomb-sered-mercv.html) · ? · 10/10 · complete · Бойовик, Еччі, Комедія, Надприродне · переклад: Akoman UA
+- [Цей герой надмогутній, але занадто обережний](https://anitube.in.ua/3472-cey-geroy-nadmogutny-ale-zanadto-oberezhniy.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Aspid, спільнота SubAutumn
+- [Цей монстр хоче мене з'їсти](https://anitube.in.ua/5501-cey-monstr-hoche-mene-zyisti.html) · ? · 13/13 · complete · Драма, Надприродне · переклад: Shiman, Legat, AngelBagel, Jebb, Помідорія
+- [Цей прекрасний світ, благословенний Богом! (1 сезон)](https://anitube.in.ua/2383-svt.html) · ? · 10/10 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Mad_Company, KingGalant, lee lai, MadGuy
+- [Цей прекрасний світ, благословенний Богом! (2 сезон)](https://anitube.in.ua/2710-cey-prekrasniy-svt-blagoslovenniy-bogom-2-sezon.html) · ? · 10/10 · complete · Ісекай, Комедія, Надприродне, Пригоди, Фентезі · переклад: Mad_Company, Rise
+- [Цей прекрасний світ, благословенний богом! (Сезон 3): Бонус](https://anitube.in.ua/5322-cey-prekrasniy-svt-blagoslovenniy-bogom-sezon-3-bonus.html) · ? · 2/2 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: Файний леґінь, Gor, MadGuy, Surgeon, Andr
+- [Цей прекрасний світ, благословенний богом! 3](https://anitube.in.ua/4739-cey-prekrasniy-svt-blagoslovenniy-bogom-3.html) · ? · 11/11 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: MadGuy, Legat, Surgeon, Andr
+- [Цей прекрасний світ, благословенний Богом! Багряна легенда](https://anitube.in.ua/3565-cey-prekrasniy-svt-blagoslovenniy-bogom-bagryana-legenda.html) · ? · 1/1 · complete · Ісекай, Комедія, Надприродне, Пародія, Пригоди, Фентезі · переклад: Surgeon, Lifecycle, Хоттабич, MadGuy, KatMaster
+- [Цей прекрасний світ, благословенний вибухом!](https://anitube.in.ua/4273-cey-prekrasniy-svt-blagoslovenniy-vibuhom.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, Хоттабич, DarknessSub, Повість сучасних літ
+- [Цей світ відомий тільки Богу](https://anitube.in.ua/3204-cey-svt-vdomiy-tlki-bogu.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Kiriago, Olena, Raizumi
+- [Цикл Обезголовлювання: Блакитний Савант і Слуга Маячні](https://anitube.in.ua/2626-cikl-obezgolovlyuvannya-blakitniy-savant-sluga-mayachn.html) · ? · 8/8 · complete · Драма, Містика, Надприродне, Пригоди · переклад: Maslinka
+- [Цирк Маріонеток](https://anitube.in.ua/4798-cirk-maronetok.html) · ? · 36/36 · complete · Бойовик, Детектив, Драма, Пригоди, Шьонен · переклад: Endiff
+- [Цитрус](https://anitube.in.ua/3125-apelsin.html) · ? · 12/12 · complete · Драма, Романтика, Шьоджьо-аї, Школа · переклад: Yin, HeavyUA
+- [Цілитель, якого вигнали з групи, насправді найсильніший](https://anitube.in.ua/4995-clitel-yakogo-vignali-z-grupi-naspravd-naysilnshiy.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, KatMaster
+- [Цубаса та світлячки](https://anitube.in.ua/1993-cubasa-ta-svtlyachki.html) · ? · 1/1 · complete · Буденність, Романтика, Шьоджьо · переклад: bills_spirit
+- [Цуґаї потойбіччя / Демони царства тіней](https://anitube.in.ua/5828-cuayi-potoybchchya-demoni-carstva-tney.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Lea, Furunze, Veila, Maslinka
+- [Цукровий солдатик](https://anitube.in.ua/1946-cukroviy-soldatik.html) · ? · 3/3 · complete · Комедія, Романтика, Шьоджьо · переклад: bills_spirit
+- [Цуруне. Єднальний постріл (2 сезон)](https://anitube.in.ua/4375-curune-yednalniy-postrl.html) · ? · 13/13 · complete · Спорт, Школа · переклад: bills_spirit
+- [Цуруне. Клуб кюдо старшої школи Кадземай](https://anitube.in.ua/3283-curune-klub-kyudo-starshoyi-shkoli-kadzemay.html) · ? · 13/13 · complete · Драма, Спорт, Школа · переклад: bills_spirit
+- [Цуруне. Перший постріл](https://anitube.in.ua/4359-curune-pershiy-postrl.html) · ? · 1/1 · complete · Спорт, Школа · переклад: bills_spirit
+- [Ця нещодавно найнята покоївка підозріла](https://anitube.in.ua/4039-cya-neschodavno-naynyata-pokoyivka-pdozrla.html) · ? · 11/11 · complete · Буденність, Комедія, Шьонен · переклад: Akoman UA, Surgeon
+- [Ця фарфорова лялечка закохалася (1 сезон)](https://anitube.in.ua/3910-cya-farforova-lyalechka-zakohalasya.html) · ? · 12/12 · complete · Буденність, Романтика, Школа · переклад: Surgeon, AniSky, Elise, Pavidlosi, Maslinka, taero, Malcis Studio
+- [Ця фарфорова лялечка закохалася (2 сезон)](https://anitube.in.ua/5393-cya-farforova-lyalechka-zakohalasya-2-sezon.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Surgeon, Tequila_Sunset, Maslinka, taero, Sinko, xilliane, Phönix
+- [Чайка - Принцеса з труною (1 сезон)](https://anitube.in.ua/3964-cha-ka.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Чайка - Принцеса з труною: Битва заради помсти (2 сезон)](https://anitube.in.ua/3996-chayka-princesa-z-trunoyu-bitva-zaradi-pomsti.html) · ? · 10/10 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Чаклунка з шатра](https://anitube.in.ua/5956-chaklunka-z-shatra.html) · ? · 12/12 · complete · Драма, Історія · переклад: Maslinka, MrCrashFox
+- [Чарівна дівчина Лірична Наноха EXCEEDS: Вогняна помста](https://anitube.in.ua/5947-lrichna.html) · ? · 12/12 · complete · Бойовик, Махо-шьоджьо · переклад: Aliceinhunterlnd, Stayler
+- [Чарівна дівчинка Оре](https://anitube.in.ua/4662-charvna-dvchinka-ore.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: NS4CH
+- [Чарівна подорож маленького Нільса Гольґерсона з дикими гусьми](https://anitube.in.ua/4233-charvna-podorozh-malenkogo-nlsa-golersona-z-dikimi-gusmi.html) · ? · 52/52 · complete · Для дітей, Пригоди, Фентезі · переклад: —
+- [Чарівна, як Місяць](https://anitube.in.ua/3776-charvna-yak-msyac.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Maslinka
+- [Чарівний Семпай / Фокусниця-старшокласниця](https://anitube.in.ua/2946-charvniy-sempay.html) · ? · 12/12 · complete · Еччі, Комедія, Сейнен, Школа · переклад: jotarokujo666, Starlight
+- [Чарівник крижаного клинка правитиме світом](https://anitube.in.ua/4172-charvnik-krizhanogo-klinka-pravitime-svtom.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Stayler
+- [Чарівниця Мадока Магіка](https://anitube.in.ua/1822-charvnicya-madoka-magka.html) · ? · 12/12 · complete · Драма, Жахи, Махо-шьоджьо · переклад: Deimos, Sensetivity, Saturn Union
+- [Чарівниця Мадока Маґіка Фільм 1: Початок](https://anitube.in.ua/2496-dvchinka-charvnicya-madoka-maka-mahou-shoujo-madoka-magica.html) · ? · 1/1 · complete · Драма, Жахи, Махо-шьоджьо · переклад: Gedet
+- [Чарівниця Мадока Маґіка Фільм 2: Історія вічності](https://anitube.in.ua/3278-charvnicya-madoka-magka-flm-2-storya-vchnost.html) · ? · 1/1 · complete · Драма, Триллер · переклад: Gedet
+- [Чарівниця Мадока Маґіка Фільм 3: Історія повстання](https://anitube.in.ua/3279-charvnicya-madoka-magka-flm-3-storya-povstannya.html) · ? · 1/1 · complete · Детектив, Драма, Триллер · переклад: Gedet, Maslinka
+- [Час Єви](https://anitube.in.ua/2223-chas-yevi.html) · ? · 1/1 · complete · Буденність, Романтика, Фантастика · переклад: EvGaS
+- [Час Ібларда](https://anitube.in.ua/2972-chas-blarda.html) · ? · 1/1 · complete · Фентезі · переклад: repa_m33
+- [Час ніндзя](https://anitube.in.ua/4103-chas-nndzya.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик · переклад: Proidysvit, Johnny Chi, K0wbassa
+- [Червона межа](https://anitube.in.ua/2087-chervona-mezha.html) · ? · 1/1 · complete · Пригоди, Спорт, Фентезі · переклад: Sei
+- [Червона черепаха](https://anitube.in.ua/2641-chervona-cherepaha.html) · ? · 1/1 · complete · Драма, Романтика, Фентезі · переклад: не потребує
+- [Червоний рейнджер стає авантюристом в іншому світі](https://anitube.in.ua/5182-chervoniy-reyndzher-staye-avantyuristom-v-nshomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі, Шьонен · переклад: Ейдж, K0wbassa
+- [Черепоголовий продавець книг Хонда](https://anitube.in.ua/4133-cherepogoloviy-prodavec-knig-honda.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Рогатий Кіт, Hoffer
+- [Четверо братів Юдзукі](https://anitube.in.ua/5535-chetvero-bratv-yudzuk.html) · ? · 12/12 · complete · Буденність, Школа · переклад: NS4CH
+- [Чи готовий ти закохатись у збоченку, якщо вона мила?](https://anitube.in.ua/4722-chi-gotoviy-ti-zakohatis-u-zbochenku-yakscho-vona-mila.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Diaboli
+- [Чи існує дружба між хлопцем та дівчиною?](https://anitube.in.ua/5268-chi-snuye-druzhba-mzh-hlopcem-ta-dvchinoyu.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Ari, k0wbassa, Сноу
+- [Чи можу я дещо попросити?](https://anitube.in.ua/5504-chi.html) · ? · 13/13 · complete · Бойовик, Комедія, Романтика · переклад: Optimist, li_st, Irinniada, AngelBagel, Wadlock
+- [Чи неправильно, шукати дівчину в підземеллі?](https://anitube.in.ua/2872-chi-nepravilno-shukati-dvchinu-v-pdzemell-ova.html) · ? · 1/1 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: VOLCUA
+- [Чи рахується, якщо ви втратите свою невинність через андроїда?](https://anitube.in.ua/5774-chi-rahuyetsya-yakscho-vi-vtratite-svoyu-nevinnst-cherez-androyida.html) · ? · 8/8 · complete · Буденність, Еротика, Фантастика, Шьоджьо-аї · переклад: Stayler, Імператор кроликів, Iceblood, Цицімніст
+- [Чи справді я найсильніший?](https://anitube.in.ua/4376-chi-spravd-ya-naysilnshiy.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Stayler
+- [Чиста романтика](https://anitube.in.ua/2685-chista-romantika.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чиста романтика (3 сезон)](https://anitube.in.ua/2687-chista-romantika-3-sezon.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чиста романтика (ТБ-2)](https://anitube.in.ua/2686-chista-romantika-tb-2.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Шьонен-аї · переклад: bills_spirit
+- [Чистий звук](https://anitube.in.ua/3796-chistiy-zvuk.html) · ? · 12/12 · complete · Буденність, Драма, Музичний, Школа, Шьонен · переклад: bills_spirit
+- [Чистюля Аояма](https://anitube.in.ua/6042-chistyulya-aoyama.html) · ? · 12/12 · complete · Комедія, Сейнен, Спорт, Школа · переклад: DeUli UA
+- [Читерські скіли в ісекаї зробили мене імбою в реалі](https://anitube.in.ua/4269-chitersk-skli-v-sekayi-zrobili-mene-mboyu-v-real.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі, Школа · переклад: Furunze
+- [Чіо: дорога до школи](https://anitube.in.ua/3237-cho-doroga-do-shkoli.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Di-Vers
+- [Чітосе в пляшці рамуне](https://anitube.in.ua/5601-chtose-v-plyashc-ramune.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: mogi
+- [Чіхая (1 сезон)](https://anitube.in.ua/4443-chhaya-1-sezon.html) · ? · 25/25 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Чіхая (2 сезон)](https://anitube.in.ua/4878-chhaya-2-sezon.html) · ? · 25/25 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Чіхая (3 сезон)](https://anitube.in.ua/5450-chhaya-3-sezon.html) · ? · 24/24 · complete · Джьосей, Драма, Спорт, Школа · переклад: Maslinka
+- [Члени Учнівської ради (1 сезон)](https://anitube.in.ua/4598-chleni-uchnvskoyi-radi.html) · ? · 13/13 · complete · Комедія, Школа, Шьонен · переклад: K0wbassa
+- [Члени Учнівської Ради Кіно 2](https://anitube.in.ua/5127-chleni-uchnvskoyi-radi-kno-2.html) · ? · 1/1 · complete · Комедія, Школа, Шьонен · переклад: K0wbassa
+- [Члени Учнівської Ради: Кіно](https://anitube.in.ua/5076-chleni-uchnvskoyi-radi-kno.html) · ? · 1/1 · complete · Комедія, Школа, Шьонен · переклад: K0wbassa
+- [Члени Учнівської Ради* (2 сезон)](https://anitube.in.ua/4835-chleni-uchnvskoyi-radi.html) · ? · 13/13 · complete · Комедія, Школа, Шьонен · переклад: K0wbassa
+- [Чобіти](https://anitube.in.ua/1840-chobti.html) · ? · 27/27 · complete · Комедія, Романтика, Фантастика · переклад: —
+- [Чому ви тут, учителько?!](https://anitube.in.ua/3379-chomu-vi-tut-uchitelko.html) · ? · 13/13 · complete · Еччі, Комедія, Сейнен, Школа · переклад: Surgeon, VOLCUA
+- [Чому ніхто в цьому світі не пам'ятає мене?](https://anitube.in.ua/4869-mene.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Kaori_vt, AI
+- [Чорна конюшина](https://anitube.in.ua/3008-chorna-konyushina.html) · ? · 170/170 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, Surgeon, KatMaster
+- [Чорна конюшина: Меч Короля магів](https://anitube.in.ua/5729-chorna-konyushina-mech-korolya-magv.html) · ? · 1/1 · complete · Бойовик, Комедія, Фентезі, Шьонен · переклад: Kioto anime, Хоттабич
+- [Чорна куля](https://anitube.in.ua/2642-chorna-kulya.html) · ? · 13/13 · complete · Пригоди, Фантастика · переклад: Морейн
+- [Чорна Лагуна: Кривава стежка Роберти](https://anitube.in.ua/3579-chorna-laguna-krivava-stezhka-roberti.html) · ? · 5/5 · complete · Бойовик, Сейнен · переклад: Maslinka
+- [Чорна Лисиця](https://anitube.in.ua/4204-chorna-lisicya.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: Enelira
+- [Чорна магія M – 66](https://anitube.in.ua/3082-chorna-magya-m-66.html) · ? · 1/1 · complete · Бойовик, Війна, Меха, Надприродне, Фантастика · переклад: baksik
+- [Чорний заклинатель](https://anitube.in.ua/4027-chorniy-zaklinatel.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Stayler
+- [Чорний Кам'яний Стрілець](https://anitube.in.ua/2389-blek-rok-shuter.html) · ? · 8/8 · complete · Драма, Містика, Школа · переклад: Gedet
+- [Чорний Кам'яний Стрілець ОВА](https://anitube.in.ua/6-chorniy-kamyaniy-strlec-ova.html) · ? · 1/1 · complete · Буденність, Драма, Містика · переклад: Gedet
+- [Чорний кіт Рудольф](https://anitube.in.ua/3220-chorniy-kt-rudolf.html) · ? · 1/1 · complete · Для дітей, Пригоди · переклад: —
+- [Чорний смолоскип](https://anitube.in.ua/5948-chorniy-smoloskip.html) · ? · 12/12 · complete · Бойовик, Надприродне, Шьонен · переклад: Morys, Marí, Miroi, Luthien
+- [Чотири ритми по той бік блакиті](https://anitube.in.ua/2343-chotiri-ritmi-po-toy-bk-blakit.html) · ? · 12/12 · complete · Буденність, Спорт, Фантастика · переклад: Mad_Company
+- [Чотири сезони](https://anitube.in.ua/3152-chotiri-pori-roku.html) · ? · 4/4 · complete · Буденність · переклад: VOLCUA
+- [Чудові Дні](https://anitube.in.ua/1986-chudov-dn.html) · ? · 1/1 · complete · Бойовик, Драма, Романтика, Фентезі · переклад: —
+- [Чужинці](https://anitube.in.ua/5484-chuzhinc.html) · ? · 1/1 · complete · Еччі, Комедія, Пригоди, Фантастика, Шьонен · переклад: Arier-sub, Fusion
+- [Чуйний погляд / Чийсь погляд](https://anitube.in.ua/1933-chuyniy-poglyad.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Maslinka, Gedet, Аліне
+- [Чюнібьо теж хочуть кохати! (1 сезон)](https://anitube.in.ua/76-chyunbo-tezh-hochut-kohati.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Школа · переклад: Gedet, Andr, Olimark.voice
+- [Шалений азарт](https://anitube.in.ua/2918-shaleniy-azart.html) · ? · 12/12 · complete · Драма, Містика, Психологія, Школа, Шьонен · переклад: Морейн, Jeka, odis, Осоння
+- [Шалений азарт ХХ](https://anitube.in.ua/3331-shaleniy-azart-hh.html) · ? · 12/12 · complete · Детектив, Драма, Психологія, Школа, Шьонен · переклад: Aspid
+- [Шалений азарт. Затятий двійник](https://anitube.in.ua/6091-shaleniy-azart-zatyatiy-dvynik.html) · ? · 6/6 · complete · Драма, Містика, Психологія, Триллер, Школа, Шьонен · переклад: —
+- [Шалений Танець Мечів](https://anitube.in.ua/4711-shaleniy-tanec-mechv.html) · ? · 13/13 · complete · Бойовик, Історія, Фентезі · переклад: KatMaster
+- [Шана (1 сезон)](https://anitube.in.ua/4820-sha.html) · ? · 24/24 · complete · Бойовик, Драма, Романтика, Фентезі, Школа · переклад: Legat, Ейдж
+- [Шана (2 сезон)](https://anitube.in.ua/5034-shana-2-sezon.html) · ? · 24/24 · complete · Бойовик, Драма, Романтика, Фентезі, Школа · переклад: Legat
+- [Шарлота](https://anitube.in.ua/2197-sharl.html) · ? · 13/13 · complete · Буденність, Фантастика, Шьонен · переклад: Gwird
+- [Шафл!](https://anitube.in.ua/5692-shafl.html) · ? · 24/24 · complete · Драма, Еччі, Комедія, Романтика, Фентезі, Школа · переклад: Legat
+- [Шахрайське ремесло](https://anitube.in.ua/4312-shahrayske-remeslo.html) · ? · 12/12 · complete · Бойовик, Комедія, Школа · переклад: Пан Свічка
+- [Швармарцмаркен](https://anitube.in.ua/5058-shvarmarcmarken.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Історія, Меха, Фантастика · переклад: Джек Ріден
+- [Шепіт серця (Якщо прислухатись)](https://anitube.in.ua/33-shepit-sercy.html) · ? · 1/1 · complete · Буденність, Пригоди, Романтика, Фентезі · переклад: Houkiboshi
+- [Шіґофумі: Листи з потойбіччя](https://anitube.in.ua/1731-listi-z-potoybchchya.html) · ? · 13/13 · complete · Драма, Фентезі · переклад: Rosava
+- [Шіґуруй](https://anitube.in.ua/2031-shuruy.html) · ? · 12/12 · complete · Бойовик, Драма, Історія · переклад: Мінус-один
+- [Шікіморі не лише мила](https://anitube.in.ua/3949-shkmor-ne-lishe-mila.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Tako, OriginalBacer
+- [Шінко з чуприною і Тисячолітня Магія](https://anitube.in.ua/2177-shnko-z-chuprinoyu-tisyacholtnya-magya.html) · ? · 1/1 · complete · Драма, Пригоди · переклад: bills_spirit
+- [Шкільна любов](https://anitube.in.ua/2926-shklna-lyubov.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Sensetivity
+- [Шкільна форма Акебі](https://anitube.in.ua/3988-shklna-forma-akeb.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Току, Крістал
+- [Шкільне життя!](https://anitube.in.ua/4033-shklne-zhittya.html) · ? · 12/12 · complete · Буденність, Детектив, Жахи, Психологія, Школа · переклад: Saturn Union
+- [Шкільний гармидер (1 сезон)](https://anitube.in.ua/5313-shklniy-garmider-1-sezon.html) · ? · 26/26 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Junker Erl
+- [Шкільні війни](https://anitube.in.ua/1693-shkln-vyni.html) · ? · 13/13 · complete · Бойове мистецтво, Еччі, Школа · переклад: —
+- [Шкільні дні](https://anitube.in.ua/1856-shkln-dn.html) · ? · 12/12 · complete · Драма, Романтика, Школа · переклад: Deimos
+- [Шкільні няні](https://anitube.in.ua/4955-shkln-nyan.html) · ? · 12/12 · complete · Буденність, Школа · переклад: Імператор кроликів
+- [Школа Монстрів Страшно Класні Дівчата](https://anitube.in.ua/4911-shkola-monstrv-strashno-klasn-dvchata.html) · ? · 8/8 · complete · Буденність, Надприродне, Школа · переклад: ASG21
+- [Школа під нападом](https://anitube.in.ua/2449-shkola-pd-napadom.html) · ? · 1/1 · complete · Романтика, Фентезі, Школа · переклад: Nataniel
+- [Школа-в'язниця](https://anitube.in.ua/2968-shkola-vyaznicya.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Сейнен, Школа · переклад: Simona, CatAlex
+- [Шлях Валькірії: Русалка](https://anitube.in.ua/2306-shlyah-valkryi-rusalka.html) · ? · 12/12 · complete · Бойовик, Еротика, Романтика · переклад: sei
+- [Шлях від нікого до героя досліджень](https://anitube.in.ua/4872-shlyah-vd-nkogo-do-geroya-dosldzhen.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Legat
+- [Шлях до тебе](https://anitube.in.ua/3078-shlyah-do-tebe-road-to-you.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Elfes
+- [Шлях домогосподаря (1 сезон)](https://anitube.in.ua/3801-shlyah-domogospodarya.html) · ? · 10/10 · complete · Буденність, Комедія, Романтика · переклад: Maslinka, Nik_Fear
+- [Шлях домогосподаря (2 сезон)](https://anitube.in.ua/5023-shlyah-domogospodarya-2.html) · ? · 5/5 · complete · Комедія · переклад: Maslinka
+- [Шлях самотнього вовка](https://anitube.in.ua/6189-shlyah-samotnogo-vovka.html) · ? · 8/8 · complete · Бойове мистецтво, Бойовик · переклад: —
+- [Шлях у Темряву](https://anitube.in.ua/5486-shlyah-u-temryavu.html) · ? · 1/1 · complete · Детектив, Триллер, Фантастика · переклад: Надія, Anzya
+- [Шлях юності](https://anitube.in.ua/1999-shlyah-yunost.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: bills_spirit
+- [Шматочок фантасмагорії](https://anitube.in.ua/5351-shmatochok-fantasmagoryi.html) · ? · 1/1 · complete · Для дітей, Фентезі · переклад: Nighty Star
+- [Шматуй!](https://anitube.in.ua/4029-shmatuy.html) · ? · 12/12 · complete · Бойовик · переклад: IT_IS_ME1987
+- [Шпигунський клас (1 сезон)](https://anitube.in.ua/4170-shpigunskiy-klas.html) · ? · 12/12 · complete · Бойовик, Детектив, Комедія · переклад: Akoman UA
+- [Шпигунський клас (2 сезон)](https://anitube.in.ua/4425-shpigunskiy-klas-2.html) · ? · 12/12 · complete · Бойовик, Детектив, Фентезі · переклад: Akoman UA
+- [Штейнова Брама 0 / Брама;Штейна 0](https://anitube.in.ua/3171-shteynova-brama-0.html) · ? · 23/23 · complete · Триллер, Фантастика · переклад: ihabi
+- [Штурмові Лілії: Букет](https://anitube.in.ua/5439-shturmov-llyi-buket.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: BenjiSG
+- [Шульга Ерен](https://anitube.in.ua/5846-shulga.html) · ? · 13/13 · complete · Драма, Шьонен · переклад: феномен
+- [Щаслива родина Мумі-тролів](https://anitube.in.ua/4978-schasliva-rodina-mum-trolv.html) · ? · 78/78 · complete · Буденність, Для дітей, Комедія, Пригоди, Фентезі · переклад: InvisibleElf
+- [Щасливе солодке життя](https://anitube.in.ua/3238-schaslive-solodke-zhittya.html) · ? · 12/12 · complete · Драма, Жахи, Шьонен · переклад: Вояка Schweik, Kimimyra
+- [Ще одне майбутнє](https://anitube.in.ua/1975-sche-odne-maybutnye.html) · ? · 3/3 · complete · Пригоди, Фантастика · переклад: bills_spirit
+- [Щирі Сльози](https://anitube.in.ua/56-schir-slozi.html) · ? · 13/13 · complete · Драма, Комедія, Романтика, Школа · переклад: Jeet, Akshuved
+- [Що зробить найсильніший король у другому житті? / Початок після кінця (1 сезон)](https://anitube.in.ua/5257-scho-zrobit-naysilnshiy-korol-u-drugomu-zhitt-pochatok-pslya-kncya-1-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Ейдж, Irinniada, taero, Рей Рей, RED-sel1g, nonheas, BeardBear, Legat, Серафікус, Сноу, Gor
+- [Що зробить найсильніший король у другому житті? / Початок після кінця (2 сезон)](https://anitube.in.ua/5811-scho-zrobit-naysilnshiy-korol-u-drugomu-zhitt-pochatok-pslya-kncya-2-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Ейдж, Legat, Anzya, taero, tagil
+- [Що, якщо надзвичайно сучасна рольова гра з повним зануренням ще гірша, ніж реальність](https://anitube.in.ua/4960-scho-yakscho-nadzvichayno-suchasna-rolova-gra-z-povnim-zanurennyam-sche-grsha-nzh-realnst.html) · ? · 12/12 · complete · Бойовик, Комедія, Фентезі · переклад: mizu, Sodmol
+- [Щоденна криза](https://anitube.in.ua/4556-schodenna-kriza.html) · ? · 8/8 · complete · Меха, Пригоди, Фантастика, Шьонен · переклад: R. Neve
+- [Щоденник Анни Франк](https://anitube.in.ua/4035-schodennik-anni-frank.html) · ? · 1/1 · complete · Драма, Історія · переклад: slobozhanec
+- [Щоденник з чужозем'я](https://anitube.in.ua/5612-schodennik-z-chuzhozemya.html) · ? · 13/13 · complete · Буденність, Драма · переклад: феномен, Tenebris
+- [Щоденник майбутнього](https://anitube.in.ua/62-schodennik-maybutnogo.html) · ? · 26/26 · complete · Драма, Містика, Пригоди · переклад: Gedet, Levi
+- [Щоденник майбутнього ОВА](https://anitube.in.ua/1694-schodennik-maybu.html) · ? · 1/1 · complete · Бойовик, Надприродне, Шьонен · переклад: Gedet
+- [Щоденник спостережень Ятогамочки](https://anitube.in.ua/3767-schodennik-sposterezhen-yatogamochki.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Vaallar
+- [Щоденник спостережень Ятогамочки 2](https://anitube.in.ua/4131-schodennik-sposterezhen-yatogamochki-2.html) · ? · 12/12 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Vaallar
+- [Щоденник Тортова Роддла](https://anitube.in.ua/4459-schodennik-tortova-roddla.html) · ? · 6/6 · complete · Пригоди, Фентезі · переклад: Ryanha Son
+- [Щосили!!](https://anitube.in.ua/5921-schosili.html) · ? · 25/25 · complete · Сейнен, Спорт, Школа · переклад: Endiff
+- [Ю-Ґі-О! Темна Сторона Вимірів](https://anitube.in.ua/5604-yu-o-temna-storona-vimrv.html) · ? · 1/1 · complete · Пригоди, Шьонен · переклад: Doctor Os'
+- [Ю-Ґі-О! Фільм](https://anitube.in.ua/6122-yu-o-flm.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Doctor Os'
+- [Ю-Ґі-О!: Суперзлиття! Зв'язки, що Долають Час](https://anitube.in.ua/6009-yu-o-superzlittya-zvyazki-scho-dolayut-chas.html) · ? · 1/1 · complete · Пригоди, Фантастика, Шьонен · переклад: Doctor Os'
+- [Юна з маєтку Юраґі](https://anitube.in.ua/3245-yuna-z-mayetku-yurag.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Fiana
+- [Юні підкорювачі космосу](https://anitube.in.ua/5756-yun-pdkoryuvach-kosmosu.html) · ? · 6/6 · complete · Пригоди, Фантастика · переклад: —
+- [Юні принцеси. Райська любов](https://anitube.in.ua/3508-yun-princesi-rayska-lyubov.html) · ? · 1/1 · complete · Еччі, Сейнен · переклад: Maslinka
+- [Юність І Кулемет](https://anitube.in.ua/5630-yunst-kulemet.html) · ? · 12/12 · complete · Бойовик, Комедія, Спорт, Шьонен · переклад: Legat
+- [Юність: як стати звичайними / Посередність: як стати звичайним (1 сезон)](https://anitube.in.ua/4839-yunst-yak-stati-zvichaynimi-poserednst-yak-stati-zvichaynim.html) · ? · 10/10 · complete · Школа · переклад: Enlee, Aishin, KatMaster
+- [Юно: дівчина, яка оспівує кохання на межі цього світу](https://anitube.in.ua/4688-yuno-dvchina-yaka-ospvuye-kohannya-na-mezh-cogo-svtu.html) · ? · 26/26 · complete · Драма, Фантастика · переклад: NS4CH
+- [Юрі – моя робота!](https://anitube.in.ua/4276-yur-moya-robota.html) · ? · 12/12 · complete · Комедія, Шьоджьо-аї · переклад: dlggsub
+- [Юрі на льоду!](https://anitube.in.ua/2604-yur-na-lodu.html) · ? · 12/12 · complete · Драма, Комедія, Спорт · переклад: bills_spirit
+- [Юрі-прибулиця Наоко-сан](https://anitube.in.ua/6208-yur-pribulicya-naoko-san.html) · ? · 1/1 · complete · Комедія, Шьоджьо-аї · переклад: Джек Ріден
+- [Юрі-прибулиця Наоко-сан (2012)](https://anitube.in.ua/6207-yur-pribulicya-naoko-san-2012.html) · ? · 1/1 · complete · Комедія, Шьоджьо-аї · переклад: Джек Ріден
+- [Юрійна ведмежа буря](https://anitube.in.ua/5779-yuryna-vedmezha-burya.html) · ? · 12/12 · complete · Драма, Психологія, Фентезі, Школа · переклад: Stayler
+- [Я — космічний шахтар](https://anitube.in.ua/5362-ya-kosmchniy-shahtar.html) · ? · 2/2 · complete · Пригоди, Фантастика · переклад: Ryanha Son
+- [Я — Сакамото, втямили?](https://anitube.in.ua/2419-ya-sakamoto-vtyamili.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Я адміністраторка гільдії, яка не хоче перетрудитися, тому сама перемагатиму боса](https://anitube.in.ua/5177-bos.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Optimist, Irinniada, Andr
+- [Я Архідемон, що взяв рабиню Ельфійку в дружини](https://anitube.in.ua/4732-ya-arhdemon-scho-vzyav-rabinyu-elfyku-v-druzhini.html) · ? · 12/12 · complete · Бойовик, Романтика, Фентезі · переклад: Legat, Anzya, Taero, Zaromir, RED-sel1g
+- [Я благаю її на колінах](https://anitube.in.ua/5902-ya-blagayu-yiyi-na-kolnah.html) · ? · 13/13 · complete · Еччі, Комедія · переклад: Anun, Ryanha Son, Avaken
+- [Я буду Хвостики Носити](https://anitube.in.ua/2814-ya-budu-hvostiki-nositi.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фантастика, Школа, Шьонен · переклад: K0wbassa
+- [Я виживу використовуючи зілля](https://anitube.in.ua/5546-ya-vizhivu-vikoristovuyuchi-zllya.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: RazyRx
+- [Я закохалася у Лиходійку](https://anitube.in.ua/4511-ya-zakohalasya-u-lihodyku.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: K0wbassa
+- [Я захищався постійно, щоб стати найсильнішим авантюристом](https://anitube.in.ua/4860-ya-zahischavsya-postyno-schob-stati-naysilnshim-avantyuristom.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: John Smith, KatMaster
+- [Я захоплююся чарівними дівчатами і...](https://anitube.in.ua/4586-ya-zahoplyuyusya-charvnimi-dvchatami.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Фентезі · переклад: Ейдж, Surgeon, Наївний, Stayler
+- [Я збираю 80 тисяч золотих на безбідну старість](https://anitube.in.ua/4186-ya-zbirayu-80-tisyach-zolotih-na-bezbdnu-starst.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: K0wbassa, Шtrudeльоk
+- [Я злий лорд міжгалактичної імперії!](https://anitube.in.ua/5246-ya-zliy-lord-mzhgalaktichnoyi-mperyi.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Меха, Надприродне, Пригоди, Фантастика · переклад: Ейдж
+- [Я знайшла це в Шічіґахамі](https://anitube.in.ua/3877-ya-znayshla-ce-v-shchgaham.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Вояка Schweik
+- [Я монстр рангу S, Бегемот, переплутаний з котом і тепер живу в ельфійки](https://anitube.in.ua/5115-ya-monstr-rangu-s-begemot-pereplutaniy-z-kotom-teper-zhivu-v-elfyki.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Пригоди, Фентезі · переклад: Ейдж, Arier-sub
+- [Я навчаю врятовану панянку, чиї заручини скасували, як бути неслухняною](https://anitube.in.ua/4500-ya-navchayu-vryatovanu-panyanku-chiyi-zaruchini-skasuvali-yak-buti-nesluhnyanoyu.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Della
+- [Я не став героєм, тож гарую на роботі](https://anitube.in.ua/4529-ya-ne-stav-geroyem-tozh-garuyu-na-robot.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: JunkerErl
+- [Я одружуюся з однокласницею, яку НЕНАВИДЖУ!](https://anitube.in.ua/5134-ya-odruzhuyusya-z-odnoklasniceyu-yaku-nenavidzhu.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: KatMaster, Рулет, Bgagia, Файний леґінь, taero, Рей Рей, nonheas
+- [Я павучиха, то й що?](https://anitube.in.ua/3721-ya-pavuchiha-to-y-scho.html) · ? · 24/24 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Gwean, Maslinka
+- [Я переродився в торговий автомат і тепер блукаю підземеллям (1 сезон)](https://anitube.in.ua/4380-ya-pererodivsya-v-torgoviy-avtomat-teper-blukayu-pdzemellyam.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Ейдж
+- [Я переродився в торговий автомат і тепер блукаю підземеллям (2 сезон)](https://anitube.in.ua/5379-ya-pererodivsya-v-torgoviy-avtomat-teper-blukayu-pdzemellyam-2.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Ейдж
+- [Я переродився в торговий автомат і тепер блукаю підземеллям (3 сезон)](https://anitube.in.ua/5815-ya-pererodivsya-v-torgoviy-avtomat-teper-blukayu-pdzemellyam-3-sezon.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Ейдж
+- [Я переродився як драконяче яйце](https://anitube.in.ua/5638-ya-pererodivsya-yak-drakonyache-yayce.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Lea
+- [Я переродилася в отоме гейм у ролі лиходійки. Усі рути ведуть до погибелі...](https://anitube.in.ua/3570-ya-pererodilasya-v-otome-geym-u-rol-lihodyki-us-ruti-vedut-do-pogibel.html) · ? · 12/12 · complete · Драма, Ісекай, Комедія, Романтика, Фентезі, Школа · переклад: Akoman UA, Fanat22012
+- [Я переродилася в отоме гейм у ролі лиходійки. Усі рути ведуть до погибелі... (2 сезон)](https://anitube.in.ua/5213-ya-pererodilasya-v-otome-geym-u-rol-lihodyki-us-ruti-vedut-do-pogibel-2-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Школа · переклад: daeron
+- [Я повернулася… можна зайти?](https://anitube.in.ua/5842-ya-povernulasya-mozhna-zayti.html) · ? · 12/12 · complete · Комедія, Романтика, Шьоджьо · переклад: Lea
+- [Я поголився. А потім привів додому старшокласницю.](https://anitube.in.ua/3773-ya-pogolivsya-a-potm-privv-dodomu-starshoklasnicyu.html) · ? · 13/13 · complete · Драма, Романтика · переклад: Suit0n
+- [Я прийшла грати!](https://anitube.in.ua/5216-ya-priyshla-grati.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фантастика · переклад: Endiff
+- [Я прийшла грати! (ОВА)](https://anitube.in.ua/5231-ya-priyshla-grati-ova.html) · ? · 1/1 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: Endiff
+- [Я сказав: “Залиште це мені, а самі йдіть” — і через 10 років став легендою](https://anitube.in.ua/5961-ya-skazav-zalishte-ce-men-a-sam-ydt-cherez-10-rokv-stav-legendoyu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Morys
+- [Я стану лиходійкою, що увійде в історію](https://anitube.in.ua/4967-ya-stanu-lihodykoyu-scho-uvyde-v-storyu.html) · ? · 13/13 · complete · Комедія, Романтика, Фентезі · переклад: Raddy, Ейдж, Legat
+- [Я стежку зіллями прокладу!](https://anitube.in.ua/6143-ya-stezhku-zllyami-prokladu.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Джек Ріден
+- [Я стою на мільйоні трупів (1 сезон)](https://anitube.in.ua/3658-ya-stoyu-na-mlyon-trupv-1-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Фентезі, Шьонен · переклад: Maslinka
+- [Я стою на мільйоні трупів (Сезон 2)](https://anitube.in.ua/3824-ya-stoyu-na-mlyon-trupv-sezon-2.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Фентезі, Шьонен · переклад: Maslinka
+- [Я хочу втекти від уроків принцеси](https://anitube.in.ua/5143-ya-hochu-vtekti-vd-urokv-princesi.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж, Sinko
+- [Я хочу з'їсти твою підшлункову](https://anitube.in.ua/3326-ya-hochu-zyisti-tvoyu-pdshlunkovu.html) · ? · 1/1 · complete · Буденність, Драма · переклад: MadGuy
+- [Я хочу кохати тебе до самої смерті](https://anitube.in.ua/5919-ya-hochu-kohati-tebe-do-samoyi-smert.html) · ? · 13/13 · complete · Фентезі, Шьоджьо-аї, Школа · переклад: Нотіка, Ейдж, Sinko
+- [Я хочу стати п'ятою](https://anitube.in.ua/4457-ya-hochu-stati-pyatoyu.html) · ? · 1/1 · complete · Буденність, Драма, Школа · переклад: Тунець, Ейдж
+- [Я чую море](https://anitube.in.ua/2110-ya-chuyu-more.html) · ? · 1/1 · complete · Буденність, Джьосей, Драма, Романтика, Школа · переклад: Reoko Ruchuku, AniKoe
+- [Я, Цушіма](https://anitube.in.ua/3818-ya-cushma.html) · ? · 12/12 · complete · Буденність, Комедія, Сейнен · переклад: спільнота SubAutumn
+- [Яблучне зерня](https://anitube.in.ua/4036-yabluchne-zernya.html) · ? · 1/1 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: Furunze
+- [Яблучне зерня: проект Альфа](https://anitube.in.ua/3030-yabluchne-zernya-proekt-alfa.html) · ? · 1/1 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: MadGuy
+- [Яблучне насіння](https://anitube.in.ua/1737-yabluchne-nasnnya.html) · ? · 1/1 · complete · Бойовик, Драма, Меха, Фентезі, Шьонен · переклад: Rulek, Мирослав
+- [Яблучне насіння XIII](https://anitube.in.ua/3515-yabluchne-nasnnya-xiii.html) · ? · 2/2 · complete · Бойовик, Війна, Меха, Фантастика · переклад: Мамай
+- [Яйце ангела](https://anitube.in.ua/3652-yayce-angela.html) · ? · 1/1 · complete · Деменція, Драма, Фентезі · переклад: Arch_Enemy
+- [Яйця Дракона Фільм 2: Спляча принцеса із замку диявола](https://anitube.in.ua/5767-yaycya-drakona-flm-2-splyacha-princesa-z-zamku-diyavola.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Хуман
+- [Яйця Дракона: Прокляття кривавих рубінів](https://anitube.in.ua/4328-yaycya-drakona-proklyattya-krivavih-rubnv.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: Eredelka
+- [Як вести бій](https://anitube.in.ua/4748-yak-vesti-by.html) · ? · 12/12 · complete · Бойовик · переклад: KatMaster
+- [Як виростити героїню зі звичайної дівчини](https://anitube.in.ua/3683-yak-virostiti-geroyinyu-z-zvichaynoyi-dvchini.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Surgeon
+- [Як виростити героїню зі звичайної дівчини (2 сезон)](https://anitube.in.ua/6004-yak-virostiti-geroyinyu-z-zvichaynoyi-dvchini-2-sezon.html) · ? · 11/11 · complete · Еччі, Комедія, Романтика, Школа · переклад: DeUli UA
+- [Як виростити героїню зі звичайної дівчини: Фінал (Фільм)](https://anitube.in.ua/6002-yak-virostiti-geroyinyu-z-zvichaynoyi-dvchini-fnal-flm.html) · ? · 1/1 · complete · Комедія, Романтика, Школа · переклад: DeUli UA
+- [Як герой-реаліст перебудовує королівство (1 сезон)](https://anitube.in.ua/3819-yak-geroy-realst-perebudovuye-korolvstvo.html) · ? · 13/13 · complete · Бойовик, Війна, Ісекай, Романтика, Фентезі · переклад: Simona
+- [Як герой-реаліст перебудовує королівство 2](https://anitube.in.ua/3922-yak-geroy-realst-perebudovuye-korolvstvo-2.html) · ? · 13/13 · complete · Бойовик, Ісекай, Романтика, Фентезі · переклад: Simona
+- [Як квітнуть квіти](https://anitube.in.ua/3971-yak-kvtnut-kvti.html) · ? · 26/26 · complete · Буденність, Драма, Комедія · переклад: Gedet
+- [Як не треба викликати Лорда Демонів (1 сезон)](https://anitube.in.ua/3233-yak-ne-treba-viklikati-lorda-demonv-1-sezon.html) · ? · 12/12 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Akoman UA, KatMaster
+- [Як не треба викликати Лорда Демонів Омега (2 сезон)](https://anitube.in.ua/3778-yak-ne-treba-viklikati-lorda-demonv-omega-2-sezon.html) · ? · 10/10 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Akoman UA
+- [Як подбати про мумію](https://anitube.in.ua/4333-yak-podbati-pro-mumyu.html) · ? · 12/12 · complete · Буденність, Фентезі, Школа · переклад: ENXICHI
+- [Як стати звичайним (2 сезон)](https://anitube.in.ua/5287-yak-stati-zvichaynim-2-sezon.html) · ? · 12/12 · complete · Буденність, Школа · переклад: KatMaster, Aishin, f3nrir
+- [Як ти поживаєш?](https://anitube.in.ua/4548-yak-ti-pozhivayesh.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: Ейдж
+- [Якудза-няньки для лідерової дочки](https://anitube.in.ua/4021-yakudza-nyanki-dlya-lderovoyi-dochki.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Plyuh, Flame Studio
+- [Якщо ти чарівник, їж місо!](https://anitube.in.ua/3287-yakscho-ti-charvnik-yizh-mso.html) · ? · 1/1 · complete · Фентезі, Школа · переклад: MadGuy
+- [Якщо чесно, то я...](https://anitube.in.ua/2203-yakscho-chesno-to-ya.html) · ? · 13/13 · complete · Комедія, Романтика, Фентезі · переклад: Mad_Company
+- [Ямада та 7 відьом](https://anitube.in.ua/2819-yamada-ta-7-vdom.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: K0wbassa
+- [Янгол Д.Н. / ДНК Янгола](https://anitube.in.ua/3959-yangol-d-n.html) · ? · 26/26 · complete · Бойовик, Комедія, Романтика, Фентезі, Школа · переклад: _Umeko_Shijo_
+- [Янгол по сусідству мене розбещує (1 сезон)](https://anitube.in.ua/4175-yangol-po-susdstvu-mene-rozbeschuye-1-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Shermahn, Aishin, Deorix, Plyuh
+- [Янгол по сусідству мене розбещує / Дбайлива янголиця по сусідству (2 сезон)](https://anitube.in.ua/5819-yangol-po-susdstvu-mene-rozbeschuye-dbayliva-yangolicya-po-susdstvu-2-sezon.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Irinniada, Ейдж, Sinko, Fanat22012
+- [Янголи пекла](https://anitube.in.ua/2704-yangoli-pekla.html) · ? · 1/1 · complete · Жахи, Комедія, Пригоди · переклад: sei
+- [Янголи смерті](https://anitube.in.ua/3230-yangoli-smert.html) · ? · 16/16 · complete · Жахи, Пригоди, Психологія, Триллер · переклад: Aspid
+- [Янгольські ритми!](https://anitube.in.ua/1754-yangolsk-ritmi.html) · ? · 13/13 · complete · Драма, Комедія, Містика, Пригоди · переклад: Taras93, Hoshizora, Malnormalulo
+- [Янголятко, що прилетіло до мене!](https://anitube.in.ua/3338-yangolyatko-scho-priletlo-do-mene.html) · ? · 12/12 · complete · Комедія, Шьоджьо-аї · переклад: Furunze, Romix, NxXYGEN, Marina, Lich
+- [Яскравий блиск Кірарі](https://anitube.in.ua/4209-yaskraviy-blisk-krar.html) · ? · 1/1 · complete · Фентезі · переклад: TrIgeR
+- [Ясуке](https://anitube.in.ua/3811-yasuke.html) · ? · 6/6 · complete · Бойовик, Фентезі · переклад: —
+- [A.I.C.O. Втілення](https://anitube.in.ua/4453-a-i-c-o-vtlennya.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [B: Початок (1 сезон)](https://anitube.in.ua/3143-b-pochatok.html) · ? · 12/12 · complete · Фантастика · переклад: MadGuy
+- [B: початок. Спадщина](https://anitube.in.ua/3759-b-pochatok-spadschina.html) · ? · 6/6 · complete · Бойовик, Детектив, Надприродне, Психологія, Триллер · переклад: Maslinka
+- [C - Валюта душі та контроль імовірностей](https://anitube.in.ua/2462-c-valyuta-dush-ta-kontrol-movrnostey.html) · ? · 11/11 · complete · Бойовик, Містика, Фантастика, Фентезі · переклад: Di-Vers
+- [Cвіт відомий лиш богу  - Рут Тенрі](https://anitube.in.ua/4686-cvt-vdomiy-lish-bogu-rut-tenr.html) · ? · 2/2 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Cвятий Грааль Еріс](https://anitube.in.ua/5628-cvyatiy-graal-ers.html) · ? · 12/12 · complete · Містика, Надприродне · переклад: Banshee, li_st, Olimark.voice
+- [Cиній екзорцист: Арка Ілюмінатів Шімане (3 сезон)](https://anitube.in.ua/4599-ciny-ekzorcist-arka-lyumnatv-shmane-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа, Шьонен · переклад: Surgeon, Dmytro, Michae
+- [Cхідний Едем: Король Едему](https://anitube.in.ua/1770-chdniy-edem-korol-edemu.html) · ? · 1/1 · complete · Детектив, Комедія, Пригоди, Романтика, Триллер · переклад: ihabi
+- [DOTA: Кров дракона книга 3](https://anitube.in.ua/5680-dota-krov-drakona-kniga-3.html) · ? · 8/8 · complete · Бойовик, Пригоди, Триллер, Фантастика, Фентезі · переклад: Bodya500icq, Marik322
+- [Grow Up Show: Циркова трупа соняшника](https://anitube.in.ua/5965-cirkova-trupa-sonyashnika.html) · ? · 13/13 · complete · Історія, Музичний · переклад: Річка
+- [H2O: Сліди на піску](https://anitube.in.ua/3022-h2o-sldi-na-psku.html) · ? · 12/12 · complete · Драма, Еччі, Романтика, Школа · переклад: Elfes
+- [ID: Вторгнення](https://anitube.in.ua/3524-idinvaded.html) · ? · 13/13 · complete · Детектив, Фантастика · переклад: Fanat22012
+- [IS: Неосяжні небеса на біс – Палкий Секстет ОВА](https://anitube.in.ua/2045-is-neosyazhn-nebesa-na-bs-palkiy-sekstet.html) · ? · 1/1 · complete · Меха, Пригоди · переклад: —
+- [Mass Effect: Згуба Параґону](https://anitube.in.ua/3199-mass-effect-zguba-paragonu.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фантастика · переклад: —
+- [RWBY (Сезон 6)](https://anitube.in.ua/5707-ry-sezon-6.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 1](https://anitube.in.ua/4793-chervoniy-bliy-chorniy-zhovtiy-rozdl-1.html) · ? · 16/16 · complete · Бойовик, Пригоди, Фентезі · переклад: QQYUMB, Surgeon
+- [RWBY Розділ 2](https://anitube.in.ua/4800-rozdl-2.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: QQYUMB, Surgeon
+- [RWBY Розділ 3](https://anitube.in.ua/5243-rozdl-3.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 4](https://anitube.in.ua/5372-rb-rozdl-4.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 5](https://anitube.in.ua/5548-rwby-rozdl-5.html) · ? · 14/14 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY: Крижане Королівство](https://anitube.in.ua/4051-krizhane-korolvstvo.html) · ? · 12/12 · complete · Бойовик · переклад: Aishin
+- [SSSS. Ґрідмен](https://anitube.in.ua/6007-ssss-rdmen.html) · ? · 1/1 · complete · Меха, Фантастика · переклад: Aspid, Doctor Os'
+- [SSSS. Ґрідмен](https://anitube.in.ua/3274-ssss-grdmen.html) · ? · 12/12 · complete · Бойовик, Меха, Фантастика · переклад: Aspid
+- [Wixoss: Заражений селектор](https://anitube.in.ua/2439-wixoss-zarazheniy-selektor.html) · ? · 12/12 · complete · Драма, Триллер · переклад: Mister_WHAT_, Kyxylin
+- [WIXOSS: Селектор-поширювач](https://anitube.in.ua/2592-selektor-rozpovsyudzhuvach.html) · ? · 12/12 · complete · Драма, Психологія, Триллер · переклад: Mister_WHAT_
+- [X та Y](https://anitube.in.ua/4308-x-ta-y.html) · ? · 16/16 · complete · Детектив, Триллер · переклад: Subs4UA4Fun
+- [X TV (Ікс)](https://anitube.in.ua/2639-x-ks-h.html) · ? · 24/24 · complete · Драма, Містика, Пригоди · переклад: DEMO
+- [xxxГолік – Весняний сон](https://anitube.in.ua/3491-xxxgolk-vesnyaniy-son.html) · ? · 2/2 · complete · Детектив, Драма, Комедія, Надприродне, Психологія · переклад: Simona
+- [xxxГолік – продовження](https://anitube.in.ua/3440-xxxgolk-prodovzhennya.html) · ? · 13/13 · complete · Детектив, Драма, Комедія, Надприродне, Психологія · переклад: Houkiboshi, Simona
+- [xxxГолік – Сон літньої ночі](https://anitube.in.ua/3441-xxxgolk-son-ltnoyi-noch.html) · ? · 1/1 · complete · Детектив, Драма, Комедія, Надприродне, Психологія · переклад: Houkiboshi
+- [xxxГолік (1 сезон)](https://anitube.in.ua/3065-xxxgolk.html) · ? · 24/24 · complete · Драма, Комедія, Містика, Надприродне, Психологія · переклад: Houkiboshi, Simona

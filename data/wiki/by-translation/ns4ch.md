@@ -1,0 +1,50 @@
+# Translation: NS4CH
+
+Titles: 46
+
+- [Астрономічний записник](https://anitube.in.ua/4728-astronomchniy-zapisnik.html) · ? · 12/12 · complete · Комедія, Романтика, Фантастика · переклад: NS4CH
+- [Бюро надприродних розслідувань Мухьо та Роджі](https://anitube.in.ua/4824-byuro-nadprirodnih-rozslduvan-muho-ta-rodzh.html) · ? · 12/12 · complete · Детектив, Надприродне, Шьонен · переклад: NS4CH
+- [Бюро надприродних розслідувань Мухьо та Роджі 2](https://anitube.in.ua/5205-byuro-nadprirodnih-rozslduvan-muho-ta-rodzh-2.html) · ? · 12/12 · complete · Детектив, Надприродне, Шьонен · переклад: NS4CH
+- [Ванґан Міднайт](https://anitube.in.ua/4080-vangan-mdnayt.html) · ? · 26/26 · complete · Бойовик, Меха, Спорт · переклад: Waterloo, NS4CH
+- [Вічко](https://anitube.in.ua/5482-vchko.html) · ? · 1/1 · complete · Драма, Еротика, Комедія · переклад: NS4CH
+- [День гніву](https://anitube.in.ua/5869-den-gnvu.html) · ? · 17/17 · complete · Бойовик, Війна, Надприродне · переклад: NS4CH
+- [Детективка-хуліганка](https://anitube.in.ua/6032-detektivka-hulganka.html) · ? · 2/2 · complete · Бойовик, Детектив, Драма, Містика, Шьоджьо, Школа · переклад: NS4CH
+- [Дівчата & Танки Фільм](https://anitube.in.ua/4576-dvchata-tanki-flm.html) · ? · 1/1 · complete · Бойовик, Війна, Школа · переклад: NS4CH
+- [Дівчата & Танки: Битва за Арісу](https://anitube.in.ua/4574-dvchata-tanki-bitva-za-arsu.html) · ? · 1/3 · ongoing · Війна, Школа · переклад: NS4CH
+- [Дівчата & Танки: Війна командирів!](https://anitube.in.ua/5835-dvchata-tanki-vyna-komandirv.html) · ? · 1/2 · ongoing · Війна, Комедія, Школа · переклад: NS4CH
+- [Дівчата & Танки: Війна таякі](https://anitube.in.ua/4575-dvchata-tanki-vyna-tayak.html) · ? · 1/3 · ongoing · Війна, Комедія, Школа · переклад: NS4CH
+- [Дівчата & Танки: Фінал](https://anitube.in.ua/4577-dvchata-tanki-fnal.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH, Maxx Light
+- [Дівчата і танки](https://anitube.in.ua/2979-dvchata.html) · ? · 12/12 · complete · Війна, Школа · переклад: Noviy Geroy, Mao, NS4CH
+- [Дівчата і танки: Битва за дайкон!](https://anitube.in.ua/4633-dvchata-tanki-bitva-za-daykon.html) · ? · 2/2 · complete · Війна, Комедія, Школа · переклад: NS4CH
+- [Дівчата і танки: Спецвипуски](https://anitube.in.ua/4580-dvchata-tanki-specvipuski.html) · ? · 6/6 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Справжній матч з Анціо](https://anitube.in.ua/4579-dvchata-tanki-spravzhny-match-z-anco.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Справжній матч з Анціо! -Лекція Акіями Юкарі на тему італійських танків](https://anitube.in.ua/4635-dvchata-tanki-spravzhny-match-z-anco-lekcya-akyami-yukar-na-temu-talyskih-tankv.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Танковий курс Акіями Юкарі](https://anitube.in.ua/4634-dvchata-tanki-tankoviy-kurs-akyami-yukar.html) · ? · 6/6 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал Частина 2](https://anitube.in.ua/4578-dvchata-tanki-fnal-chastina-2.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал Частина 3](https://anitube.in.ua/4581-dvchata-tanki-fnal-chastina-3.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH
+- [Дівчата і танки: Фінал частина 4](https://anitube.in.ua/4935-dvchata-tanki-fnal-chastina-4.html) · ? · 1/1 · complete · Війна, Школа · переклад: NS4CH, Maxx Light
+- [Друга молодість дідуся та бабусі](https://anitube.in.ua/4736-druga-molodst-ddusya-ta-babus.html) · ? · 11/11 · complete · Комедія, Надприродне, Романтика · переклад: Irinniada, NS4CH, Anzya, taero, RED-sel1g
+- [Зелена легенда Ран](https://anitube.in.ua/6019-zelena-legenda-ran.html) · ? · 3/3 · complete · Драма, Пригоди, Фантастика · переклад: NS4CH
+- [Ініціал Д: Легенда 1 – Пробудження](https://anitube.in.ua/5102-ncal-d-legenda-1-probudzhennya.html) · ? · 1/1 · complete · Буденність, Пригоди, Сейнен · переклад: NS4CH
+- [Ініціал Д: Легенда 2 – Гонщик](https://anitube.in.ua/5683-ncal-d-legenda-2-gonschik.html) · ? · 1/1 · complete · Сейнен, Спорт · переклад: NS4CH
+- [Ініціал Д: Легенда 3 – Мрія](https://anitube.in.ua/5803-ncal-d-legenda-3-mrya.html) · ? · 1/1 · complete · Драма, Спорт · переклад: NS4CH
+- [Кинув групу рангу А, та з колишніми вихованцями підкорюю підземелля](https://anitube.in.ua/5181-kinuv-grupu-rangu-a-ta-z-kolishnmi-vihovancyami-pdkoryuyu-pdzemellya.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Optimist, NS4CH
+- [Легенда про ангела](https://anitube.in.ua/4679-legenda-pro-angela.html) · ? · 2/2 · complete · Бойовик, Комедія, Школа · переклад: NS4CH
+- [Моя дружина стала молодшокласницею](https://anitube.in.ua/4997-moya-druzhina-stala-molodshoklasniceyu.html) · ? · 12/12 · complete · Драма, Комедія, Романтика · переклад: Ейдж, NS4CH, AngelBagel, Ryanha Son
+- [Найслабша приборкувачка вирушила в подорож збирання сміття](https://anitube.in.ua/4643-nayslabsha-priborkuvachka-virushila-v-podorozh-zbirannya-smttya.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: NS4CH
+- [Нотатки Хінако](https://anitube.in.ua/6033-notatki-hnako.html) · ? · 12/12 · complete · Буденність, Музичний · переклад: Переклади Владислава, NS4CH
+- [Пригоди діґімонів (2020)](https://anitube.in.ua/5559-prigodi-dmonv-2020.html) · ? · 9/67 · ongoing · Бойовик, Для дітей, Комедія, Пригоди, Фентезі · переклад: Ctrl+C Ctrl+V Master, NS4CH
+- [Принцеса Маріонеток](https://anitube.in.ua/5590-princesa-maronetok.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Жахи, Історія, Комедія, Надприродне, Фентезі, Шьонен · переклад: NS4CH
+- [Прокляття](https://anitube.in.ua/4893-proklyattya.html) · ? · 2/2 · complete · Бойовик, Меха, Спорт · переклад: NS4CH
+- [Рис руйнації маленької богині](https://anitube.in.ua/4844-ris-ruynacyi-malenkoyi-bogin.html) · ? · 13/13 · complete · Пригоди, Фантастика · переклад: NS4CH
+- [Рис руйнації маленької богині: Щоденник рисівницва Кокорови](https://anitube.in.ua/5705-ris-ruynacyi-malenkoyi-bogin-schodennik-risvnicva-kokorovi.html) · ? · 2/2 · complete · Пригоди, Фантастика · переклад: NS4CH
+- [Розквіт взірцевої діви](https://anitube.in.ua/5684-rozkvt-vzrcevoyi-dvi.html) · ? · 25/25 · complete · Комедія, Шьоджьо · переклад: NS4CH
+- [Сасакі та Пі](https://anitube.in.ua/4650-sasak-ta-p.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Legat, NS4CH, Davust, Nika, Legat (https://t.me/Legat_translate)
+- [Таємнича історія Конохани](https://anitube.in.ua/5682-tayemnicha-storya-konohani.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: NS4CH
+- [Тебе викликають, Азазелю. (1 сезон)](https://anitube.in.ua/5070-tebe-viklikayut-azazelyu.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: w1ron, NS4CH
+- [Тебе викликають, Азазелю. (Сезон 2)](https://anitube.in.ua/5715-tebe-viklikayut-azazelyu-sezon-2.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: NS4CH
+- [Токійський ґуль: Джек](https://anitube.in.ua/4639-tokyskiy-ul-dzhek.html) · ? · 1/1 · complete · Бойовик, Жахи, Психологія, Фентезі, Школа · переклад: NS4CH
+- [Токійський ґуль: Пінто](https://anitube.in.ua/4638-tokyskiy-ul-pnto.html) · ? · 1/1 · complete · Бойовик, Жахи, Психологія, Фентезі · переклад: NS4CH
+- [Чарівна дівчинка Оре](https://anitube.in.ua/4662-charvna-dvchinka-ore.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: NS4CH
+- [Четверо братів Юдзукі](https://anitube.in.ua/5535-chetvero-bratv-yudzuk.html) · ? · 12/12 · complete · Буденність, Школа · переклад: NS4CH
+- [Юно: дівчина, яка оспівує кохання на межі цього світу](https://anitube.in.ua/4688-yuno-dvchina-yaka-ospvuye-kohannya-na-mezh-cogo-svtu.html) · ? · 26/26 · complete · Драма, Фантастика · переклад: NS4CH

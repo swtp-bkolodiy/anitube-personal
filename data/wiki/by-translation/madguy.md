@@ -1,0 +1,119 @@
+# Translation: MadGuy
+
+Titles: 115
+
+- [Акума](https://anitube.in.ua/5585-akuma.html) · ? · 12/12 · complete · Жахи, Надприродне, Триллер · переклад: MadGuy
+- [Бананя: Таємничі друзі](https://anitube.in.ua/3475-bananko-2-kosmchna-ekspansya.html) · ? · 2/13 · ongoing · Буденність, Комедія, Пародія · переклад: спільнота SubAutumn, MadGuy
+- [Бек: східний ударний гурт](https://anitube.in.ua/2891-shdniy.html) · ? · 26/26 · complete · Буденність, Драма, Комедія, Музичний · переклад: MadGuy
+- [Біомисливець](https://anitube.in.ua/3930-bomislivec.html) · ? · 1/1 · complete · Бойовик, Жахи · переклад: MadGuy
+- [Блакитний Екзорцист (ФІЛЬМ)](https://anitube.in.ua/2679-blakitniy-ekzorcist-flm.html) · ? · 1/1 · complete · Драма, Комедія, Містика, Пригоди · переклад: MadGuy
+- [Блакитний Екзорцист / Синій Екзорцист (1 сезон)](https://anitube.in.ua/1836-blakitniy-ekzorcist-siny-ekzorcist-1-sezon.html) · ? · 25/25 · complete · Драма, Комедія, Містика, Пригоди · переклад: MadGuy, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Джексон, Aoi Baka
+- [Блакитний Екзорцист: Нечестивий Король Кіото (2 сезон)](https://anitube.in.ua/2705-blakitniy-ekzorcist-nechestiviy-korol-koto-2-sezon.html) · ? · 12/12 · complete · Надприродне, Фентезі, Шьонен · переклад: MadGuy, Surgeon
+- [Блам!](https://anitube.in.ua/2889-blam-blame.html) · ? · 1/1 · complete · Драма, Постапокаліптика, Фантастика · переклад: MadGuy
+- [Бліч: Дорога в пекло](https://anitube.in.ua/2984-blch-doroga-v-peklo.html) · ? · 1/1 · complete · Комедія, Надприродне, Пригоди, Шьонен · переклад: MadGuy
+- [Бліч: Зникаючи в пітьмі, я кличу тебе](https://anitube.in.ua/2915-blch-znikayuchi-v-ptm-ya-klichu-tebe.html) · ? · 1/1 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: MadGuy
+- [Бліч: Повстання алмазного пилу. Інший Хьорінмару](https://anitube.in.ua/2853-blch-povstannya-almaznogo-pilu-nshiy-hornmaru.html) · ? · 1/1 · complete · Драма, Комедія, Пригоди, Шьонен · переклад: MadGuy
+- [Бліч: Спогади в забутті](https://anitube.in.ua/2171-blch-spogadi-v-zabutt-gekijouban.html) · ? · 1/1 · complete · Бойовик, Пригоди · переклад: MadGuy
+- [Верхи на журавлику: подорож Томоко](https://anitube.in.ua/3150-verhi-na-zhuravliku-podorozh-tomoko.html) · ? · 1/1 · complete · Драма, Історія · переклад: MadGuy
+- [Втрачена Небом: Найсильніша](https://anitube.in.ua/5088-vtrachena-nebom-naysilnsha.html) · ? · 4/12 · ongoing · Еччі, Комедія, Романтика, Фантастика, Фентезі, Шьонен · переклад: MadGuy
+- [Гармонія](https://anitube.in.ua/2457-garmonya.html) · ? · 1/1 · complete · Психологія, Фентезі · переклад: MadGuy
+- [Ґанґста / Гангстери](https://anitube.in.ua/2194-gn.html) · ? · 12/12 · complete · Бойовик, Драма · переклад: sei, MadGuy
+- [Ґанц](https://anitube.in.ua/2963-anc.html) · ? · 26/26 · complete · Бойовик, Драма, Еротика, Жахи, Фантастика · переклад: Mikola_sat, MadGuy
+- [Ґанц:О](https://anitube.in.ua/2825-ganc-o.html) · ? · 1/1 · complete · Драма, Жахи, Пригоди, Фантастика · переклад: MadGuy, Mikola_sat
+- [Ґодзіла: планета монстрів](https://anitube.in.ua/3105-odzla-planeta-monstrv-chastina-1-godzilla-part-1-planet-of-the-monsters.html) · ? · 1/1 · complete · Бойовик, Драма, Постапокаліптика, Фантастика · переклад: MadGuy
+- [Ґуррен Лаґанн](https://anitube.in.ua/2113-gurrrlaggg.html) · ? · 27/27 · complete · Бойовик, Драма, Комедія, Меха, Пригоди, Фантастика · переклад: MadGuy, Andrulik_original
+- [Детройт Місто Металу / Детройт метал сіті](https://anitube.in.ua/2452-detroyt-msto-metalu.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: MadGuy
+- [Дитя хаосу](https://anitube.in.ua/2713-ditya-haosu.html) · ? · 12/12 · complete · Містика, Надприродне, Психологія, Фантастика · переклад: MadGuy
+- [Дядечко з іншого світу](https://anitube.in.ua/4014-dyadechko-z-nshogo-svtu.html) · ? · 13/13 · complete · Ісекай, Комедія, Фентезі · переклад: MadGuy, mari_mark
+- [Євобуд](https://anitube.in.ua/2292-yevobud-evabridged.html) · ? · 4/4 · complete · Комедія, Пародія · переклад: MadGuy
+- [Зламаний Меч](https://anitube.in.ua/1888-zlamaniy-mech.html) · ? · 6/6 · complete · Меха, Пригоди, Фентезі · переклад: MadGuy, Shatter
+- [Зоряний десант: Вторгнення](https://anitube.in.ua/2445-zoryaniy-desant-vtorgnennya.html) · ? · 1/1 · complete · Бойовик, Фентезі · переклад: MadGuy
+- [Зоряний десант: Зрадник Марса](https://anitube.in.ua/3047-zoryaniy-desant-zradnik-marsa.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: MadGuy
+- [Імперія мерців](https://anitube.in.ua/2394-mperya-mercv.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: MadGuy, Ito, Olanaki
+- [Історії Койомі](https://anitube.in.ua/2342-storyi-koyom.html) · ? · 12/12 · complete · Комедія, Містика, Пригоди · переклад: MadGuy
+- [Історії монстрів](https://anitube.in.ua/2355-storyi-monstrv.html) · ? · 15/15 · complete · Містика, Романтика, Школа · переклад: MadGuy
+- [Історії монстрів (Сезон 2)](https://anitube.in.ua/3900-storyi-monstrv-sezon-2.html) · ? · 23/23 · complete · Детектив, Комедія, Надприродне, Романтика · переклад: MadGuy
+- [Історії підробок](https://anitube.in.ua/3364-storyi-pdrobok.html) · ? · 11/11 · complete · Детектив, Еччі, Комедія, Надприродне · переклад: MadGuy
+- [Історія квітів](https://anitube.in.ua/4061-storya-kvtv.html) · ? · 5/5 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy
+- [Історія кішки](https://anitube.in.ua/2735-storya-kshki.html) · ? · 4/4 · complete · Комедія, Надприродне, Романтика · переклад: MadGuy
+- [Історія одержимості](https://anitube.in.ua/4149-storya-oderzhimost.html) · ? · 4/4 · complete · Детектив, Еччі, Комедія, Надприродне · переклад: MadGuy
+- [Історія ран I. Залізна кров](https://anitube.in.ua/2529-storya-ran-i-zalzna-krov.html) · ? · 1/1 · complete · Детектив, Жахи, Надприродне · переклад: MadGuy
+- [Історія ран II. Палка кров](https://anitube.in.ua/2649-storya-ran-ii-palka-krov.html) · ? · 1/1 · complete · Драма, Еччі, Комедія, Містика, Романтика · переклад: MadGuy
+- [Історія ран III. Холодна кров](https://anitube.in.ua/2944-storya-ran-iii-holodna-krov.html) · ? · 1/1 · complete · Драма, Еччі, Комедія, Містика, Романтика · переклад: MadGuy
+- [Кайджі: Жага вижити (1 сезон)](https://anitube.in.ua/3037-kaydzh-zhaga-vizhiti.html) · ? · 26/26 · complete · Психологія, Триллер · переклад: MadGuy, дайсанґен
+- [Каталог електрики ХХ століття: Еврика, еурика](https://anitube.in.ua/5959-katalog-elektriki-hh-stolttya-evrika-eurika.html) · ? · 13/13 · complete · Драма, Історія · переклад: Ейдж, MadGuy, odis, Відьма, Malynove varennia
+- [Кішка-куряга (Міні-серії)](https://anitube.in.ua/5910-kshka-kuryaga-mn-seryi.html) · ? · 20 · unknown · Комедія, Сейнен · переклад: MadGuy
+- [Код Ґіасс: Повстання Лелуша / Бунтівний Лелуш (1 сезон)](https://anitube.in.ua/1901-kod-ass-povstannya-lelusha-buntvniy-lelush-1-sezon.html) · ? · 25/25 · complete · Драма, Меха, Пригоди, Фантастика · переклад: MadGuy
+- [Код Ґіасc: Повстання Лелуша 2 (2 сезон)](https://anitube.in.ua/3148-kod-asc-povstannya-lelusha-2-2-sezon.html) · ? · 25/25 · complete · Бойовик, Війна, Драма, Меха, Надприродне · переклад: MadGuy
+- [Король Тернів](https://anitube.in.ua/1958-korol-ternv.html) · ? · 1/1 · complete · Надприродне, Триллер · переклад: MadGuy
+- [Котячі примхи](https://anitube.in.ua/2275-kotyach-primhi.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: MadGuy
+- [Кривавий Шкет](https://anitube.in.ua/1814-krivaviy-shket.html) · ? · 10/10 · complete · Комедія, Пригоди · переклад: MadGuy, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊
+- [Куромі та створення Аніме](https://anitube.in.ua/1827-kurom-ta-stvorennya-anme.html) · ? · 2/2 · complete · Драма, Комедія, Пародія · переклад: MadGuy
+- [Легенда про Вісім Псів Сходу](https://anitube.in.ua/1720-hakkenden-vsm-psv-shodu.html) · ? · 26/26 · complete · Містика, Пригоди · переклад: MadGuy
+- [Легенда про Койдзумі](https://anitube.in.ua/3142-legenda-pro-koydzum.html) · ? · 1/1 · complete · Комедія, Пародія, Спорт · переклад: MadGuy
+- [Лихе Місто / Місто чудовиськ](https://anitube.in.ua/3968-lihe-msto.html) · ? · 1/1 · complete · Бойовик, Драма, Жахи, Пригоди · переклад: MadGuy
+- [Лялечка](https://anitube.in.ua/1926-lyalechka.html) · ? · 12/12 · complete · Драма, Жахи, Містика · переклад: MadGuy
+- [Мері та відьомська квітка](https://anitube.in.ua/3197-mer-ta-vdomska-kvtka.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: MadGuy
+- [Міжсезоння та сезон монстрів](https://anitube.in.ua/4837-mzhsezonnya-ta-sezon-monstrv.html) · ? · 14/14 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy, Ейдж
+- [Мобільна броня Ґандам: Покоління](https://anitube.in.ua/4562-moblna-bronya-gandam-pokolnnya.html) · ? · 48/48 · complete · Бойовик, Війна, Драма, Меха, Романтика, Фантастика · переклад: Maslinka, MadGuy
+- [Момо: Маленька богиня смерті](https://anitube.in.ua/1798-momo-malenka-boginya-smert.html) · ? · 6/6 · complete · Драма, Містика · переклад: MadGuy
+- [Моя академія героїв (1 сезон), Моя геройська академія (1 сезон)](https://anitube.in.ua/2412-moya-akademya-geroyiv-1-sezon.html) · ? · 13/13 · complete · Комедія, Пригоди, Шьонен · переклад: MadGuy, Di-Vers, Surgeon
+- [Моя академія героїв (2 сезон) / Моя геройська академія (2 сезон)](https://anitube.in.ua/3198-moya-akademya-geroyiv-2-sezon-moya-geroyska-akademya-2-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Моя академія героїв (3 сезон), Моя геройська академія (3 сезон)](https://anitube.in.ua/3159-moya-akademya-geroyiv-sezon-3.html) · ? · 25/25 · complete · Комедія, Пригоди, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Насу: Літо в Андалусії](https://anitube.in.ua/2299-nasu-lto-v-andalusyi.html) · ? · 1/1 · complete · Спорт, Шьонен · переклад: MadGuy
+- [Насу: Перелітний птах із валізою](https://anitube.in.ua/2372-nasu-pereltniy-ptah-z-valzoyu.html) · ? · 1/1 · complete · Драма, Спорт, Шьонен · переклад: MadGuy
+- [Неймовірні Диво-Дітки: БЕЗ МЕЖ](https://anitube.in.ua/1709-neymovrn-divo-dtki-bez-mezh.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: MadGuy, KatMaster
+- [Нелюд (2 сезон)](https://anitube.in.ua/2606-nelyud-2.html) · ? · 13/13 · complete · Бойовик, Жахи, Пригоди, Фантастика · переклад: MadGuy
+- [Ніер: Автомата Вер.1.1a (1 сезон, 1 частина)](https://anitube.in.ua/4174-ner-avtomata-ver11a-1-sezon-1-chastina.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Серафікус, MadGuy, Anarant
+- [Ніер: Автомата Вер.1.1a (1 сезон, 2 частина)](https://anitube.in.ua/4832-ner-avtomata-ver11a-1-sezon-2-chastina.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: MadGuy, Surgeon, Серафікус
+- [Нові останні історії](https://anitube.in.ua/3362-nov-ostann-storyi.html) · ? · 6/6 · complete · Детектив, Комедія, Надприродне · переклад: MadGuy
+- [Окультна дев'ятка](https://anitube.in.ua/2610-okultna-devyatka.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: MadGuy
+- [Онтама!](https://anitube.in.ua/1777-ontuta.html) · ? · 5/5 · complete · Драма, Комедія, Пригоди, Фантастика · переклад: MadGuy
+- [Орган геноциду](https://anitube.in.ua/3063-organ-genocidu.html) · ? · 1/1 · complete · Війна, Надприродне, Психологія · переклад: MadGuy
+- [Останні історії (1 сезон)](https://anitube.in.ua/2270-ostann-storyi-1-sezon.html) · ? · 13/13 · complete · Комедія, Містика · переклад: MadGuy
+- [Останні історії (2 сезон)](https://anitube.in.ua/2974-ostann-storyi-sezon-2.html) · ? · 7/7 · complete · Комедія, Надприродне · переклад: MadGuy
+- [Паразит](https://anitube.in.ua/2062-parazit.html) · ? · 24/24 · complete · Жахи, Пригоди, Фантастика · переклад: MadGuy, Вiдьма
+- [Певний магічний Індекс (1 сезон)](https://anitube.in.ua/2120-pevniy-magchniy-ndeks-1-sezon.html) · ? · 24/24 · complete · Комедія, Містика, Пригоди, Фантастика · переклад: MadGuy, Серафікус
+- [Певний науковий Акселератор](https://anitube.in.ua/3431-pevniy-naukoviy-akselerator.html) · ? · 12/12 · complete · Комедія, Містика, Пригоди, Фантастика · переклад: MadGuy, Серафікус
+- [Перезапис 2: Місяць і Земля](https://anitube.in.ua/2719-perezapis2.html) · ? · 11/11 · complete · Бойовик, Комедія, Надприродне, Пригоди, Романтика, Фентезі, Школа · переклад: MadGuy
+- [Перемикач](https://anitube.in.ua/1887-peremikach.html) · ? · 2/2 · complete · Детектив, Пригоди · переклад: MadGuy
+- [Покебуд](https://anitube.in.ua/2533-pokebud.html) · ? · 8 · unknown · Комедія, Фантастика · переклад: MadGuy
+- [Пригоди Муромі-сан](https://anitube.in.ua/1763-prigodi-murom-san.html) · ? · 13 · unknown · Комедія, Пригоди, Фентезі · переклад: MadGuy
+- [Пришелепкувата Подружка](https://anitube.in.ua/86-elektromagntna-podruzhka.html) · ? · 2/2 · complete · Детектив, Драма, Триллер, Школа · переклад: MadGuy, Furunze
+- [Прошу, врятуй мою землю](https://anitube.in.ua/2531-proshu-vryatuy-moyu-zemlyu.html) · ? · 6/6 · complete · Драма, Романтика, Фантастика, Шьоджьо · переклад: MadGuy
+- [Психопаспорт (1 сезон)](https://anitube.in.ua/1873-psihopasport.html) · ? · 11/11 · complete · Антиутопія, Кіберпанк, Триллер, Фантастика · переклад: Onizuka, Gwean, MadGuy
+- [Психопаспорт (2 сезон)](https://anitube.in.ua/2059-psihopasport-2.html) · ? · 11/11 · complete · Антиутопія, Кіберпанк, Триллер, Фантастика · переклад: MadGuy
+- [Психопаспорт (3 сезон)](https://anitube.in.ua/3492-psihopasport-3-sezon.html) · ? · 8/8 · complete · Бойовик, Психологія, Фантастика · переклад: MadGuy
+- [Психопаспорт. Грішники системи](https://anitube.in.ua/3479-psihopasport-grshniki-sistemi.html) · ? · 3/3 · complete · Бойовик, Психологія, Фантастика · переклад: MadGuy
+- [Психопаспорт. Фільм](https://anitube.in.ua/2224-psihopasport-flm.html) · ? · 1/1 · complete · Антиутопія, Триллер, Фантастика · переклад: MadGuy
+- [Реквієм по Фантому](https://anitube.in.ua/1828-fantom-rekvyem.html) · ? · 26/26 · complete · Драма, Пригоди · переклад: Maslinka, MadGuy
+- [РПГ на всі часи (1 сезон)](https://anitube.in.ua/1760-rpg-na-vs-chasi.html) · ? · 13/13 · complete · Комедія, Пригоди, Фентезі · переклад: MadGuy
+- [РПГ на всі часи (2 сезон)](https://anitube.in.ua/1820-rpg-na-vs-chasi-2.html) · ? · 13/13 · complete · Комедія, Пригоди, Фантастика · переклад: MadGuy
+- [Сатана на заробітках  (2 сезон, 1 частина)](https://anitube.in.ua/4030-satana-na-zarobtkah-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Фентезі · переклад: MadGuy, Yunko
+- [Сатана на заробітках!](https://anitube.in.ua/1809-satana-na-zarobtkah.html) · ? · 13 · unknown · Комедія, Пародія, Романтика, Фантастика · переклад: MadGuy, Yunko
+- [Сворд Арт Онлайн: Ординал Скейл](https://anitube.in.ua/3032-svord-art-onlayn-ordinal-skeyl.html) · ? · 1/1 · complete · Бойовик, Драма, Пригоди, Романтика, Фентезі · переклад: MadGuy
+- [Спів китенят серед пісків](https://anitube.in.ua/3014-spv-kitenyat-sered-pskv.html) · ? · 12/12 · complete · Драма, Містика, Фантастика, Фентезі, Шьоджьо · переклад: MadGuy
+- [Співачки](https://anitube.in.ua/2472-spvachki.html) · ? · 1/1 · complete · Буденність, Комедія, Музичний · переклад: MadGuy
+- [Спляча красуня: історія про невідому мене](https://anitube.in.ua/3038-splyacha-krasunya-storya-pro-nevdomu-mene.html) · ? · 1/1 · complete · Драма, Меха · переклад: MadGuy
+- [Старша школа мертвих](https://anitube.in.ua/16-starsha-shkola-mertvih.html) · ? · 12/12 · complete · Еччі, Зомбі, Пригоди · переклад: MadGuy, Surgeon, Play
+- [Стімбой](https://anitube.in.ua/2537-stmboy.html) · ? · 1/1 · complete · Пригоди, Фантастика · переклад: MadGuy
+- [Твоє ім'я](https://anitube.in.ua/2591-tvoye-mya.html) · ? · 1/1 · complete · Драма, Надприродне, Романтика, Школа · переклад: MadGuy, Gedet, Yeskind, Ukrainskiygul, lillavka, Andr
+- [Темніше за Чорне - Історія Чорного Контрактора ОВА](https://anitube.in.ua/2009-temnshe-za-chorne-storya-chornogo-kontraktora-ova-darker-than-black-the-black-contractor-gaiden-ova.html) · ? · 4/4 · complete · Драма, Містика, Пригоди, Фантастика · переклад: Deimos, MadGuy
+- [Темніше за Чорне: Близнюки та падаюча зірка](https://anitube.in.ua/4355-temnshe-za-chorne-bliznyuki-ta-padayucha-zrka.html) · ? · 12/12 · complete · Бойовик, Детектив, Фантастика · переклад: MadGuy
+- [Токійський восьмибальний](https://anitube.in.ua/2092-tokyskiy-vosmibalniy.html) · ? · 11/11 · complete · Драма · переклад: MadGuy
+- [Тюхталія та країни осі: світ у білих барвах](https://anitube.in.ua/2396-tyuhtalya-ta-krayini-os-svt-u-blih-barvah.html) · ? · 1/1 · complete · Історія, Комедія, Пародія · переклад: MadGuy
+- [У цій далечіні](https://anitube.in.ua/3007-u-cy-dalechn.html) · ? · 1/1 · complete · Драма, Історія · переклад: MadGuy
+- [У час, коли плачуть цикади (1 сезон)](https://anitube.in.ua/1956-u-chas-koli-plachut-cikadi.html) · ? · 27/27 · complete · Детектив, Деменція, Жахи, Містика, Триллер · переклад: MadGuy
+- [У час, коли плачуть цикади (2 сезон)](https://anitube.in.ua/2138-u-chas-koli-plachut-cikadi-2-sezon.html) · ? · 24/24 · complete · Детектив, Деменція, Жахи, Містика, Триллер · переклад: MadGuy
+- [Феєрверки](https://anitube.in.ua/3213-feyerverki.html) · ? · 1/1 · complete · Пригоди, Романтика, Фантастика · переклад: MadGuy
+- [Форма голосу](https://anitube.in.ua/2886-forma-golosu.html) · ? · 1/1 · complete · Драма, Романтика, Шьонен · переклад: MadGuy, Студія "Качур"
+- [Хроніки Валькірії](https://anitube.in.ua/1860-hronki-valkryi.html) · ? · 26/26 · complete · Драма, Комедія, Пригоди, Романтика · переклад: 2+2, MadGuy
+- [Це провина не моя, що не популярна я!](https://anitube.in.ua/1813-ce-provina-ne-moya-scho-ya-ne-populyarna.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: MadGuy
+- [Цей прекрасний світ, благословенний Богом! (1 сезон)](https://anitube.in.ua/2383-svt.html) · ? · 10/10 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Mad_Company, KingGalant, lee lai, MadGuy
+- [Цей прекрасний світ, благословенний богом! (Сезон 3): Бонус](https://anitube.in.ua/5322-cey-prekrasniy-svt-blagoslovenniy-bogom-sezon-3-bonus.html) · ? · 2/2 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: Файний леґінь, Gor, MadGuy, Surgeon, Andr
+- [Цей прекрасний світ, благословенний богом! 3](https://anitube.in.ua/4739-cey-prekrasniy-svt-blagoslovenniy-bogom-3.html) · ? · 11/11 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: MadGuy, Legat, Surgeon, Andr
+- [Цей прекрасний світ, благословенний Богом! Багряна легенда](https://anitube.in.ua/3565-cey-prekrasniy-svt-blagoslovenniy-bogom-bagryana-legenda.html) · ? · 1/1 · complete · Ісекай, Комедія, Надприродне, Пародія, Пригоди, Фентезі · переклад: Surgeon, Lifecycle, Хоттабич, MadGuy, KatMaster
+- [Я хочу з'їсти твою підшлункову](https://anitube.in.ua/3326-ya-hochu-zyisti-tvoyu-pdshlunkovu.html) · ? · 1/1 · complete · Буденність, Драма · переклад: MadGuy
+- [Яблучне зерня: проект Альфа](https://anitube.in.ua/3030-yabluchne-zernya-proekt-alfa.html) · ? · 1/1 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: MadGuy
+- [Якщо ти чарівник, їж місо!](https://anitube.in.ua/3287-yakscho-ti-charvnik-yizh-mso.html) · ? · 1/1 · complete · Фентезі, Школа · переклад: MadGuy
+- [B: Початок (1 сезон)](https://anitube.in.ua/3143-b-pochatok.html) · ? · 12/12 · complete · Фантастика · переклад: MadGuy

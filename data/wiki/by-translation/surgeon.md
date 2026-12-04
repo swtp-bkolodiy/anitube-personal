@@ -1,0 +1,283 @@
+# Translation: Surgeon
+
+Titles: 279
+
+- [24-й район Токіо](https://anitube.in.ua/3908-24-y-rayon-toko.html) · ? · 12/12 · complete · Пригоди, Шьонен · переклад: Surgeon
+- [Акудама драйв](https://anitube.in.ua/3687-akudama-drayv.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Surgeon
+- [Альдерамін у небесах](https://anitube.in.ua/2513-alderamn-u-nebesah.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Surgeon, Mad_Company
+- [Альтернативний Сворд Арт Онлайн: Ґан Ґейл Онлайн](https://anitube.in.ua/3164-alternativniy-svord-art-onlayn-gan-geyl-onlayn.html) · ? · 12/12 · complete · Війна, Пригоди, Фантастика, Фентезі · переклад: Surgeon, VOLCUA
+- [Амеку: Лікарка-детектив](https://anitube.in.ua/5128-ameku-lkarka-detektiv.html) · ? · 12/12 · complete · Буденність, Детектив, Містика · переклад: Ейдж, феномен, Surgeon
+- [Атака титанів - Втрачені дівчата](https://anitube.in.ua/3168-ataka-titanv-vtrachen-dvchata.html) · ? · 3/3 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [Атака титанів (2 сезон)](https://anitube.in.ua/2822-ataka-titanv-2.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Шьонен · переклад: Surgeon, Suit0n, Andr
+- [Атака титанів (3 сезон)](https://anitube.in.ua/3229-ataka-titanv-sezon-3.html) · ? · 12/12 · complete · Детектив, Драма, Містика, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Suit0n
+- [Атака титанів (ОВА-2)](https://anitube.in.ua/2117-ataka-titanv-ova-2.html) · ? · 2/2 · complete · Бойовик, Драма · переклад: Surgeon
+- [Атака титанів (сезон 3, частина 2)](https://anitube.in.ua/3386-ataka-titanv-sezon-3-chastina-2.html) · ? · 10/10 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон](https://anitube.in.ua/3700-ataka-titanv-fnalniy-sezon.html) · ? · 16/16 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон (сезон 4, частина 2)](https://anitube.in.ua/3911-ataka-titanv-fnalniy-sezon-sezon-4-chastina-2.html) · ? · 12/12 · complete · Бойовик, Війна, Детектив, Драма, Фентезі, Шьонен · переклад: Surgeon
+- [Атака титанів: Фінальний сезон (сезон 4, частина 3-4)](https://anitube.in.ua/4239-ataka-titanv-fnalniy-sezon-sezon-4-chastina-3.html) · ? · 2/2 · complete · Бойовик, Війна, Драма, Шьонен · переклад: Avaken, Титанська кухня, Sherond, Студія "Качур", Lifecycle, Surgeon, Suit0n, Christopher, Affunaki
+- [Баскетбол Куроко (1 сезон)](https://anitube.in.ua/1890-basketbol-kuro.html) · ? · 25/25 · complete · Комедія, Спорт, Школа · переклад: bills_spirit, Surgeon, Helldiaboli, taero, Рей Рей
+- [Битва за 5 секунд після зустрічі](https://anitube.in.ua/3829-bitva-za-5-sekund-pslya-zustrch.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Бійці будуть відправлені! /  Комбатанти будуть вислані!](https://anitube.in.ua/3771-byc-budut-vdpravlen.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Surgeon, Хоттабич
+- [Блакитний Екзорцист: Нечестивий Король Кіото (2 сезон)](https://anitube.in.ua/2705-blakitniy-ekzorcist-nechestiviy-korol-koto-2-sezon.html) · ? · 12/12 · complete · Надприродне, Фентезі, Шьонен · переклад: MadGuy, Surgeon
+- [Бліч: Тисячолітня кривава війна](https://anitube.in.ua/4111-blch-tisyacholtnya-krivava-vyna.html) · ? · 13/13 · complete · Бойовик, Комедія, Надприродне, Пригоди, Шьонен · переклад: Сноу, Ranisathrys, SkiDUB, AkihitoSubs, Дідько, Surgeon, AniMur, Studio Sengoku
+- [Бліч: Тисячолітня кривава війна - Суперництво](https://anitube.in.ua/4990-blch-tisyacholtnya-krivava-vyna-supernictvo.html) · ? · 14/14 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Дідько, Tako, Ekans
+- [Бліч: Тисячолітня кривава війна. Відокремлення](https://anitube.in.ua/4397-blch-tisyacholtnya-krivava-vyna-vdokremlennya.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Дідько, Сноу, Surgeon
+- [Боруто: День, коли Наруто став Хокаґе](https://anitube.in.ua/2792-borto-den-koli.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Surgeon, bills_spirit
+- [Боруто: Наруто фільм](https://anitube.in.ua/2784-b-n-flm.html) · ? · 1/1 · complete · Комедія, Пригоди, Шьонен · переклад: Surgeon
+- [Боруто: Нове покоління Наруто](https://anitube.in.ua/2827-borto-nove-pokolnnya-nauto.html) · ? · 293/293 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: bills_spirit, Surgeon, Avaken, FireRover, Endiff
+- [Братерство: Остання фантазія XV](https://anitube.in.ua/2403-braterstvo-ostannya-fantazya-xv.html) · ? · 5/5 · complete · Пригоди, Фантастика · переклад: Surgeon, Gwean
+- [Бруд до бруду / Дорохедоро (2 сезон)](https://anitube.in.ua/5810-brud-do-brudu-dorohedoro-2-sezon.html) · ? · 11/11 · complete · Бойовик, Жахи, Комедія, Фентезі · переклад: Пательня, Maslinka, Surgeon, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, BeOk
+- [Будні на узбережжі](https://anitube.in.ua/3630-budn-na-uzberezhzh.html) · ? · 12/12 · complete · Буденність, Комедія, Сейнен, Школа · переклад: Surgeon
+- [Будні Сакамото (2 частина)  / Дні Сакамото (2 частина)](https://anitube.in.ua/5433-budn-sakam-2.html) · ? · 11/11 · complete · Бойовик, Комедія · переклад: Surgeon, John Doe, Luthien, Серафікус, Kit Anomaliya, Schalenabilka
+- [Буря Втрат: Знищення Цивілізації](https://anitube.in.ua/2980-burya-vtrat.html) · ? · 24/24 · complete · Драма, Пригоди, Психологія, Фентезі · переклад: Surgeon, Bodi4ka
+- [Ванпанчмен (3 сезон)](https://anitube.in.ua/5513-vanpan-3-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Пародія, Сейнен, Фантастика · переклад: Surgeon, Zikhayovich, Va'al, Andr, Nik_Fear
+- [Васалорд](https://anitube.in.ua/4040-vord.html) · ? · 1/1 · complete · Бойовик, Детектив, Комедія, Надприродне, Фентезі · переклад: Surgeon
+- [Вбиваючи слиз 300 років, я досягла найвищого рівня (2 сезон)](https://anitube.in.ua/5271-vbivayuchi-sliz-300-rokv-ya-dosyagla-nayvischogo-rvnya-2-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, Optimist, Kimimyra
+- [Видатні звірі (Сезон 2)](https://anitube.in.ua/3722-vidatn-zvr-2.html) · ? · 12/12 · complete · Буденність, Драма, Психологія, Шьонен · переклад: Surgeon
+- [Винищувач гоблінів (2 сезон) / Убивця Гоблінів (2 сезон)](https://anitube.in.ua/4490-ubivcya-goblnv-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Сергій Кислюк, Ingvar, Surgeon
+- [Відвага лицаря-невдахи](https://anitube.in.ua/2263-vdvaga-licarya-nevdahi.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Війна дванадцяти](https://anitube.in.ua/4372-vyna-dvanadcyati.html) · ? · 12/12 · complete · Бойовик · переклад: dhvgop, StarGalaxyOnly, Surgeon
+- [Військо!](https://anitube.in.ua/2098-vysko.html) · ? · 3/13 · ongoing · Бойовик, Комедія, Шьонен · переклад: Surgeon
+- [Військова історія маленької дівчинки](https://anitube.in.ua/2751-stor.html) · ? · 12/12 · complete · Війна, Ісекай, Містика, Пригоди · переклад: Kisske, Surgeon
+- [Військова історія маленької дівчинки (2 сезон)](https://anitube.in.ua/5981-vyskova-storya-malenkoyi-dvchinki-2-sezon.html) · ? · 12/12 · complete · Бойовик, Війна, Ісекай, Фентезі · переклад: Va'al, Surgeon, Kisske
+- [Вісімдесят шість (1 сезон)](https://anitube.in.ua/3784-vsmdesyat-shst-1-sezon.html) · ? · 11/11 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka, Shermahn, KatMaster, Lira_100barvna, MadMax, Surgeon
+- [Вітаємо в пеклі, Ірумо (4 сезон)](https://anitube.in.ua/5825-vtayemo-v-pekl-rumo-4-sezon.html) · ? · 24/24 · complete · Комедія, Фентезі, Школа, Шьонен · переклад: Va'al, Surgeon
+- [Вітаємо у ресторані вигнанця!](https://anitube.in.ua/5382-vtayemo-u-restoran-vignancya.html) · ? · 12/12 · complete · Фантастика · переклад: Пательня, Surgeon
+- [Вовчиця та спеції (2 сезон)](https://anitube.in.ua/2154-vovchicya-ta-specyi-2-sezon.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Волейбол!!! Битва на сміттєзвалищі](https://anitube.in.ua/5050-voleybol-bitva-na-smttyezvalisch.html) · ? · 1/1 · complete · Спорт, Школа, Шьонен · переклад: Surgeon, JohnnyFranke, Ukrainskiygul, Fenvici
+- [Володар демонів з гальорки](https://anitube.in.ua/2295-volodar-demonv-z-galorki.html) · ? · 12/12 · complete · Еччі, Комедія, Пригоди, Фентезі · переклад: Surgeon
+- [Володар Таємниць: Арка Блазня](https://anitube.in.ua/5375-volodar-tayemnic-arka-blaznya.html) · ? · 13/13 · complete · Бойовик, Детектив, Надприродне, Триллер · переклад: Optimist, Surgeon, Shiman
+- [Володар таємниць: Здобич](https://anitube.in.ua/5918-volodar-tayemnic-zdobich.html) · ? · 3/3 · complete · Бойовик, Ісекай, Містика, Триллер, Фентезі · переклад: Ейдж, Luthien, Surgeon, Elein Dark, Liliia Alon
+- [Гайвер: Могутня біоброня](https://anitube.in.ua/4-gayver-mogutnya-bobronya.html) · ? · 26/26 · complete · Меха, Пригоди, Фентезі · переклад: Surgeon, Shiroyuki, Snezhka
+- [Гайвер: Поза контролем](https://anitube.in.ua/2021-gayver-poza-kontrolem.html) · ? · 1/1 · complete · Жахи, Меха, Пригоди, Фантастика · переклад: Surgeon
+- [Голова учради — моя наречена! (1 сезон)](https://anitube.in.ua/2454-golova-uchradi-moya-narechena.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon, Хробак
+- [Господар майстерні через непорозуміння: історія про колишнього різноробочого групи, який насправді мав ранг SSS у всьому, крім бою.](https://anitube.in.ua/5255-istorya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Optimist, Surgeon, HopeHopper
+- [Ґарґантія на зеленій планеті](https://anitube.in.ua/2191-gargantya-na-zeleny-planet.html) · ? · 13/13 · complete · Меха, Фантастика · переклад: Surgeon
+- [Ґносія](https://anitube.in.ua/5547-n.html) · ? · 21/21 · complete · Фантастика · переклад: Plus Ultra, Surgeon
+- [Детектив-мільйонер: Невичерпний баланс](https://anitube.in.ua/3581-detektiv-mlyoner-nevicherpniy-balans.html) · ? · 11/11 · complete · Детектив, Пригоди · переклад: Surgeon
+- [Дівчина і ще дівчина (1 сезон)](https://anitube.in.ua/3834-dvchina-sche-dvchina.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Дівчина і ще дівчина (2 сезон)](https://anitube.in.ua/4502-dvchina-sche-dvchina-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Дівчинка, що бачить](https://anitube.in.ua/3871-dvchinka-scho-bachit.html) · ? · 12/12 · complete · Жахи, Комедія, Надприродне · переклад: Surgeon
+- [Доля/Апокриф](https://anitube.in.ua/2917-dolya.html) · ? · 25/25 · complete · Бойовик, Фентезі · переклад: Surgeon
+- [Доля/Великий Наказ - Абсолютний демонічний фронт Вавилону](https://anitube.in.ua/3473-dolya.html) · ? · 21/21 · complete · Бойовик, Надприродне, Фентезі · переклад: Surgeon
+- [Доля/Дівчинка-чарівниця Ілія](https://anitube.in.ua/2367-dolya-dvchinka-charvnicya.html) · ? · 10/10 · complete · Махо-шьоджьо, Пригоди · переклад: Surgeon
+- [Доля/Екстра: Востаннє на біс](https://anitube.in.ua/3104-dolya.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Surgeon, Helga Victim, Simona
+- [Доля/Ніч битви](https://anitube.in.ua/2321-dolya.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Surgeon, Akoman UA, Helga Victim
+- [Доля/Ніч битви: Світ нескінченних клинків (2 сезон)](https://anitube.in.ua/2140-dolya-nch-bitvi-svt-nesknchennih-klinkv-2-sezon.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Surgeon, Sinko
+- [Дослідники див із Ватикану](https://anitube.in.ua/2924-dosldniki-div-z-vatikanu-vatican.html) · ? · 12/12 · complete · Детектив, Містика, Надприродне, Шьонен · переклад: Surgeon, Esme
+- [Досьє Лорда Ель-Мелоя ІІ](https://anitube.in.ua/3415-dosye-lorda-el-meloya.html) · ? · 13/13 · complete · Детектив, Надприродне, Фентезі · переклад: Surgeon
+- [Дракон Раджа / Клан дракона](https://anitube.in.ua/4109-drakon-radzha-klan-drakona.html) · ? · 16/16 · complete · Пригоди, Фентезі · переклад: Yeskind, Surgeon
+- [Екстрасенс Чьоджьо-семпай](https://anitube.in.ua/6120-ekstrasens-chodzho-sempay.html) · ? · 9/12 · ongoing · Комедія, Надприродне, Шьонен · переклад: Surgeon
+- [Заборонене тату](https://anitube.in.ua/2504-zaboronene-tatu.html) · ? · 12/12 · complete · Бойове мистецтво, Комедія, Містика, Надприродне · переклад: Surgeon
+- [Загублена в космосі Астра](https://anitube.in.ua/3500-zagublena-v-kosmos-astra.html) · ? · 12/12 · complete · Пригоди, Фантастика, Шьонен · переклад: Surgeon
+- [Загублені?](https://anitube.in.ua/3417-zagublen.html) · ? · 12/12 · complete · Комедія, Пригоди, Сейнен · переклад: Surgeon
+- [Записки робототехніки](https://anitube.in.ua/4541-zapiski-robototehnki.html) · ? · 22/22 · complete · Детектив, Драма, Меха, Фантастика, Школа · переклад: Surgeon
+- [Записник Смерті / Зошит смерті](https://anitube.in.ua/31-zapisnik-smert.html) · ? · 37/37 · complete · Детектив, Драма, Містика, Психологія, Триллер · переклад: Ейдж, Animesh, Surgeon
+- [Збочена експериментальна анімаційна Ексаль Сага](https://anitube.in.ua/3135-zbochena-eksperimentalna-anmacyna-eksel-saga.html) · ? · 26/26 · complete · Комедія, Пародія · переклад: Surgeon
+- [Збочені рятівники: Hx-герої](https://anitube.in.ua/3748-zbochen-ryatvniki-hx-geroyi.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Надприродне, Школа, Шьонен · переклад: Surgeon
+- [Звільнити ту відьму](https://anitube.in.ua/5749-zvlniti-tu-vdmu.html) · ? · 8/8 · complete · Ісекай, Фентезі · переклад: Surgeon, Raymund
+- [Зобрази огиду і покажи мені своє спіднє (1 сезон)](https://anitube.in.ua/3470-zobrazi-ogidu-pokazhi-men-svoye-spdnye.html) · ? · 6/6 · complete · Еччі · переклад: Surgeon, error
+- [Зобрази огиду і покажи мені своє спіднє (2 сезон)](https://anitube.in.ua/3552-zobrazi-ogidu-pokazhi-men-svoye-spdnye-sezon-2.html) · ? · 6/6 · complete · Еччі · переклад: Surgeon
+- [Золота пора](https://anitube.in.ua/2328-zolota-pora.html) · ? · 24/24 · complete · Буденність, Романтика · переклад: Surgeon, Lotos
+- [Істинне кохання: Альтернатива](https://anitube.in.ua/5886-stinne-kohannya-alternativa.html) · ? · 12/12 · complete · Війна, Драма, Меха, Фантастика · переклад: Surgeon
+- [Істинне кохання: Альтернатива (Сезон 2)](https://anitube.in.ua/5923-stinne-kohannya-alternativa-sezon-2.html) · ? · 12/12 · complete · Війна, Драма, Меха, Фантастика · переклад: Surgeon
+- [Істинне кохання: Альтернатива. Повне затемнення](https://anitube.in.ua/6056-stinne-kohannya-alternativa-povne-zatemnennya.html) · ? · 13/24 · ongoing · Війна, Готика, Драма, Меха, Фантастика · переклад: Surgeon
+- [Історії мечів](https://anitube.in.ua/2214-storyi-mechv.html) · ? · 12/12 · complete · Бойове мистецтво, Історія, Пригоди, Романтика · переклад: Surgeon, Koteiko
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (4 cезон)](https://anitube.in.ua/5823-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu-4-cezon.html) · ? · 24/24 · complete · Ісекай, Пригоди, Фентезі · переклад: Va'al, Surgeon
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (сезон 2)](https://anitube.in.ua/3605-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Surgeon
+- [Кабанері зі сталевої фортеці](https://anitube.in.ua/2411-kabaner-z-stalevoyi-fortec.html) · ? · 12/12 · complete · Бойовик, Драма, Жахи · переклад: Surgeon
+- [Кабанері зі сталевої фортеці: Битва за Унато](https://anitube.in.ua/3480-kabaner-z-stalevoyi-fortec-bitva-za-unato.html) · ? · 3/3 · complete · Бойовик, Драма, Жахи, Надприродне, Фентезі · переклад: Surgeon
+- [Каґуя хоче, щоб їй зізналися ~Війна любові та розуму геніїв~ (Сезон 2)](https://anitube.in.ua/3583-kauya-hoche-schob-yiy-zznalisya-vyna-lyubov-ta-rozumu-genyiv-sezon-2.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Сейнен, Школа · переклад: Surgeon
+- [Каґуя хоче, щоб їй зізналися ~Ультра-романтика~ (Cезон 3)](https://anitube.in.ua/3946-kauya-hoche-schob-yiy-zznalisya-cezon-3.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Школа · переклад: Surgeon
+- [Каґуя-сама, Кохання як війна / Каґуя хоче, щоб їй зізналися ~Війна любові та розуму геніїв~ (1 сезон)](https://anitube.in.ua/3351-kauya-sama-kohannya-yak-vyna-kauya-hoche-schob-yiy-zznalisya-vyna-lyubov-ta-rozumu-genyiv-1-sezon.html) · ? · 12/12 · complete · Комедія, Психологія, Романтика, Сейнен, Школа · переклад: k0wbassa, Surgeon
+- [Квіти зла](https://anitube.in.ua/2176-kvti-zla.html) · ? · 13/13 · complete · Драма, Школа · переклад: Surgeon, феномен
+- [Кіт-господар сьогодні знову сумує](https://anitube.in.ua/4390-kt-gospodar-sogodn-znovu-sumuye.html) · ? · 13/13 · complete · Комедія, Надприродне · переклад: Luthien, Surgeon
+- [Клан дракона (сезон 2)](https://anitube.in.ua/5549-klan-drakona-sezon-2.html) · ? · 24/24 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Клас убивць / Клас вбивць (1 сезон)](https://anitube.in.ua/2096-klas-ubivc-ansatsu-kyoushitsu.html) · ? · 22/22 · complete · Бойовик, Комедія · переклад: Surgeon
+- [Клинок зла / Убелль Блатт](https://anitube.in.ua/5176-klinok-zla.html) · ? · 12/12 · complete · Бойовик, Пригоди, Сейнен, Фентезі · переклад: Джек Ріден, FelicityRW, Furunze, Gor, Surgeon, K0wbassa
+- [Клинок, який знищує демонів:  Арка селище ковалів (3 сезон)](https://anitube.in.ua/4295-vinischuvach-demonv-arka-selischa-kovalv.html) · ? · 11/11 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: Slobozhanec, Surgeon, Mefune, DIMON4IK5K, Shiman, A_madeus, tiny_match, Tatakae
+- [Клинок, який знищує демонів: Арка Безкінечного Замку](https://anitube.in.ua/5610-klinok-yakiy-znischuye-demonv-arka-bezknechnogo-zamku.html) · ? · 1/1 · complete · Містика, Шьонен · переклад: Surgeon
+- [Клинок, який знищує демонів: Арка тренування зі стовпами (4 сезон)](https://anitube.in.ua/4786-klinok-yakiy-znischuye-demonv-arka-trenuvannya-z-stovpami-4-sezon.html) · ? · 8/8 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: Surgeon, Suit0n, Furunze, Brook, Noiji, LinLin, Christopher, Яна Ляснік, Tori
+- [Ковбой Бібоп](https://anitube.in.ua/3106-kovb.html) · ? · 26/26 · complete · Бойовик, Драма, Комедія, Надприродне, Пригоди, Фантастика · переклад: michaelpmr, Arch_Enemy, Surgeon, UaMax, snvlpkinq
+- [Коли надприродні битви стали буденністю](https://anitube.in.ua/4801-koli-nadprirodn-bitvi-stali-budennstyu.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Surgeon
+- [Коли я переродився слизом (3 сезон)](https://anitube.in.ua/4712-koli-ya-pererodivsya-slizom-3-sezon.html) · ? · 24/24 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі, Шьонен · переклад: nonheas, DeT, lazy_mlyn4ik, Surgeon, Andr, Jetix
+- [Коли я переродився слизом (4 сезон)](https://anitube.in.ua/5820-koli-ya-pererodivsya-slizom-4-sezon.html) · ? · 24/24 · complete · Ісекай, Комедія, Пригоди, Фентезі, Шьонен · переклад: Surgeon, Пательня, Andr
+- [Комета Люцифер](https://anitube.in.ua/2256-kometa-lyucifer.html) · ? · 12/12 · complete · Меха, Пригоди, Фантастика · переклад: Surgeon
+- [Конан - хлопчик з майбутнього](https://anitube.in.ua/5332-konan-hlopchik-z-maybutnogo.html) · ? · 26/26 · complete · Драма, Пригоди, Фантастика · переклад: Endiff, Surgeon
+- [Контратака поліціянтки](https://anitube.in.ua/3907-kontrataka-polcyantki.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Surgeon, mari_mark
+- [Космічні брати](https://anitube.in.ua/2221-kosmchn-brati.html) · ? · 99/99 · complete · Буденність, Фантастика · переклад: Surgeon
+- [Котячий рай](https://anitube.in.ua/3526-neko-ne-para.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Surgeon
+- [Котячий суп ОВА](https://anitube.in.ua/1719-kotyachiy-sup-ova.html) · ? · 1/1 · complete · Деменція, Комедія, Психологія · переклад: Surgeon
+- [Кохання наче відчуття після дощу](https://anitube.in.ua/3083-kohannya-nache-vdchuttya-pslya-doschu.html) · ? · 12/12 · complete · Буденність, Романтика · переклад: Surgeon, Simona
+- [Країна чудес смертників](https://anitube.in.ua/2235-krayina-chudes-smertnikv.html) · ? · 12/12 · complete · Бойовик, Жахи, Шьонен · переклад: Surgeon
+- [Крамничка солодощів (1 сезон)](https://anitube.in.ua/2357-kramnichka-solodoschv-dagashi-kashi.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Surgeon
+- [Крамничка солодощів (2 сезон)](https://anitube.in.ua/3088-kramnichka-solodoschv-2-dagashi-kashi-2.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен · переклад: Surgeon
+- [Куродзука](https://anitube.in.ua/2084-kuro.html) · ? · 12/12 · complete · Жахи, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Лікар для монстродівчат](https://anitube.in.ua/3692-lkar-dlya-monstrodvchat.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: Surgeon
+- [Літературні генії Бродячі Пси (2 сезон)](https://anitube.in.ua/3096-lteraturn-genyi-brodyach-psi-2-sezon.html) · ? · 12/12 · complete · Містика, Надприродне, Пригоди · переклад: Surgeon
+- [Літературні генії Бродячі Пси (4 сезон)](https://anitube.in.ua/4162-lteraturn-genyi-brodyach-psi-4-sezon.html) · ? · 13/13 · complete · Бойовик, Детектив, Надприродне · переклад: Surgeon
+- [Літературні генії Бродячі Пси (сезон 3)](https://anitube.in.ua/3385-lteraturn-genyi-brodyach-psi-3-sezon.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне, Сейнен · переклад: Surgeon
+- [Літературні генії Бродячі Пси (Сезон 5)](https://anitube.in.ua/4411-lteraturn-genyi-brodyach-psi-sezon-5.html) · ? · 11/11 · complete · Бойовик, Детектив, Надприродне · переклад: Surgeon
+- [Літнє кафе та його богині (2 сезон)](https://anitube.in.ua/4829-ltnye-kafe-ta-yogo-bogin-2.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Шьонен · переклад: Surgeon
+- [Лоґ Горайзон: Розпад Круглого Столу (Сезон 3)](https://anitube.in.ua/3899-log-gorayzon-rozpad-kruglogo-stolu-sezon-3.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Любов наживо! Проект: Шкільний ідол (1 сезон)](https://anitube.in.ua/2562-lyubov-nazhivo-proekt-shklniy-dol.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Surgeon
+- [Любов наживо! Проект: Шкільний ідол (сезон 2)](https://anitube.in.ua/2957-lyubov-nazhivo-proekt-shklniy-dol-sezon-2.html) · ? · 13/13 · complete · Буденність, Музичний, Школа · переклад: Surgeon
+- [Любовне зілля для коханого](https://anitube.in.ua/6106-lyubovne-zllya-dlya-kohanogo.html) · ? · 9/12 · ongoing · Джьосей, Романтика, Фентезі · переклад: Ейдж, Морейн, Surgeon
+- [Людина-диявол: Походження](https://anitube.in.ua/1712-lyudina-diyavol-pohodzhennya.html) · ? · 1/1 · complete · Жахи, Надприродне, Фантастика · переклад: Surgeon
+- [Мисливець х Мисливець](https://anitube.in.ua/3443-mislivec-h-mislivec-2011.html) · ? · 148/148 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Серафікус, HeavyUA, Surgeon
+- [Мій семпай дратує](https://anitube.in.ua/3870-my-sempay-dratuye.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика · переклад: Surgeon, VOLCUA
+- [Моб-Вар'ят 100 (3 сезон)](https://anitube.in.ua/4097-mob-varyat-100-3-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне · переклад: Surgeon
+- [Мовчазна відьма](https://anitube.in.ua/5385-movchazna-vdma.html) · ? · 13/13 · complete · Буденність, Фентезі · переклад: Surgeon, Hajime, Jebb, Горілка з Перцем
+- [Монолог травниці (2 сезон)](https://anitube.in.ua/5172-monolog-travnic-2-sezon.html) · ? · 24/24 · complete · Драма, Історія, Містика · переклад: Maslinka, Surgeon, Luthien, AngelBagel
+- [Монолог травниці (3 сезон)](https://anitube.in.ua/6085-monolog-travnic-3-sezon.html) · ? · 9/12 · ongoing · Драма, Історія, Містика · переклад: Ейдж, Maslinka, Surgeon
+- [Моя академія героїв (1 сезон), Моя геройська академія (1 сезон)](https://anitube.in.ua/2412-moya-akademya-geroyiv-1-sezon.html) · ? · 13/13 · complete · Комедія, Пригоди, Шьонен · переклад: MadGuy, Di-Vers, Surgeon
+- [Моя академія героїв (2 сезон) / Моя геройська академія (2 сезон)](https://anitube.in.ua/3198-moya-akademya-geroyiv-2-sezon-moya-geroyska-akademya-2-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Моя академія героїв (3 сезон), Моя геройська академія (3 сезон)](https://anitube.in.ua/3159-moya-akademya-geroyiv-sezon-3.html) · ? · 25/25 · complete · Комедія, Пригоди, Школа, Шьонен · переклад: Surgeon, MadGuy
+- [Моя академія героїв (4 сезон) / Моя геройська академія (4 сезон)](https://anitube.in.ua/3487-moya-akademya-geroyiv-4-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, Simona
+- [Моя академія героїв (6 сезон) / Моя геройська академія (6 сезон)](https://anitube.in.ua/4092-moya-akademya-geroyiv-6-sezon-moya-geroyska-akademya-6-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon
+- [Моя академія героїв (7 сезон) / Моя геройська академія (7 сезон)](https://anitube.in.ua/4777-moya-akademya-geroyiv-7-sezon-moya-geroyska-akademya-7-sezon.html) · ? · 21/21 · complete · Бойовик, Школа, Шьонен · переклад: Surgeon
+- [Моя академія героїв (8 сезон)](https://anitube.in.ua/5506-moya-akademya-geroyiv-8-sezon.html) · ? · 12/12 · complete · Комедія, Пригоди, Школа · переклад: Surgeon, Va'al, BeOk
+- [Моя академія героїв: Місія світових героїв](https://anitube.in.ua/4256-moya-akademya-geroyiv-msya-svtovih-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: Surgeon
+- [Моя покірна диявольська сестричка (1 сезон)](https://anitube.in.ua/2091-moya-pokrna-diyavolska-sestrichka-1-sezon.html) · ? · 12/12 · complete · Еччі, Пригоди, Романтика, Фантастика · переклад: Surgeon
+- [Найкращий у світі вбивця перероджується в іншому світі як аристократ](https://anitube.in.ua/3865-naykraschiy-u-svt-vbivcya-pererodzhuyetsya-v-nshomu-svt-yak-aristokrat.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Surgeon
+- [Наруто: Ураганні хроніки](https://anitube.in.ua/14-nar-2-season.html) · ? · 500/500 · complete · Бойове мистецтво, Комедія, Шьонен · переклад: Surgeon, Mitsuruki, Ейдж
+- [Наше останнє поле битви та початок нового світу (2 сезон)](https://anitube.in.ua/4852-nashe-ostannye-pole-bitvi-ta-pochatok-novogo-svtu-2-sezon.html) · ? · 12/12 · complete · Бойовик, Війна, Романтика, Фентезі · переклад: Surgeon, Тенно з тонкором, Lil_Che
+- [Небажано немертвий шукач пригод](https://anitube.in.ua/4592-nebazhano-nemertviy-shukach-prigod.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Небесне вторгнення](https://anitube.in.ua/3752-nebesne-vtorgnennya.html) · ? · 12/12 · complete · Бойовик, Детектив, Жахи · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно?](https://anitube.in.ua/2137-hba-shukati-dvchinu-v-pdzemell-nepravilno-danmachi.html) · ? · 13/13 · complete · Фентезі, Шьонен · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (4 сезон, частина 1)](https://anitube.in.ua/4037-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-4-sezon.html) · ? · 11/11 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (4 сезон, частина 2)](https://anitube.in.ua/4165-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-4-sezon-chastina-1.html) · ? · 11/11 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? (5 сезон)](https://anitube.in.ua/4973-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-5-sezon.html) · ? · 15/15 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Morys
+- [Невже шукати дівчину в підземеллі - неправильно? (Сезон 3)](https://anitube.in.ua/3665-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-sezon-3.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьонен · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? 2](https://anitube.in.ua/3429-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі - неправильно? Стріла Оріона](https://anitube.in.ua/3447-danmachi-orion-no-ya.html) · ? · 1/1 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Невже шукати дівчину в підземеллі неправильно? Ораторія мечів](https://anitube.in.ua/2860-nevzhe-shukati-dvchinu-v-pdzemell-nepravilno.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Невизнаний в академії Короля Демонів (2 сезон)](https://anitube.in.ua/4180-neviznaniy-v-akademyi-korolya-demonv-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі, Школа · переклад: 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Єнотик, Surgeon
+- [Неймовірні / Химерні пригоди ДжоДжо: Кам'яний океан](https://anitube.in.ua/3898-neymovrn-himern-prigodi-dzhodzho-kamyaniy-okean.html) · ? · 38/38 · complete · Бойовик, Пригоди, Шьонен · переклад: Bodya500icq, Surgeon
+- [Неосяжна блакить (1 сезон)](https://anitube.in.ua/3322-neosyazhna-blakit.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Андрій_Лев, Lia, Lawwwyy, lillavaka, ukrainskiygul, Johnyy Chi, Surgeon, Andr
+- [Неосяжна Блакить (2 сезон)](https://anitube.in.ua/5411-neosyazhna-blakit-2.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Optimist, Andr, Масік, Libero, Surgeon
+- [Неосяжна блакить / Безбережна блакить / Ґранд Блу (3 сезон)](https://anitube.in.ua/5966-neosyazhna-blakit-bezberezhna-blakit-rand-blu-3-sezon.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Suit0n, Akula, Dmexo, Surgeon
+- [Непутящий учень школи магії: Арка візитера (сезон 2)](https://anitube.in.ua/3664-neputyaschiy-uchen-shkoli-magyi-arka-vzitera-sezon-2.html) · ? · 13/13 · complete · Бойовик, Надприродне, Романтика, Фантастика, Школа · переклад: Surgeon
+- [Ніер: Автомата Вер.1.1a (1 сезон, 2 частина)](https://anitube.in.ua/4832-ner-avtomata-ver11a-1-sezon-2-chastina.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: MadGuy, Surgeon, Серафікус
+- [Нова ера – Євангеліон](https://anitube.in.ua/47-nova-era-yevangelon.html) · ? · 26/26 · complete · Деменція, Драма, Пригоди, Фантастика · переклад: Surgeon
+- [Одягни їх, Такаміне](https://anitube.in.ua/5262-odyagni-yih-takamne.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon, Optimist
+- [Останнє поле битви між тобою та мною, або Свята війна створення світу (1 сезон)](https://anitube.in.ua/3961-svyata-vyna-stvorennya-svtu.html) · ? · 12/12 · complete · Бойовик, Війна, Романтика, Фентезі · переклад: Юльця, Surgeon
+- [Палка ніч із монахом](https://anitube.in.ua/3036-palka-nch-z-monahom.html) · ? · 12/12 · complete · Драма, Романтика · переклад: Surgeon
+- [Пекельна дівчинка](https://anitube.in.ua/2051-pekelna-dvchinka.html) · ? · 26/26 · complete · Детектив, Жахи, Містика · переклад: Surgeon, sei
+- [Перероджений мудрецем в іншому світі](https://anitube.in.ua/4008-pererodzheniy-mudrecem-v-nshomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Bovi4
+- [Переродження у аристократа з унікальною навичкою оцінки (1 сезон)](https://anitube.in.ua/4740-pererodzhennya-u-aristokrata-z-unkalnoyu-navichkoyu-ocnki.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, HypnoHarvest, Surgeon
+- [Переродження у аристократа з унікальною навичкою оцінки (3 сезон)](https://anitube.in.ua/6071-pererodzhennya-u-aristokrata-z-unkalnoyu-navichkoyu-ocnki-3-sezon.html) · ? · 10/12 · ongoing · Ісекай, Пригоди, Фентезі · переклад: Morys, Surgeon
+- [Переродження у аристократа з унікальною навичкою оцінки (Сезон 2)](https://anitube.in.ua/5022-pererodzhennya-u-aristokrata-z-unkalnoyu-navichkoyu-ocnki-sezon-2.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Morys, Surgeon
+- [Переродження: Життя з нуля в іншому світі - Перервочка](https://anitube.in.ua/2581-pererodzhennya.html) · ? · 11/11 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon
+- [Переродження: Життя з нуля в іншому світі (4 сезон)](https://anitube.in.ua/5848-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-4-sezon.html) · ? · 19/19 · complete · Драма, Ісекай, Психологія, Триллер, Фантастика, Фентезі · переклад: Va'al, Andr, Surgeon, JohnnyFranke
+- [Переродження: Життя з нуля в іншому світі (сезон 2, частина 2)](https://anitube.in.ua/3719-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-sezon-2-chastina-2.html) · ? · 12/12 · complete · Драма, Ісекай, Психологія, Триллер, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Переродження: Життя з нуля в іншому світі (сезон 2)](https://anitube.in.ua/3610-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-sezon-2.html) · ? · 13/13 · complete · Драма, Ісекай, Психологія, Триллер, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Переродження: Життя з нуля в іншому світі / Re: Життя в іншому світі з нуля](https://anitube.in.ua/2405-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-re-zhittya-v-nshomu-svt-z-nulya.html) · ? · 25/25 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Mad_Company, Surgeon, Raiden, Kowalski, Каштун, Olanaki
+- [Переродження: Життя з нуля в іншому світі 3](https://anitube.in.ua/4968-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-3.html) · ? · 16/16 · complete · Драма, Психологія, Триллер, Фентезі · переклад: Surgeon, Furunze, Raiden, Kowalski, JohnnyFranke, shog, Folld, fantasma, Delta
+- [Переродження: Життя з нуля в іншому світі ОВА](https://anitube.in.ua/3411-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-snzhn-spogadi.html) · ? · 2/2 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Raiden, Kowalski
+- [Персона 3](https://anitube.in.ua/4772-per-3.html) · ? · 4/4 · complete · Бойовик, Надприродне, Фентезі · переклад: Surgeon
+- [Пікнік у Потойбіччі](https://anitube.in.ua/3711-pknk-u-potoybchch.html) · ? · 12/12 · complete · Детектив, Ісекай, Пригоди, Фантастика, Фентезі, Шьоджьо-аї · переклад: Suit0n, Surgeon
+- [Плід Ґрісайї (1 сезон)](https://anitube.in.ua/2043-pld-grsayyi-1-sezon.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: Surgeon
+- [Повелитель (1 сезон)](https://anitube.in.ua/2308-volodar-1-sezon.html) · ? · 13/13 · complete · Ісекай, Пригоди, Фентезі · переклад: Deus, Kiri, Surgeon
+- [Повелитель (Сезон 2)](https://anitube.in.ua/3365-volodar-2-sezon.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Пригоди, Фентезі · переклад: Oleksii, Enelira, Surgeon, Вояка Schweik
+- [Повелитель (Сезон 3)](https://anitube.in.ua/3463-volodar-3.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі · переклад: Aspid, Surgeon
+- [Повелитель (Сезон 4)](https://anitube.in.ua/4010-volodar.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі · переклад: Surgeon, Aspid
+- [Повелитель темряви 2099](https://anitube.in.ua/5024-povelitel-temryavi-2099.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Ейдж, Andr, Surgeon, Maslinka
+- [Повелитель: Священне Королівство](https://anitube.in.ua/5251-povelitel-svyaschenne-korolvstvo.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі · переклад: Panguus, Aspid, Surgeon
+- [Повтор цілителя](https://anitube.in.ua/3740-povtor-clitelya.html) · ? · 12/12 · complete · Еротика, Фентезі · переклад: Surgeon, MadMax
+- [Полум'яні вогнеборці (1 сезон)](https://anitube.in.ua/3426-polumyan-vogneborc-1-sezon.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Вояка Schweik, Surgeon
+- [Полум'яні вогнеборці (3 сезон)](https://anitube.in.ua/5269-polumyan-vogneborc-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Ейдж, феномен, Файний леґінь, Furunze, Gor, Surgeon
+- [Полум'яні вогнеборці (Сезон 3, частина 2)](https://anitube.in.ua/5635-polumyan-vogneborc-sezon-3-chastina-2.html) · ? · 13/13 · complete · Пригоди, Фантастика, Фентезі, Шьонен · переклад: феномен, Ейдж, Surgeon, Файний леґінь, Furunze, f3nrir
+- [Поневіряння мага Орфена (3 сезон)](https://anitube.in.ua/4774-ponevryannya-maga-orfena-3-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon
+- [Поневіряння мага Орфена: Розділ про Кімлак (2 сезон)](https://anitube.in.ua/4456-rozdl-pro-kmlak.html) · ? · 11/11 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon
+- [Посібник принца-генія з виводу країни з боргів](https://anitube.in.ua/3915-posbnik-princa-genya-z-vivodu-krayini-z-borgv.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, k_gesake
+- [Постарайся, Докі](https://anitube.in.ua/3854-postaraysya-dok.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon
+- [Поцілунок сестер ОВА](https://anitube.in.ua/2037-poclunok-sester-ova.html) · ? · 11/11 · complete · Буденність, Еччі, Комедія, Школа · переклад: Surgeon, Gwird
+- [Приємно познайомитись, Бог (2 сезон)](https://anitube.in.ua/2089-priyemno-poznayomitis-bog-2-sezon.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьоджьо · переклад: bills_spirit, Surgeon
+- [Приємно познайомитись, Бог: Розділ про минуле](https://anitube.in.ua/3048-priyemno-poznayomitis-bog-ova-kamisama-hajimemashita-ova.html) · ? · 5/5 · complete · Комедія, Надприродне, Романтика, Шьоджьо · переклад: Surgeon, Simona
+- [Прима-лялька](https://anitube.in.ua/4070-prima-lyalka.html) · ? · 12/12 · complete · Буденність, Фантастика · переклад: Surgeon
+- [Принцеса-лицарка — наречена вождя варварів](https://anitube.in.ua/5849-princesa-licarka-narechena-vozhdya-varvarv.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Шьонен · переклад: Lea, Surgeon
+- [Про моє переродження в слиз: Королівство Колеус](https://anitube.in.ua/4545-koli-ya-pererodivsya-slizom-korolvstvo-koleus.html) · ? · 3/3 · complete · Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: lazy_mlyn4ik, taero, tagil, nonheas, DeT, Surgeon
+- [Провокаторка Такаґі (3 сезон)](https://anitube.in.ua/3909-provokatorka-takag-3.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Провокаторка Такаґі: Фільм](https://anitube.in.ua/4348-provokatorka-takag-flm.html) · ? · 1/1 · complete · Школа, Шьонен · переклад: Surgeon
+- [Раб спеціального призначення (2 сезон)](https://anitube.in.ua/5627-rab-specalnogo-priznachennya-2-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі · переклад: Ейдж, BeOk, Surgeon
+- [Раґна Крімзон](https://anitube.in.ua/4467-hhhana-krmzon.html) · ? · 24/24 · complete · Бойовик, Фентезі, Шьонен · переклад: Surgeon, nonheas, Anzya, tagil, Tanaroshu
+- [Рамма ½ (Сезон 3)](https://anitube.in.ua/6098-ramma-sezon-3.html) · ? · 9 · unknown · Бойове мистецтво, Бойовик, Еччі, Комедія, Романтика, Школа, Шьонен · переклад: Ейдж, Surgeon, John Doe, Hoffer
+- [Ранма 1-2](https://anitube.in.ua/4991-ran-.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Комедія, Містика, Пригоди, Романтика · переклад: Ейдж, Hoffer, John Doe, Surgeon
+- [Ранма 1-2 (2 сезон)](https://anitube.in.ua/5510-r-1-2-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Еччі, Комедія, Романтика · переклад: Ейдж, John Doe, Surgeon, Hoffer
+- [Реінкарнація безробітного 2: В інший світ на повному серйозі (2 сезон, 1 частина)](https://anitube.in.ua/4371-renkarnacya-bezrobtnogo-2-v-nshiy-svt-na-povnomu-seryoz-2-sezon-1-chastina.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Фентезі · переклад: Surgeon, Серафікус, Хоттабич, Sherond, IvanUlit, Ukrainskiygul
+- [Реінкарнація безробітного 2: В інший світ на повному серйозі (2 сезон, 2 частина)](https://anitube.in.ua/4734-renkarnacya-bezrobtnogo-2-v-nshiy-svt-na-povnomu-seryoz-2-sezon-2-chastina.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Файний леґінь, Twidunbr
+- [Реінкарнація безробітного: В інший світ на повному серйозі (Частина 2)](https://anitube.in.ua/3863-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz-chastina-2.html) · ? · 12/12 · complete · Драма, Еччі, Ісекай, Фентезі · переклад: Surgeon, Хоттабич, Серафікус
+- [Реінкарнація безробітного: В інший світ на повному серйозі 3 сезон](https://anitube.in.ua/5944-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz-3-sezon.html) · ? · 14/14 · complete · Драма, Еччі, Ісекай, Пригоди, Фентезі · переклад: Va'al, Surgeon
+- [Рейтинг короля](https://anitube.in.ua/3889-reyting-korolya.html) · ? · 23/23 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Рейтинг короля: Скарби хоробрості](https://anitube.in.ua/4303-reyting-korolya-skarbi-horobrost.html) · ? · 10/10 · complete · Пригоди, Фентезі · переклад: Surgeon
+- [Родом з Абіса. Золоте місто палаючого сонця (2 сезон)](https://anitube.in.ua/4016-rodom-z-absa-zolote-msto-palayuchogo-soncya-2-sezon.html) · ? · 12/12 · complete · Детектив, Драма, Пригоди, Фантастика, Фентезі · переклад: Surgeon, Areyssword, Fura
+- [Романтична комедія, де подруга дитинства нізащо не програє](https://anitube.in.ua/3803-romantichna-komedya-de-podruga-ditinstva-nzascho-ne-prograye.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Surgeon
+- [Сага про Вінланд (1 сезон)](https://anitube.in.ua/3421-saga-pro-vnland.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Akoman UA, Pix, Surgeon, LiltingLingo
+- [Сага про Вінланд (сезон 2)](https://anitube.in.ua/4183-saga-pro-vnland-sezon-2.html) · ? · 24/24 · complete · Бойовик, Драма, Історія, Пригоди, Сейнен · переклад: Maslinka, Хоттабич, Surgeon
+- [Самотнє небо](https://anitube.in.ua/2055-samotnye-nebo.html) · ? · 12/12 · complete · Еротика, Романтика, Шьонен · переклад: Surgeon
+- [Сасакі та Міяно](https://anitube.in.ua/3912-sasak-ta-myano.html) · ? · 12/12 · complete · Буденність, Шьонен-аї, Школа · переклад: Surgeon, Anatoly136UA, Luthien
+- [Свято ляльок / Хінамацурі](https://anitube.in.ua/3190-svyato-lyalok.html) · ? · 12/12 · complete · Буденність, Комедія, Надприродне, Фантастика, Шьонен · переклад: Surgeon
+- [Симфоґір](https://anitube.in.ua/5110-simfor.html) · ? · 13/13 · complete · Бойовик, Музичний, Фантастика · переклад: Legat, Surgeon
+- [Симфоґір (2 сезон)](https://anitube.in.ua/6202-simfor-2-sezon.html) · ? · 2/13 · ongoing · Бойовик, Музичний, Фантастика · переклад: Surgeon
+- [Синя в'язниця (2 сезон)](https://anitube.in.ua/4996-sinya-vyaznicya-2-sezon.html) · ? · 14/14 · complete · Спорт, Шьонен · переклад: Surgeon, Назар, taero, Рей Рей, nonheas, Brook, Delta, fantasma, Christopher, Niki
+- [Сім'я шпигуна (2 сезон)](https://anitube.in.ua/4491-smya-shpiguna-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Suit0n, Сноу, Серафікус, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Surgeon
+- [Сім'я шпигуна (сезон 3)](https://anitube.in.ua/5505-smya-shpiguna-sezon-3.html) · ? · 13/13 · complete · Комедія · переклад: Maslinka, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘, Aspid, Серафікус, Surgeon
+- [Скейт: Безкінечність](https://anitube.in.ua/3735-skeyt-bezknechnst.html) · ? · 12/12 · complete · Комедія, Спорт · переклад: Surgeon
+- [Скільки кіло потягнеш ти?](https://anitube.in.ua/3422-sklki-klo-potyagnesh-ti.html) · ? · 12/12 · complete · Еччі, Комедія · переклад: Surgeon
+- [Ставши псом моєї коханої](https://anitube.in.ua/4166-stavshi-psom-moyeyi-kohanoyi.html) · ? · 12/12 · complete · Еччі, Комедія · переклад: Surgeon, jeka
+- [Старша школа мертвих](https://anitube.in.ua/16-starsha-shkola-mertvih.html) · ? · 12/12 · complete · Еччі, Зомбі, Пригоди · переклад: MadGuy, Surgeon, Play
+- [Сутінковий розум 2041](https://anitube.in.ua/3830-sutnkoviy-rozum-2041.html) · ? · 12/12 · complete · Детектив, Драма, Надприродне, Психологія, Фантастика · переклад: Surgeon
+- [Сходження в тіні (2 сезон)](https://anitube.in.ua/4476-shodzhennya-v-tn-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Хоттабич, lazy_mlyn4ik, RED-sel1g, DeT, Surgeon, Furunze
+- [Сходження героя щита (1 сезон)](https://anitube.in.ua/3319-shodzhennya-geroya-schita.html) · ? · 25/25 · complete · Бойовик, Драма, Ісекай, Комедія, Пригоди, Романтика, Сейнен, Фентезі · переклад: Surgeon, Simona, Joer
+- [Сходження героя щита (2 сезон)](https://anitube.in.ua/3943-shodzhennya-geroya-schita.html) · ? · 13/13 · complete · Бойовик, Драма, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Joer
+- [Сходження героя щита (3 сезон)](https://anitube.in.ua/4483-shodzhennya-geroya-schita-3-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Ісекай, Пригоди, Фентезі · переклад: Surgeon, Joer, Shiman, Florentia Mysteria
+- [Сходження героя щита (4 сезон)](https://anitube.in.ua/5424-shodzhennya-geroya-schita-4-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon, Optimist
+- [Тавро вітру](https://anitube.in.ua/11-tavro-vtru.html) · ? · 24/24 · complete · Комедія, Містика, Пригоди, Романтика · переклад: Surgeon, MetalFreak
+- [Тайфун Норуда](https://anitube.in.ua/2311-tayfun.html) · ? · 1/1 · complete · Драма, Надприродне, Фентезі, Школа · переклад: bills_spirit, Surgeon
+- [Темний дворецький - Книга вбивства](https://anitube.in.ua/5893-temniy-dvoreckiy-kniga-vbivstva.html) · ? · 1/2 · ongoing · Бойовик, Історія, Містика, Надприродне, Фентезі, Шьонен · переклад: Surgeon
+- [Темний дворецький (1 сезон)](https://anitube.in.ua/1925-temniy-dvoreckiy-1-sezon.html) · ? · 24/24 · complete · Історія, Комедія, Містика · переклад: Surgeon, Ayla, Maxx Light
+- [Темний дворецький (2 сезон)](https://anitube.in.ua/4248-temniy-dvoreckiy-2-sezon.html) · ? · 12/12 · complete · Бойовик, Історія, Комедія, Надприродне, Шьонен · переклад: ксюша, CoolVi, Surgeon
+- [Темний дворецький (4 сезон)](https://anitube.in.ua/4754-temniy-dvoreckiy-4-sezon.html) · ? · 11/11 · complete · Бойовик, Детектив, Історія, Фентезі, Шьонен · переклад: Surgeon, CoolVi, MaxSolo
+- [Темний дворецький (Сезон 5)](https://anitube.in.ua/5278-temniy-dvoreckiy-sezon-5.html) · ? · 13/13 · complete · Комедія, Надприродне, Фентезі · переклад: Surgeon, CoolVi, MaxSolo
+- [Темний дворецький: Книга цирку (3 сезон)](https://anitube.in.ua/4446-temniy-dvoreckiy-kniga-cirku-3-sezon.html) · ? · 10/10 · complete · Бойовик, Детектив, Історія, Комедія, Надприродне, Шьонен · переклад: воскресіння, ксюша, CoolVi, Surgeon
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (2 сезон)](https://anitube.in.ua/5139-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-2-sezon.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Shiman, Тенно з тонкором, Spiral Team, Furunze, NikFear, bills_spirit
+- [Той, хто стоїть нижче (1 сезон)](https://anitube.in.ua/5667-toy-hto-stoyit-nizhche-1-sezon.html) · ? · 12/12 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Той, хто стоїть нижче (2 сезон)](https://anitube.in.ua/5795-toy-hto-stoyit-nizhche-2-sezon.html) · ? · 24/24 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Той, хто стоїть нижче (Сезон 3)](https://anitube.in.ua/6014-toy-hto-stoyit-nizhche-sezon-3.html) · ? · 8/8 · complete · Бойовик, Надприродне · переклад: Surgeon
+- [Токійський людожер :re (2 сезон)](https://anitube.in.ua/3271-tokyskiy-lyudozher-re-2-sezon.html) · ? · 12/12 · complete · Бойовик, Детектив, Драма, Жахи, Сейнен · переклад: Surgeon
+- [Токійський людожер:re](https://anitube.in.ua/3156-tokyskiy-lyudozherre.html) · ? · 12/12 · complete · Драма, Жахи, Надприродне, Пригоди, Психологія · переклад: Surgeon
+- [Токійські месники (4 сезон)](https://anitube.in.ua/6087-tokysk-mesniki-4-sezon.html) · ? · 9/13 · ongoing · Бойовик, Драма, Фантастика, Шьонен · переклад: Surgeon
+- [Токійські месники: Арка різдвяної битви (2 сезон)](https://anitube.in.ua/4189-tokysk-mesniki-arka-rzdvyanoyi-bitvi.html) · ? · 13/13 · complete · Бойовик, Драма, Надприродне, Шьонен · переклад: Surgeon
+- [Токійські месники: Арка Тенджіку (3 сезон)](https://anitube.in.ua/4475-tokysk-mesniki-arka-tendzhku-3-sezon.html) · ? · 13/13 · complete · Бойовик, Драма, Надприродне, Шьонен · переклад: Surgeon, Тенно з тонкором
+- [Триґан: Мрійник (2 сезон)](https://anitube.in.ua/5639-trian-mrynik-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика, Шьонен · переклад: Surgeon, Hajime
+- [У Комі проблеми зі спілкуванням (1 сезон)](https://anitube.in.ua/3856-u-kom-problemi-z-splkuvannyam.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Maslinka, Gedet, AniSky, Surgeon
+- [У пастці симулятора побачень / Складне життя другорядного персонажа в отоме-грі (2 сезон)](https://anitube.in.ua/5984-u-pastc-simulyatora-pobachen-skladne-zhittya-drugoryadnogo-personazha-v-otome-gr-2-sezon.html) · ? · 12/12 · complete · Ісекай, Меха, Романтика, Фентезі, Школа · переклад: Lea, Surgeon
+- [Удаване кохання (2 сезон)](https://anitube.in.ua/3656-udavane-kohannya-2-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Surgeon
+- [Фамільяр невдахи (1 сезон)](https://anitube.in.ua/3109-familiar-of-zero-tv-1.html) · ? · 13/13 · complete · Еччі, Ісекай, Комедія, Романтика, Фентезі · переклад: Surgeon
+- [Фамільяр невдахи: Лицарі Двох Місяців](https://anitube.in.ua/3595-famlyar-nevdahi-licar-dvoh-msyacv.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Комедія, Пригоди, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Фамільяр невдахи: Рондо принцес](https://anitube.in.ua/4883-famlyar-nevdahi-rondo-princes.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Комедія, Пригоди, Романтика, Фентезі, Школа · переклад: Surgeon
+- [Фантазія місячного світла (2 сезон)](https://anitube.in.ua/4604-fantazya-msyachnogo-svtla-2.html) · ? · 25/25 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Surgeon, bills_spirit, SuZZuK
+- [Фермерське життя в іншому світі (2 сезон)](https://anitube.in.ua/5839-fermerske-zhittya-v-nshomu-svt-2-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, Surgeon, Ейдж
+- [Фрірен, що проводжає в останню путь (2 сезон)](https://anitube.in.ua/5663-frren-scho-provodzhaye-v-ostannyu-put-2-sezon.html) · ? · 10/10 · complete · Драма, Пригоди, Фентезі · переклад: Ейдж, Surgeon, li_st, Luthien, Andr, Lira_100barvna
+- [Цей прекрасний світ, благословенний богом! (Сезон 3): Бонус](https://anitube.in.ua/5322-cey-prekrasniy-svt-blagoslovenniy-bogom-sezon-3-bonus.html) · ? · 2/2 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: Файний леґінь, Gor, MadGuy, Surgeon, Andr
+- [Цей прекрасний світ, благословенний богом! 3](https://anitube.in.ua/4739-cey-prekrasniy-svt-blagoslovenniy-bogom-3.html) · ? · 11/11 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: MadGuy, Legat, Surgeon, Andr
+- [Цей прекрасний світ, благословенний Богом! Багряна легенда](https://anitube.in.ua/3565-cey-prekrasniy-svt-blagoslovenniy-bogom-bagryana-legenda.html) · ? · 1/1 · complete · Ісекай, Комедія, Надприродне, Пародія, Пригоди, Фентезі · переклад: Surgeon, Lifecycle, Хоттабич, MadGuy, KatMaster
+- [Цей прекрасний світ, благословенний вибухом!](https://anitube.in.ua/4273-cey-prekrasniy-svt-blagoslovenniy-vibuhom.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, Хоттабич, DarknessSub, Повість сучасних літ
+- [Ця нещодавно найнята покоївка підозріла](https://anitube.in.ua/4039-cya-neschodavno-naynyata-pokoyivka-pdozrla.html) · ? · 11/11 · complete · Буденність, Комедія, Шьонен · переклад: Akoman UA, Surgeon
+- [Ця фарфорова лялечка закохалася (1 сезон)](https://anitube.in.ua/3910-cya-farforova-lyalechka-zakohalasya.html) · ? · 12/12 · complete · Буденність, Романтика, Школа · переклад: Surgeon, AniSky, Elise, Pavidlosi, Maslinka, taero, Malcis Studio
+- [Ця фарфорова лялечка закохалася (2 сезон)](https://anitube.in.ua/5393-cya-farforova-lyalechka-zakohalasya-2-sezon.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Surgeon, Tequila_Sunset, Maslinka, taero, Sinko, xilliane, Phönix
+- [Чайка - Принцеса з труною (1 сезон)](https://anitube.in.ua/3964-cha-ka.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Чайка - Принцеса з труною: Битва заради помсти (2 сезон)](https://anitube.in.ua/3996-chayka-princesa-z-trunoyu-bitva-zaradi-pomsti.html) · ? · 10/10 · complete · Бойовик, Комедія, Пригоди, Романтика, Фентезі · переклад: Surgeon
+- [Чому ви тут, учителько?!](https://anitube.in.ua/3379-chomu-vi-tut-uchitelko.html) · ? · 13/13 · complete · Еччі, Комедія, Сейнен, Школа · переклад: Surgeon, VOLCUA
+- [Чорна конюшина](https://anitube.in.ua/3008-chorna-konyushina.html) · ? · 170/170 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, Surgeon, KatMaster
+- [Чорна конюшина (2 сезон)](https://anitube.in.ua/6088-chorna-konyushina-sezon-2.html) · ? · 9 · unknown · Бойовик, Фентезі, Шьонен · переклад: Ейдж, Surgeon, f3nrir
+- [Я захоплююся чарівними дівчатами і...](https://anitube.in.ua/4586-ya-zahoplyuyusya-charvnimi-dvchatami.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Фентезі · переклад: Ейдж, Surgeon, Наївний, Stayler
+- [Як виростити героїню зі звичайної дівчини](https://anitube.in.ua/3683-yak-virostiti-geroyinyu-z-zvichaynoyi-dvchini.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Surgeon
+- [Cиній екзорцист: Арка Ілюмінатів Шімане (3 сезон)](https://anitube.in.ua/4599-ciny-ekzorcist-arka-lyumnatv-shmane-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа, Шьонен · переклад: Surgeon, Dmytro, Michae
+- [RWBY (Сезон 6)](https://anitube.in.ua/5707-ry-sezon-6.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 1](https://anitube.in.ua/4793-chervoniy-bliy-chorniy-zhovtiy-rozdl-1.html) · ? · 16/16 · complete · Бойовик, Пригоди, Фентезі · переклад: QQYUMB, Surgeon
+- [RWBY Розділ 2](https://anitube.in.ua/4800-rozdl-2.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: QQYUMB, Surgeon
+- [RWBY Розділ 3](https://anitube.in.ua/5243-rozdl-3.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 4](https://anitube.in.ua/5372-rb-rozdl-4.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon
+- [RWBY Розділ 5](https://anitube.in.ua/5548-rwby-rozdl-5.html) · ? · 14/14 · complete · Бойовик, Пригоди, Фантастика · переклад: Surgeon

@@ -1,0 +1,100 @@
+# Translation: Simona
+
+Titles: 96
+
+- [Алдноа.Зеро (1 сезон)](https://anitube.in.ua/2280-aldnoazero-aldnoahzero.html) · ? · 24/24 · complete · Меха, Пригоди, Фантастика · переклад: Dandelion, Simona
+- [Арте](https://anitube.in.ua/3571-ar.html) · ? · 12/12 · complete · Буденність, Драма, Історія, Романтика, Сейнен · переклад: Simona
+- [Бакуман (1 сезон)](https://anitube.in.ua/2121-bak.html) · ? · 25/25 · complete · Буденність, Комедія · переклад: Simona
+- [Бакуман (сезон 2)](https://anitube.in.ua/3397-bakuman-sezon-2.html) · ? · 25/25 · complete · Драма, Комедія, Романтика, Шьонен · переклад: Simona
+- [Бакуман (сезон 3)](https://anitube.in.ua/3435-bakuman-sezon-3.html) · ? · 25/25 · complete · Драма, Комедія, Романтика, Шьонен · переклад: Simona
+- [Будь ласка, вчителько](https://anitube.in.ua/2410-please-teacher.html) · ? · 13/13 · complete · Комедія, Пригоди, Романтика · переклад: Simona
+- [Вакфу (1 сезон)](https://anitube.in.ua/3453-vakfu-1-sezon.html) · ? · 26/26 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу (2 сезон)](https://anitube.in.ua/3494-vakfu-2-sezon.html) · ? · 26/26 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу (3 сезон)](https://anitube.in.ua/3545-vakfu-3-sezon.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Simona
+- [Вакфу: У пошуках шести дофусів](https://anitube.in.ua/3538-vakfu-u-poshukah-shesti-dofusv.html) · ? · 3/3 · complete · Пригоди, Фентезі · переклад: Simona
+- [Ванпанчмен (сезон 2)](https://anitube.in.ua/3372-muzhik-bye-raz-2.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Пародія, Сейнен, Фантастика · переклад: Simona, Duskiy, Lina, Наївний, Andr, Zikhayovich
+- [Вбиваючи слиз 300 років, я досягла найвищого рівня (1 сезон)](https://anitube.in.ua/3783-vbivayuchi-sliz-300-rokv-ya-dosyagla-nayvischogo-rvnya-1-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Simona
+- [Волейбол! (Сезон 3)](https://anitube.in.ua/2603-voleybol-3-seson.html) · ? · 10/10 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Волейбол!!! До вершини (сезон 4, частина 1)](https://anitube.in.ua/3653-voleybol-do-vershini-sezon-4-chastina-1.html) · ? · 13/13 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Волейбол!!! До вершини (сезон 4, частина 2)](https://anitube.in.ua/3685-voleybol-do-vershini-sezon-4-chastina-2.html) · ? · 12/12 · complete · Драма, Комедія, Спорт, Школа, Шьонен · переклад: Simona
+- [Восьмий син? Та ви знущаєтеся!](https://anitube.in.ua/3566-vosmiy-sin-ta-vi-znuschayetesya.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Simona
+- [Грабіжник](https://anitube.in.ua/3523-grabzhnik.html) · ? · 24/24 · complete · Бойовик, Еччі, Фентезі, Шьонен · переклад: Simona
+- [День, коли я стала богом](https://anitube.in.ua/3672-den-koli-ya-stala-bogom.html) · ? · 12/12 · complete · Драма, Фентезі · переклад: Simona
+- [Ді.Ґрей-мен: Святі (ТБ-2)](https://anitube.in.ua/2501-d-grey-men-svyat-tb-2.html) · ? · 13/13 · complete · Бойовик, Містика, Фентезі · переклад: Simona
+- [Дівки з Задвірків](https://anitube.in.ua/3240-dvki-z-zadvrkv.html) · ? · 10/10 · complete · Еччі, Комедія, Сейнен · переклад: Simona
+- [Доля/Екстра: Востаннє на біс](https://anitube.in.ua/3104-dolya.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Surgeon, Helga Victim, Simona
+- [Домашня тваринка, що сидить у мене на колінах, а іноді на голові](https://anitube.in.ua/3329-domashnya-tvarinka-scho-sidit-u-mene-na-kolnah-a-nod-na-golov.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Драконопокоївка Кобаяші (1 сезон)](https://anitube.in.ua/2908-drakonopokoyivka-kobayash.html) · ? · 13/13 · complete · Буденність, Комедія, Фентезі · переклад: Simona, Назарій Цюпка, Kimimyra
+- [Драконопокоївка Кобаяші (Сезон 2)](https://anitube.in.ua/3826-drakonopokoyivka-kobaiash-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Фентезі · переклад: Simona
+- [Дюрарара! Х2 Хаос!](https://anitube.in.ua/4583-dyurarara-h2-haos.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне · переклад: Legat, Simona
+- [Дюрарара!!](https://anitube.in.ua/2229-brrrum.html) · ? · 25/25 · complete · Детектив, Містика, Пригоди, Шьонен · переклад: Simona
+- [З милості Богів (1 сезон)](https://anitube.in.ua/4614-z-milost-bogv.html) · ? · 12/12 · complete · Буденність, Фентезі · переклад: Vitosub, Simona
+- [Загроза для хлопця No.1](https://anitube.in.ua/3267-zagroza-dlya-hlopcya-no-1.html) · ? · 13/13 · complete · Драма, Романтика, Шьонен-аї · переклад: Simona
+- [Звірячий інцидент](https://anitube.in.ua/3724-zvryachiy-ncident.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне, Шьонен · переклад: Simona
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну (сезон 1) / Становлення книжкового хробака (сезон 1)](https://anitube.in.ua/3582-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu.html) · ? · 14/14 · complete · Буденність, Ісекай, Фентезі · переклад: Хару, Току, Войлок, Simona
+- [Історія буквоїжки: Стати бібліотекарем за будь-яку ціну 3](https://anitube.in.ua/3953-storya-bukvoyizhki-stati-bblotekarem-za-bud-yaku-cnu-3.html) · ? · 10/10 · complete · Буденність, Ісекай, Фентезі · переклад: Simona
+- [Історія хлопчини з села перед Останнім Підземеллям, який вирушив до стартового міста](https://anitube.in.ua/3712-storya-hlopchini-z-sela-pered-ostannm-pdzemellyam-yakiy-virushiv-do-startovogo-msta.html) · ? · 12/12 · complete · Пригоди, Фентезі · переклад: Simona
+- [Йормунґанд (1 сезон)](https://anitube.in.ua/26-yormunand.html) · ? · 12/12 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: Sensetivity, Simona
+- [Клинок, який знищує демонів (1 сезон)](https://anitube.in.ua/3376-klinok-yakiy-znischuye-demonv-1-sezon.html) · ? · 26/26 · complete · Бойовик, Історія, Надприродне, Шьонен · переклад: Simona, Deorix
+- [Клинок, який знищує демонів (2 сезон)](https://anitube.in.ua/3869-klinok-yakiy-znischuye-demonv-2-sezon.html) · ? · 18/18 · complete · Історія, Надприродне, Шьонен · переклад: Simona
+- [Клинок, який знищує демонів: Арка Нескінченного потяга](https://anitube.in.ua/3813-inok-yakiy-znischuye-demonv-arka-nesknchennogo-potyaga.html) · ? · 1/1 · complete · Бойовик, Історія, Надприродне, Шьонен · переклад: Simona, Анатолій Герасіменко, Біжанов Сергій
+- [Коли плачуть чайки](https://anitube.in.ua/5776-koli-plachut-chayki.html) · ? · 26/26 · complete · Детектив, Жахи, Надприродне, Психологія · переклад: Simona
+- [Коли я переродився слизом (2 сезон , 1 частина)](https://anitube.in.ua/3731-koli-ya-pererodivsya-slizom-2-sezon-1-chastina.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Simona, nonheas, lazy_mlyn4ik, DeT
+- [Коли я переродився слизом (ОВА)](https://anitube.in.ua/3542-koli-ya-pererodivsya-slizom-ova.html) · ? · 5/5 · complete · Ісекай, Фентезі, Шьонен · переклад: Simona
+- [Коли я переродився слизом (сезон 2, частина 2)](https://anitube.in.ua/3820-koli-ya-pererodivsya-slizom-sezon-2-chastina-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Пригоди, Фентезі · переклад: Simona, nonheas, lazy_mlyn4ik, DeT
+- [Коли я переродився слизом / Про моє переродження в слиз](https://anitube.in.ua/3276-sluz.html) · ? · 25/25 · complete · Ісекай, Фентезі, Шьонен · переклад: Simona, K0wbassa, DeT, nonheas, Zero Two, Akumo33
+- [Коли я переродився слизом: Щоденник слизу](https://anitube.in.ua/3774-koli-ya-pererodivsya-slizom-schodennik-slizu.html) · ? · 12/12 · complete · Буденність, Ісекай, Комедія, Фентезі, Шьонен · переклад: Simona
+- [Кохання наче відчуття після дощу](https://anitube.in.ua/3083-kohannya-nache-vdchuttya-pslya-doschu.html) · ? · 12/12 · complete · Буденність, Романтика · переклад: Surgeon, Simona
+- [Магічна битва (1 сезон)](https://anitube.in.ua/3659-magchna-bitva-1-sezon.html) · ? · 24/24 · complete · Бойовик, Жахи, Надприродне, Школа, Шьонен · переклад: Simona, Spiral Team, Demesik, KingGalant, IvanUlit, Suit0n, Серафікус
+- [Мисливець і мисливець: Примарний вигнанець](https://anitube.in.ua/4318-mislivec-mislivec-primarniy-vignanec.html) · ? · 1/1 · complete · Бойовик, Пригоди, Фентезі, Шьонен · переклад: Simona
+- [Мить за миттю](https://anitube.in.ua/3079-mit-za-mittyu.html) · ? · 12/12 · complete · Драма, Містика, Психологія · переклад: Simona
+- [Моб-Вар'ят 100 (2 сезон)](https://anitube.in.ua/3327-mob-varyat-100-sezon-2.html) · ? · 13/13 · complete · Бойовик, Комедія, Надприродне · переклад: Simona
+- [Моя академія героїв (4 сезон) / Моя геройська академія (4 сезон)](https://anitube.in.ua/3487-moya-akademya-geroyiv-4-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Surgeon, Simona
+- [Моя академія героїв (5 сезон) / Моя геройська академія (5 сезон)](https://anitube.in.ua/3760-moya-akademya-geroyiv-5-sezon.html) · ? · 25/25 · complete · Бойовик, Комедія, Школа, Шьонен · переклад: Simona, hikaru
+- [Моя академія героїв: Двоє героїв / Моя Геройська Академія: Два Герої](https://anitube.in.ua/3514-moya-akademya-geroyiv-dvoye-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: K0wbassa, Simona
+- [Моя академія героїв: Сходження героїв](https://anitube.in.ua/3883-moya-akademya-geroyiv-shodzhennya-geroyiv.html) · ? · 1/1 · complete · Бойовик, Шьонен · переклад: Simona
+- [Невизнаний в академії Короля Демонів (1 сезон)](https://anitube.in.ua/2103-neviznaniy-v-akademyi-korolya-demonv.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Фентезі, Школа · переклад: Simona
+- [Неймовірні / Химерні пригоди ДжоДжо – Золотий вітер](https://anitube.in.ua/3272-himern-prigodi-dzhodzho-zolotiy-vter.html) · ? · 39/39 · complete · Бойовик, Пригоди, Шьонен · переклад: HeavyUA, Серафікус, Simona
+- [Неймовірні пригоди ДжоДжо (1 сезон)](https://anitube.in.ua/3157-neymovrn-prigodi-dzhodzho-1-sezon.html) · ? · 26/26 · complete · Бойовик, Надприродне, Пригоди, Шьонен · переклад: Burry Studio, Romix, Галицька Лолі, creator, Червона Дзюбка, 2bigHanz, Sidney, MiShadow, Cosmic Seal, Simona
+- [Неймовірні пригоди ДжоДжо: Незламний Діамант](https://anitube.in.ua/3686-neymovrn-prigodi-dzhodzho-nezlamniy-damant.html) · ? · 39/39 · complete · Бойовик, Драма, Комедія, Надприродне, Пригоди, Шьонен · переклад: draw_ia, Suit0n, Anasta, Simona, Bodya500icq
+- [Неймовірні пригоди ДжоДжо: Хрестоносці зоряного пилу](https://anitube.in.ua/2983-neymovrn-prigodi-dzhodzho-hrestonosc-zoryanogo-pilu.html) · ? · 24/24 · complete · Бойовик, Драма, Надприродне, Пригоди, Шьонен · переклад: Bodya500icq, Simona
+- [Неймовірні пригоди ДжоДжо: Хрестоносці зоряного пилу (2 сезон)](https://anitube.in.ua/3642-neymovrn-prigodi-dzhodzho-hrestonosc-zoryanogo-pilu-2-sezon.html) · ? · 24/24 · complete · Бойовик, Драма, Надприродне, Пригоди, Шьонен · переклад: Cosmic Seal, MiShadow, Bodya500icq, Simona
+- [Непорочна Марія](https://anitube.in.ua/3335-neporochna-marya.html) · ? · 12/12 · complete · Комедія, Махо-шьоджьо, Романтика, Сейнен, Фентезі · переклад: Simona
+- [Парк західної брами Ікебукуро](https://anitube.in.ua/3668-park-zahdnoyi-brami-kebukuro.html) · ? · 12/12 · complete · Детектив, Драма, Романтика · переклад: Maslinka, Simona
+- [Патріот Моріарті](https://anitube.in.ua/3673-patrot-morart.html) · ? · 11/11 · complete · Детектив, Історія, Психологія, Шьонен · переклад: Simona
+- [Поганий соратник для групи героя обрав спокійне життя в селі](https://anitube.in.ua/3866-poganiy-soratnik-dlya-grupi-geroya-obrav-spokyne-zhittya-v-sel.html) · ? · 13/13 · complete · Буденність, Пригоди, Фентезі · переклад: Simona
+- [Помаранч](https://anitube.in.ua/2495-pomaranch.html) · ? · 13/13 · complete · Буденність, Драма, Фантастика, Шьоджьо, Школа · переклад: Simona
+- [Поневіряння мага Орфена](https://anitube.in.ua/3522-ponevryannya-maga-orfena.html) · ? · 13/13 · complete · Бойовик, Детектив, Шьонен · переклад: Simona
+- [Приємно познайомитись, Бог: Розділ про минуле](https://anitube.in.ua/3048-priyemno-poznayomitis-bog-ova-kamisama-hajimemashita-ova.html) · ? · 5/5 · complete · Комедія, Надприродне, Романтика, Шьоджьо · переклад: Surgeon, Simona
+- [Провокаторка Такаґі (1 сезон)](https://anitube.in.ua/3133-provokatorka-takag.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Simona
+- [Провокаторка Такаґі (2 сезон)](https://anitube.in.ua/3425-provokatorka-takag-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Романтика, Школа, Шьонен · переклад: Simona
+- [Пройдисвіти](https://anitube.in.ua/2579-proydisvti.html) · ? · 14/14 · complete · Бойовик, Ісекай, Історія, Комедія, Фентезі · переклад: Simona, Dementor, Vaitov
+- [Реінкарнація безробітного: В інший світ на повному серйозі](https://anitube.in.ua/3725-renkarnacya-bezrobtnogo-v-nshiy-svt-na-povnomu-seryoz.html) · ? · 11/11 · complete · Драма, Ісекай, Фентезі · переклад: Simona, Хоттабич, lillavka, Серафікус, Demesik, mogi
+- [Рілайф](https://anitube.in.ua/2492-rlayf.html) · ? · 13/13 · complete · Буденність, Комедія · переклад: Simona, Kitsune studio
+- [Рілайф - Фінальний розділ](https://anitube.in.ua/3180-rlayf-fnalniy-rozdl.html) · ? · 4/4 · complete · Буденність, Комедія · переклад: Simona, Kitsune studio
+- [Родом з Абіса: Світанок глибинної душі](https://anitube.in.ua/3703-rodom-z-absa-svtanok-glibinnoyi-dush.html) · ? · 1/1 · complete · Детектив, Драма, Пригоди, Фантастика, Фентезі · переклад: Areyssword, Simona, Mell MS
+- [Роззброєння (1 сезон)](https://anitube.in.ua/3476-rozzbroyennya.html) · ? · 12/12 · complete · Бойовик, Сейнен, Фантастика · переклад: Simona
+- [Роззброєння (2 сезон)](https://anitube.in.ua/3612-rozzbroyennya-2.html) · ? · 12/12 · complete · Бойовик, Драма, Сейнен, Фантастика · переклад: Simona
+- [Садистська суміш](https://anitube.in.ua/3056-sadistska-sumsh.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Сворд Арт Онлайн: Алісізація - Війна за Підсвіт. Частина 1 (2 сезон)](https://anitube.in.ua/3485-svord-art-onlayn-alszacya-vyna-za-pdsvt-chastina-1-2-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сворд Арт Онлайн: Алісізація - Війна за Підсвіт. Частина 2](https://anitube.in.ua/3615-svord-art-onlayn-alszacya-vyna-za-pdsvt-chastina-2-3-sezon.html) · ? · 11/11 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сворд Арт Онлайн: Алісізація (сезон 3)](https://anitube.in.ua/3269-svord-art-onlayn-alszacya.html) · ? · 24/24 · complete · Бойовик, Пригоди, Романтика, Фентезі · переклад: Simona
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 1)](https://anitube.in.ua/3948-smya-shpiguna-shpigun-ta-smya-sezon-1-chastina-1.html) · ? · 12/12 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, Simona, Aspid, dlggsub, Серафікус
+- [Сім'я шпигуна / Шпигун та сім'я (сезон 1, частина 2)](https://anitube.in.ua/4087-smya-shpiguna-2.html) · ? · 13/13 · complete · Бойовик, Комедія, Шьонен · переклад: Maslinka, dlggsub, Simona, Aspid, Серафікус
+- [Сказання про демонів сакури](https://anitube.in.ua/3580-hakuouki.html) · ? · 12/12 · complete · Бойовик, Джьосей, Драма, Історія, Надприродне · переклад: Simona
+- [Сказання про демонів сакури: Арка блакитної крові (2 сезон)](https://anitube.in.ua/3857-skazannya-pro-demonv-sakuri-arka-blakitnoyi-krov.html) · ? · 10/10 · complete · Бойовик, Джьосей, Драма, Історія, Надприродне · переклад: Simona
+- [Срібна ложка (1 сезон)](https://anitube.in.ua/2539-srbna-lozhka-1-sezon.html) · ? · 11/11 · complete · Буденність, Комедія · переклад: Simona
+- [Срібна ложка (2 сезон)](https://anitube.in.ua/3403-srbna-lozhka-2-sezon.html) · ? · 11/11 · complete · Буденність, Комедія, Школа, Шьонен · переклад: Simona
+- [Сходження героя щита (1 сезон)](https://anitube.in.ua/3319-shodzhennya-geroya-schita.html) · ? · 25/25 · complete · Бойовик, Драма, Ісекай, Комедія, Пригоди, Романтика, Сейнен, Фентезі · переклад: Surgeon, Simona, Joer
+- [Тераформування](https://anitube.in.ua/2508-teraformuvannya.html) · ? · 13/13 · complete · Бойовик, Жахи, Фантастика · переклад: Simona
+- [Токійські месники (1 сезон)](https://anitube.in.ua/3786-tokysk-mesniki.html) · ? · 24/24 · complete · Бойовик, Драма, Школа, Шьонен · переклад: Simona
+- [У серці куноічі Цубакі](https://anitube.in.ua/3951-u-serc-kunoch-cubak.html) · ? · 13/13 · complete · Комедія, Шьонен · переклад: Simona, Сноу
+- [Хибні міркування (1 сезон)](https://anitube.in.ua/3529-hibn-mrkuvannya-1-sezon.html) · ? · 12/12 · complete · Детектив, Комедія, Надприродне, Романтика, Шьонен · переклад: Simona
+- [Шахрай: за мотивами 'Юнацького детективного агентства' Едоґави Рампо](https://anitube.in.ua/2597-shahray-za-motivami-yunackogo-detektivnogo-agentstva-edogavi-rampo.html) · ? · 1/24 · ongoing · Містика · переклад: Simona
+- [Школа-в'язниця](https://anitube.in.ua/2968-shkola-vyaznicya.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Сейнен, Школа · переклад: Simona, CatAlex
+- [Я — Сакамото, втямили?](https://anitube.in.ua/2419-ya-sakamoto-vtyamili.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Simona
+- [Як герой-реаліст перебудовує королівство (1 сезон)](https://anitube.in.ua/3819-yak-geroy-realst-perebudovuye-korolvstvo.html) · ? · 13/13 · complete · Бойовик, Війна, Ісекай, Романтика, Фентезі · переклад: Simona
+- [Як герой-реаліст перебудовує королівство 2](https://anitube.in.ua/3922-yak-geroy-realst-perebudovuye-korolvstvo-2.html) · ? · 13/13 · complete · Бойовик, Ісекай, Романтика, Фентезі · переклад: Simona
+- [xxxГолік – Весняний сон](https://anitube.in.ua/3491-xxxgolk-vesnyaniy-son.html) · ? · 2/2 · complete · Детектив, Драма, Комедія, Надприродне, Психологія · переклад: Simona
+- [xxxГолік – продовження](https://anitube.in.ua/3440-xxxgolk-prodovzhennya.html) · ? · 13/13 · complete · Детектив, Драма, Комедія, Надприродне, Психологія · переклад: Houkiboshi, Simona
+- [xxxГолік (1 сезон)](https://anitube.in.ua/3065-xxxgolk.html) · ? · 24/24 · complete · Драма, Комедія, Містика, Надприродне, Психологія · переклад: Houkiboshi, Simona

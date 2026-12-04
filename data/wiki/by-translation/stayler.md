@@ -1,0 +1,54 @@
+# Translation: Stayler
+
+Titles: 50
+
+- [Аркнайт Прелюдія до Світанку](https://anitube.in.ua/4126-ark.html) · ? · 8/8 · complete · Бойовик, Фентезі · переклад: Joer, Stayler
+- [Аркнайт: Повернення в крижану в'язницю](https://anitube.in.ua/4492-arknayt-zagibel-na-moroz.html) · ? · 8/8 · complete · Бойовик, Фентезі · переклад: Stayler, Joer
+- [Аркнайт: Повсталі з попелу](https://anitube.in.ua/5397-arknayt-povstal-z-popelu.html) · ? · 10/10 · complete · Бойовик, Фентезі · переклад: Stayler, Aspid
+- [Буремне життя карательки](https://anitube.in.ua/3944-buremne-zhittya-karatelki.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Stayler
+- [Вбивчі укуси](https://anitube.in.ua/4309-vbivch-ukusi.html) · ? · 12/12 · complete · Бойовик, Еччі, Фантастика · переклад: Stayler, Nik_Fear
+- [Великий Клірик](https://anitube.in.ua/4388-velikiy-klrik.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Stayler
+- [Вельзепуз](https://anitube.in.ua/2020-velzepuz.html) · ? · 60/60 · complete · Комедія, Пригоди, Шьонен · переклад: Stayler, Nik_Fear
+- [Вперед Кайкіґумі](https://anitube.in.ua/5955-vpered-kaykum.html) · ? · 12/12 · complete · Комедія, Надприродне, Школа · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха](https://anitube.in.ua/6001-dvchinka-charvnicya-lrichna-nanoha.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха Фільм 2](https://anitube.in.ua/6012-dvchinka-charvnicya-lrichna-nanoha-flm-2.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха: Відображення (Фільм 3)](https://anitube.in.ua/6023-dvchinka-charvnicya-lrichna-nanoha-vdobrazhennya-flm-3.html) · ? · 1/1 · complete · Бойовик, Драма, Махо-шьоджьо, Фантастика · переклад: Stayler
+- [Дівчинка чарівниця Лірична Наноха: Детонація (Фільм 4)](https://anitube.in.ua/6031-dvchinka-charvnicya-lrichna-nanoha-detonacya-flm-4.html) · ? · 1/1 · complete · Бойовик, Драма, Комедія, Махо-шьоджьо · переклад: Stayler
+- [Ейр Ґір](https://anitube.in.ua/5095-eyr-r.html) · ? · 28/28 · complete · Бойовик, Еччі, Шьонен · переклад: KatMaster, Stayler
+- [Екс-Арм](https://anitube.in.ua/3729-eks-ar.html) · ? · 12/12 · complete · Бойовик, Еччі, Сейнен, Фантастика · переклад: Stayler
+- [З'явився дикий останній бос! (Сезон 2)](https://anitube.in.ua/6068-zyavivsya-dikiy-ostanny-bos-sezon-2.html) · ? · 10 · unknown · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Stayler, Lea
+- [Забагато програвших героїнь](https://anitube.in.ua/4863-gor.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: K0wbassa, Stayler
+- [Злидні найбагатшого: Як спустити все щоб розбагатіти?](https://anitube.in.ua/5356-zlidn-naybagatshogo-yak-spustiti-vse-schob-rozbagatti.html) · ? · 16/16 · complete · Комедія, Фентезі · переклад: Stayler
+- [Зразок простолюдина](https://anitube.in.ua/4294-zrazok-prostolyudina.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Школа · переклад: Stayler
+- [Історія про те, як офісний працівник потрапив у інший світ і став одним із генералів короля демонів](https://anitube.in.ua/5125-storya-pro-te-yak-ofsniy-pracvnik-potrapiv-u-nshiy-svt-stav-odnim-z-generalv-korolya-demonv.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Morys, Ейдж, Dementor, Vaitov, Stayler
+- [Каліґула](https://anitube.in.ua/3169-kalgula.html) · ? · 12/12 · complete · Пригоди, Фантастика · переклад: Stayler
+- [Лицар-скелет починає пригоди в новому світі (1 сезон)](https://anitube.in.ua/3958-licar-skelet-pochinaye-prigodi-v-novomu-svt.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Stayler
+- [Лицар-скелет починає пригоди в новому світі 2](https://anitube.in.ua/5945-licar-skelet-pochinaye-prigodi-v-novomu-svt-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Lea, Stayler
+- [Любий у Франксі / Милий у Франксі](https://anitube.in.ua/3116-lyubiy-u-franks.html) · ? · 24/24 · complete · Еччі, Меха, Надприродне, Фантастика · переклад: Arry Darg, Areyssword, Stayler
+- [Любовні невдачі](https://anitube.in.ua/4113-lyubovn-nevdach.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Stayler
+- [Людина-терор](https://anitube.in.ua/5689-lyudina-teror.html) · ? · 8/8 · complete · Надприродне, Пригоди · переклад: Stayler
+- [Люцифер і бісквітний молот](https://anitube.in.ua/4023-lyucifer-bskvtniy-molot.html) · ? · 11/24 · ongoing · Бойовик, Драма, Комедія, Пригоди, Психологія · переклад: Stayler, Сноу
+- [Макіавеалізм озброєних дівчат](https://anitube.in.ua/4320-makavealzm-ozbroyenih-dvchat.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Школа, Шьонен · переклад: Stayler
+- [Мій господар не має хвоста](https://anitube.in.ua/4108-my-gospodar-ne-maye-hvosta.html) · ? · 13/13 · complete · Історія, Надприродне · переклад: Stayler
+- [Мій дивакуватий друг](https://anitube.in.ua/4270-my-divakuvatiy-drug.html) · ? · 13/13 · complete · Комедія, Школа, Шьонен · переклад: Stayler
+- [Моє безглузде переродження](https://anitube.in.ua/5852-bezg.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі · переклад: Stayler
+- [Моя унікальна здібність робить мене OP навіть на 1-му рівні](https://anitube.in.ua/4393-moya-unkalna-zdbnst-robit-mene-op-navt-na-1-mu-rvn.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Stayler
+- [Музичний стратег Конгмінг](https://anitube.in.ua/3960-muzichniy-strateg-kongmng.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: Stayler, Homuyakiren
+- [Навіть попри нікчемний клас «Оцінювач», насправді я найсильніший](https://anitube.in.ua/5170-navt-popri-nkchemniy-klas-ocnyuvach-naspravd-ya-naysilnshiy.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Davoust, Рулет, Stayler
+- [Невловимий самурай (2 сезон)](https://anitube.in.ua/6006-nevlovimiy-samuray-2-sezon.html) · ? · 12/12 · complete · Бойове мистецтво, Історія, Комедія, Пригоди, Шьонен · переклад: Akula, Stayler, Erl
+- [Ось чому я не можу зробити ЦЕ](https://anitube.in.ua/4588-os-chomu-ya-ne-mozhu-zrobiti-ce.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Романтика · переклад: Stayler
+- [Переродження в майстриню меча з короля героя / Переродження Короля Героя у Майстриню Меча](https://anitube.in.ua/4191-pererodzhennya-v-maystrinyu-mecha-z-korolya-geroya.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: K0wbassa, Stayler
+- [Перший орден](https://anitube.in.ua/5558-pershiy-orden.html) · ? · 16/16 · complete · Бойовик, Пригоди, Фантастика, Фентезі · переклад: Stayler
+- [Підкорення іншого світу самітником](https://anitube.in.ua/4957-pdkorennya-nshogo-svtu-samtnikom.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Джек Ріден, Stayler, Kotyavr
+- [Принцеса головна](https://anitube.in.ua/2942-princesa-golovna-.html) · ? · 12/12 · complete · Бойовик, Фантастика · переклад: Arry Darg, Stayler
+- [Смертельні ігри як засіб до існування](https://anitube.in.ua/5624-smerteln-gri-yak-zasb-do-snuvannya.html) · ? · 11/11 · complete · Пригоди · переклад: Stayler, Zmiona, Legat, Okashi
+- [Смута: криваво-сніжна принцеса](https://anitube.in.ua/3763-smuta-krivavo-snzhna-princesa.html) · ? · 12/12 · complete · Бойовик, Історія, Надприродне · переклад: Stayler, Maslinka
+- [Фермерське життя в іншому світі (1 сезон)](https://anitube.in.ua/4192-fermerske-zhittya-v-nshomu-svt-1-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, KatMaster, VSDS
+- [Фермерське життя в іншому світі (2 сезон)](https://anitube.in.ua/5839-fermerske-zhittya-v-nshomu-svt-2-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, Surgeon, Ейдж
+- [Чарівна дівчина Лірична Наноха EXCEEDS: Вогняна помста](https://anitube.in.ua/5947-lrichna.html) · ? · 12/12 · complete · Бойовик, Махо-шьоджьо · переклад: Aliceinhunterlnd, Stayler
+- [Чарівник крижаного клинка правитиме світом](https://anitube.in.ua/4172-charvnik-krizhanogo-klinka-pravitime-svtom.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Stayler
+- [Чи рахується, якщо ви втратите свою невинність через андроїда?](https://anitube.in.ua/5774-chi-rahuyetsya-yakscho-vi-vtratite-svoyu-nevinnst-cherez-androyida.html) · ? · 8/8 · complete · Буденність, Еротика, Фантастика, Шьоджьо-аї · переклад: Stayler, Імператор кроликів, Iceblood, Цицімніст
+- [Чи справді я найсильніший?](https://anitube.in.ua/4376-chi-spravd-ya-naysilnshiy.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Stayler
+- [Чорний заклинатель](https://anitube.in.ua/4027-chorniy-zaklinatel.html) · ? · 12/12 · complete · Бойовик, Ісекай, Фентезі · переклад: Stayler
+- [Юрійна ведмежа буря](https://anitube.in.ua/5779-yuryna-vedmezha-burya.html) · ? · 12/12 · complete · Драма, Психологія, Фентезі, Школа · переклад: Stayler
+- [Я захоплююся чарівними дівчатами і...](https://anitube.in.ua/4586-ya-zahoplyuyusya-charvnimi-dvchatami.html) · ? · 13/13 · complete · Бойовик, Еччі, Комедія, Фентезі · переклад: Ейдж, Surgeon, Наївний, Stayler

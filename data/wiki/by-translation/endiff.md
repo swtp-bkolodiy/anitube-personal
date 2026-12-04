@@ -1,0 +1,87 @@
+# Translation: Endiff
+
+Titles: 83
+
+- [Академія Небесних Чарівників](https://anitube.in.ua/5881-akademya-nebesnih-charvnikv.html) · ? · 12/12 · complete · Бойовик, Драма, Фентезі, Школа · переклад: Endiff
+- [Академія Небесних Чарівників OVA](https://anitube.in.ua/6000-akademya-nebesnih-charvnikv-ova.html) · ? · 1/1 · complete · Драма, Фентезі, Школа · переклад: Endiff
+- [Аканеманія](https://anitube.in.ua/6026-akanemanya.html) · ? · 3/3 · complete · Комедія, Меха, Романтика · переклад: Endiff
+- [Бажана тобою вічність](https://anitube.in.ua/5581-bazhana-toboyu-vchnst.html) · ? · 14/14 · complete · Драма, Романтика · переклад: Legat, Endiff
+- [Бог - учениця середньої школи!](https://anitube.in.ua/5169-bog-uchenicya-serednoyi-shkoli.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Надприродне · переклад: Endiff
+- [Боруто: Нове покоління Наруто](https://anitube.in.ua/2827-borto-nove-pokolnnya-nauto.html) · ? · 293/293 · complete · Бойове мистецтво, Пригоди, Шьонен · переклад: bills_spirit, Surgeon, Avaken, FireRover, Endiff
+- [Веселка: Cемеро з шостої камери другого блоку](https://anitube.in.ua/4928-veselka-cemero-z-shostoyi-kameri-drugogo-bloku.html) · ? · 26/26 · complete · Драма, Історія, Триллер · переклад: Endiff, Regis, JohnnyFranke
+- [Вибух відваги: Брейварн](https://anitube.in.ua/6027-vibuh-vdvagi-breyvarn.html) · ? · 12/12 · complete · Війна, Комедія, Меха, Пародія, Фантастика · переклад: Endiff
+- [Віндарія: Казка про війну](https://anitube.in.ua/6233-vndarya-kazka-pro-vynu.html) · ? · 1/1 · complete · Бойовик, Драма, Романтика, Фантастика, Фентезі · переклад: Endiff
+- [Вітер кохання](https://anitube.in.ua/5359-vter-kohannya.html) · ? · 13/13 · complete · Драма, Психологія, Романтика, Сейнен · переклад: Endiff
+- [Готель потойбічного світу](https://anitube.in.ua/5700-gotel-potoybchnogo-svtu.html) · ? · 26/26 · complete · Джьосей, Драма, Романтика, Фентезі · переклад: Endiff, Файний леґінь
+- [Готель потойбічного світу (2 сезон)](https://anitube.in.ua/5792-gotel-potoybchnogo-svtu-2-sezon.html) · ? · 12/12 · complete · Джьосей, Драма, Романтика, Фентезі · переклад: Endiff
+- [Гренадерка: Усміхнена Воїтелька](https://anitube.in.ua/5699-grenaderka-usmhnena-voyitelka.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Пригоди, Шьонен · переклад: Endiff
+- [Ґанґліон](https://anitube.in.ua/5922-anlon.html) · ? · 24/24 · complete · Бойовик, Комедія, Пародія · переклад: Endiff
+- [Детектив-медіум Якумо](https://anitube.in.ua/1954-detektiv-medum-yakumo.html) · ? · 13/13 · complete · Детектив, Містика, Пригоди · переклад: AdrianZP, Endiff
+- [Дівчина з опери](https://anitube.in.ua/5449-dvchina-z-operi.html) · ? · 13/13 · complete · Драма, Шьоджьо, Школа · переклад: Endiff
+- [Дівчина з червоної книги](https://anitube.in.ua/5940-dvchina-z-chervonoyi-knigi.html) · ? · 12/12 · complete · Драма, Надприродне, Романтика, Фентезі, Школа · переклад: Endiff
+- [Дороронпа!](https://anitube.in.ua/5388-drrdrrdrr.html) · ? · 114/114 · complete · Буденність, Комедія, Надприродне · переклад: Endiff
+- [Життєпис Ґуско Будорі / Життя Будорі Ґуско](https://anitube.in.ua/5901-zhittyepis-usko-budor-zhittya-budor-usko.html) · ? · 1/1 · complete · Драма, Кодомо, Фентезі · переклад: Sind_Arytiy, Endiff
+- [Засніжена Земля](https://anitube.in.ua/5871-zasnzhena-zemlya.html) · ? · 13/13 · complete · Меха, Пригоди, Сейнен, Фантастика · переклад: Endiff
+- [Захований скарб Рюґаджьо Нанани](https://anitube.in.ua/5691-zahovaniy-skarb-ryuadzho-nanani.html) · ? · 11/11 · complete · Детектив, Комедія, Надприродне, Пригоди · переклад: Endiff
+- [Збирач Душ](https://anitube.in.ua/5913-zbirach-dush.html) · ? · 13/13 · complete · Жахи, Надприродне, Фентезі · переклад: Endiff, Джек Ріден
+- [Зомбіленд Саґа: Реванш (2 сезон)](https://anitube.in.ua/5485-zomblend-saa-revansh-2-sezon.html) · ? · 12/12 · complete · Комедія, Музичний, Надприродне, Пародія · переклад: Endiff
+- [Зомбіленд Саґа: Фільм — Рай Галактики Мрій](https://anitube.in.ua/6136-nazva-zomblend-saa-flm-ray-galaktiki-mry.html) · ? · 1/1 · complete · Комедія, Музичний, Надприродне, Пародія · переклад: Endiff
+- [Інцидент Дарвіна](https://anitube.in.ua/5633-ncident-darvna.html) · ? · 13/13 · complete · Сейнен, Фантастика · переклад: Endiff, Hajime
+- [Історія юного Ханади](https://anitube.in.ua/4861-storya-yunogo-hanadi.html) · ? · 25/25 · complete · Буденність, Драма, Комедія, Надприродне · переклад: Endiff
+- [Кобилички: Доленосне дербі - Початок Нової ери](https://anitube.in.ua/5360-kobilichki-dolenosne-derb-pochatok-novoyi-eri.html) · ? · 1/1 · complete · Драма, Комедія, Спорт · переклад: Endiff
+- [Кобилички: Доленосне Дербі - Шлях до вершини](https://anitube.in.ua/5358-kobilichki-dolenosne-derb-shlyah-do-vershini.html) · ? · 1/1 · complete · Драма, Комедія, Спорт · переклад: Endiff
+- [Кобилички: Невимушені будні](https://anitube.in.ua/6150-kobilichki-nevimushen-budn.html) · ? · 24/24 · complete · Комедія · переклад: Endiff
+- [Конан - хлопчик з майбутнього](https://anitube.in.ua/5332-konan-hlopchik-z-maybutnogo.html) · ? · 26/26 · complete · Драма, Пригоди, Фантастика · переклад: Endiff, Surgeon
+- [Кохання близнючок: Альтернативна історія](https://anitube.in.ua/6145-kohannya-bliznyuchok-alternativna-storya.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Endiff
+- [Куренай](https://anitube.in.ua/5202-kurenay.html) · ? · 12/12 · complete · Бойове мистецтво, Драма, Комедія · переклад: Endiff, Ingvar
+- [Куренай (ОВА)](https://anitube.in.ua/5214-kurenay-ova.html) · ? · 2/2 · complete · Бойове мистецтво, Комедія · переклад: Endiff
+- [Літні Дні з Ку](https://anitube.in.ua/4731-ltn-dn-z-ku.html) · ? · 1/1 · complete · Пригоди, Фентезі · переклад: Endiff
+- [Літопис Війни Лодосса: Хроніки Героїчного Лицаря](https://anitube.in.ua/6010-ltopis-vyni-lodossa-hronki-geroyichnogo-licarya.html) · ? · 27/27 · complete · Бойовик, Драма, Пригоди, Романтика, Фентезі · переклад: Endiff
+- [Лови на духів](https://anitube.in.ua/5793-lovi-na-duhv.html) · ? · 22/22 · complete · Детектив, Надприродне, Психологія, Триллер · переклад: Endiff
+- [Любовна пісня пілотові](https://anitube.in.ua/5455-lyubovna-psnya-plotov.html) · ? · 13/13 · complete · Драма, Пригоди, Романтика · переклад: Endiff
+- [Магістрати комах](https://anitube.in.ua/5701-magstrati-komah.html) · ? · 26/26 · complete · Бойове мистецтво, Бойовик, Еччі, Історія, Фентезі, Шьонен · переклад: Endiff
+- [Магістрати комах (ОВА)](https://anitube.in.ua/5911-magstrati-komah-ova.html) · ? · 3/3 · complete · Бойове мистецтво, Бойовик, Еччі, Історія, Фентезі, Шьонен · переклад: Endiff
+- [Метушня духів](https://anitube.in.ua/5595-metushnya-duhv.html) · ? · 13/13 · complete · Драма, Історія, Містика, Надприродне · переклад: Endiff
+- [Миротворець Куроґане](https://anitube.in.ua/5369-mirotvorec-kuroane.html) · ? · 24/24 · complete · Бойовик, Історія, Комедія, Шьонен · переклад: Endiff
+- [Моторошний Кітаро](https://anitube.in.ua/4656-motoroshniy-ktaro.html) · ? · 97/97 · complete · Жахи, Комедія, Надприродне, Шьонен · переклад: Endiff
+- [Моя наречена Русалка](https://anitube.in.ua/5377-moya-narechena-rusalka.html) · ? · 26/26 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: K0wbassa, Endiff, Maxx Light
+- [Моя наречена Русалка ОВА](https://anitube.in.ua/5464-moya-narechena-rusalka-ova.html) · ? · 2/2 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: Endiff, K0wbassa
+- [Мояшімон: Історія про мікроби (1 сезон)](https://anitube.in.ua/5452-moyashmon-storya-pro-mkrobi.html) · ? · 11/11 · complete · Комедія, Надприродне, Школа · переклад: Endiff
+- [Найсильніший в історії учень Кенічі](https://anitube.in.ua/4916-naysilnshiy-v-storyi-uchen-kench.html) · ? · 50/50 · complete · Бойове мистецтво, Бойовик, Комедія, Школа, Шьонен · переклад: Endiff
+- [Найсильніший в історії учень Кенічі ОВА](https://anitube.in.ua/5118-naysilnshiy-v-storyi-uchen-kench-ova.html) · ? · 11/11 · complete · Бойове мистецтво, Бойовик, Комедія, Школа, Шьонен · переклад: Endiff
+- [Небо і Земля](https://anitube.in.ua/5114-nebo-zemlya.html) · ? · 24/24 · complete · Бойове мистецтво, Бойовик, Еччі, Комедія, Школа, Шьонен · переклад: Endiff
+- [Незламна машинна лялька](https://anitube.in.ua/6022-nezlamna-mashinna-lyalka.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі, Школа · переклад: Endiff
+- [Непереможна принадниця](https://anitube.in.ua/6159-neperemozhna-prinadnicya.html) · ? · 12/12 · complete · Бойове мистецтво, Бойовик, Комедія, Пародія, Шьонен · переклад: Endiff
+- [Нінку](https://anitube.in.ua/6205-nn.html) · ? · 20/55 · ongoing · Пригоди, Шьонен · переклад: Endiff
+- [Нобунаґан](https://anitube.in.ua/4689-nobunaan.html) · ? · 13/13 · complete · Бойовик, Фантастика · переклад: Endiff
+- [П.А.П: Прочитай або Помри](https://anitube.in.ua/6149-pap-prochitay-abo-pomri.html) · ? · 26/26 · complete · Драма, Комедія, Надприродне, Пригоди, Фантастика · переклад: Endiff
+- [Післязавтра](https://anitube.in.ua/5315-pslyazavtra.html) · ? · 12/12 · complete · Драма, Надприродне · переклад: Endiff
+- [Піщана Країна](https://anitube.in.ua/4730-pschana-krayina.html) · ? · 13/13 · complete · Бойовик, Надприродне, Пригоди, Фентезі · переклад: Endiff, Raffaelle
+- [Повернення Мояшімону (2 сезон)](https://anitube.in.ua/5589-povernennya-moyashmonu.html) · ? · 11/11 · complete · Комедія, Надприродне, Школа · переклад: Endiff
+- [Потрійний страйк!](https://anitube.in.ua/6125-potryniy-strayk.html) · ? · 12/12 · complete · Історія, Спорт, Фантастика · переклад: Endiff
+- [Пошесна Компанія](https://anitube.in.ua/5232-poshesna-kompanya.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Endiff
+- [Принцеса-шаманка](https://anitube.in.ua/6057-princesa-shamanka.html) · ? · 6/6 · complete · Бойовик, Романтика, Фентезі · переклад: Endiff
+- [Пупіпо](https://anitube.in.ua/4742-puppo.html) · ? · 15/15 · complete · Буденність, Комедія, Надприродне, Школа · переклад: Endiff
+- [Пустельний панк](https://anitube.in.ua/3585-pustelniy-pank.html) · ? · 24/24 · complete · Бойовик, Еччі, Комедія, Надприродне, Пригоди, Шьонен · переклад: Endiff
+- [Рекомендації Івамото](https://anitube.in.ua/6005-rekomendacyi-vamoto.html) · ? · 12/12 · complete · Війна, Історія, Надприродне, Сейнен · переклад: Endiff
+- [Священна Сімка](https://anitube.in.ua/5258-svyaschenna-smka.html) · ? · 12/12 · complete · Бойовик, Фантастика, Школа · переклад: Endiff
+- [Сказання про безодню](https://anitube.in.ua/5914-skazannya-pro-bezodnyu.html) · ? · 26/26 · complete · Драма, Пригоди, Фентезі · переклад: Endiff
+- [Слідець-трихофіл Інаба / Трихогенний детектив Інаба](https://anitube.in.ua/5317-sldec-trihofl-naba-trihogenniy-detektiv-naba.html) · ? · 12/12 · complete · Детектив, Комедія, Фентезі, Шьонен · переклад: Свічка, Endiff
+- [Столичний Гармидер](https://anitube.in.ua/6146-stolichniy-garmider.html) · ? · 10/10 · complete · Бойовик, Фентезі · переклад: Endiff
+- [Сумо Хіномару](https://anitube.in.ua/5069-sumo-hnomaru.html) · ? · 24/24 · complete · Спорт, Школа, Шьонен · переклад: Endiff
+- [Таємниця Блакитної Води Надії](https://anitube.in.ua/5045-tayemnicya-blakitnoyi-vodi-nadyi.html) · ? · 39/39 · complete · Історія, Комедія, Пригоди, Романтика, Фантастика · переклад: Endiff, Шtrudeльоk
+- [Таємниця народження Моторошного Кітаро](https://anitube.in.ua/5038-tayemnicya-narodzhennya-motoroshnogo-ktaro.html) · ? · 1/1 · complete · Комедія, Надприродне, Шьонен · переклад: Endiff, K0wbassa
+- [Темний Бог](https://anitube.in.ua/5093-temniy-bog.html) · ? · 23/23 · complete · Бойове мистецтво, Бойовик · переклад: Endiff
+- [Токійські еспери](https://anitube.in.ua/5879-tokysk-esperi.html) · ? · 12/12 · complete · Бойовик, Надприродне, Фантастика, Шьонен · переклад: Endiff
+- [Туди-сюди](https://anitube.in.ua/5363-tudi-syudi.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Ейдж, Endiff
+- [У повному розквіті для тебе](https://anitube.in.ua/5625-rozkv.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Endiff, Banshee
+- [У повному розквіті для тебе (2 сезон)](https://anitube.in.ua/5932-u-povnomu-rozkvt-dlya-tebe-2-sezon.html) · ? · 13/13 · complete · Романтика, Шьоджьо, Школа · переклад: Endiff, Banshee
+- [У полоні чарівності](https://anitube.in.ua/5926-u-polon-charvnost.html) · ? · 5/5 · complete · Буденність, Школа · переклад: Endiff
+- [Фан-клуб Кіріо](https://anitube.in.ua/5906-fan-klub-kro.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Endiff
+- [Фліп Флапперс](https://anitube.in.ua/5909-flp-flap.html) · ? · 13/13 · complete · Комедія, Махо-шьоджьо, Пригоди, Фантастика · переклад: Endiff
+- [Химерна Банда Старшої Школи (2026)](https://anitube.in.ua/5743-himerna-banda-starshoyi-shkoli-2026.html) · ? · 12/12 · complete · Комедія, Пародія, Романтика, Школа, Шьонен · переклад: Endiff
+- [Хромований Реґіос](https://anitube.in.ua/5567-hromovaniy-reos.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фантастика, Фентезі, Школа · переклад: Endiff
+- [Цирк Маріонеток](https://anitube.in.ua/4798-cirk-maronetok.html) · ? · 36/36 · complete · Бойовик, Детектив, Драма, Пригоди, Шьонен · переклад: Endiff
+- [Щосили!!](https://anitube.in.ua/5921-schosili.html) · ? · 25/25 · complete · Сейнен, Спорт, Школа · переклад: Endiff
+- [Я прийшла грати!](https://anitube.in.ua/5216-ya-priyshla-grati.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика, Фантастика · переклад: Endiff
+- [Я прийшла грати! (ОВА)](https://anitube.in.ua/5231-ya-priyshla-grati-ova.html) · ? · 1/1 · complete · Еччі, Комедія, Романтика, Фентезі · переклад: Endiff

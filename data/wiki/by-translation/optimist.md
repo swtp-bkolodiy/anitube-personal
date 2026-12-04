@@ -1,0 +1,44 @@
+# Translation: Optimist
+
+Titles: 40
+
+- [Алхімічна крамничка Сараси](https://anitube.in.ua/5147-alhmchna-kramnichka-sarasi.html) · ? · 12/12 · complete · Буденність, Пригоди, Фентезі · переклад: Optimist
+- [Ароматна квітка цвіте з гідністю](https://anitube.in.ua/5390-aromatna-kvtka-cvte-z-gdnstyu.html) · ? · 13/13 · complete · Драма, Романтика, Школа · переклад: феномен, Сноу, Optimist, AngelBagel, Lana
+- [Вбиваючи слиз 300 років, я досягла найвищого рівня (2 сезон)](https://anitube.in.ua/5271-vbivayuchi-sliz-300-rokv-ya-dosyagla-nayvischogo-rvnya-2-sezon.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Surgeon, Optimist, Kimimyra
+- [Відплата святої, покритої рубцями](https://anitube.in.ua/5428-vdplata-svyatoyi-pokritoyi-rubcyami.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Optimist
+- [Володар Таємниць: Арка Блазня](https://anitube.in.ua/5375-volodar-tayemnic-arka-blaznya.html) · ? · 13/13 · complete · Бойовик, Детектив, Надприродне, Триллер · переклад: Optimist, Surgeon, Shiman
+- [Господар майстерні через непорозуміння: історія про колишнього різноробочого групи, який насправді мав ранг SSS у всьому, крім бою.](https://anitube.in.ua/5255-istorya.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Optimist, Surgeon, HopeHopper
+- [Ґачіакута](https://anitube.in.ua/5405-achakuta.html) · ? · 24/24 · complete · Бойовик, Фентезі, Шьонен · переклад: 37ий, Optimist, Tefia, Hordi
+- [Дівчина напрокат (4 сезон)](https://anitube.in.ua/5376-dvchina-naprokat-4-sezon.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Furunze, Optimist
+- [Дівчина напрокат (5 сезон)](https://anitube.in.ua/5847-dvchina-naprokat-5-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Optimist
+- [До самої смерті однієї відьми](https://anitube.in.ua/5261-do-samoyi-smert-odnyeyi-vdmi.html) · ? · 12/12 · complete · Драма, Пригоди, Фантастика · переклад: Optimist, Sinko
+- [Дощ, ти, та...](https://anitube.in.ua/5396-dosch-ti-ta.html) · ? · 12/12 · complete · Буденність, Сейнен · переклад: Optimist, Gubr, Homuyakiren
+- [Дядько, що переродився лиходійкою](https://anitube.in.ua/5168-dyadko-scho-pererodivsya-lihodykoyu.html) · ? · 12/12 · complete · Комедія, Фентезі, Школа · переклад: Irinniada, Optimist, K0wbassa
+- [Каміїна Ботан: у хмелю вона — мов лілія](https://anitube.in.ua/5857-kamyina-botan-u-hmelyu-vona-mov-llya.html) · ? · 12/12 · complete · Комедія, Шьоджьо-аї · переклад: Optimist, Okashi
+- [Кинув групу рангу А, та з колишніми вихованцями підкорюю підземелля](https://anitube.in.ua/5181-kinuv-grupu-rangu-a-ta-z-kolishnmi-vihovancyami-pdkoryuyu-pdzemellya.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Optimist, NS4CH
+- [Клуб красунчиків захисників Землі Хайкара](https://anitube.in.ua/5430-klub-krasunchikv-zahisnikv-zeml-haykara.html) · ? · 12/12 · complete · Історія, Комедія, Надприродне, Пародія, Фентезі · переклад: Optimist, Light_Yogoshi
+- [Кобилички: Сіндерела Ґрей](https://anitube.in.ua/5280-kobilichki-snderela-rey.html) · ? · 13/13 · complete · Драма, Сейнен, Спорт · переклад: Джек Ріден, Optimist
+- [Кобилички: Сіндерела Ґрей (частина 2)](https://anitube.in.ua/5517-kobilichki-snderela-rey-chastina-2.html) · ? · 10/10 · complete · Драма, Сейнен, Спорт · переклад: Optimist
+- [Кокон: Історія літніх дівчат](https://anitube.in.ua/5304-kokon-storya-ltnh-dvchat.html) · ? · 1/1 · complete · Джьосей, Драма, Історія · переклад: Okashi, Optimist
+- [Культурний обмін з дівчиною, з ігрового центру](https://anitube.in.ua/5409-kulturniy-obmn-z-dvchinoyu-z-grovogo-centru.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Optimist
+- [Лиходійка, яку до нестями кохає принц сусідньої країни](https://anitube.in.ua/5655-krayini.html) · ? · 12/12 · complete · Романтика, Фентезі, Шьоджьо · переклад: Sinko, Optimist
+- [Літні кишеньки](https://anitube.in.ua/5290-ltn-kishenki.html) · ? · 26/26 · complete · Буденність · переклад: Optimist, Джек Ріден
+- [Маг Води](https://anitube.in.ua/5384-mag-vodi.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія · переклад: Optimist
+- [Масивні любовні труднощі](https://anitube.in.ua/5531-masivn-lyubovn-trudnosch.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Optimist
+- [Моя незграбна наставниця](https://anitube.in.ua/5512-moya-nezgrabna-nastavnicya.html) · ? · 12/12 · complete · Комедія, Романтика, Сейнен · переклад: Optimist, Sinko
+- [Неосяжна Блакить (2 сезон)](https://anitube.in.ua/5411-neosyazhna-blakit-2.html) · ? · 12/12 · complete · Комедія, Сейнен · переклад: Optimist, Andr, Масік, Libero, Surgeon
+- [Непритомний герой та принцеси вбивці](https://anitube.in.ua/5395-nepritomniy-geroy-ta-princesi-vbivc.html) · ? · 12/12 · complete · Бойовик, Комедія, Фентезі, Шьонен · переклад: Optimist, Рулет
+- [Одягни їх, Такаміне](https://anitube.in.ua/5262-odyagni-yih-takamne.html) · ? · 12/12 · complete · Еччі, Комедія, Романтика · переклад: Surgeon, Optimist
+- [Опівнічна мелодія серця](https://anitube.in.ua/5648-opvnchna-melodya-sercya.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Optimist
+- [Пані Канан до біса наївна](https://anitube.in.ua/5830-pan-kanan-do-bsa-nayivna.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Optimist
+- [Перероджена донькою легендарного героя та королеви духів](https://anitube.in.ua/5520-pererodzhena-donkoyu-legendarnogo-geroya-ta-korolevi-duhv.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Optimist
+- [Погана дівчинка](https://anitube.in.ua/5402-pogana-dvchinka.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Optimist
+- [Святу, яку через її досконалість визнали непривабливою та розірвали заручини, продають у сусідню країну](https://anitube.in.ua/5264-svyatu-yaku-cherez-yiyi-doskonalst-viznali-neprivablivoyu-ta-rozrvali-zaruchini-prodayut-u-susdnyu-krayinu.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Optimist
+- [Сутінки за межами кінця світу](https://anitube.in.ua/5495-sutnki-za-mezhami-kncya-svtu.html) · ? · 12/12 · complete · Надприродне, Постапокаліптика, Романтика, Фантастика · переклад: Suit0n, 37ий, Optimist, BeardBear
+- [Сходження героя щита (4 сезон)](https://anitube.in.ua/5424-shodzhennya-geroya-schita-4-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Пригоди, Фентезі · переклад: Surgeon, Optimist
+- [Так чи інакше, закохаюся (1 сезон)](https://anitube.in.ua/5175-tak-chi-nakshe-zakohayusya.html) · ? · 12/12 · complete · Драма, Романтика, Шьоджьо, Школа · переклад: Optimist
+- [Так чи інакше, закохаюся (2 сезон)](https://anitube.in.ua/5649-tak-chi-nakshe-zakohayusya-2.html) · ? · 12/12 · complete · Драма, Романтика, Шьоджьо · переклад: Optimist
+- [Творець Магії: Як Створити Магію в Іншому Світі](https://anitube.in.ua/5163-tvorec-magyi-yak-stvoriti-magyu-v-nshomu-svt.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Optimist
+- [Темна історія переродженої лиходійки](https://anitube.in.ua/5530-temna-storya-pererodzhenoyi-lihodyki.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Optimist
+- [Чи можу я дещо попросити?](https://anitube.in.ua/5504-chi.html) · ? · 13/13 · complete · Бойовик, Комедія, Романтика · переклад: Optimist, li_st, Irinniada, AngelBagel, Wadlock
+- [Я адміністраторка гільдії, яка не хоче перетрудитися, тому сама перемагатиму боса](https://anitube.in.ua/5177-bos.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди, Фентезі · переклад: Optimist, Irinniada, Andr

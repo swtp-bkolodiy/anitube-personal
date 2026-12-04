@@ -1,0 +1,55 @@
+# Translation: Вояка Schweik
+
+Titles: 51
+
+- [Агов, в тебе вушка видно! 2](https://anitube.in.ua/3498-agov-v-tebe-vushka-vidno-2.html) · ? · 12/12 · complete · Буденність, Комедія, Шьонен-аї · переклад: Вояка Schweik
+- [Агов, у тебе вушка видно!](https://anitube.in.ua/3307-agov-u-tebe-vushka-vidno.html) · ? · 12/12 · complete · Комедія, Шьонен-аї · переклад: Вояка Schweik
+- [Бармен](https://anitube.in.ua/3257-bar.html) · ? · 11/11 · complete · Драма, Сейнен · переклад: Вояка Schweik, Lee Lai
+- [Гра Дарвіна](https://anitube.in.ua/3518-gra-darvna.html) · ? · 11/11 · complete · Бойовик, Детектив, Шьонен · переклад: Hoshi, VOLCUA, Вояка Schweik, Stepalex
+- [Даллос](https://anitube.in.ua/3437-dall.html) · ? · 4/4 · complete · Бойовик, Меха, Фантастика · переклад: Вояка Schweik
+- [Дволика сестричка Умару (1 сезон)](https://anitube.in.ua/2369-dvolika-sestrichka-umaru-1-sezon.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Sashi Chak, Вояка Schweik
+- [Дволика сестричка Умару (сезон 2)](https://anitube.in.ua/3012-umaru-chan-r-dvolika-sestrichka-umaru-sezon-2.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Sashi Chak, Вояка Schweik
+- [Доктор Стоун: Новий світ (3 сезон 2 частина)](https://anitube.in.ua/4516-noviy-svt-3-sezon-2-chastina.html) · ? · 11/11 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: KingGalant, Вояка Schweik, Aspid
+- [Доктор Стоун: Новий світ (3 сезон)](https://anitube.in.ua/4280-doktor-stoun-noviy-svt-3-sezon.html) · ? · 11/11 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: Вояка Schweik, FireRover, Slobozhanec
+- [Доктор Стоун: Рюсуй](https://anitube.in.ua/4234-doktor-stoun-ryusuy.html) · ? · 1/1 · complete · Комедія, Пригоди, Фантастика, Шьонен · переклад: Awesomo, Вояка Schweik, Yog Sothoth
+- [Ероманґа сенсей](https://anitube.in.ua/2883-ero-sen.html) · ? · 12/12 · complete · Драма, Комедія, Романтика · переклад: Arry Darg, Вояка Schweik
+- [Зомбіленд Саґа (1 сезон)](https://anitube.in.ua/3299-zomblend-saga.html) · ? · 12/12 · complete · Комедія, Музичний · переклад: Noviy Geroy, Суан, Вояка Schweik
+- [Квартет Потраплянців (1 сезон)](https://anitube.in.ua/3373-kvartet-potraplyancv.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Вояка Schweik, Yon
+- [Квартет Потраплянців (2 сезон)](https://anitube.in.ua/3534-kvartet-potraplyancv-2.html) · ? · 12/12 · complete · Ісекай, Комедія, Пародія, Фентезі · переклад: Вояка Schweik
+- [Коли прийде час, я стану тобою](https://anitube.in.ua/3325-koli-priyde-chas-ya-stanu-toboyu.html) · ? · 13/13 · complete · Шьоджьо-аї, Школа · переклад: Вояка Schweik, BenjiSG, Mira
+- [Край самоцвітів](https://anitube.in.ua/3302-kray-samocvtv.html) · ? · 12/12 · complete · Драма, Пригоди, Сейнен, Фантастика, Фентезі · переклад: Вояка Schweik, Ovdiyko, Суан, Повість сучасних літ, Saturn Union
+- [Крізь сльози я прикидаюсь кішкою](https://anitube.in.ua/3629-krz-slozi-ya-prikidayus-kshkoyu.html) · ? · 1/1 · complete · Драма, Романтика · переклад: Вояка Schweik, Schreibikus
+- [Мірай з майбутнього](https://anitube.in.ua/3925-mray-z-maybutnogo.html) · ? · 1/1 · complete · Драма, Пригоди, Фентезі · переклад: Вояка Schweik
+- [Мобільна броня Ґандам. Грозовий Сектор. Бандитська квітка](https://anitube.in.ua/4078-moblna-bronya-gandam-grozoviy-sektor-banditska-kvtka.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Вояка Schweik
+- [Мобільна броня Ґандам. Грозовий Сектор. Грудневе небо](https://anitube.in.ua/3897-moblna-bronya-gandam-grozoviy-sektor-grudneve-nebo.html) · ? · 1/1 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Вояка Schweik
+- [Моя романтична комедія не зовсім те, на що я очікував. Фінал (3 сезон)](https://anitube.in.ua/3614-moya-romantichna-komedya-ne-zovsm-te-na-scho-ya-ochkuvav-fnal-3-sezon.html) · ? · 12/12 · complete · Буденність, Драма, Комедія, Романтика, Школа · переклад: Вояка Schweik, Feeja, Mira
+- [Надміру турботливе хвостате Божество](https://anitube.in.ua/3374-nadmru-turbotlive-hvostate-bozhestvo.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика · переклад: Вояка Schweik
+- [Напівзламана музична скринька](https://anitube.in.ua/1985-napvzlamana-muzichna-skrinka.html) · ? · 1/1 · complete · Драма, Музичний, Фентезі · переклад: Chewey, Вояка Schweik
+- [Незріла Домовласниця](https://anitube.in.ua/3212-nezrla-domovlasnicya.html) · ? · 12/12 · complete · Буденність, Комедія · переклад: Вояка Schweik
+- [Нікуко з рибальського містечка](https://anitube.in.ua/4058-nkuko-z-ribalskogo-mstechka.html) · ? · 1/1 · complete · Драма · переклад: Вояка Schweik
+- [Окультна академія](https://anitube.in.ua/3260-okultna-akademya.html) · ? · 13/13 · complete · Детектив, Комедія, Фантастика, Школа · переклад: Вояка Schweik, Yamaha373
+- [Пластикова сестричка](https://anitube.in.ua/3249-plastikova-sestrichka.html) · ? · 1/1 · complete · Комедія, Сейнен, Школа · переклад: Вояка Schweik
+- [Повелитель (Сезон 2)](https://anitube.in.ua/3365-volodar-2-sezon.html) · ? · 13/13 · complete · Бойовик, Ісекай, Надприродне, Пригоди, Фентезі · переклад: Oleksii, Enelira, Surgeon, Вояка Schweik
+- [Полум'яні вогнеборці (1 сезон)](https://anitube.in.ua/3426-polumyan-vogneborc-1-sezon.html) · ? · 24/24 · complete · Бойовик, Фантастика, Шьонен · переклад: Вояка Schweik, Surgeon
+- [Полум'яні вогнеборці (2 сезон)](https://anitube.in.ua/3608-polumyan-vogneborc-2-sezon.html) · ? · 24/24 · complete · Бойовик, Надприродне, Шьонен · переклад: Вояка Schweik, Хоттабич
+- [Пустельна ескадрилья Котобукі](https://anitube.in.ua/3337-pustelna-eskadrilya-kotobuk.html) · ? · 12/12 · complete · Бойовик, Війна, Пригоди · переклад: Furunze, Вояка Schweik
+- [Світові відьми, на зліт!](https://anitube.in.ua/6211-svtov-vdmi-na-zlt.html) · ? · 11/12 · ongoing · Війна, Комедія · переклад: Дядько Ґрей, Вояка Schweik
+- [Слухай мене, хвиле!](https://anitube.in.ua/3574-sluhay-mene-hvile.html) · ? · 12/12 · complete · Драма, Комедія, Романтика, Сейнен · переклад: спільнота SubAutumn, Вояка Schweik
+- [Старша школа DxD. Народження](https://anitube.in.ua/3709-starsha-shkola-dxd-narodzhennya.html) · ? · 12/12 · complete · Бойовик, Еччі, Комедія, Романтика, Школа · переклад: Вояка Schweik
+- [Таємне життя пінгвінів](https://anitube.in.ua/3459-tayemne-zhittya-pngvnv.html) · ? · 1/1 · complete · Фантастика, Фентезі · переклад: Мао, Вояка Schweik
+- [Таємнича подружка X](https://anitube.in.ua/3349-tayemnicha-podruzhka-x.html) · ? · 13/13 · complete · Романтика, Сейнен, Школа · переклад: Вояка Schweik
+- [Ударні Відьми (1 сезон)](https://anitube.in.ua/4557-udarn-vdmi.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні Відьми (2 сезон)](https://anitube.in.ua/4561-udarn-vdmi-2.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми (ОВА)](https://anitube.in.ua/3200-udarn-vdmi-ova.html) · ? · 1/1 · complete · Бойовик, Війна, Еччі, Надприродне · переклад: Вояка Schweik
+- [Ударні відьми (Фільм)](https://anitube.in.ua/6215-udarn-vdmi-flm.html) · ? · 1/1 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні Відьми 501-ше крило на зліт!](https://anitube.in.ua/4568-udarn-vdmi-501-she-krilo-na-zlt.html) · ? · 12/12 · complete · Війна, Комедія, Фантастика, Шьонен · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: 501-ше крило на зліт (Фільм)](https://anitube.in.ua/6212-udarn-vdmi-501-she-krilo-na-zlt-flm.html) · ? · 1/1 · complete · Війна, Комедія, Фантастика, Шьонен · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: Операція "Victory Arrow"](https://anitube.in.ua/6214-udarn-vdmi-operacya-victory-arrow.html) · ? · 3/3 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Ударні відьми: Шлях на Берлін](https://anitube.in.ua/6213-udarn-vdmi-shlyah-na-berln.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Уламки часу](https://anitube.in.ua/4044-ulamki-chasu.html) · ? · 1/1 · complete · Буденність, Романтика, Фантастика, Школа · переклад: Вояка Schweik
+- [Улісс. Жанна д'Арк і Лицар-Алхімік](https://anitube.in.ua/3270-ulss-zhanna-dark-licar-alhmk.html) · ? · 12/12 · complete · Бойовик, Фентезі · переклад: Вояка Schweik
+- [Хоробрі відьми](https://anitube.in.ua/4807-horobr-vdmi.html) · ? · 12/12 · complete · Бойовик, Війна, Еччі, Фантастика · переклад: Дядько Ґрей, Вояка Schweik
+- [Хьока](https://anitube.in.ua/2079-hoka.html) · ? · 22/22 · complete · Детектив, Романтика, Школа · переклад: Gedet, Вояка Schweik
+- [Це моє життя](https://anitube.in.ua/3594-its-my-life.html) · ? · 1/1 · complete · Комедія, Фентезі · переклад: Вояка Schweik
+- [Щасливе солодке життя](https://anitube.in.ua/3238-schaslive-solodke-zhittya.html) · ? · 12/12 · complete · Драма, Жахи, Шьонен · переклад: Вояка Schweik, Kimimyra
+- [Я знайшла це в Шічіґахамі](https://anitube.in.ua/3877-ya-znayshla-ce-v-shchgaham.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Вояка Schweik

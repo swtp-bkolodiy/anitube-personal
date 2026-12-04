@@ -1,0 +1,87 @@
+# Translation: Legat
+
+Titles: 83
+
+- [2.5 Вимірна Спокуса](https://anitube.in.ua/4841-25-vimrna-spokusa.html) · ? · 24/24 · complete · Еччі, Комедія, Школа, Шьонен · переклад: Legat, Любисток
+- [Аска - дівчинка-чарівниця спецпідрозділу](https://anitube.in.ua/5480-aska-dvchinka-charvnicya-specpdrozdlu.html) · ? · 12/12 · complete · Бойовик, Війна, Драма, Фентезі · переклад: Legat
+- [Бажана тобою вічність](https://anitube.in.ua/5581-bazhana-toboyu-vchnst.html) · ? · 14/14 · complete · Драма, Романтика · переклад: Legat, Endiff
+- [Баскетбол Куроко (3 сезон)](https://anitube.in.ua/4817-basketbol-kuroko-3.html) · ? · 25/25 · complete · Спорт, Школа, Шьонен · переклад: Legat
+- [Військові хроніки Ромелії](https://anitube.in.ua/6089-vyskov-hronki-romelyi.html) · ? · 9 · unknown · Бойовик, Війна, Фентезі · переклад: Legat, Ейдж
+- [Вірджин Панк: Завідна Дівчина](https://anitube.in.ua/5799-vrdzhin-pank-zavdna-dvchina.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Ейдж, Legat, Віто
+- [Вуличний боєць 2](https://anitube.in.ua/5475-vulichniy-boyec-2.html) · ? · 29/29 · complete · Бойовик, Детектив, Драма, Пригоди, Шьонен · переклад: Legat
+- [Вхід у Сад](https://anitube.in.ua/5629-vhd-u-sad.html) · ? · 2/3 · ongoing · Бойовик, Містика, Надприродне, Фентезі · переклад: Legat
+- [Гра Брехунів](https://anitube.in.ua/5840-gra-brehunv.html) · ? · 26/26 · complete · Драма, Психологія, Сейнен, Триллер, Фантастика · переклад: Legat, сірий кардинал, Anasteysha
+- [Ґрісая: Фантомний Триґер](https://anitube.in.ua/5137-rsaya-fantomniy-trier.html) · ? · 13/13 · complete · Бойовик, Школа · переклад: Legat
+- [Ґрісая: Фантомний Триґер - СОРД](https://anitube.in.ua/5100-rsaya-fantomniy-trier-sord.html) · ? · 2/2 · complete · Бойовик, Школа · переклад: Legat
+- [Ґрісая: Фантомний Триґер - Спостерігаюча за зорями](https://anitube.in.ua/5136-rsaya-fantomniy-trier-sostergayucha-za-zoryami.html) · ? · 1/1 · complete · Бойовик, Школа · переклад: Legat
+- [Дандадан (1 сезон)](https://anitube.in.ua/4896-dan.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Любисток, Irinniada, Legat, Tanaroshu, Aishin, Рустам Ткаченко, Furunze, Ukrainskiygul, Масік
+- [Дандадан (2 сезон)](https://anitube.in.ua/5380-dand-2-sezon.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Ейдж, Legat, Irinniada, Рустам Ткаченко, Fanat22012, Масік, Lifay
+- [Діти сім'ї Шіунджі](https://anitube.in.ua/5295-ditu.html) · ? · 12/12 · complete · Комедія · переклад: Ейдж, Legat
+- [Драґон Бол Зет Кай](https://anitube.in.ua/5544-draon-bol-zet-kay.html) · ? · 54/97 · ongoing · Бойове мистецтво, Бойовик, Комедія, Пригоди, Фентезі, Шьонен · переклад: Legat, 𝕱𝖆𝖑𝖐𝖊 𝖉𝖊𝖘 𝕷𝖎𝖈𝖍𝖙𝖘
+- [Друге життя шляхетної панни: підкорення Імператора Драконів](https://anitube.in.ua/5016-druge-zhittya.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж, KatMaster, Legat, Мірія Драгос, Lex
+- [Дух в Оболонці](https://anitube.in.ua/5977-duh-v-obolonc.html) · ? · 10/10 · complete · Бойовик, Детектив, Містика, Психологія, Сейнен, Триллер, Фантастика · переклад: Legat, Irinniada
+- [Дюймовочка](https://anitube.in.ua/5294-dyuymovochka.html) · ? · 1/1 · complete · Для дітей, Фентезі · переклад: Legat
+- [Дюрарара! Х2 Зміни!](https://anitube.in.ua/5659-dyurarara-h2-zmni.html) · ? · 4/12 · ongoing · Бойовик, Детектив, Надприродне · переклад: Legat
+- [Дюрарара! Х2 Хаос!](https://anitube.in.ua/4583-dyurarara-h2-haos.html) · ? · 12/12 · complete · Бойовик, Детектив, Надприродне · переклад: Legat, Simona
+- [За гранню 2: Я буду поряд - Майбутнє](https://anitube.in.ua/4373-za-grannyu-2-ya-budu-poryad-maybutnye.html) · ? · 1/1 · complete · Бойовик, Романтика, Фентезі, Школа · переклад: Legat
+- [Закохані лілії](https://anitube.in.ua/2789-zakohan-llyi.html) · ? · 12/12 · complete · Буденність, Комедія, Шьоджьо-аї · переклад: Морейн, Legat
+- [Закохані лілії (3 сезон)](https://anitube.in.ua/6174-zakohan-llyi-3-sezon.html) · ? · 5/12 · ongoing · Комедія, Шьоджьо-аї, Школа · переклад: Legat
+- [Закохані лілії (Сезон 2)](https://anitube.in.ua/5796-zakohan-llyi-sezon-2.html) · ? · 12/12 · complete · Комедія, Школа · переклад: Морейн, Legat
+- [Закохані лілії: Літні Канікули](https://anitube.in.ua/6040-zakohan-llyi-ltn-kankuli.html) · ? · 1/1 · complete · Комедія, Шьоджьо-аї · переклад: Legat
+- [Закохані лілії: Літні Канікули +](https://anitube.in.ua/6046-zakohan-llyi-ltn-kankuli-.html) · ? · 2/2 · complete · Комедія, Шьоджьо-аї · переклад: Legat
+- [Залізна Людина](https://anitube.in.ua/4776-zalzna-lyudina.html) · ? · 12/12 · complete · Бойовик, Драма, Меха · переклад: Legat
+- [Ішура (1 сезон)](https://anitube.in.ua/4620-shura.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Legat
+- [Квартира-студія з хорошим освітленням і янголом на додачу](https://anitube.in.ua/4707-kvartira-studya-z-horoshim-osvtlennyam-yangolom-na-dodachu.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat, Імператор кроликів
+- [Код Квалідеї](https://anitube.in.ua/5039-kod-kvaldeyi.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі · переклад: Legat
+- [Лейтенант Зло та дівчинка-чарівниця, дійсно вороги?](https://anitube.in.ua/4848-leytenant-zlo-ta-dvchinka-charvnicya-dysno-vorogi.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі, Шьонен · переклад: Enlee, Legat, Panguus
+- [Медово-лимонна содова](https://anitube.in.ua/5162-medovo-limonna-sodova.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: Shiman, Рей Рей, Legat
+- [Мисливець на вампірів Ді](https://anitube.in.ua/5187-mislivec-na-vamprv-d.html) · ? · 1/1 · complete · Бойовик, Жахи, Надприродне, Фантастика · переклад: Legat, Altron320
+- [Мобільна броня Ґандам 00 (сезон 2)](https://anitube.in.ua/4811-moblna-bronya-andam-00-sezon-2.html) · ? · 25/25 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: JohnnyFranke, Legat
+- [Мобільна броня Ґандам: Залізнокровні сироти](https://anitube.in.ua/5354-moblna-bronya-andam-zalznokrovn-siroti.html) · ? · 25/25 · complete · Бойовик, Драма, Меха, Фантастика · переклад: Legat
+- [Мобільна броня Ґандам: Залізнокровні сироти (сезон 2)](https://anitube.in.ua/5917-moblna-bronya-andam-zalznokrovn-siroti-sezon-2.html) · ? · 17/25 · ongoing · Драма, Меха, Фантастика · переклад: Legat
+- [Мобільна броня Ґандам: GQuuuuuuX](https://anitube.in.ua/5302-moblna-bronya-andam-gquuuuuux.html) · ? · 12/12 · complete · Меха, Фантастика · переклад: Legat
+- [Моя молодша сестра сама не своя](https://anitube.in.ua/5897-moya-molodsha-sestra-sama-ne-svoya.html) · ? · 12/12 · complete · Еччі, Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Моя однокласниця шантажує мене, щоб я став її хлопцем](https://anitube.in.ua/5041-moya-odnoklasnicya-shantazhuye-mene-schob-ya-stav-yiyi-hlopcem.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Legat, Noijii
+- [Невизнаний в академії короля демонів (2 сезон) частина 2](https://anitube.in.ua/4778-neviznaniy-v-akademyi-korolya-demonv-2-sezon-chastina-2.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: Єнотик, Morys, Legat
+- [Нінджя Камуї](https://anitube.in.ua/4652-nndzhya-kamuyi.html) · ? · 13/13 · complete · Бойовик, Фентезі · переклад: Michae, Legat
+- [Одного дня я стала Принцесою](https://anitube.in.ua/5500-odnogo-dnya-ya-stala-princesoyu.html) · ? · 16/16 · complete · Драма, Фентезі · переклад: Legat, Va'al, NightyStar
+- [Остання фантазія: Непереможні](https://anitube.in.ua/5101-ostannya-fantazya-neperemozhn.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фантастика, Фентезі, Шьонен · переклад: Legat
+- [Побачення з життям - Суд Маюрі](https://anitube.in.ua/5333-pobachennya-z-zhittyam-sud-mayur.html) · ? · 1/1 · complete · Бойовик, Романтика, Фантастика · переклад: Legat
+- [Побачення з життям (4 сезон)](https://anitube.in.ua/4114-pobachennya-z-zhittyam-tv-4.html) · ? · 12/12 · complete · Комедія, Меха, Романтика, Фантастика, Школа · переклад: спільнота SubAutumn, Legat, Irinniada
+- [Побачення з Життям 5](https://anitube.in.ua/4753-pobachennya-z-zhittyam-5.html) · ? · 12/12 · complete · Бойовик, Меха, Романтика, Фантастика, Школа · переклад: Legat, Irinniada
+- [Побачення з кулею: Частина 1 - Куля або смерть](https://anitube.in.ua/4673-pobachennya-z-kuleyu-chastina-1-kulya-abo-smert.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Legat, Irinniada
+- [Побачення з кулею: Частина 2 - Кошмар або королева](https://anitube.in.ua/4145-pobachennya-z-kuleyu-chastina-2-koshmar-abo-koroleva.html) · ? · 1/1 · complete · Бойовик, Фантастика · переклад: Juraj, Legat, Irinniada
+- [Побачення та Побачення OVA](https://anitube.in.ua/4977-pobachennya-ta-pobachennya-ova.html) · ? · 1/1 · complete · Романтика, Фантастика, Школа · переклад: Legat
+- [Сасакі та Пі](https://anitube.in.ua/4650-sasak-ta-p.html) · ? · 12/12 · complete · Ісекай, Комедія, Пригоди, Фентезі · переклад: Legat, NS4CH, Davust, Nika, Legat (https://t.me/Legat_translate)
+- [Світ відомий лиш богу   - 100% Магічна ☆Зірка Канон](https://anitube.in.ua/4690-svt-vdomiy.html) · ? · 1/1 · complete · Музичний, Шьонен · переклад: Legat
+- [Світ відомий лиш богу  ОВА - Чотири дівчини плюс один Ідол](https://anitube.in.ua/4672-svt-vdomiy-lish-bogu-ova-chotiri-dvchini-plyus-odin-dol.html) · ? · 1/1 · complete · Комедія, Музичний, Надприродне, Шьонен · переклад: Legat
+- [Світ відомий лиш Богу (2 сезон)](https://anitube.in.ua/4534-svt-vdomiy-lish-bogu-2-sezon.html) · ? · 12/12 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Світ відомий лиш Богу (3 сезон)](https://anitube.in.ua/4854-svt-vdomiy-lish-bogu-3-sezon.html) · ? · 4/12 · ongoing · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat
+- [Сворд Арт Онлайн / Мистецтво Меча Онлайн (2 сезон)](https://anitube.in.ua/1998-svord-art-onlayn-2-sezon.html) · ? · 24/24 · complete · Драма, Пригоди, Романтика, Фентезі · переклад: Gedet, Legat
+- [Симфоґір](https://anitube.in.ua/5110-simfor.html) · ? · 13/13 · complete · Бойовик, Музичний, Фантастика · переклад: Legat, Surgeon
+- [Сім'я Оомуро: Любі сестри](https://anitube.in.ua/4907-smya-oomuro-lyub-sestri.html) · ? · 1/1 · complete · Комедія, Школа · переклад: Legat, Teenolder
+- [Сімя Оомуро - Фільм 2: Любі Друзі](https://anitube.in.ua/4992-smya-oomuro-flm-2-lyub-druz.html) · ? · 1/1 · complete · Комедія, Школа · переклад: Legat
+- [Смертельні ігри заради їжі на столі: 44 - Хмарний пляж](https://anitube.in.ua/6016-smerteln-gri-zaradi-yizh-na-stol-44-hmarniy-plyazh.html) · ? · 1/1 · complete · Бойовик, Триллер · переклад: Okashi, Legat
+- [Смертельні ігри як засіб до існування](https://anitube.in.ua/5624-smerteln-gri-yak-zasb-do-snuvannya.html) · ? · 11/11 · complete · Пригоди · переклад: Stayler, Zmiona, Legat, Okashi
+- [Соромливка / Шай (1 сезон)](https://anitube.in.ua/4535-soromlivka-shay-1-sezon.html) · ? · 12/12 · complete · Бойовик, Драма, Шьонен · переклад: Куля, Legat, N2K
+- [Справжня Краса](https://anitube.in.ua/4899-spravzhnya-krasa.html) · ? · 13/13 · complete · Драма, Комедія, Романтика · переклад: Legat, Ryanha Son, Пельмень, Kimimyra
+- [Створити дівчину](https://anitube.in.ua/5525-stvoriti-dvchinu.html) · ? · 1/1 · complete · Романтика, Фантастика · переклад: Legat
+- [Сьома петля часу: Лиходійка насолоджується безтурботним життям у шлюбі зі своїм найлютішим ворогом!](https://anitube.in.ua/4623-duzhe-dovga-nazva-php-skazav-nit.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Legat, Lerie
+- [Тацукі Фуджімото 17-26](https://anitube.in.ua/5571-tacuk-fudzhmoto-17-26.html) · ? · 8/8 · complete · Бойовик, Драма, Комедія, Надприродне, Романтика · переклад: Iceblood, Legat, Maslinka, Серафікус, Andr, Furunze, AngelBagel, Trash
+- [Три нації багряного сонця / Трицарство Японії](https://anitube.in.ua/5831-tri-nacyi-bagryanogo-soncya-tricarstvo-yaponyi.html) · ? · 12/12 · complete · Війна, Драма · переклад: Ейдж, Legat, Crupt
+- [Фатальна лють. Легенда про голодного вовка](https://anitube.in.ua/5476-fatalna-lyut-legenda-pro-golodnogo-vovka.html) · ? · 1/1 · complete · Бойове мистецтво, Бойовик, Драма, Пригоди, Романтика, Шьонен · переклад: Legat
+- [Хананоі-Кун та хвороба кохання](https://anitube.in.ua/4726-hanano-kun-ta-hvoroba-kohannya.html) · ? · 12/12 · complete · Романтика, Школа · переклад: Legat, Bicolino34
+- [Хроніки Імперії Тіамун](https://anitube.in.ua/4509-hronki-mperyi-tamun.html) · ? · 12/12 · complete · Комедія, Фентезі · переклад: Legat
+- [Цей монстр хоче мене з'їсти](https://anitube.in.ua/5501-cey-monstr-hoche-mene-zyisti.html) · ? · 13/13 · complete · Драма, Надприродне · переклад: Shiman, Legat, AngelBagel, Jebb, Помідорія
+- [Цей прекрасний світ, благословенний богом! 3](https://anitube.in.ua/4739-cey-prekrasniy-svt-blagoslovenniy-bogom-3.html) · ? · 11/11 · complete · Ісекай, Комедія, Пародія, Пригоди, Фентезі · переклад: MadGuy, Legat, Surgeon, Andr
+- [Шай (2 сезон)](https://anitube.in.ua/4853-shay-2-sezon.html) · ? · 7/12 · ongoing · Бойовик, Драма, Шьонен · переклад: Legat
+- [Шана (1 сезон)](https://anitube.in.ua/4820-sha.html) · ? · 24/24 · complete · Бойовик, Драма, Романтика, Фентезі, Школа · переклад: Legat, Ейдж
+- [Шана (2 сезон)](https://anitube.in.ua/5034-shana-2-sezon.html) · ? · 24/24 · complete · Бойовик, Драма, Романтика, Фентезі, Школа · переклад: Legat
+- [Шафл!](https://anitube.in.ua/5692-shafl.html) · ? · 24/24 · complete · Драма, Еччі, Комедія, Романтика, Фентезі, Школа · переклад: Legat
+- [Шлях від нікого до героя досліджень](https://anitube.in.ua/4872-shlyah-vd-nkogo-do-geroya-dosldzhen.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Legat
+- [Що зробить найсильніший король у другому житті? / Початок після кінця (1 сезон)](https://anitube.in.ua/5257-scho-zrobit-naysilnshiy-korol-u-drugomu-zhitt-pochatok-pslya-kncya-1-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Ейдж, Irinniada, taero, Рей Рей, RED-sel1g, nonheas, BeardBear, Legat, Серафікус, Сноу, Gor
+- [Що зробить найсильніший король у другому житті? / Початок після кінця (2 сезон)](https://anitube.in.ua/5811-scho-zrobit-naysilnshiy-korol-u-drugomu-zhitt-pochatok-pslya-kncya-2-sezon.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Ейдж, Legat, Anzya, taero, tagil
+- [Юність І Кулемет](https://anitube.in.ua/5630-yunst-kulemet.html) · ? · 12/12 · complete · Бойовик, Комедія, Спорт, Шьонен · переклад: Legat
+- [Я Архідемон, що взяв рабиню Ельфійку в дружини](https://anitube.in.ua/4732-ya-arhdemon-scho-vzyav-rabinyu-elfyku-v-druzhini.html) · ? · 12/12 · complete · Бойовик, Романтика, Фентезі · переклад: Legat, Anzya, Taero, Zaromir, RED-sel1g
+- [Я стану лиходійкою, що увійде в історію](https://anitube.in.ua/4967-ya-stanu-lihodykoyu-scho-uvyde-v-storyu.html) · ? · 13/13 · complete · Комедія, Романтика, Фентезі · переклад: Raddy, Ейдж, Legat
+- [Cвіт відомий лиш богу  - Рут Тенрі](https://anitube.in.ua/4686-cvt-vdomiy-lish-bogu-rut-tenr.html) · ? · 2/2 · complete · Комедія, Надприродне, Романтика, Шьонен · переклад: Legat

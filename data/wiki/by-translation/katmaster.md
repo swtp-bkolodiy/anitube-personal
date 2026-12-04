@@ -1,0 +1,60 @@
+# Translation: KatMaster
+
+Titles: 56
+
+- [Адвокати Чаклунів: Метелик Сесіл / Адвокатка магів Сесіл](https://anitube.in.ua/5089-advokati-chaklunv-metelik-sesl-advokatka-magv-sesl.html) · ? · 12/12 · complete · Бойовик, Меха, Фентезі · переклад: KatMaster, Ryanha Son
+- [Амнезія](https://anitube.in.ua/4789-amnezya.html) · ? · 12/12 · complete · Детектив, Джьосей, Романтика, Фентезі · переклад: AngelBagel, KatMaster
+- [В іншому світі зі смартфоном (2 сезон)](https://anitube.in.ua/4959-v-nshomu-svt-z-smartfonom-2.html) · ? · 12/12 · complete · Комедія, Пригоди, Романтика, Фентезі · переклад: KatMaster
+- [В наступному житті краще бути незнайомцями](https://anitube.in.ua/5001-v-nastupnomu-zhitt-krasche-buti-neznayomcyami.html) · ? · 12/12 · complete · Романтика, Триллер · переклад: Ейдж, феномен, KatMaster, Anzya, taero, Рей Рей, lazy_mlyn4ik, Yona
+- [Ви — пані Служниця](https://anitube.in.ua/4994-pa.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: KatMaster, Файний леґінь, Рей Рей
+- [Вибухова мрія Ave Muhica](https://anitube.in.ua/5132-vibuhova-mrya-ave-muhica.html) · ? · 13/13 · complete · Драма, Музичний · переклад: KatMaster, Книгарня Нене
+- [Вісімдесят шість (1 сезон)](https://anitube.in.ua/3784-vsmdesyat-shst-1-sezon.html) · ? · 11/11 · complete · Бойовик, Війна, Драма, Меха, Фантастика · переклад: Maslinka, Shermahn, KatMaster, Lira_100barvna, MadMax, Surgeon
+- [Володар Раґнарока та захисник Ейнгерій](https://anitube.in.ua/5222-volodar-ranaroka-ta-zahisnik-eyngery.html) · ? · 4/12 · ongoing · Бойовик, Війна, Пригоди, Романтика, Фентезі · переклад: KatMaster
+- [Вундеркіндери що прибули в Інший Світ!,](https://anitube.in.ua/3483-vunderknderi-scho-pribuli-v-nshiy-svt.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: DevilDarkSider, Raikurente, Chishi, KatMaster
+- [Гіпнотичний мікрофон: Реп-батл дивізіонів](https://anitube.in.ua/5758-gpnotichniy-mkrofon-rep-batl-divzonv.html) · ? · 6/13 · ongoing · Музичний, Фантастика · переклад: KatMaster
+- [Ґрімґар із ілюзій та попелу](https://anitube.in.ua/2344-grmgar-z-lyuzy-ta-popelu.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Mad_Company, KatMaster
+- [Дитина улюбленця / Моя зірка (2 сезон)](https://anitube.in.ua/4823-ditina-ulyublencya-moya-zrka-2-sezon.html) · ? · 13/13 · complete · Драма, Надприродне · переклад: Mashiro, KatMaster, Jebb, Asp, Джек Ріден, Tefia, Va'al
+- [Друге життя шляхетної панни: підкорення Імператора Драконів](https://anitube.in.ua/5016-druge-zhittya.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Ейдж, KatMaster, Legat, Мірія Драгос, Lex
+- [Ейр Ґір](https://anitube.in.ua/5095-eyr-r.html) · ? · 28/28 · complete · Бойовик, Еччі, Шьонен · переклад: KatMaster, Stayler
+- [Зірка, яскравіша за Сонце](https://anitube.in.ua/5565-zrka-yaskravsha-za-sonce.html) · ? · 12/12 · complete · Романтика, Шьоджьо, Школа · переклад: KatMaster
+- [І все-таки світ прекрасний](https://anitube.in.ua/3383-vse-taki-svt-prekrasniy.html) · ? · 12/12 · complete · Пригоди, Романтика, Фентезі, Шьоджьо · переклад: VasyIT, Hananika, KatMaster
+- [Імпульс світу](https://anitube.in.ua/4934-mpuls-svtu.html) · ? · 27/73 · ongoing · Бойовик, Фантастика, Шьонен · переклад: KatMaster
+- [Ішура (2 сезон)](https://anitube.in.ua/5207-shura-2.html) · ? · 12/12 · complete · Бойовик, Ісекай, Пригоди, Фентезі · переклад: KatMaster
+- [Королева зі скальпелем](https://anitube.in.ua/4609-koroleva-z-skalpelem.html) · ? · 12/12 · complete · Комедія, Романтика, Фентезі · переклад: Лісовий Вітер, KatMaster
+- [Король Кільця (1 сезон)](https://anitube.in.ua/4605-korol-klcya.html) · ? · 12/12 · complete · Бойовик, Еччі, Ісекай, Романтика, Фентезі · переклад: Liben, KatMaster
+- [Кулінарні поєдинки Соми: П'ята страва](https://anitube.in.ua/5491-kulnarn-poyedinki-somi-pyata-strava.html) · ? · 13/13 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Кулінарні поєдинки Соми: Третя страва](https://anitube.in.ua/5105-kulnarn-poyedinki-somi-tretya-strava.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster, StarGalaxyOnly
+- [Кулінарні поєдинки Соми: Третя страва - Частина 2](https://anitube.in.ua/5192-kulnarn-poyedinki-somi-tretya-strava-chastina-2.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Кулінарні поєдинки Соми: Четверта страва](https://anitube.in.ua/5224-kulnarn-poyedinki-somi-chetverta-strava.html) · ? · 12/12 · complete · Еччі, Школа, Шьонен · переклад: KatMaster
+- [Лоґ Горайзон (2 сезон)](https://anitube.in.ua/5550-lo-gorayzon-2-sezon.html) · ? · 25/25 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster, Dr.Bryan
+- [Маг, що повернувся, — особливий](https://anitube.in.ua/4507-mag-scho-povernuvsya-osobliviy.html) · ? · 12/12 · complete · Бойовик, Фентезі, Школа · переклад: MonAx, Gor, KatMaster
+- [Маґі: Лабіринт магії (1 сезон)](https://anitube.in.ua/1969-labrint-magyi.html) · ? · 25/25 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, KatMaster
+- [Маючи горезвісним клас підтримки Оратор, очолюю найсильніший клан світу](https://anitube.in.ua/4966-mayuchi-gorezvsnim-klas-pdtrimki-orator-ocholyuyu-naysilnshiy-klan-svtu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, Morys, KatMaster, Gor, Den_Proffix
+- [Навіть Копія здатна закохатися](https://anitube.in.ua/5850-navt-kopya-zdatna-zakohatisya.html) · ? · 13/13 · complete · Драма, Надприродне, Романтика, Школа · переклад: KatMaster, Від Вуйка
+- [Небесні вовки: Мисливець Сіріус](https://anitube.in.ua/3750-sirius.html) · ? · 12/12 · complete · Бойовик, Історія, Надприродне · переклад: Jenna-chan, b612inhab, KatMaster
+- [Невдале вміння: «знавець фруктів» — Як став безсмертним, ївши смертефрукти](https://anitube.in.ua/5124-nevdale-vmnnya-znavec-fruktv-yak-stav-bezsmertnim-yivshi-smertefrukti.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, KatMaster
+- [Неймовірні Диво-Дітки: БЕЗ МЕЖ](https://anitube.in.ua/1709-neymovrn-divo-dtki-bez-mezh.html) · ? · 12/12 · complete · Містика, Пригоди · переклад: MadGuy, KatMaster
+- [Опівнічний удар](https://anitube.in.ua/4898-opvnchniy-udar.html) · ? · 12/12 · complete · Комедія, Надприродне · переклад: JohnnyFranke, KatMaster
+- [Останній Серафим (1 сезон)](https://anitube.in.ua/2211-ostanny-serafim-tb-1.html) · ? · 12 · unknown · Містика, Пригоди · переклад: Dandelion, Crowdee, KatMaster
+- [Паладин з далекого краю](https://anitube.in.ua/3868-paladun.html) · ? · 12/12 · complete · Ісекай, Пригоди, Фентезі · переклад: Maslinka, KatMaster
+- [Подайте м'ясо монстра, міледі!](https://anitube.in.ua/5502-monstra.html) · ? · 12/12 · complete · Романтика, Фентезі · переклад: Zmiona, KatMaster
+- [Поцілуй його, а не мене!](https://anitube.in.ua/3842-pocluy-yogo-a-ne-mene.html) · ? · 12/12 · complete · Комедія, Романтика, Школа · переклад: Joer, KatMaster
+- [Прощавай, Земле (2 сезон)](https://anitube.in.ua/5281-proschavay-zemle-2-sezon.html) · ? · 10/10 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster, Morys
+- [Репетитор-кілер Реборн!](https://anitube.in.ua/4310-repetitor-kler-reborn.html) · ? · 50/203 · ongoing · Бойовик, Комедія, Шьонен · переклад: Mira, KatMaster
+- [Сага про Гортензію](https://anitube.in.ua/4699-saga-pro-gortenzyu.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: KatMaster
+- [Сага про обручки (2 сезон)](https://anitube.in.ua/5580-saga-pro-obruchki-2.html) · ? · 13/13 · complete · Бойовик, Еччі, Ісекай, Романтика, Сейнен, Фентезі · переклад: KatMaster
+- [Славнозвісний - Маска Брехуна](https://anitube.in.ua/5200-slavnozvsniy-maska-brehuna.html) · ? · 8/25 · ongoing · Бойовик, Драма, Фентезі · переклад: KatMaster
+- [Тестування в іншому світі / Цей світ занадто недосконалий](https://anitube.in.ua/4836-testuvannya-v-nshomu-svt-cey-svt-zanadto-nedoskonaliy.html) · ? · 13/13 · complete · Пригоди, Фентезі · переклад: Zaromir, Lalily, KatMaster
+- [Токійські Ворони](https://anitube.in.ua/5062-tokysk-voroni.html) · ? · 7/24 · ongoing · Бойовик, Романтика, Фентезі, Школа · переклад: KatMaster
+- [Топова дівчинка](https://anitube.in.ua/5097-topova-dvchinka.html) · ? · 7/12 · ongoing · Комедія, Школа · переклад: KatMaster
+- [Фермерське життя в іншому світі (1 сезон)](https://anitube.in.ua/4192-fermerske-zhittya-v-nshomu-svt-1-sezon.html) · ? · 12/12 · complete · Буденність, Ісекай, Фентезі · переклад: Stayler, KatMaster, VSDS
+- [Цей прекрасний світ, благословенний Богом! Багряна легенда](https://anitube.in.ua/3565-cey-prekrasniy-svt-blagoslovenniy-bogom-bagryana-legenda.html) · ? · 1/1 · complete · Ісекай, Комедія, Надприродне, Пародія, Пригоди, Фентезі · переклад: Surgeon, Lifecycle, Хоттабич, MadGuy, KatMaster
+- [Цілитель, якого вигнали з групи, насправді найсильніший](https://anitube.in.ua/4995-clitel-yakogo-vignali-z-grupi-naspravd-naysilnshiy.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Ейдж, KatMaster
+- [Чорна конюшина](https://anitube.in.ua/3008-chorna-konyushina.html) · ? · 170/170 · complete · Комедія, Пригоди, Фентезі, Шьонен · переклад: bills_spirit, Surgeon, KatMaster
+- [Шалений Танець Мечів](https://anitube.in.ua/4711-shaleniy-tanec-mechv.html) · ? · 13/13 · complete · Бойовик, Історія, Фентезі · переклад: KatMaster
+- [Юність: як стати звичайними / Посередність: як стати звичайним (1 сезон)](https://anitube.in.ua/4839-yunst-yak-stati-zvichaynimi-poserednst-yak-stati-zvichaynim.html) · ? · 10/10 · complete · Школа · переклад: Enlee, Aishin, KatMaster
+- [Я захищався постійно, щоб стати найсильнішим авантюристом](https://anitube.in.ua/4860-ya-zahischavsya-postyno-schob-stati-naysilnshim-avantyuristom.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: John Smith, KatMaster
+- [Я одружуюся з однокласницею, яку НЕНАВИДЖУ!](https://anitube.in.ua/5134-ya-odruzhuyusya-z-odnoklasniceyu-yaku-nenavidzhu.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: KatMaster, Рулет, Bgagia, Файний леґінь, taero, Рей Рей, nonheas
+- [Як вести бій](https://anitube.in.ua/4748-yak-vesti-by.html) · ? · 12/12 · complete · Бойовик · переклад: KatMaster
+- [Як не треба викликати Лорда Демонів (1 сезон)](https://anitube.in.ua/3233-yak-ne-treba-viklikati-lorda-demonv-1-sezon.html) · ? · 12/12 · complete · Еччі, Ісекай, Комедія, Фентезі · переклад: Akoman UA, KatMaster
+- [Як стати звичайним (2 сезон)](https://anitube.in.ua/5287-yak-stati-zvichaynim-2-sezon.html) · ? · 12/12 · complete · Буденність, Школа · переклад: KatMaster, Aishin, f3nrir

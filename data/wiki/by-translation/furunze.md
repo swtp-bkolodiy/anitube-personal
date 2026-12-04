@@ -1,0 +1,75 @@
+# Translation: Furunze
+
+Titles: 71
+
+- [Агресивна Рецуко (сезон 2)](https://anitube.in.ua/3439-agresivna-recuko-sezon-2.html) · ? · 10/10 · complete · Буденність, Комедія, Музичний · переклад: Furunze, Серафікус
+- [Агресивна Рецуко (Сезон 3)](https://anitube.in.ua/3651-agresivna-recuko-sezon-3.html) · ? · 10/10 · complete · Буденність, Комедія · переклад: Furunze, Серафікус
+- [Артісвіч](https://anitube.in.ua/4200-artsvch.html) · ? · 1/1 · complete · Буденність, Надприродне · переклад: Furunze
+- [Блискотіння](https://anitube.in.ua/3482-tamayura.html) · ? · 4/4 · complete · Буденність, Драма, Комедія · переклад: Серафікус, Furunze, Gedet
+- [Блюз машини часу про чотири з половиною татамі](https://anitube.in.ua/4765-blyuz-mashini-chasu-pro-chotiri-z-polovinoyu-tatam.html) · ? · 6/6 · complete · Детектив, Комедія, Психологія, Романтика, Триллер · переклад: Білі Джин, Furunze, Серафікус
+- [Вежа Бога 2: Повернення Принца (2 сезон)](https://anitube.in.ua/4840-vezha-boga-2-povernennya-princa.html) · ? · 26/26 · complete · Бойовик, Детектив, Драма, Пригоди, Фентезі · переклад: Тенно з тонкором, Kyxylin, Anzya, Zaromir, RED-sel1g, taero, Рей Рей, Kimimyra, Furunze, Doffi, Lifay, Panguus, K0wbassa
+- [Винищувач танків Меллолінк](https://anitube.in.ua/3688-vinischuvach-tankv-mellolnk.html) · ? · 12/12 · complete · Бойовик, Війна, Меха, Фантастика · переклад: Furunze, Серафікус
+- [Вітролом (1 сезон)](https://anitube.in.ua/4720-vtrolom.html) · ? · 13/13 · complete · Бойовик, Школа · переклад: Furunze, 37ий, Folld
+- [Галактичний експрес 999](https://anitube.in.ua/3886-galaktichniy-ekspres-999.html) · ? · 1/1 · complete · Драма, Пригоди, Фантастика, Фентезі · переклад: Furunze
+- [Дандадан (1 сезон)](https://anitube.in.ua/4896-dan.html) · ? · 12/12 · complete · Бойовик, Комедія, Надприродне, Шьонен · переклад: Любисток, Irinniada, Legat, Tanaroshu, Aishin, Рустам Ткаченко, Furunze, Ukrainskiygul, Масік
+- [Девілмен: Плаксій](https://anitube.in.ua/3393-devlmen-plaksy.html) · ? · 10/10 · complete · Бойовик, Деменція, Жахи, Надприродне · переклад: Furunze, Серафікус, ChikiDUB
+- [Детективне агентство прекрасних хлопчиків](https://anitube.in.ua/3788-detektivne-agentstvo-prekrasnih-hlopchikv.html) · ? · 12/12 · complete · Детектив, Школа · переклад: Furunze
+- [Дзеншю: Переробити все](https://anitube.in.ua/5144-dzenshyu-pererobiti-vse.html) · ? · 12/12 · complete · Ісекай, Фентезі · переклад: Ейдж, Джек Ріден, 37ий, Furunze, taero, Рей Рей, Anzya, nonheas
+- [Дівчина напрокат (1 сезон)](https://anitube.in.ua/3616-dvchina-naprokat.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Furunze, Romix, Sekishi
+- [Дівчина напрокат (2 сезон)](https://anitube.in.ua/4003-dvchina-naprokat-sezon-2.html) · ? · 12/12 · complete · Комедія, Романтика, Школа, Шьонен · переклад: Furunze, SashkoSan72, Olimark.voice
+- [Дівчина напрокат (3 сезон)](https://anitube.in.ua/4395-dvchina-naprokat-3-sezon.html) · ? · 12/12 · complete · Комедія, Романтика, Шьонен · переклад: Furunze
+- [Дівчина напрокат (4 сезон)](https://anitube.in.ua/5376-dvchina-naprokat-4-sezon.html) · ? · 12/12 · complete · Комедія, Романтика · переклад: Furunze, Optimist
+- [Дівчинка-вбивця (1 сезон)](https://anitube.in.ua/3442-dvchinka-vbivcya-1-sezon.html) · ? · 13/13 · complete · Бойовик, Війна, Драма, Психологія, Фантастика · переклад: Furunze, Hananika
+- [Ендро](https://anitube.in.ua/3336-end.html) · ? · 12/12 · complete · Махо-шьоджьо, Фентезі · переклад: Furunze, Ichimaru Gin, Току
+- [Закоханий Астероїд](https://anitube.in.ua/3516-zakohaniy-asteroyid.html) · ? · 12/12 · complete · Буденність, Комедія, Школа · переклад: Furunze, Romix, Току
+- [Заспівай мені «Yesterday»](https://anitube.in.ua/3569-zaspvay-men-yesterday.html) · ? · 12/12 · complete · Буденність, Драма, Романтика, Сейнен · переклад: Maslinka, Romix, Furunze, Току
+- [Зеґапейн](https://anitube.in.ua/3799-zegapeyn.html) · ? · 26/26 · complete · Бойовик, Меха, Романтика, Фантастика · переклад: Furunze
+- [Зом 100: Сотня справ, які треба зробити перш ніж стати зомбаком](https://anitube.in.ua/4399-zom-100-sotnya-sprav-yak-treba-zrobiti-persh-nzh-stati-zombakom.html) · ? · 12/12 · complete · Бойовик, Жахи, Зомбі, Комедія, Надприродне · переклад: Furunze, Bodi4ka, Януш, mlyn4ik, Det, nonheas, Anzya, Zero Two, righles, Foxy, MonAx, Sherond
+- [Ілюзія раю](https://anitube.in.ua/4257-lyuzya-rayu.html) · ? · 13/13 · complete · Пригоди · переклад: Maslinka, Furunze, Sherond
+- [Кайджю №8 (1 сезон)](https://anitube.in.ua/4751-kaydzhyu-8.html) · ? · 12/12 · complete · Бойовик, Війна, Фантастика, Шьонен · переклад: Ейдж, Furunze, Maslinka, Momo, Aishin, KingGalant, Yeskind
+- [Кайджю №8 (2 сезон)](https://anitube.in.ua/5392-8-2-sezon.html) · ? · 11/11 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Maslinka, Furunze, Fanat22012, Brxken, Ebi no kami, BRUH 377
+- [Керол і Т'юздей](https://anitube.in.ua/3380-carole-tuesday.html) · ? · 24/24 · complete · Драма, Музичний, Романтика, Фантастика · переклад: Серафікус, Furunze
+- [Клинок зла / Убелль Блатт](https://anitube.in.ua/5176-klinok-zla.html) · ? · 12/12 · complete · Бойовик, Пригоди, Сейнен, Фентезі · переклад: Джек Ріден, FelicityRW, Furunze, Gor, Surgeon, K0wbassa
+- [Клинок, який знищує демонів: Арка тренування зі стовпами (4 сезон)](https://anitube.in.ua/4786-klinok-yakiy-znischuye-demonv-arka-trenuvannya-z-stovpami-4-sezon.html) · ? · 8/8 · complete · Бойовик, Історія, Фентезі, Шьонен · переклад: Surgeon, Suit0n, Furunze, Brook, Noiji, LinLin, Christopher, Яна Ляснік, Tori
+- [Компанія Санти](https://anitube.in.ua/3511-kompanya-santi.html) · ? · 1/1 · complete · Фентезі · переклад: Току, Furunze, 37ий, taero
+- [Крила порятунку](https://anitube.in.ua/3892-krila-poryatunku.html) · ? · 12/12 · complete · Війна, Драма · переклад: Furunze
+- [Лазар](https://anitube.in.ua/5277-lllasar.html) · ? · 13/13 · complete · Детектив, Надприродне · переклад: феномен, Trickster, Irinniada, Наївний, Dementor, Vaitov, Furunze
+- [Легенда про чотири з половиною татамі](https://anitube.in.ua/3532-legenda-pro-chotiri-z-polovinoyu-tatam.html) · ? · 11/11 · complete · Детектив, Комедія, Психологія, Романтика · переклад: Серафікус, Furunze, DLGGSUB
+- [Ліза та Блакитна Пташка](https://anitube.in.ua/3323-lza-ta-blakitna-ptashka.html) · ? · 1/1 · complete · Драма, Музичний, Школа · переклад: Furunze, Mari_Sabel, Мilisento, Серафікус
+- [Любовні історії Тачібанакану](https://anitube.in.ua/3184-lyubovniy-trikutnik-brehn.html) · ? · 12/12 · complete · Еччі, Комедія, Шьоджьо-аї · переклад: Furunze
+- [Людина-бензопила](https://anitube.in.ua/4110-lyudina-benzopila.html) · ? · 12/12 · complete · Бойовик, Пригоди, Шьонен · переклад: Maslinka, dlggsub, 𝕱𝖆𝖑𝖈𝖔𝖓𝖊 𝖉𝖎 𝕷𝖚𝖈𝖊, Furunze, Awesomo, Анастасія Філіппова, Togarashi, ChikiDUB
+- [Меґалобокс](https://anitube.in.ua/3189-mehaloboks.html) · ? · 13/13 · complete · Бойовик, Буденність, Драма, Спорт, Фантастика, Шьонен · переклад: HeavyUA, Furunze, Gunner, ION, Серафікус, Mari Sabel, Romix, Eugen, Reytar, Electric kettle
+- [Місце, що далі за всесвіт](https://anitube.in.ua/3093-msce-scho-dal-za-vsesvt.html) · ? · 13/13 · complete · Пригоди · переклад: HeavyUA, Obnimaschechka, Furunze, Vadym_Vadym, Kpoxa, ION
+- [Моє переродження в меч / Переродження мечем (2 сезон)](https://anitube.in.ua/6076-moye-pererodzhennya-v-mech-pererodzhennya-mechem-2-sezon.html) · ? · 10/12 · ongoing · Бойовик, Ісекай, Пригоди, Фентезі · переклад: Lea, Andr, Furunze
+- [Монолог травниці (1 сезон)](https://anitube.in.ua/4523-monolog-travnic-1-sezon.html) · ? · 24/24 · complete · Детектив, Драма, Історія · переклад: Maslinka, Luthien, Furunze, Slobozhanec, MariEpic, Мері, Чара, Наві, AngelBagel, Idzanami
+- [Негідники не мріють про шляхетних кроличок](https://anitube.in.ua/3280-negdniki-ne-mryut-pro-shlyahetnih-krolichok.html) · ? · 13/13 · complete · Комедія, Романтика, Школа · переклад: Furunze, HeavyUA, YourDaddy, Romix, Ovdiyko, NXXYGEN, Vova_SS, Silskyy_poc, Helldiaboli, Dorriko, taero, Рей Рей
+- [Оберіг Хімарі](https://anitube.in.ua/4369-oberg-hmar.html) · ? · 8/12 · ongoing · Бойовик, Еччі, Комедія, Надприродне, Романтика, Фентезі · переклад: Furunze
+- [Переродження: Життя з нуля в іншому світі 3](https://anitube.in.ua/4968-pererodzhennya-zhittya-z-nulya-v-nshomu-svt-3.html) · ? · 16/16 · complete · Драма, Психологія, Триллер, Фентезі · переклад: Surgeon, Furunze, Raiden, Kowalski, JohnnyFranke, shog, Folld, fantasma, Delta
+- [Піймай свою хвилю](https://anitube.in.ua/3551-pymay-svoyu-hvilyu.html) · ? · 1/1 · complete · Драма, Комедія, Романтика, Фентезі · переклад: AniSky, Току, Серафікус, Furunze
+- [Повернути твій голос](https://anitube.in.ua/3263-povernuti-tvy-golos.html) · ? · 1/1 · complete · Буденність, Драма · переклад: Odeyalov, Furunze, Bellow Heaty, Obnimashechka
+- [Полум'яні вогнеборці (3 сезон)](https://anitube.in.ua/5269-polumyan-vogneborc-3-sezon.html) · ? · 12/12 · complete · Бойовик, Фантастика, Фентезі, Шьонен · переклад: Ейдж, феномен, Файний леґінь, Furunze, Gor, Surgeon
+- [Полум'яні вогнеборці (Сезон 3, частина 2)](https://anitube.in.ua/5635-polumyan-vogneborc-sezon-3-chastina-2.html) · ? · 13/13 · complete · Пригоди, Фантастика, Фентезі, Шьонен · переклад: феномен, Ейдж, Surgeon, Файний леґінь, Furunze, f3nrir
+- [Пришелепкувата Подружка](https://anitube.in.ua/86-elektromagntna-podruzhka.html) · ? · 2/2 · complete · Детектив, Драма, Триллер, Школа · переклад: MadGuy, Furunze
+- [Прогулянка в гори (1 сезон)](https://anitube.in.ua/3273-progulyanka-v-gori-1-sezon.html) · ? · 13/13 · complete · Комедія, Пригоди · переклад: Furunze, ION, Суспільне Культура
+- [Пустельна ескадрилья Котобукі](https://anitube.in.ua/3337-pustelna-eskadrilya-kotobuk.html) · ? · 12/12 · complete · Бойовик, Війна, Пригоди · переклад: Furunze, Вояка Schweik
+- [Раб спеціального призначення (1 сезон)](https://anitube.in.ua/4591-rab-specalnogo-priznachennya-1-sezon.html) · ? · 12/12 · complete · Бойовик, Еччі, Фентезі, Шьонен · переклад: Furunze
+- [Рілаккума та Каору-сан](https://anitube.in.ua/3497-rlakkuma-ta-kaoru-san.html) · ? · 13/13 · complete · Буденність, Для дітей, Комедія · переклад: Току, Furunze
+- [Санда](https://anitube.in.ua/5514-svyatiy-mikolay.html) · ? · 12/12 · complete · Бойовик, Містика, Школа · переклад: Furunze
+- [Світанкова Пісня Лу](https://anitube.in.ua/3139-svtankova-psnya-lu.html) · ? · 1/1 · complete · Музичний, Пригоди, Фентезі · переклад: Furunze, ION
+- [Спіраль](https://anitube.in.ua/4962-spral.html) · ? · 4/4 · complete · Деменція, Драма, Жахи, Надприродне, Психологія, Романтика, Триллер · переклад: Ейдж, феномен, Furunze, Irinniada, Raddy, Spiral Team, Lifay, Muariya, Anzya, RED-sel1g, taero, Рей Рей, Віто, Тенно з тонкором
+- [Становлення Героя-звіролюба](https://anitube.in.ua/3486-stanovlennya-geroya-zvrolyuba.html) · ? · 12/12 · complete · Ісекай, Комедія, Фентезі, Шьонен · переклад: Серафікус, Furunze
+- [Сходження в тіні (2 сезон)](https://anitube.in.ua/4476-shodzhennya-v-tn-2-sezon.html) · ? · 12/12 · complete · Бойовик, Ісекай, Комедія, Фентезі · переклад: Хоттабич, lazy_mlyn4ik, RED-sel1g, DeT, Surgeon, Furunze
+- [Тада-кун не закохується](https://anitube.in.ua/3185-tada-kun-ne-zakohuyetsya.html) · ? · 13/13 · complete · Буденність, Комедія, Романтика · переклад: Furunze, Написар, Vadym_Vadym, HeavyUA
+- [Татусі мимоволі](https://anitube.in.ua/4167-tatus-mimovol.html) · ? · 12/12 · complete · Бойовик, Комедія, Пригоди · переклад: Furunze, Lioss
+- [Тацукі Фуджімото 17-26](https://anitube.in.ua/5571-tacuk-fudzhmoto-17-26.html) · ? · 8/8 · complete · Бойовик, Драма, Комедія, Надприродне, Романтика · переклад: Iceblood, Legat, Maslinka, Серафікус, Andr, Furunze, AngelBagel, Trash
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (1 сезон)](https://anitube.in.ua/4597-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-1-sezon.html) · ? · 12/12 · complete · Бойовик, Пригоди, Фентезі · переклад: Furunze, Shiman, Тенно з тонкором, Bodi4ka, bills_spirit, KingGalant, NikFear
+- [Тільки я візьму новий рівень / Я єдиний піднімаю рівень (2 сезон)](https://anitube.in.ua/5139-tlki-ya-vzmu-noviy-rven-ya-yediniy-pdnmayu-rven-2-sezon.html) · ? · 13/13 · complete · Бойовик, Пригоди, Фентезі · переклад: Surgeon, Shiman, Тенно з тонкором, Spiral Team, Furunze, NikFear, bills_spirit
+- [Токійський людожер](https://anitube.in.ua/1994-tokyskiy-lyudozher.html) · ? · 12/12 · complete · Драма, Жахи, Містика, Пригоди · переклад: Ralf, taero, Furunze, Diagendevil
+- [Тяжке кохання в отаку](https://anitube.in.ua/3172-tyazhke-kohannya-v-otaku.html) · ? · 11/11 · complete · Комедія, Романтика · переклад: Серафікус, Написар, Furunze, Gunner, HeavyUA
+- [Ханебадо!](https://anitube.in.ua/3236-hane.html) · ? · 13/13 · complete · Сейнен, Спорт · переклад: Furunze, Серафікус
+- [Хімоте Хаус](https://anitube.in.ua/3286-hmote-haus.html) · ? · 12/12 · complete · Комедія · переклад: Vitek, Furunze
+- [Хісоне та Масотан](https://anitube.in.ua/3178-hsone-ta-masotan.html) · ? · 12/12 · complete · Війна, Фентезі · переклад: Furunze, Написар, Обнімашка, ION
+- [Цуґаї потойбіччя / Демони царства тіней](https://anitube.in.ua/5828-cuayi-potoybchchya-demoni-carstva-tney.html) · ? · 24/24 · complete · Бойовик, Пригоди, Фентезі · переклад: Lea, Furunze, Veila, Maslinka
+- [Читерські скіли в ісекаї зробили мене імбою в реалі](https://anitube.in.ua/4269-chitersk-skli-v-sekayi-zrobili-mene-mboyu-v-real.html) · ? · 13/13 · complete · Бойовик, Ісекай, Пригоди, Фентезі, Школа · переклад: Furunze
+- [Яблучне зерня](https://anitube.in.ua/4036-yabluchne-zernya.html) · ? · 1/1 · complete · Бойовик, Меха, Пригоди, Фантастика · переклад: Furunze
+- [Янголятко, що прилетіло до мене!](https://anitube.in.ua/3338-yangolyatko-scho-priletlo-do-mene.html) · ? · 12/12 · complete · Комедія, Шьоджьо-аї · переклад: Furunze, Romix, NxXYGEN, Marina, Lich
